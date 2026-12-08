@@ -1,0 +1,21 @@
+{
+  "name": "kanto",
+  "scenePrefix": "Kanto",
+  "outdoor": {
+    "offset": [2592, 7616],
+    "nameToFile": { "PalletTown": "pallet.json" }
+  },
+  "inside": {
+    "nameToFile": {},
+    "nameToSceneKey": { "ProfLab": "ProfessorLab" }
+  },
+  "dungeons": {
+    "nameToFile": {},
+    "nameToSceneKey": {}
+  },
+  "extras": {
+    "masters": "src/maps/random/master",
+    "output": "src/maps/random"
+  },
+  "postBuild": ["export_scripts.py"]
+}

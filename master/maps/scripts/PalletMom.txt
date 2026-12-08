@@ -1,0 +1,59 @@
+[
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "else": [
+        {
+          "propertytype": "cmd-if_flag",
+          "type": "class",
+          "value": {
+            "else": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "text": "MOM: …Right.\nAll boys leave home someday.\nIt said so on TV.\n\nOh, yes. PROF. OAK, next door, was\nlooking for you."
+                }
+              }
+            ],
+            "key": "player_gender",
+            "then": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "text": "MOM: …Right.\nAll girls dream of traveling.\nIt said so on TV.\n\nOh, yes. PROF. OAK, next door, was\nlooking for you."
+                }
+              }
+            ],
+            "value": "female"
+          }
+        }
+      ],
+      "key": "has_pokemon",
+      "then": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "text": "MOM: {player}!\nYou should take a quick rest."
+          }
+        },
+        {
+          "propertytype": "cmd-heal_party",
+          "type": "class",
+          "value": {}
+        },
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "text": "MOM: Oh, good! You and your\nPOK{e}MON are looking great.\nTake care now!"
+          }
+        }
+      ],
+      "value": "true"
+    }
+  }
+]

@@ -1,0 +1,57 @@
+[
+  {
+    "propertytype": "cmd-text",
+    "type": "class",
+    "value": {
+      "cmd": "text",
+      "text": "Gyaoo!"
+    }
+  },
+  {
+    "propertytype": "cmd-start_battle",
+    "type": "class",
+    "value": {
+      "cmd": "start_battle",
+      "type": "wild",
+      "team": [
+        {
+          "propertytype": "trainer-pokemon",
+          "type": "class",
+          "value": {
+            "level": 50,
+            "species": "zapdos"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "propertytype": "cmd-if_var",
+    "type": "class",
+    "value": {
+      "cmd": "if_var",
+      "key": "battle_result",
+      "comparison": "neq",
+      "value": "lost",
+      "then": [
+        {
+          "propertytype": "cmd-set_flag",
+          "type": "class",
+          "value": {
+            "cmd": "set_flag",
+            "key": "hide_zapdos",
+            "value": true
+          }
+        },
+        {
+          "propertytype": "cmd-remove_npc",
+          "type": "class",
+          "value": {
+            "cmd": "remove_npc",
+            "name": "PowerPlantZapdos"
+          }
+        }
+      ]
+    }
+  }
+]

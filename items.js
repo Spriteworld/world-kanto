@@ -1,0 +1,139 @@
+import { Items, ITEM_IDS } from '@spriteworld/pokemon-data';
+
+// Kanto story items — defined in this world, not in @spriteworld/pokemon-data.
+import SSTicket    from './items/SSTicket.js';
+import SilphScope  from './items/SilphScope.js';
+import SecretKey   from './items/SecretKey.js';
+import BikeVoucher from './items/BikeVoucher.js';
+import CardKey     from './items/CardKey.js';
+import LiftKey     from './items/LiftKey.js';
+import GoldTeeth   from './items/GoldTeeth.js';
+import Tea         from './items/Tea.js';
+import OaksParcel  from './items/OaksParcel.js';
+
+const entries = [
+  // Medicine — HP
+  { cls: Items.Potion },
+  { cls: Items.SuperPotion },
+  { cls: Items.HyperPotion },
+  { cls: Items.MaxPotion },
+  { cls: Items.FullRestore },
+  { cls: Items.Revive },
+  { cls: Items.MaxRevive },
+  { cls: Items.FreshWater },
+  { cls: Items.SodaPop },
+  { cls: Items.Lemonade },
+  { cls: Items.MoomooMilk },
+
+  // Medicine — PP
+  { cls: Items.Ether },
+  { cls: Items.MaxEther },
+  { cls: Items.Elixir },
+  { cls: Items.MaxElixir },
+
+  // Medicine — status
+  { cls: Items.Antidote },
+  { cls: Items.ParlyzHeal },
+  { cls: Items.BurnHeal },
+  { cls: Items.IceHeal },
+  { cls: Items.Awakening },
+  { cls: Items.FullHeal },
+
+  // Vitamins
+  { cls: Items.RareCandy },
+  { cls: Items.HPUp },
+  { cls: Items.Protein },
+  { cls: Items.Iron },
+  { cls: Items.Calcium },
+  { cls: Items.Zinc },
+  { cls: Items.Carbos },
+
+  // Balls
+  { cls: Items.Pokeball },
+  { cls: Items.GreatBall },
+  { cls: Items.UltraBall },
+  { cls: Items.MasterBall },
+  { cls: Items.NetBall },
+  { cls: Items.DiveBall },
+  { cls: Items.NestBall },
+  { cls: Items.RepeatBall },
+  { cls: Items.TimerBall },
+  { cls: Items.LuxuryBall },
+  { cls: Items.PremierBall },
+
+  // Battle items
+  { cls: Items.XAttack },
+  { cls: Items.XDefend },
+  { cls: Items.XSpeed },
+  { cls: Items.XSpecial },
+  { cls: Items.XAccuracy },
+  { cls: Items.GuardSpec },
+  { cls: Items.DireHit },
+  { cls: Items.PokeDoll },
+  { cls: Items.FluffyTail },
+
+  // Field items
+  { cls: Items.EscapeRope },
+  { cls: Items.Repel },
+  { cls: Items.SuperRepel },
+  { cls: Items.MaxRepel },
+
+  // Evolution stones
+  { cls: Items.FireStone },
+  { cls: Items.WaterStone },
+  { cls: Items.ThunderStone },
+  { cls: Items.LeafStone },
+  { cls: Items.MoonStone },
+  { cls: Items.SunStone },
+
+  // Region specialties
+  { cls: Items.BerryJuice },
+  { cls: Items.RageCandyBar },
+  { cls: Items.SacredAsh },
+  { cls: Items.LavaCookie },
+
+  // Key items — Kanto
+  { cls: Items.Bicycle },
+  { cls: Items.TownMap },
+  { cls: Items.VsSeeker },
+  { cls: Items.OldRod },
+  { cls: Items.GoodRod },
+  { cls: Items.SuperRod },
+  { cls: Items.Itemfinder },
+  { cls: Items.CoinCase },
+  { cls: SilphScope },
+  { cls: Items.PokeFlute },
+  { cls: SSTicket },
+  { cls: SecretKey },
+  { cls: BikeVoucher },
+  { cls: CardKey },
+  { cls: LiftKey },
+  { cls: GoldTeeth },
+  { cls: Items.HelixFossil },
+  { cls: Items.DomeFossil },
+  { cls: Items.OldAmber },
+  { cls: Tea },
+  { cls: Items.HM01Cut },
+  { cls: Items.HM02Fly },
+  { cls: Items.HM03Surf },
+  { cls: Items.HM04Strength },
+  { cls: Items.HM05Flash },
+  { cls: Items.HM06RockSmash },
+  { cls: Items.HM07Waterfall },
+
+  { cls: OaksParcel },
+];
+
+// Each entry is keyed at registration by its string id (instance.getId()),
+// e.g. 'potion' — see ITEM_IDS in @spriteworld/pokemon-data.
+const items = entries.map(({ cls, ...overrides }) => ({ instance: new cls(), ...overrides }));
+
+export default {
+  items,
+  defaultMartItems: [
+    ITEM_IDS.POTION, ITEM_IDS.SUPER_POTION,
+    ITEM_IDS.POKE_BALL, ITEM_IDS.GREAT_BALL,
+    ITEM_IDS.ANTIDOTE, ITEM_IDS.PARLYZ_HEAL,
+    ITEM_IDS.ESCAPE_ROPE, ITEM_IDS.REPEL,
+  ],
+};

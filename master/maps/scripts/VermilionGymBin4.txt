@@ -1,0 +1,11 @@
+[
+  {
+    "propertytype": "cmd-call_script",
+    "type": "class",
+    "value": {
+      "args": "{\"bin_id\": \"4\", \"neighbors\": [\"9\", \"3\", \"5\"]}",
+      "cmd": "call_script",
+      "script": "VermilionGymBinCheck"
+    }
+  }
+]

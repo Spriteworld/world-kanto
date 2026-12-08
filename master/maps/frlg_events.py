@@ -1,0 +1,356 @@
+"""FRLG map events (NPCs, trainers, signs, static Pokémon) from the decomp.
+
+Reads the decomp's event scripts, texts and trainer data, and classifies each
+map's object and bg events into what the Kanto masters hold:
+
+    item / hidden    item ball / hidden item           → `item`
+    trainer          trainerbattle_* script            → `trainer`
+    static           Pokémon sprite with a wild battle → `pkmn` (battle)
+    pokemon          other Pokémon sprite              → `pkmn`
+    npc              anything else                     → `npc`
+    sign             bg sign with text                 → `sign`
+
+Used by build_kanto_frlg.py; no master editing happens here.
+"""
+import collections
+import pathlib
+import re
+
+LABEL_RE = re.compile(r'^(\w+)::?\s*$')
+STRING_RE = re.compile(r'^\s*\.string\s+"(.*)"\s*$')
+
+# FRLG sprite → project overworld texture (worlds/*/characters/sprites). A
+# sprite with no close match falls back to the nearest look-alike.
+GFX_TEXTURE = {
+    'YOUNGSTER': 'youngster', 'BOY': 'camper', 'LITTLE_BOY': 'youngster', 'LITTLE_GIRL': 'lass',
+    'BUG_CATCHER': 'bug_catcher', 'LASS': 'lass', 'WOMAN_1': 'psychic_f', 'WOMAN_2': 'psychic_f',
+    'WOMAN_3': 'lass', 'BEAUTY': 'psychic_f', 'OLD_WOMAN': 'psychic_f', 'CRUSH_GIRL': 'black_belt',
+    'BALDING_MAN': 'gentleman', 'MAN': 'gentleman', 'GENTLEMAN': 'gentleman', 'FAT_MAN': 'fat_man',
+    'OLD_MAN_1': 'old_man', 'OLD_MAN_2': 'old_man', 'MR_FUJI': 'old_man', 'GYM_GUY': 'fat_man',
+    'TUBER_M_WATER': 'swimmer2_m', 'TUBER_F': 'swimmer_f', 'SWIMMER_M_WATER': 'swimmer2_m',
+    'SWIMMER_F_WATER': 'swimmer2_f', 'SWIMMER_M_LAND': 'swimmer_m', 'SWIMMER_F_LAND': 'swimmer_f',
+    'CAMPER': 'camper', 'PICNICKER': 'picnicker', 'COOLTRAINER_M': 'ace_trainer', 'COOLTRAINER_F': 'ace_trainer',
+    'BLACK_BELT': 'black_belt', 'HIKER': 'hiker', 'SAILOR': 'sailor', 'CAPTAIN': 'sailor', 'FISHER': 'fisherman',
+    'ROCKER': 'engineer', 'BIKER': 'engineer', 'WORKER_M': 'engineer', 'WORKER_F': 'psychic_f',
+    'POKE_MANIAC': 'poke_maniac', 'SCIENTIST': 'scientist', 'BILL': 'scientist', 'CELIO': 'scientist',
+    'CHEF': 'scientist', 'CLERK': 'scientist', 'MG_DELIVERYMAN': 'scientist', 'CHANNELER': 'psychic_f',
+    'ROCKET_M': 'gentleman', 'ROCKET_F': 'lass', 'NURSE': 'nurse_joy', 'POLICEMAN': 'police_man',
+    'GBA_KID': 'poke_kid', 'PROF_OAK': 'professor_oak', 'BLUE': 'gary', 'MOM': 'mom', 'DAISY': 'gary_sister',
+    'GIOVANNI': 'giovanni', 'BROCK': 'brock', 'MISTY': 'misty', 'LT_SURGE': 'surge', 'ERIKA': 'erika',
+    'KOGA': 'koga', 'SABRINA': 'sabrina', 'BLAINE': 'blaine', 'LORELEI': 'glacia', 'BRUNO': 'black_belt',
+    'AGATHA': 'psychic_f', 'LANCE': 'drake', 'CABLE_CLUB_RECEPTIONIST': 'nurse_joy',
+    'UNION_ROOM_RECEPTIONIST': 'nurse_joy', 'TRAINER_TOWER_DUDE': 'gentleman',
+}
+DEFAULT_TEXTURE = 'gentleman'
+# Sprites that are props, not people: no object (their item / boulder / tree
+# is handled elsewhere). OLD_AMBER and the like become a sign when they talk.
+PROP_GFX = {'ITEM_BALL', 'ROCK_SMASH_ROCK', 'PUSHABLE_BOULDER', 'CUT_TREE', 'SEAGALLOP', 'SS_ANNE',
+            'CLIPBOARD', 'POKEDEX', 'FOSSIL', 'TOWN_MAP', 'OLD_AMBER', 'METEORITE', 'LAPRAS_DOLL'}
+DIRS = ('UP', 'DOWN', 'LEFT', 'RIGHT')
+
+
+def movement(mt, rng):
+    """FRLG movement type → project character props."""
+    words = mt.split('_')
+    dirs = [w.lower() for w in words if w in DIRS]
+    if 'WANDER' in words or mt.startswith('WALK_') and 'IN_PLACE' not in mt:
+        return {'move': True, 'move-radius': max(1, *rng), 'move-rate': 1800}
+    if mt == 'LOOK_AROUND' or mt.startswith('ROTATE'):
+        return {'movement-behavior': 'spinner', 'spin-rate': 2000}
+    if mt.startswith('FACE_') and len(dirs) > 1:
+        return {'facing-direction': dirs[0], 'movement-behavior': 'spinner', 'spin-rate': 2000,
+                'spin-directions': ','.join(dirs)}
+    if dirs:
+        return {'facing-direction': dirs[-1]}
+    return {'facing-direction': 'down'}
+
+
+def species_numbers(root):
+    """SPECIES_X → national dex number (FRLG species ids are dex order to 251)."""
+    txt = (pathlib.Path(root) / 'include/constants/species.h').read_text()
+    return {m.group(1): int(m.group(2)) for m in re.finditer(r'#define SPECIES_(\w+) (\d+)\b', txt)
+            if 0 < int(m.group(2)) <= 251}
+
+
+def text_to_project(parts):
+    """FRLG `.string` pieces → project text: \\p is a blank line (a page
+    break, as the hand-made texts write it), {PLAYER}/{RIVAL} → {player}/
+    {rival}, é → {e}; other control codes are dropped."""
+    s = ''.join(parts)
+    s = s.split('$')[0]
+    s = s.replace('\\p', '\n\n').replace('\\n', '\n').replace('\\l', '\n')
+    s = s.replace('{PLAYER}', '{player}').replace('{RIVAL}', '{rival}')
+    s = s.replace('{PKMN}', 'PKMN').replace('{POKEBLOCK}', 'POKéBLOCK')
+    s = re.sub(r'\{[A-Z_]+(?: [^}]*)?\}', '', s)
+    s = s.replace('é', '{e}').replace('É', '{E}')
+    s = s.replace('\\"', '"')
+    return s.strip('\n')
+
+
+def species_id(const):
+    s = const[len('SPECIES_'):].lower()
+    return {'mr_mime': 'mr_mime', 'farfetchd': 'farfetchd'}.get(s, s)
+
+
+def move_name(const):
+    words = const[len('MOVE_'):].split('_')
+    return ' '.join(w.capitalize() for w in words)
+
+
+def item_id(const):
+    s = const[len('ITEM_'):].lower()
+    if s.startswith('tm') and s[2:].isdigit():
+        return 'TM' + s[2:]
+    if s.startswith('hm') and s[2:].isdigit():
+        return 'HM' + s[2:]
+    return {'paralyze_heal': 'parlyz_heal', 'poke_ball': 'pokeball'}.get(s, s)
+
+
+class Scripts:
+    """Every script and text label in the decomp."""
+
+    def __init__(self, root):
+        root = pathlib.Path(root)
+        files = sorted(root.glob('data/maps/*/scripts.inc')) + sorted(root.glob('data/maps/*/text.inc')) \
+            + sorted(root.glob('data/scripts/*.inc')) + sorted(root.glob('data/text/*.inc'))
+        self.body = {}      # label → list of statement lines
+        self.text = {}      # label → project text
+        for f in files:
+            label, lines, strings = None, [], []
+            for raw in f.read_text(errors='replace').splitlines():
+                line = raw.split('@')[0].rstrip()
+                m = LABEL_RE.match(line)
+                if m:
+                    self._close(label, lines, strings)
+                    label, lines, strings = m.group(1), [], []
+                    continue
+                sm = STRING_RE.match(raw)
+                if sm:
+                    strings.append(sm.group(1))
+                elif line.strip():
+                    lines.append(line.strip())
+            self._close(label, lines, strings)
+
+    def _close(self, label, lines, strings):
+        if not label:
+            return
+        if strings:
+            self.text[label] = text_to_project(strings)
+        if lines:
+            self.body[label] = lines
+
+    def _walk(self, label, depth=0, seen=None):
+        """Statements of `label`, following goto/call into local labels
+        (first branch only), up to a few levels."""
+        seen = seen if seen is not None else set()
+        if label in seen or depth > 4:
+            return
+        seen.add(label)
+        for st in self.body.get(label, []):
+            yield st
+            op, _, rest = st.partition(' ')
+            args = [a.strip() for a in rest.split(',')]
+            if op in ('goto', 'call'):
+                yield from self._walk(args[0], depth + 1, seen)
+                if op == 'goto':
+                    return
+            if op in ('end', 'return', 'releaseall', 'release') and op != 'release':
+                return
+
+    def first_text(self, label):
+        """Text of the first msgbox/message the script shows, or None."""
+        for st in self._walk(label):
+            op, _, rest = st.partition(' ')
+            if op in ('msgbox', 'message', 'textbox'):
+                t = rest.split(',')[0].strip()
+                if t in self.text:
+                    return self.text[t]
+            if op.startswith('trainerbattle'):
+                return None
+        return None
+
+    # Script commands a plain text box can't stand in for: gifts, trades,
+    # choices, shops, healing. Events using them need hand scripting.
+    SCRIPTED_OPS = {'giveitem', 'additem', 'giveitem_msg', 'givemon', 'giveegg', 'multichoice',
+                    'multichoicedefault', 'multichoicegrid', 'pokemart', 'pokemartdecoration', 'setwildbattle',
+                    'trainerbattle', 'special', 'specialvar', 'checkitemspace', 'removeitem', 'yesnobox',
+                    'dofieldeffect', 'warp', 'setrespawn'}
+    QUIET_SPECIALS = {'SetHiddenItemFlag', 'GetPlayerFacingDirection', 'DisplayStringInMoneyBox',
+                      'HideMoneyBox', 'GetPlayerXY', 'ShowTownMap', 'ShowWirelessCommunicationScreen',
+                      'QuestLog_CutRecording', 'Script_FacePlayer', 'DisableMsgBoxWalkaway',
+                      'SetWalkingIntoSignVars', 'Script_SetHelpContext', 'SetSeenMon'}
+
+    def scripted(self, label):
+        """The first command (all branches, a few levels deep) that makes
+        `label` more than text, or None."""
+        todo, seen = [(label, 0)], set()
+        while todo:
+            lab, depth = todo.pop()
+            if lab in seen or depth > 4:
+                continue
+            seen.add(lab)
+            for st in self.body.get(lab, []):
+                op, _, rest = st.partition(' ')
+                args = [a.strip() for a in rest.split(',')]
+                if op == 'msgbox' and len(args) > 1 and args[1] == 'MSGBOX_YESNO':
+                    return 'yes/no'
+                if op in ('special', 'specialvar'):
+                    if args[-1] not in self.QUIET_SPECIALS:
+                        return f'{op} {args[-1]}'
+                    continue
+                if op in self.SCRIPTED_OPS or op.startswith('trainerbattle') or op.startswith('giveitem'):
+                    return op
+                for a in args:
+                    if a in self.body and (op.startswith('goto') or op.startswith('call')):
+                        todo.append((a, depth + 1))
+        return None
+
+    def trainer(self, label):
+        """(TRAINER_X, intro, defeat, post-battle text) for a trainer script."""
+        stmts = list(self._walk(label))
+        for i, st in enumerate(stmts):
+            op, _, rest = st.partition(' ')
+            if not op.startswith('trainerbattle'):
+                continue
+            args = [a.strip() for a in rest.split(',')]
+            const = args[0]
+            if op == 'trainerbattle_no_intro':
+                intro, defeat = None, self.text.get(args[1]) if len(args) > 1 else None
+            else:
+                intro = self.text.get(args[1]) if len(args) > 1 else None
+                defeat = self.text.get(args[2]) if len(args) > 2 else None
+            post = None
+            for st2 in stmts[i + 1:]:
+                op2, _, rest2 = st2.partition(' ')
+                if op2 in ('msgbox', 'message'):
+                    post = self.text.get(rest2.split(',')[0].strip())
+                    break
+            return const, intro, defeat, post, op
+        return None
+
+    def wild_battle(self, label):
+        """SPECIES_*, level of a setwildbattle in the script, or None."""
+        for st in self._walk(label):
+            op, _, rest = st.partition(' ')
+            if op == 'setwildbattle':
+                a = [x.strip() for x in rest.split(',')]
+                return a[0], int(a[1]) if a[1].isdigit() else None
+        return None
+
+
+class Trainers:
+    """src/data/trainers.h + trainer_parties.h."""
+
+    def __init__(self, root):
+        root = pathlib.Path(root)
+        th = (root / 'src/data/trainers.h').read_text()
+        tp = (root / 'src/data/trainer_parties.h').read_text()
+        self.parties = {}
+        for m in re.finditer(r'static const struct (\w+) (\w+)\[\] = \{(.*?)\n\};', tp, re.S):
+            mons = []
+            for blk in re.findall(r'\{([^{}]*(?:\{[^{}]*\}[^{}]*)*)\}', m.group(3)):
+                mon = {}
+                for k, v in re.findall(r'\.(\w+)\s*=\s*([^,\n]+(?:\{[^}]*\})?)', blk):
+                    mon[k] = v.strip().rstrip(',')
+                mv = re.search(r'\.moves\s*=\s*\{([^}]*)\}', blk)
+                if mv:
+                    mon['moves'] = [x.strip() for x in mv.group(1).split(',') if x.strip() and x.strip() != 'MOVE_NONE']
+                if 'species' in mon:
+                    mons.append(mon)
+            self.parties[m.group(2)] = mons
+        self.info = {}
+        for m in re.finditer(r'\[(TRAINER_\w+)\]\s*=\s*\{(.*?)\n    \},', th, re.S):
+            body = m.group(2)
+            g = lambda k: (re.search(r'\.' + k + r'\s*=\s*([^\n]+?),?\n', body) or [None, None])[1]
+            name = re.search(r'\.trainerName\s*=\s*_\("(.*)"\)', body)
+            party = re.search(r'\.party\s*=\s*\w+\((\w+)\)', body)
+            self.info[m.group(1)] = {
+                'class': g('trainerClass'), 'pic': g('trainerPic'),
+                'name': name.group(1) if name else '', 'double': 'TRUE' in (g('doubleBattle') or ''),
+                'party': self.parties.get(party.group(1), []) if party else [],
+            }
+
+    def team(self, const):
+        """trainer-pokemon list values for the master."""
+        out = []
+        for mon in self.info.get(const, {}).get('party', []):
+            v = {'level': int(mon.get('lvl', 0)), 'species': species_id(mon['species'])}
+            if mon.get('heldItem') and mon['heldItem'] != 'ITEM_NONE':
+                v['item'] = item_id(mon['heldItem'])
+            for i, mv in enumerate(mon.get('moves', [])[:4]):
+                v[f'move{i + 1}'] = move_name(mv)
+            out.append({'propertytype': 'trainer-pokemon', 'type': 'class', 'value': v})
+        return out
+
+
+def display_name(name):
+    """CAROL → Carol; keeps names like 'GENTLEMAN' readable."""
+    name = name.replace('é', 'e')
+    return ' '.join(w.capitalize() for w in name.split(' ')) if name.isupper() else name
+
+
+class Event(collections.namedtuple('Event', 'kind x y data')):
+    """kind: item, hidden, trainer, static, pokemon, npc, sign, skip."""
+
+
+def classify(mj, scripts, trainers, item_ball_item, species):
+    """The map's events as Event tuples (FRLG coordinates). `species` is
+    species_numbers()."""
+    out = []
+    for i, o in enumerate(mj.get('object_events') or []):
+        if o.get('type') == 'clone':
+            continue
+        gfx = o.get('graphics_id', '')[len('OBJ_EVENT_GFX_'):]
+        script, flag = o.get('script', ''), o.get('flag', '0')
+        mt = o.get('movement_type', '')[len('MOVEMENT_TYPE_'):]
+        base = {'index': i, 'gfx': gfx, 'script': script, 'flag': flag, 'movement': mt,
+                'range': (int(o.get('movement_range_x', 0)), int(o.get('movement_range_y', 0))),
+                'sight': o.get('trainer_sight_or_berry_tree_id', '0'),
+                'trainer_type': o.get('trainer_type', '')}
+        has_script = script and script != '0x0'
+        wb = scripts.wild_battle(script) if has_script else None
+        if gfx == 'ITEM_BALL':
+            it = item_ball_item(script)
+            if it:
+                out.append(Event('item', o['x'], o['y'], dict(base, item=it)))
+            elif wb:                               # Power Plant's ELECTRODE "items"
+                out.append(Event('static', o['x'], o['y'], dict(base, wild=wb, text=None)))
+            else:
+                out.append(Event('skip', o['x'], o['y'], dict(base, why='item ball without item')))
+            continue
+        tr = scripts.trainer(script) if has_script else None
+        if tr:
+            out.append(Event('trainer', o['x'], o['y'], dict(base, trainer=tr)))
+            continue
+        text = scripts.first_text(script) if has_script else None
+        if gfx in species:
+            out.append(Event('static' if wb else 'pokemon', o['x'], o['y'],
+                             dict(base, wild=wb, text=text, dex=species[gfx])))
+            continue
+        if gfx in PROP_GFX:
+            if text and gfx not in ('ITEM_BALL', 'CUT_TREE', 'ROCK_SMASH_ROCK', 'PUSHABLE_BOULDER'):
+                out.append(Event('sign', o['x'], o['y'], dict(base, text=text, prop=True)))
+            else:
+                out.append(Event('skip', o['x'], o['y'], dict(base, why='prop')))
+            continue
+        if gfx.startswith('VAR_'):
+            out.append(Event('skip', o['x'], o['y'], dict(base, why='dynamic sprite', text=text)))
+            continue
+        out.append(Event('npc', o['x'], o['y'], dict(base, text=text)))
+    for b in mj.get('bg_events') or []:
+        if b['type'] == 'hidden_item':
+            out.append(Event('hidden', b['x'], b['y'], {'item': b['item'], 'flag': b.get('flag')}))
+        elif b['type'] == 'sign':
+            out.append(Event('sign', b['x'], b['y'], {'script': b.get('script', ''),
+                                                      'text': scripts.first_text(b.get('script', '')),
+                                                      'facing': b.get('player_facing_dir', '')}))
+    return out
+
+
+def init_hidden_flags(root):
+    """FLAG_HIDE_* set by EventScript_ResetAllMapFlags at a new game: objects
+    that only appear after a story event."""
+    txt = (pathlib.Path(root) / 'data/event_scripts.s').read_text()
+    body = txt[txt.index('EventScript_ResetAllMapFlags::'):]
+    body = body[:re.search(r'^\s*end\s*$', body, re.M).end()]
+    return set(re.findall(r'setflag (FLAG_HIDE_\w+)', body))

@@ -1,0 +1,49 @@
+[
+  {
+    "propertytype": "cmd-start_battle",
+    "type": "class",
+    "value": {
+      "cmd": "start_battle",
+      "type": "wild",
+      "team": [
+        {
+          "propertytype": "trainer-pokemon",
+          "type": "class",
+          "value": {
+            "level": 34,
+            "species": "electrode"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "propertytype": "cmd-if_var",
+    "type": "class",
+    "value": {
+      "cmd": "if_var",
+      "key": "battle_result",
+      "comparison": "neq",
+      "value": "lost",
+      "then": [
+        {
+          "propertytype": "cmd-set_flag",
+          "type": "class",
+          "value": {
+            "cmd": "set_flag",
+            "key": "hide_power_plant_electrode_2",
+            "value": true
+          }
+        },
+        {
+          "propertytype": "cmd-remove_npc",
+          "type": "class",
+          "value": {
+            "cmd": "remove_npc",
+            "name": "PowerPlantElectrode"
+          }
+        }
+      ]
+    }
+  }
+]

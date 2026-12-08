@@ -1,0 +1,613 @@
+{
+  "height": 9,
+  "width": 6,
+  "tilewidth": 32,
+  "tileheight": 32,
+  "orientation": "orthogonal",
+  "renderorder": "right-down",
+  "tiledversion": "1.11.2",
+  "type": "map",
+  "version": "1.10",
+  "tilesets": [
+    {
+      "firstgid": 1,
+      "source": "../tilesets/kanto_interactables.json"
+    },
+    {
+      "firstgid": 6,
+      "source": "../tilesets/kanto_outside.json"
+    },
+    {
+      "firstgid": 1637,
+      "source": "../tilesets/kanto_dungeons.json"
+    }
+  ],
+  "layers": [
+    {
+      "height": 9,
+      "id": 1,
+      "name": "floor",
+      "opacity": 1,
+      "type": "tilelayer",
+      "visible": true,
+      "width": 6,
+      "x": 0,
+      "y": 0,
+      "data": [
+        2124,
+        2124,
+        2124,
+        2124,
+        2124,
+        2124,
+        2773,
+        2774,
+        2773,
+        2773,
+        2774,
+        2773,
+        2775,
+        2776,
+        2777,
+        2778,
+        2779,
+        2780,
+        2781,
+        2782,
+        2783,
+        2784,
+        2785,
+        2786,
+        2787,
+        2788,
+        2789,
+        2789,
+        2789,
+        2789,
+        2787,
+        2789,
+        2789,
+        2789,
+        2789,
+        2789,
+        2787,
+        2789,
+        2789,
+        2789,
+        2789,
+        2789,
+        2790,
+        2789,
+        2789,
+        2791,
+        2792,
+        2793,
+        1278,
+        1278,
+        1278,
+        2626,
+        2794,
+        2795
+      ],
+      "properties": []
+    },
+    {
+      "height": 9,
+      "id": 2,
+      "name": "subground",
+      "opacity": 1,
+      "type": "tilelayer",
+      "visible": true,
+      "width": 6,
+      "x": 0,
+      "y": 0,
+      "data": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "properties": []
+    },
+    {
+      "height": 9,
+      "id": 3,
+      "name": "ground",
+      "opacity": 1,
+      "type": "tilelayer",
+      "visible": true,
+      "width": 6,
+      "x": 0,
+      "y": 0,
+      "data": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "properties": [
+        {
+          "name": "ge_charLayer",
+          "type": "string",
+          "value": "ground"
+        }
+      ]
+    },
+    {
+      "height": 9,
+      "id": 4,
+      "name": "middle",
+      "opacity": 1,
+      "type": "tilelayer",
+      "visible": true,
+      "width": 6,
+      "x": 0,
+      "y": 0,
+      "data": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "properties": []
+    },
+    {
+      "height": 9,
+      "id": 5,
+      "name": "top",
+      "opacity": 1,
+      "type": "tilelayer",
+      "visible": true,
+      "width": 6,
+      "x": 0,
+      "y": 0,
+      "data": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2754,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "properties": [
+        {
+          "name": "ge_charLayer",
+          "type": "string",
+          "value": "top"
+        }
+      ]
+    },
+    {
+      "draworder": "topdown",
+      "id": 6,
+      "name": "interactions",
+      "opacity": 1,
+      "type": "objectgroup",
+      "visible": true,
+      "x": 0,
+      "y": 0,
+      "objects": [
+        {
+          "height": 32,
+          "id": 1,
+          "name": "SSAnneBF1Room4Duncan",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "down"
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "sailor"
+            },
+            {
+              "name": "seen-radius",
+              "type": "int",
+              "value": 3
+            },
+            {
+              "name": "text-defeated",
+              "type": "string",
+              "value": "Your spirit sank me!"
+            },
+            {
+              "name": "text-intro",
+              "type": "string",
+              "value": "Come on, then!\nMy sailor's pride is at stake!"
+            },
+            {
+              "name": "text-post-defeat",
+              "type": "string",
+              "value": "Did you see the FISHING GURU in\nVERMILION CITY?"
+            },
+            {
+              "name": "trainer-name",
+              "type": "string",
+              "value": "Duncan"
+            },
+            {
+              "name": "trainer-pokemon",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "trainer-pokemon",
+                  "type": "class",
+                  "value": {
+                    "level": 17,
+                    "species": "horsea"
+                  }
+                },
+                {
+                  "propertytype": "trainer-pokemon",
+                  "type": "class",
+                  "value": {
+                    "level": 17,
+                    "species": "shellder"
+                  }
+                },
+                {
+                  "propertytype": "trainer-pokemon",
+                  "type": "class",
+                  "value": {
+                    "level": 17,
+                    "species": "tentacool"
+                  }
+                }
+              ]
+            }
+          ],
+          "rotation": 0,
+          "type": "trainer",
+          "visible": true,
+          "width": 32,
+          "x": 96,
+          "y": 96
+        },
+        {
+          "height": 32,
+          "id": 2,
+          "name": "SSAnneBF1Room4Leonard",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "down"
+            },
+            {
+              "name": "movement-behavior",
+              "type": "string",
+              "value": "spinner"
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "sailor"
+            },
+            {
+              "name": "seen-radius",
+              "type": "int",
+              "value": 1
+            },
+            {
+              "name": "text-defeated",
+              "type": "string",
+              "value": "Right!\nGood battle, mate!"
+            },
+            {
+              "name": "text-intro",
+              "type": "string",
+              "value": "You know what they say about\nsailors and battling!"
+            },
+            {
+              "name": "text-post-defeat",
+              "type": "string",
+              "value": "Hahaha!\nWant to be a sailor, mate?"
+            },
+            {
+              "name": "trainer-name",
+              "type": "string",
+              "value": "Leonard"
+            },
+            {
+              "name": "trainer-pokemon",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "trainer-pokemon",
+                  "type": "class",
+                  "value": {
+                    "level": 21,
+                    "species": "shellder"
+                  }
+                }
+              ]
+            }
+          ],
+          "rotation": 0,
+          "type": "trainer",
+          "visible": true,
+          "width": 32,
+          "x": 64,
+          "y": 192
+        },
+        {
+          "height": 32,
+          "id": 3,
+          "name": "SSAnneBF1Room4W0",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
+            }
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 128,
+          "y": 192
+        },
+        {
+          "height": 32,
+          "id": 4,
+          "name": "SSAnneBF1Room4Warp0",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "warp",
+              "type": "string",
+              "value": "KantoSSAnneBF1Corridor"
+            },
+            {
+              "name": "warp-location",
+              "type": "string",
+              "value": "SSAnneBF1CorridorW4"
+            }
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 128,
+          "y": 224
+        }
+      ]
+    }
+  ],
+  "infinite": false,
+  "compressionlevel": -1,
+  "nextlayerid": 7,
+  "nextobjectid": 5,
+  "properties": [
+    {
+      "name": "frlg-gen",
+      "type": "bool",
+      "value": true
+    },
+    {
+      "name": "map-settings",
+      "propertytype": "map-settings",
+      "type": "class",
+      "value": {
+        "can_bike": false,
+        "can_escape": false,
+        "can_run": true,
+        "can_see": true
+      }
+    }
+  ]
+}
