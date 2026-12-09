@@ -27,12 +27,12 @@ import frlg_events as E
 
 # The shared map pipeline lives in worlds/_mapbuild (see worlds/_mapbuild/update_maps.py).
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[3]))
-from _mapbuild import lib, tiled_json  # noqa: E402
+from _mapbuild import lib, tiled_json, zones  # noqa: E402
 lib.configure('kanto')
 
 HERE = pathlib.Path(__file__).resolve().parent
 CHAR_ROOT = HERE.parents[3]
-DEFAULT_DECOMP = CHAR_ROOT.parent / 'decomps' / 'pokefirered'
+DEFAULT_DECOMP = CHAR_ROOT.parent / 'data' / 'decomps' / 'pokefirered'
 EXTRA_NAME = 'frlg_extra'
 EXTRA_JSON = lib.SHARED_TILESET_DIR / f'{EXTRA_NAME}.json'
 EXTRA_PNG = lib.SHARED_TILESET_DIR / f'{EXTRA_NAME}.png'
@@ -436,13 +436,11 @@ def encounter_table(entry, rates, land_slot):
 
 def grass_zone_objects(fm, loc, table_id, next_id):
     """`encounters` objects (rect or polygon) over the map's tall grass."""
-    sys.path.insert(0, str(HERE.parents[2] / 'johto' / 'master' / 'maps'))
-    from build_johto_master import zone_shapes, _split_4conn  # the Johto master's tracer
     grass = {(x, y) for y in range(fm.h) for x in range(fm.w) if fm.behavior(x, y) == F.MB_TALL_GRASS}
     solid = lambda t: fm.in_bounds(*t) and fm.collision(*t) and fm.behavior(*t) != F.MB_TALL_GRASS
     objs = []
-    for n, comp in enumerate(_split_4conn(grass)):
-        for shape in zone_shapes(comp, solid):
+    for n, comp in enumerate(zones.split_4conn(grass)):
+        for shape in zones.zone_shapes(comp, solid):
             name = f'{loc}Grass{len(objs) + 1}'
             props = {'section': 'grass', 'table-id': table_id}
             if shape[0] == 'rect':
