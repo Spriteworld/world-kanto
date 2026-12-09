@@ -1,4 +1,4 @@
-import { BaseItem } from '@spriteworld/pokemon-data';
+import { BaseItem } from '@spriteworld/data';
 
 export default class CardKey extends BaseItem {
   constructor() {

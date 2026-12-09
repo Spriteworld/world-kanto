@@ -1,4 +1,4 @@
-import { GAMES } from '@spriteworld/pokemon-data';
+import { GAMES } from '@spriteworld/data';
 import pokedex from './pokedex.js';
 
 /**
@@ -11,7 +11,7 @@ export default {
   /**
    * Pokémon-data game identifier. Drives movedex, pokedex, and move pool
    * selection throughout the game. Must be one of the `GAMES` constants
-   * exported by `@spriteworld/pokemon-data`.
+   * exported by `@spriteworld/data`.
    */
   game:             GAMES.POKEMON_FIRE_RED,
 

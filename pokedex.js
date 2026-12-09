@@ -1,4 +1,4 @@
-import { GAMES } from '@spriteworld/pokemon-data';
+import { GAMES } from '@spriteworld/data';
 
 /**
  * Kanto's dex (gameDef `dex`; data DexSpec, see data/docs/Dex.md and docs/gameDef.md#dex).

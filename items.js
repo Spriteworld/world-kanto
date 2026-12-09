@@ -1,6 +1,6 @@
-import { Items, ITEM_IDS } from '@spriteworld/pokemon-data';
+import { Items, ITEM_IDS } from '@spriteworld/data';
 
-// Kanto story items — defined in this world, not in @spriteworld/pokemon-data.
+// Kanto story items — defined in this world, not in @spriteworld/data.
 import SSTicket    from './items/SSTicket.js';
 import SilphScope  from './items/SilphScope.js';
 import SecretKey   from './items/SecretKey.js';
@@ -125,7 +125,7 @@ const entries = [
 ];
 
 // Each entry is keyed at registration by its string id (instance.getId()),
-// e.g. 'potion' — see ITEM_IDS in @spriteworld/pokemon-data.
+// e.g. 'potion' — see ITEM_IDS in @spriteworld/data.
 const items = entries.map(({ cls, ...overrides }) => ({ instance: new cls(), ...overrides }));
 
 export default {
