@@ -2632,15 +2632,9 @@
       "y": 0,
       "objects": [
         {
+          "height": 32,
           "id": 1,
           "name": "UndergroundPathNorthSouthTunnelW0",
-          "type": "warpLocation",
-          "x": 96,
-          "y": 96,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -2652,18 +2646,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 96,
+          "y": 96
         },
         {
+          "height": 32,
           "id": 2,
           "name": "UndergroundPathNorthSouthTunnelWarp0",
-          "type": "warp",
-          "x": 128,
-          "y": 96,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -2680,18 +2674,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 128,
+          "y": 96
         },
         {
+          "height": 32,
           "id": 3,
           "name": "UndergroundPathNorthSouthTunnelW1",
-          "type": "warpLocation",
-          "x": 128,
-          "y": 1920,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -2703,18 +2697,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 128,
+          "y": 1920
         },
         {
+          "height": 32,
           "id": 4,
           "name": "UndergroundPathNorthSouthTunnelWarp1",
-          "type": "warp",
-          "x": 96,
-          "y": 1920,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -2731,18 +2725,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 96,
+          "y": 1920
         },
         {
+          "height": 32,
           "id": 5,
           "name": "UndergroundPathNorthSouthTunnelHiddenPotion",
-          "type": "item",
-          "x": 160,
-          "y": 960,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "hidden",
@@ -2759,18 +2753,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "item",
+          "visible": true,
+          "width": 32,
+          "x": 160,
+          "y": 960
         },
         {
+          "height": 32,
           "id": 6,
           "name": "UndergroundPathNorthSouthTunnelHiddenAntidote",
-          "type": "item",
-          "x": 160,
-          "y": 192,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "hidden",
@@ -2787,18 +2781,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "item",
+          "visible": true,
+          "width": 32,
+          "x": 160,
+          "y": 192
         },
         {
+          "height": 32,
           "id": 7,
           "name": "UndergroundPathNorthSouthTunnelHiddenBurnHeal",
-          "type": "item",
-          "x": 64,
-          "y": 1824,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "hidden",
@@ -2815,18 +2809,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "item",
+          "visible": true,
+          "width": 32,
+          "x": 64,
+          "y": 1824
         },
         {
+          "height": 32,
           "id": 8,
           "name": "UndergroundPathNorthSouthTunnelHiddenAwakening",
-          "type": "item",
-          "x": 32,
-          "y": 768,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "hidden",
@@ -2843,18 +2837,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "item",
+          "visible": true,
+          "width": 32,
+          "x": 32,
+          "y": 768
         },
         {
+          "height": 32,
           "id": 9,
           "name": "UndergroundPathNorthSouthTunnelHiddenIceHeal",
-          "type": "item",
-          "x": 192,
-          "y": 1696,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "hidden",
@@ -2871,18 +2865,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "item",
+          "visible": true,
+          "width": 32,
+          "x": 192,
+          "y": 1696
         },
         {
+          "height": 32,
           "id": 10,
           "name": "UndergroundPathNorthSouthTunnelHiddenParalyzeHeal",
-          "type": "item",
-          "x": 96,
-          "y": 480,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "hidden",
@@ -2899,18 +2893,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "item",
+          "visible": true,
+          "width": 32,
+          "x": 96,
+          "y": 480
         },
         {
+          "height": 32,
           "id": 11,
           "name": "UndergroundPathNorthSouthTunnelHiddenEther",
-          "type": "item",
-          "x": 96,
-          "y": 1248,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "hidden",
@@ -2927,7 +2921,13 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "item",
+          "visible": true,
+          "width": 32,
+          "x": 96,
+          "y": 1248
         }
       ]
     },

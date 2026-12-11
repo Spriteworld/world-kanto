@@ -1005,61 +1005,61 @@
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "dewgong",
                     "level": 52,
                     "move1": "Ice Beam",
                     "move2": "Surf",
                     "move3": "Hail",
-                    "move4": "Safeguard"
+                    "move4": "Safeguard",
+                    "species": "dewgong"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "cloyster",
                     "level": 51,
                     "move1": "Spikes",
                     "move2": "Protect",
                     "move3": "Hail",
-                    "move4": "Dive"
+                    "move4": "Dive",
+                    "species": "cloyster"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "slowbro",
                     "level": 52,
                     "move1": "Ice Beam",
                     "move2": "Surf",
                     "move3": "Amnesia",
-                    "move4": "Yawn"
+                    "move4": "Yawn",
+                    "species": "slowbro"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "jynx",
                     "level": 54,
                     "move1": "Ice Punch",
                     "move2": "Double Slap",
                     "move3": "Lovely Kiss",
-                    "move4": "Attract"
+                    "move4": "Attract",
+                    "species": "jynx"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "lapras",
-                    "level": 54,
                     "item": "sitrus_berry",
+                    "level": 54,
                     "move1": "Confuse Ray",
                     "move2": "Ice Beam",
                     "move3": "Surf",
-                    "move4": "Body Slam"
+                    "move4": "Body Slam",
+                    "species": "lapras"
                   }
                 }
               ]
@@ -1078,15 +1078,9 @@
           "y": 160
         },
         {
+          "height": 32,
           "id": 2,
           "name": "PokemonLeagueLoreleisRoomW0",
-          "type": "warpLocation",
-          "x": 192,
-          "y": 320,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -1098,18 +1092,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 192,
+          "y": 320
         },
         {
+          "height": 32,
           "id": 3,
           "name": "PokemonLeagueLoreleisRoomWarp0",
-          "type": "warp",
-          "x": 192,
-          "y": 384,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -1126,18 +1120,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 192,
+          "y": 384
         },
         {
+          "height": 32,
           "id": 4,
           "name": "PokemonLeagueLoreleisRoomW1",
-          "type": "warpLocation",
-          "x": 192,
-          "y": 96,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -1149,18 +1143,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 192,
+          "y": 96
         },
         {
+          "height": 32,
           "id": 5,
           "name": "PokemonLeagueLoreleisRoomWarp1",
-          "type": "warp",
-          "x": 192,
-          "y": 64,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -1177,7 +1171,13 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 192,
+          "y": 64
         }
       ]
     },

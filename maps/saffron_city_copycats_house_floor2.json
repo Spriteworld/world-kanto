@@ -652,15 +652,9 @@
       "y": 0,
       "objects": [
         {
+          "height": 32,
           "id": 1,
           "name": "SaffronCityCopycatsHouseF2W0",
-          "type": "warpLocation",
-          "x": 320,
-          "y": 96,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -672,18 +666,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 320,
+          "y": 96
         },
         {
+          "height": 32,
           "id": 2,
           "name": "SaffronCityCopycatsHouseF2Warp0",
-          "type": "warp",
-          "x": 320,
-          "y": 64,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -700,18 +694,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 320,
+          "y": 64
         },
         {
+          "height": 32,
           "id": 3,
           "name": "SaffronCityCopycatsHouseF2HiddenNugget",
-          "type": "item",
-          "x": 64,
-          "y": 32,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "hidden",
@@ -728,18 +722,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "item",
+          "visible": true,
+          "width": 32,
+          "x": 64,
+          "y": 32
         },
         {
+          "height": 32,
           "id": 4,
           "name": "SaffronCityCopycatsHouseF2Doduo",
-          "type": "pkmn",
-          "x": 192,
-          "y": 256,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "texture",
@@ -771,18 +765,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "pkmn",
+          "visible": true,
+          "width": 32,
+          "x": 192,
+          "y": 256
         },
         {
+          "height": 32,
           "id": 5,
           "name": "SaffronCityCopycatsHouseF2Pikachu",
-          "type": "pkmn",
-          "x": 128,
-          "y": 192,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "texture",
@@ -804,18 +798,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "pkmn",
+          "visible": true,
+          "width": 32,
+          "x": 128,
+          "y": 192
         },
         {
+          "height": 32,
           "id": 6,
           "name": "SaffronCityCopycatsHouseF2Jigglypuff",
-          "type": "pkmn",
-          "x": 224,
-          "y": 64,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "texture",
@@ -837,18 +831,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "pkmn",
+          "visible": true,
+          "width": 32,
+          "x": 224,
+          "y": 64
         },
         {
+          "height": 32,
           "id": 7,
           "name": "SaffronCityCopycatsHouseF2Sign",
-          "type": "sign",
-          "x": 32,
-          "y": 32,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "text",
@@ -860,18 +854,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 32,
+          "y": 32
         },
         {
+          "height": 32,
           "id": 8,
           "name": "SaffronCityCopycatsHouseF2Sign2",
-          "type": "sign",
-          "x": 96,
-          "y": 160,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "text",
@@ -883,7 +877,13 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 96,
+          "y": 160
         }
       ]
     },

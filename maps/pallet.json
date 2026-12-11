@@ -6222,7 +6222,7 @@
             {
               "name": "warp-variant",
               "type": "string",
-              "value": "null"
+              "value": "oak_after_starter"
             }
           ],
           "rotation": 0,

@@ -3318,24 +3318,24 @@
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "onix",
-                    "level": 25
+                    "level": 25,
+                    "species": "onix"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "rhyhorn",
-                    "level": 24
+                    "level": 24,
+                    "species": "rhyhorn"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "kangaskhan",
-                    "level": 29
+                    "level": 29,
+                    "species": "kangaskhan"
                   }
                 }
               ]
@@ -3402,16 +3402,16 @@
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "koffing",
-                    "level": 21
+                    "level": 21,
+                    "species": "koffing"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "zubat",
-                    "level": 21
+                    "level": 21,
+                    "species": "zubat"
                   }
                 }
               ]
@@ -3473,24 +3473,24 @@
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "ekans",
-                    "level": 23
+                    "level": 23,
+                    "species": "ekans"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "sandshrew",
-                    "level": 23
+                    "level": 23,
+                    "species": "sandshrew"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "arbok",
-                    "level": 23
+                    "level": 23,
+                    "species": "arbok"
                   }
                 }
               ]
@@ -3552,24 +3552,24 @@
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "sandshrew",
-                    "level": 23
+                    "level": 23,
+                    "species": "sandshrew"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "ekans",
-                    "level": 23
+                    "level": 23,
+                    "species": "ekans"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "sandslash",
-                    "level": 23
+                    "level": 23,
+                    "species": "sandslash"
                   }
                 }
               ]
@@ -3583,15 +3583,9 @@
           "y": 448
         },
         {
+          "height": 32,
           "id": 7,
           "name": "RocketHideoutBF4W0",
-          "type": "warpLocation",
-          "x": 320,
-          "y": 480,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -3603,18 +3597,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 320,
+          "y": 480
         },
         {
+          "height": 32,
           "id": 8,
           "name": "RocketHideoutBF4Warp0",
-          "type": "warp",
-          "x": 352,
-          "y": 480,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -3631,18 +3625,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 352,
+          "y": 480
         },
         {
+          "height": 32,
           "id": 9,
           "name": "RocketHideoutBF4W1",
-          "type": "warpLocation",
-          "x": 640,
-          "y": 768,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -3654,18 +3648,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 640,
+          "y": 768
         },
         {
+          "height": 32,
           "id": 10,
           "name": "RocketHideoutBF4Warp1",
-          "type": "warp",
-          "x": 640,
-          "y": 736,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -3682,18 +3676,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 640,
+          "y": 736
         },
         {
+          "height": 32,
           "id": 11,
           "name": "RocketHideoutBF4W2",
-          "type": "warpLocation",
-          "x": 672,
-          "y": 768,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -3705,18 +3699,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 672,
+          "y": 768
         },
         {
+          "height": 32,
           "id": 12,
           "name": "RocketHideoutBF4Warp2",
-          "type": "warp",
-          "x": 672,
-          "y": 736,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -3733,18 +3727,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 672,
+          "y": 736
         },
         {
+          "height": 32,
           "id": 13,
           "name": "RocketHideoutBF4Tm49",
-          "type": "item",
-          "x": 32,
-          "y": 192,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "item",
@@ -3756,18 +3750,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "item",
+          "visible": true,
+          "width": 32,
+          "x": 32,
+          "y": 192
         },
         {
+          "height": 32,
           "id": 14,
           "name": "RocketHideoutBF4MaxEther",
-          "type": "item",
-          "x": 128,
-          "y": 448,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "item",
@@ -3779,18 +3773,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "item",
+          "visible": true,
+          "width": 32,
+          "x": 128,
+          "y": 448
         },
         {
+          "height": 32,
           "id": 15,
           "name": "RocketHideoutBF4Calcium",
-          "type": "item",
-          "x": 192,
-          "y": 736,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "item",
@@ -3802,18 +3796,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "item",
+          "visible": true,
+          "width": 32,
+          "x": 192,
+          "y": 736
         },
         {
+          "height": 32,
           "id": 16,
           "name": "RocketHideoutBF4HiddenNestBall",
-          "type": "item",
-          "x": 704,
-          "y": 192,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "hidden",
@@ -3830,18 +3824,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "item",
+          "visible": true,
+          "width": 32,
+          "x": 704,
+          "y": 192
         },
         {
+          "height": 32,
           "id": 17,
           "name": "RocketHideoutBF4HiddenNetBall",
-          "type": "item",
-          "x": 512,
-          "y": 192,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "hidden",
@@ -3858,7 +3852,13 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "item",
+          "visible": true,
+          "width": 32,
+          "x": 512,
+          "y": 192
         }
       ]
     },

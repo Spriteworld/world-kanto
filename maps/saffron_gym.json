@@ -3872,48 +3872,48 @@
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "kadabra",
                     "level": 38,
                     "move1": "Psybeam",
                     "move2": "Reflect",
                     "move3": "Future Sight",
-                    "move4": "Calm Mind"
+                    "move4": "Calm Mind",
+                    "species": "kadabra"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "mr_mime",
                     "level": 37,
                     "move1": "Barrier",
                     "move2": "Psybeam",
                     "move3": "Baton Pass",
-                    "move4": "Calm Mind"
+                    "move4": "Calm Mind",
+                    "species": "mr_mime"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "venomoth",
                     "level": 38,
                     "move1": "Psybeam",
                     "move2": "Gust",
                     "move3": "Leech Life",
-                    "move4": "Supersonic"
+                    "move4": "Supersonic",
+                    "species": "venomoth"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "alakazam",
                     "level": 43,
                     "move1": "Psychic",
                     "move2": "Recover",
                     "move3": "Future Sight",
-                    "move4": "Calm Mind"
+                    "move4": "Calm Mind",
+                    "species": "alakazam"
                   }
                 }
               ]
@@ -3981,8 +3981,8 @@
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "slowbro",
-                    "level": 38
+                    "level": 38,
+                    "species": "slowbro"
                   }
                 }
               ]
@@ -4044,16 +4044,16 @@
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "gastly",
-                    "level": 34
+                    "level": 34,
+                    "species": "gastly"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "haunter",
-                    "level": 34
+                    "level": 34,
+                    "species": "haunter"
                   }
                 }
               ]
@@ -4115,32 +4115,32 @@
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "kadabra",
-                    "level": 31
+                    "level": 31,
+                    "species": "kadabra"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "slowpoke",
-                    "level": 31
+                    "level": 31,
+                    "species": "slowpoke"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "mr_mime",
-                    "level": 31
+                    "level": 31,
+                    "species": "mr_mime"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "kadabra",
-                    "level": 31
+                    "level": 31,
+                    "species": "kadabra"
                   }
                 }
               ]
@@ -4202,24 +4202,24 @@
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "slowpoke",
-                    "level": 33
+                    "level": 33,
+                    "species": "slowpoke"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "slowpoke",
-                    "level": 33
+                    "level": 33,
+                    "species": "slowpoke"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "slowbro",
-                    "level": 33
+                    "level": 33,
+                    "species": "slowbro"
                   }
                 }
               ]
@@ -4281,16 +4281,16 @@
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "mr_mime",
-                    "level": 34
+                    "level": 34,
+                    "species": "mr_mime"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "kadabra",
-                    "level": 34
+                    "level": 34,
+                    "species": "kadabra"
                   }
                 }
               ]
@@ -4352,8 +4352,8 @@
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "haunter",
-                    "level": 38
+                    "level": 38,
+                    "species": "haunter"
                   }
                 }
               ]
@@ -4415,24 +4415,24 @@
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "gastly",
-                    "level": 33
+                    "level": 33,
+                    "species": "gastly"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "gastly",
-                    "level": 33
+                    "level": 33,
+                    "species": "gastly"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "haunter",
-                    "level": 33
+                    "level": 33,
+                    "species": "haunter"
                   }
                 }
               ]
@@ -4446,15 +4446,9 @@
           "y": 576
         },
         {
+          "height": 32,
           "id": 11,
           "name": "SaffronGymGymGuy",
-          "type": "npc",
-          "x": 480,
-          "y": 640,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "overworld-texture",
@@ -4476,18 +4470,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 480,
+          "y": 640
         },
         {
+          "height": 32,
           "id": 12,
           "name": "SaffronGymSign",
-          "type": "sign",
-          "x": 384,
-          "y": 640,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "text",
@@ -4499,18 +4493,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 384,
+          "y": 640
         },
         {
+          "height": 32,
           "id": 13,
           "name": "SaffronGymSign2",
-          "type": "sign",
-          "x": 512,
-          "y": 640,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "text",
@@ -4522,7 +4516,13 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 512,
+          "y": 640
         }
       ]
     }

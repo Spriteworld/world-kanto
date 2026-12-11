@@ -827,15 +827,9 @@
       "y": 0,
       "objects": [
         {
+          "height": 32,
           "id": 1,
           "name": "Route12NorthEntranceF1W0",
-          "type": "warpLocation",
-          "x": 160,
-          "y": 64,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -847,18 +841,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 160,
+          "y": 64
         },
         {
+          "height": 32,
           "id": 2,
           "name": "Route12NorthEntranceF1Warp0",
-          "type": "warp",
-          "x": 160,
-          "y": 32,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -875,18 +869,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 160,
+          "y": 32
         },
         {
+          "height": 32,
           "id": 3,
           "name": "Route12NorthEntranceF1W1",
-          "type": "warpLocation",
-          "x": 192,
-          "y": 64,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -898,18 +892,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 192,
+          "y": 64
         },
         {
+          "height": 32,
           "id": 4,
           "name": "Route12NorthEntranceF1Warp1",
-          "type": "warp",
-          "x": 192,
-          "y": 32,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -926,18 +920,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 192,
+          "y": 32
         },
         {
+          "height": 32,
           "id": 5,
           "name": "Route12NorthEntranceF1W2",
-          "type": "warpLocation",
-          "x": 160,
-          "y": 320,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -949,18 +943,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 160,
+          "y": 320
         },
         {
+          "height": 32,
           "id": 6,
           "name": "Route12NorthEntranceF1Warp2",
-          "type": "warp",
-          "x": 160,
-          "y": 352,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -977,18 +971,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 160,
+          "y": 352
         },
         {
+          "height": 32,
           "id": 7,
           "name": "Route12NorthEntranceF1W3",
-          "type": "warpLocation",
-          "x": 192,
-          "y": 320,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -1000,18 +994,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 192,
+          "y": 320
         },
         {
+          "height": 32,
           "id": 8,
           "name": "Route12NorthEntranceF1Warp3",
-          "type": "warp",
-          "x": 192,
-          "y": 352,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -1028,18 +1022,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 192,
+          "y": 352
         },
         {
+          "height": 32,
           "id": 9,
           "name": "Route12NorthEntranceF1W4",
-          "type": "warpLocation",
-          "x": 224,
-          "y": 320,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -1051,18 +1045,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 224,
+          "y": 320
         },
         {
+          "height": 32,
           "id": 10,
           "name": "Route12NorthEntranceF1Warp4",
-          "type": "warp",
-          "x": 256,
-          "y": 320,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -1079,18 +1073,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 256,
+          "y": 320
         },
         {
+          "height": 32,
           "id": 11,
           "name": "Route12NorthEntranceF1Policeman",
-          "type": "npc",
-          "x": 32,
-          "y": 160,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "overworld-texture",
@@ -1112,7 +1106,13 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 32,
+          "y": 160
         }
       ]
     },

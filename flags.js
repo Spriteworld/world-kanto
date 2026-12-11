@@ -16,9 +16,14 @@ export default {
   route12_snorlax: false, // has route 12 snorlax been moved? (Poké Flute, trigger "item")
   route16_snorlax: false, // has route 16 snorlax been moved? (Poké Flute, trigger "item")
   
-  // route 22
-  // defeated_rival_2: false,
-  // defeated_rival_3: false,
+  // rival battles after Oak's Lab (set once that fight is over; the team follows rival_has_*)
+  defeated_rival_route22_early: false, // route 22, after the pokedex (also set by the cerulean fight)
+  defeated_rival_cerulean: false, // cerulean city, north exit
+  defeated_rival_ss_anne: false, // s.s. anne 2f corridor
+  defeated_rival_pokemon_tower: false, // pokemon tower 2f
+  defeated_rival_silph: false, // silph co. 7f
+  defeated_rival_route22_late: false, // route 22, after the earth badge
+  defeated_rival_champion: false, // champion's room, indigo plateau
   
   // mt moon
   // obtained_fossil: false,

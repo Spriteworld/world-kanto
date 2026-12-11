@@ -17,5 +17,8 @@
     "masters": "src/maps/random/master",
     "output": "src/maps/random"
   },
-  "postBuild": ["export_scripts.py"]
+  "postBuild": ["export_scripts.py"],
+  "townmap": {
+    "markerSides": { "PowerPlant": "east" }
+  }
 }

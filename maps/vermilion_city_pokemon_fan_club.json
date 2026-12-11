@@ -832,15 +832,9 @@
       "y": 0,
       "objects": [
         {
+          "height": 32,
           "id": 1,
           "name": "VermilionCityPokemonFanClubW0",
-          "type": "warpLocation",
-          "x": 128,
-          "y": 288,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -852,18 +846,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 128,
+          "y": 288
         },
         {
+          "height": 32,
           "id": 2,
           "name": "VermilionCityPokemonFanClubWarp0",
-          "type": "warp",
-          "x": 128,
-          "y": 320,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -880,18 +874,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 128,
+          "y": 320
         },
         {
+          "height": 32,
           "id": 3,
           "name": "VermilionCityPokemonFanClubW1",
-          "type": "warpLocation",
-          "x": 160,
-          "y": 288,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -903,18 +897,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 160,
+          "y": 288
         },
         {
+          "height": 32,
           "id": 4,
           "name": "VermilionCityPokemonFanClubWarp1",
-          "type": "warp",
-          "x": 160,
-          "y": 320,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -931,18 +925,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 160,
+          "y": 320
         },
         {
+          "height": 32,
           "id": 5,
           "name": "VermilionCityPokemonFanClubW2",
-          "type": "warpLocation",
-          "x": 192,
-          "y": 288,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -954,18 +948,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 192,
+          "y": 288
         },
         {
+          "height": 32,
           "id": 6,
           "name": "VermilionCityPokemonFanClubWarp2",
-          "type": "warp",
-          "x": 192,
-          "y": 320,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -982,18 +976,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 192,
+          "y": 320
         },
         {
+          "height": 32,
           "id": 7,
           "name": "VermilionCityPokemonFanClubWorkerF",
-          "type": "npc",
-          "x": 192,
-          "y": 128,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "overworld-texture",
@@ -1015,18 +1009,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 192,
+          "y": 128
         },
         {
+          "height": 32,
           "id": 8,
           "name": "VermilionCityPokemonFanClubPikachu",
-          "type": "pkmn",
-          "x": 224,
-          "y": 192,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "texture",
@@ -1053,18 +1047,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "pkmn",
+          "visible": true,
+          "width": 32,
+          "x": 224,
+          "y": 192
         },
         {
+          "height": 32,
           "id": 9,
           "name": "VermilionCityPokemonFanClubSeel",
-          "type": "pkmn",
-          "x": 128,
-          "y": 192,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "texture",
@@ -1091,18 +1085,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "pkmn",
+          "visible": true,
+          "width": 32,
+          "x": 128,
+          "y": 192
         },
         {
+          "height": 32,
           "id": 10,
           "name": "VermilionCityPokemonFanClubWoman1",
-          "type": "npc",
-          "x": 128,
-          "y": 160,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "overworld-texture",
@@ -1124,18 +1118,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 128,
+          "y": 160
         },
         {
+          "height": 32,
           "id": 11,
           "name": "VermilionCityPokemonFanClubFatMan",
-          "type": "npc",
-          "x": 224,
-          "y": 160,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "overworld-texture",
@@ -1157,18 +1151,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 224,
+          "y": 160
         },
         {
+          "height": 32,
           "id": 12,
           "name": "VermilionCityPokemonFanClubSign",
-          "type": "sign",
-          "x": 64,
-          "y": 32,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "text",
@@ -1180,18 +1174,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 64,
+          "y": 32
         },
         {
+          "height": 32,
           "id": 13,
           "name": "VermilionCityPokemonFanClubSign2",
-          "type": "sign",
-          "x": 288,
-          "y": 32,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "text",
@@ -1203,7 +1197,13 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 288,
+          "y": 32
         }
       ]
     },

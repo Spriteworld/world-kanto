@@ -1,0 +1,492 @@
+[
+  {
+    "propertytype": "cmd-move_player",
+    "type": "class",
+    "value": {
+      "anchor": "ChampionsRoomPlayerStop"
+    }
+  },
+  {
+    "propertytype": "cmd-wait",
+    "type": "class",
+    "value": {
+      "duration": 300
+    }
+  },
+  {
+    "propertytype": "cmd-text",
+    "type": "class",
+    "value": {
+      "text": "{rival}: Hey, {player}!\n\nI was looking forward to seeing\nyou, {player}.\n\nMy rival should be strong to keep\nme sharp.\n\nWhile working on my POK{e}DEX, I\nlooked all over for POK{e}MON.\n\nNot only that, I assembled teams\nthat would beat any POK{e}MON type.\n\nAnd now…\n\nI'm the POK{e}MON LEAGUE CHAMPION!\n\n{player}!\nDo you know what that means?\n\nI'll tell you.\n\nI am the most powerful TRAINER in\nthe world!"
+    }
+  },
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "comparison": "eq",
+      "key": "rival_has_squirtle",
+      "then": [
+        {
+          "propertytype": "cmd-start_battle",
+          "type": "class",
+          "value": {
+            "battle-texture": "gary",
+            "name": "{rival}",
+            "post_defeat_text": "NO!\nThat can't be!\nYou beat me at my best!\n\nAfter all that work to become\nthe LEAGUE CHAMP?\n\nMy reign is over already?\nIt's not fair!",
+            "team": [
+              {
+                "propertytype": "trainer-pokemon",
+                "type": "class",
+                "value": {
+                  "level": 59,
+                  "move1": "Aerial Ace",
+                  "move2": "Feather Dance",
+                  "move3": "Sand Attack",
+                  "move4": "Whirlwind",
+                  "species": "pidgeot"
+                }
+              },
+              {
+                "propertytype": "trainer-pokemon",
+                "type": "class",
+                "value": {
+                  "level": 57,
+                  "move1": "Psychic",
+                  "move2": "Future Sight",
+                  "move3": "Recover",
+                  "move4": "Reflect",
+                  "species": "alakazam"
+                }
+              },
+              {
+                "propertytype": "trainer-pokemon",
+                "type": "class",
+                "value": {
+                  "level": 59,
+                  "move1": "Take Down",
+                  "move2": "Earthquake",
+                  "move3": "Rock Tomb",
+                  "move4": "Scary Face",
+                  "species": "rhydon"
+                }
+              },
+              {
+                "propertytype": "trainer-pokemon",
+                "type": "class",
+                "value": {
+                  "level": 59,
+                  "move1": "Extreme Speed",
+                  "move2": "Flamethrower",
+                  "move3": "Roar",
+                  "move4": "Bite",
+                  "species": "arcanine"
+                }
+              },
+              {
+                "propertytype": "trainer-pokemon",
+                "type": "class",
+                "value": {
+                  "level": 61,
+                  "move1": "Giga Drain",
+                  "move2": "Egg Bomb",
+                  "move3": "Sleep Powder",
+                  "move4": "Light Screen",
+                  "species": "exeggutor"
+                }
+              },
+              {
+                "propertytype": "trainer-pokemon",
+                "type": "class",
+                "value": {
+                  "item": "sitrus_berry",
+                  "level": 63,
+                  "move1": "Hydro Pump",
+                  "move2": "Rain Dance",
+                  "move3": "Skull Bash",
+                  "move4": "Bite",
+                  "species": "blastoise"
+                }
+              }
+            ],
+            "type": "trainer",
+            "use-ai": "champions"
+          }
+        }
+      ],
+      "value": "true"
+    }
+  },
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "comparison": "eq",
+      "key": "rival_has_bulbasaur",
+      "then": [
+        {
+          "propertytype": "cmd-start_battle",
+          "type": "class",
+          "value": {
+            "battle-texture": "gary",
+            "name": "{rival}",
+            "post_defeat_text": "NO!\nThat can't be!\nYou beat me at my best!\n\nAfter all that work to become\nthe LEAGUE CHAMP?\n\nMy reign is over already?\nIt's not fair!",
+            "team": [
+              {
+                "propertytype": "trainer-pokemon",
+                "type": "class",
+                "value": {
+                  "level": 59,
+                  "move1": "Aerial Ace",
+                  "move2": "Feather Dance",
+                  "move3": "Sand Attack",
+                  "move4": "Whirlwind",
+                  "species": "pidgeot"
+                }
+              },
+              {
+                "propertytype": "trainer-pokemon",
+                "type": "class",
+                "value": {
+                  "level": 57,
+                  "move1": "Psychic",
+                  "move2": "Future Sight",
+                  "move3": "Recover",
+                  "move4": "Reflect",
+                  "species": "alakazam"
+                }
+              },
+              {
+                "propertytype": "trainer-pokemon",
+                "type": "class",
+                "value": {
+                  "level": 59,
+                  "move1": "Take Down",
+                  "move2": "Earthquake",
+                  "move3": "Rock Tomb",
+                  "move4": "Scary Face",
+                  "species": "rhydon"
+                }
+              },
+              {
+                "propertytype": "trainer-pokemon",
+                "type": "class",
+                "value": {
+                  "level": 59,
+                  "move1": "Hydro Pump",
+                  "move2": "Dragon Rage",
+                  "move3": "Bite",
+                  "move4": "Thrash",
+                  "species": "gyarados"
+                }
+              },
+              {
+                "propertytype": "trainer-pokemon",
+                "type": "class",
+                "value": {
+                  "level": 61,
+                  "move1": "Extreme Speed",
+                  "move2": "Flamethrower",
+                  "move3": "Roar",
+                  "move4": "Bite",
+                  "species": "arcanine"
+                }
+              },
+              {
+                "propertytype": "trainer-pokemon",
+                "type": "class",
+                "value": {
+                  "item": "sitrus_berry",
+                  "level": 63,
+                  "move1": "Solar Beam",
+                  "move2": "Synthesis",
+                  "move3": "Sunny Day",
+                  "move4": "Growth",
+                  "species": "venusaur"
+                }
+              }
+            ],
+            "type": "trainer",
+            "use-ai": "champions"
+          }
+        }
+      ],
+      "value": "true"
+    }
+  },
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "comparison": "eq",
+      "key": "rival_has_charmander",
+      "then": [
+        {
+          "propertytype": "cmd-start_battle",
+          "type": "class",
+          "value": {
+            "battle-texture": "gary",
+            "name": "{rival}",
+            "post_defeat_text": "NO!\nThat can't be!\nYou beat me at my best!\n\nAfter all that work to become\nthe LEAGUE CHAMP?\n\nMy reign is over already?\nIt's not fair!",
+            "team": [
+              {
+                "propertytype": "trainer-pokemon",
+                "type": "class",
+                "value": {
+                  "level": 59,
+                  "move1": "Aerial Ace",
+                  "move2": "Feather Dance",
+                  "move3": "Sand Attack",
+                  "move4": "Whirlwind",
+                  "species": "pidgeot"
+                }
+              },
+              {
+                "propertytype": "trainer-pokemon",
+                "type": "class",
+                "value": {
+                  "level": 57,
+                  "move1": "Psychic",
+                  "move2": "Future Sight",
+                  "move3": "Recover",
+                  "move4": "Reflect",
+                  "species": "alakazam"
+                }
+              },
+              {
+                "propertytype": "trainer-pokemon",
+                "type": "class",
+                "value": {
+                  "level": 59,
+                  "move1": "Take Down",
+                  "move2": "Earthquake",
+                  "move3": "Rock Tomb",
+                  "move4": "Scary Face",
+                  "species": "rhydon"
+                }
+              },
+              {
+                "propertytype": "trainer-pokemon",
+                "type": "class",
+                "value": {
+                  "level": 59,
+                  "move1": "Giga Drain",
+                  "move2": "Egg Bomb",
+                  "move3": "Sleep Powder",
+                  "move4": "Light Screen",
+                  "species": "exeggutor"
+                }
+              },
+              {
+                "propertytype": "trainer-pokemon",
+                "type": "class",
+                "value": {
+                  "level": 61,
+                  "move1": "Hydro Pump",
+                  "move2": "Dragon Rage",
+                  "move3": "Bite",
+                  "move4": "Thrash",
+                  "species": "gyarados"
+                }
+              },
+              {
+                "propertytype": "trainer-pokemon",
+                "type": "class",
+                "value": {
+                  "item": "sitrus_berry",
+                  "level": 63,
+                  "move1": "Fire Blast",
+                  "move2": "Aerial Ace",
+                  "move3": "Slash",
+                  "move4": "Fire Spin",
+                  "species": "charizard"
+                }
+              }
+            ],
+            "type": "trainer",
+            "use-ai": "champions"
+          }
+        }
+      ],
+      "value": "true"
+    }
+  },
+  {
+    "propertytype": "cmd-set_flag",
+    "type": "class",
+    "value": {
+      "key": "defeated_rival_champion",
+      "value": true
+    }
+  },
+  {
+    "propertytype": "cmd-text",
+    "type": "class",
+    "value": {
+      "text": "Why?\nWhy did I lose?\n\nI never made any mistakes raising\nmy POK{e}MON…\n\nDarn it! You're the new POK{e}MON\nLEAGUE CHAMPION!\n\nAlthough I don't like to admit it…"
+    }
+  },
+  {
+    "propertytype": "cmd-spawn_npc",
+    "type": "class",
+    "value": {
+      "anchor": "ChampionsRoomOakSpawn",
+      "facing": "up",
+      "name": "ChampionsRoomOak",
+      "texture": "professor_oak"
+    }
+  },
+  {
+    "propertytype": "cmd-text",
+    "type": "class",
+    "value": {
+      "text": "OAK: {player}!"
+    }
+  },
+  {
+    "propertytype": "cmd-look-npc",
+    "type": "class",
+    "value": {
+      "direction": "down",
+      "target": "player"
+    }
+  },
+  {
+    "propertytype": "cmd-move_npc",
+    "type": "class",
+    "value": {
+      "anchor": "ChampionsRoomOakStop",
+      "character": "ChampionsRoomOak"
+    }
+  },
+  {
+    "propertytype": "cmd-face_char",
+    "type": "class",
+    "value": {
+      "character1": "player",
+      "character2": "ChampionsRoomOak"
+    }
+  },
+  {
+    "propertytype": "cmd-face_char",
+    "type": "class",
+    "value": {
+      "character1": "ChampionRival",
+      "character2": "ChampionsRoomOak"
+    }
+  },
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "comparison": "eq",
+      "key": "rival_has_squirtle",
+      "then": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "text": "OAK: So, you've won!\nSincerely, congratulations!\n\nYou're the new POK{e}MON LEAGUE\nCHAMPION!\n\nYou've grown up so much since you\nfirst left with CHARMANDER to work\non the POK{e}DEX.\n\n{player}, you have come of age!"
+          }
+        }
+      ],
+      "value": "true"
+    }
+  },
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "comparison": "eq",
+      "key": "rival_has_bulbasaur",
+      "then": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "text": "OAK: So, you've won!\nSincerely, congratulations!\n\nYou're the new POK{e}MON LEAGUE\nCHAMPION!\n\nYou've grown up so much since you\nfirst left with SQUIRTLE to work\non the POK{e}DEX.\n\n{player}, you have come of age!"
+          }
+        }
+      ],
+      "value": "true"
+    }
+  },
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "comparison": "eq",
+      "key": "rival_has_charmander",
+      "then": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "text": "OAK: So, you've won!\nSincerely, congratulations!\n\nYou're the new POK{e}MON LEAGUE\nCHAMPION!\n\nYou've grown up so much since you\nfirst left with BULBASAUR to work\non the POK{e}DEX.\n\n{player}, you have come of age!"
+          }
+        }
+      ],
+      "value": "true"
+    }
+  },
+  {
+    "propertytype": "cmd-face_char",
+    "type": "class",
+    "value": {
+      "character1": "ChampionsRoomOak",
+      "character2": "ChampionRival"
+    }
+  },
+  {
+    "propertytype": "cmd-text",
+    "type": "class",
+    "value": {
+      "text": "OAK: {rival}…\nI'm disappointed in you.\n\nI came when I heard you'd beaten\nthe ELITE FOUR.\n\nBut, when I got here, you had\nalready lost!\n\n{rival}, do you understand why\nyou lost?\n\nYou have forgotten to treat your\nPOK{e}MON with love and trust.\n\nWithout them, you will never\nbecome a CHAMP again!"
+    }
+  },
+  {
+    "propertytype": "cmd-face_char",
+    "type": "class",
+    "value": {
+      "character1": "ChampionsRoomOak",
+      "character2": "player"
+    }
+  },
+  {
+    "propertytype": "cmd-text",
+    "type": "class",
+    "value": {
+      "text": "OAK: {player}.\n\nYou understand that your victory\nwas not just your own doing.\n\nThe bond you share with your\nPOK{e}MON is marvelous.\n\n{player}!\nCome with me!"
+    }
+  },
+  {
+    "propertytype": "cmd-move_npc",
+    "type": "class",
+    "value": {
+      "anchor": "PokemonLeagueChampionsRoomW1",
+      "character": "ChampionsRoomOak"
+    }
+  },
+  {
+    "propertytype": "cmd-remove_npc",
+    "type": "class",
+    "value": {
+      "name": "ChampionsRoomOak"
+    }
+  },
+  {
+    "propertytype": "cmd-move_player",
+    "type": "class",
+    "value": {
+      "anchor": "PokemonLeagueChampionsRoomW1"
+    }
+  },
+  {
+    "propertytype": "cmd-warp_player",
+    "type": "class",
+    "value": {
+      "anchor": "PokemonLeagueHallOfFameW0",
+      "map": "KantoPokemonLeagueHallOfFame"
+    }
+  }
+]

@@ -1,0 +1,69 @@
+[
+  {
+    "propertytype": "cmd-if_has_item",
+    "type": "class",
+    "value": {
+      "else": [
+        {
+          "propertytype": "cmd-if_flag",
+          "type": "class",
+          "value": {
+            "else": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "text": "PROF. OAK may not look like much,\nbut he's the authority on POK{e}MON.\nMany POK{e}MON TRAINERS hold him in\nhigh regard."
+                }
+              }
+            ],
+            "key": "has_pokedex",
+            "then": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "text": "Grandpa asked you to run an\nerrand? Here, this will help you!"
+                }
+              },
+              {
+                "propertytype": "cmd-give_item",
+                "type": "class",
+                "value": {
+                  "item": {
+                    "item": "town_map"
+                  }
+                }
+              },
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "text": "{player} received a TOWN MAP\nfrom DAISY."
+                }
+              },
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "text": "Use the TOWN MAP to find out\nwhere you are."
+                }
+              }
+            ],
+            "value": "true"
+          }
+        }
+      ],
+      "item": "town_map",
+      "then": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "text": "Use the TOWN MAP to find out\nwhere you are."
+          }
+        }
+      ]
+    }
+  }
+]

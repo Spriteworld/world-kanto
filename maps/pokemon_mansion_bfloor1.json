@@ -6810,16 +6810,16 @@
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "growlithe",
-                    "level": 34
+                    "level": 34,
+                    "species": "growlithe"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "ponyta",
-                    "level": 34
+                    "level": 34,
+                    "species": "ponyta"
                   }
                 }
               ]
@@ -6881,16 +6881,16 @@
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "magnemite",
-                    "level": 34
+                    "level": 34,
+                    "species": "magnemite"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "electrode",
-                    "level": 34
+                    "level": 34,
+                    "species": "electrode"
                   }
                 }
               ]
@@ -6904,15 +6904,9 @@
           "y": 416
         },
         {
+          "height": 32,
           "id": 3,
           "name": "PokemonMansionBF1W0",
-          "type": "warpLocation",
-          "x": 1088,
-          "y": 960,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -6924,18 +6918,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 1088,
+          "y": 960
         },
         {
+          "height": 32,
           "id": 4,
           "name": "PokemonMansionBF1Warp0",
-          "type": "warp",
-          "x": 1088,
-          "y": 928,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -6952,18 +6946,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 1088,
+          "y": 928
         },
         {
+          "height": 32,
           "id": 5,
           "name": "PokemonMansionBF1Tm22",
-          "type": "item",
-          "x": 192,
-          "y": 672,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "item",
@@ -6975,18 +6969,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "item",
+          "visible": true,
+          "width": 32,
+          "x": 192,
+          "y": 672
         },
         {
+          "height": 32,
           "id": 6,
           "name": "PokemonMansionBF1Tm14",
-          "type": "item",
-          "x": 736,
-          "y": 128,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "item",
@@ -6998,18 +6992,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "item",
+          "visible": true,
+          "width": 32,
+          "x": 736,
+          "y": 128
         },
         {
+          "height": 32,
           "id": 7,
           "name": "PokemonMansionBF1FullRestore",
-          "type": "item",
-          "x": 64,
-          "y": 928,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "item",
@@ -7021,18 +7015,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "item",
+          "visible": true,
+          "width": 32,
+          "x": 64,
+          "y": 928
         },
         {
+          "height": 32,
           "id": 8,
           "name": "PokemonMansionBF1SecretKey",
-          "type": "item",
-          "x": 160,
-          "y": 224,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "item",
@@ -7044,18 +7038,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "item",
+          "visible": true,
+          "width": 32,
+          "x": 160,
+          "y": 224
         },
         {
+          "height": 32,
           "id": 9,
           "name": "PokemonMansionBF1HiddenElixir",
-          "type": "item",
-          "x": 1120,
-          "y": 160,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "hidden",
@@ -7072,18 +7066,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "item",
+          "visible": true,
+          "width": 32,
+          "x": 1120,
+          "y": 160
         },
         {
+          "height": 32,
           "id": 10,
           "name": "PokemonMansionBF1Sign",
-          "type": "sign",
-          "x": 672,
-          "y": 864,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "text",
@@ -7095,7 +7089,13 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 672,
+          "y": 864
         }
       ]
     },
@@ -7165,7 +7165,6 @@
             "propertytype": "encounterTable",
             "type": "class",
             "value": {
-              "name": "POKEMON_MANSION_B1F",
               "cave": [
                 {
                   "propertytype": "encounter-pokemon",
@@ -7237,7 +7236,8 @@
                     "species": "rattata"
                   }
                 }
-              ]
+              ],
+              "name": "POKEMON_MANSION_B1F"
             }
           }
         ],

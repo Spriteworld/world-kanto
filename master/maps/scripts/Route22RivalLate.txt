@@ -1,0 +1,372 @@
+[
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "comparison": "eq",
+      "key": "has_earthbadge",
+      "then": [
+        {
+          "propertytype": "cmd-spawn_npc",
+          "type": "class",
+          "value": {
+            "anchor": "Route22RivalSpawn",
+            "facing": "right",
+            "name": "Route22Rival",
+            "texture": "gary"
+          }
+        },
+        {
+          "propertytype": "cmd-show_exclamation",
+          "type": "class",
+          "value": {
+            "target": "player"
+          }
+        },
+        {
+          "propertytype": "cmd-walk_to_char",
+          "type": "class",
+          "value": {
+            "character1": "Route22Rival",
+            "character2": "player",
+            "side": "left"
+          }
+        },
+        {
+          "propertytype": "cmd-face_char",
+          "type": "class",
+          "value": {
+            "character1": "player",
+            "character2": "Route22Rival"
+          }
+        },
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "text": "{rival}: What? {player}!\nWhat a surprise to see you here!\n\nSo you're going to the POK{e}MON\nLEAGUE?\n\nYou collected all the BADGES, too?\nThat's cool!\n\nThen I'll whip you, {player}, as a\nwarm-up for the POK{e}MON LEAGUE!\n\nCome on!"
+          }
+        },
+        {
+          "propertytype": "cmd-if_flag",
+          "type": "class",
+          "value": {
+            "comparison": "eq",
+            "key": "rival_has_squirtle",
+            "then": [
+              {
+                "propertytype": "cmd-start_battle",
+                "type": "class",
+                "value": {
+                  "battle-texture": "gary",
+                  "name": "{rival}",
+                  "post_defeat_text": "What!?\n\nI was just careless, you!",
+                  "team": [
+                    {
+                      "propertytype": "trainer-pokemon",
+                      "type": "class",
+                      "value": {
+                        "level": 47,
+                        "move1": "Feather Dance",
+                        "move2": "Wing Attack",
+                        "move3": "Gust",
+                        "move4": "Quick Attack",
+                        "species": "pidgeot"
+                      }
+                    },
+                    {
+                      "propertytype": "trainer-pokemon",
+                      "type": "class",
+                      "value": {
+                        "level": 45,
+                        "move1": "Take Down",
+                        "move2": "Horn Drill",
+                        "move3": "Rock Blast",
+                        "move4": "Fury Attack",
+                        "species": "rhyhorn"
+                      }
+                    },
+                    {
+                      "propertytype": "trainer-pokemon",
+                      "type": "class",
+                      "value": {
+                        "level": 45,
+                        "move1": "Flame Wheel",
+                        "move2": "Take Down",
+                        "move3": "Leer",
+                        "move4": "Agility",
+                        "species": "growlithe"
+                      }
+                    },
+                    {
+                      "propertytype": "trainer-pokemon",
+                      "type": "class",
+                      "value": {
+                        "level": 45,
+                        "move1": "Solar Beam",
+                        "move2": "Sleep Powder",
+                        "move3": "Poison Powder",
+                        "move4": "Stun Spore",
+                        "species": "exeggcute"
+                      }
+                    },
+                    {
+                      "propertytype": "trainer-pokemon",
+                      "type": "class",
+                      "value": {
+                        "level": 47,
+                        "move1": "Psychic",
+                        "move2": "Calm Mind",
+                        "move3": "Future Sight",
+                        "move4": "Disable",
+                        "species": "alakazam"
+                      }
+                    },
+                    {
+                      "propertytype": "trainer-pokemon",
+                      "type": "class",
+                      "value": {
+                        "level": 53,
+                        "move1": "Water Gun",
+                        "move2": "Rain Dance",
+                        "move3": "Bite",
+                        "move4": "Rapid Spin",
+                        "species": "blastoise"
+                      }
+                    }
+                  ],
+                  "type": "trainer",
+                  "use-ai": "trainer"
+                }
+              }
+            ],
+            "value": "true"
+          }
+        },
+        {
+          "propertytype": "cmd-if_flag",
+          "type": "class",
+          "value": {
+            "comparison": "eq",
+            "key": "rival_has_bulbasaur",
+            "then": [
+              {
+                "propertytype": "cmd-start_battle",
+                "type": "class",
+                "value": {
+                  "battle-texture": "gary",
+                  "name": "{rival}",
+                  "post_defeat_text": "What!?\n\nI was just careless, you!",
+                  "team": [
+                    {
+                      "propertytype": "trainer-pokemon",
+                      "type": "class",
+                      "value": {
+                        "level": 47,
+                        "move1": "Feather Dance",
+                        "move2": "Wing Attack",
+                        "move3": "Gust",
+                        "move4": "Quick Attack",
+                        "species": "pidgeot"
+                      }
+                    },
+                    {
+                      "propertytype": "trainer-pokemon",
+                      "type": "class",
+                      "value": {
+                        "level": 45,
+                        "move1": "Take Down",
+                        "move2": "Horn Drill",
+                        "move3": "Rock Blast",
+                        "move4": "Fury Attack",
+                        "species": "rhyhorn"
+                      }
+                    },
+                    {
+                      "propertytype": "trainer-pokemon",
+                      "type": "class",
+                      "value": {
+                        "level": 45,
+                        "move1": "Hydro Pump",
+                        "move2": "Twister",
+                        "move3": "Leer",
+                        "move4": "Rain Dance",
+                        "species": "gyarados"
+                      }
+                    },
+                    {
+                      "propertytype": "trainer-pokemon",
+                      "type": "class",
+                      "value": {
+                        "level": 45,
+                        "move1": "Flame Wheel",
+                        "move2": "Take Down",
+                        "move3": "Leer",
+                        "move4": "Agility",
+                        "species": "growlithe"
+                      }
+                    },
+                    {
+                      "propertytype": "trainer-pokemon",
+                      "type": "class",
+                      "value": {
+                        "level": 47,
+                        "move1": "Psychic",
+                        "move2": "Calm Mind",
+                        "move3": "Future Sight",
+                        "move4": "Disable",
+                        "species": "alakazam"
+                      }
+                    },
+                    {
+                      "propertytype": "trainer-pokemon",
+                      "type": "class",
+                      "value": {
+                        "level": 53,
+                        "move1": "Razor Leaf",
+                        "move2": "Sweet Scent",
+                        "move3": "Growth",
+                        "move4": "Synthesis",
+                        "species": "venusaur"
+                      }
+                    }
+                  ],
+                  "type": "trainer",
+                  "use-ai": "trainer"
+                }
+              }
+            ],
+            "value": "true"
+          }
+        },
+        {
+          "propertytype": "cmd-if_flag",
+          "type": "class",
+          "value": {
+            "comparison": "eq",
+            "key": "rival_has_charmander",
+            "then": [
+              {
+                "propertytype": "cmd-start_battle",
+                "type": "class",
+                "value": {
+                  "battle-texture": "gary",
+                  "name": "{rival}",
+                  "post_defeat_text": "What!?\n\nI was just careless, you!",
+                  "team": [
+                    {
+                      "propertytype": "trainer-pokemon",
+                      "type": "class",
+                      "value": {
+                        "level": 47,
+                        "move1": "Feather Dance",
+                        "move2": "Wing Attack",
+                        "move3": "Gust",
+                        "move4": "Quick Attack",
+                        "species": "pidgeot"
+                      }
+                    },
+                    {
+                      "propertytype": "trainer-pokemon",
+                      "type": "class",
+                      "value": {
+                        "level": 45,
+                        "move1": "Take Down",
+                        "move2": "Horn Drill",
+                        "move3": "Rock Blast",
+                        "move4": "Fury Attack",
+                        "species": "rhyhorn"
+                      }
+                    },
+                    {
+                      "propertytype": "trainer-pokemon",
+                      "type": "class",
+                      "value": {
+                        "level": 45,
+                        "move1": "Solar Beam",
+                        "move2": "Sleep Powder",
+                        "move3": "Poison Powder",
+                        "move4": "Stun Spore",
+                        "species": "exeggcute"
+                      }
+                    },
+                    {
+                      "propertytype": "trainer-pokemon",
+                      "type": "class",
+                      "value": {
+                        "level": 45,
+                        "move1": "Hydro Pump",
+                        "move2": "Twister",
+                        "move3": "Leer",
+                        "move4": "Rain Dance",
+                        "species": "gyarados"
+                      }
+                    },
+                    {
+                      "propertytype": "trainer-pokemon",
+                      "type": "class",
+                      "value": {
+                        "level": 47,
+                        "move1": "Psychic",
+                        "move2": "Calm Mind",
+                        "move3": "Future Sight",
+                        "move4": "Disable",
+                        "species": "alakazam"
+                      }
+                    },
+                    {
+                      "propertytype": "trainer-pokemon",
+                      "type": "class",
+                      "value": {
+                        "level": 53,
+                        "move1": "Flamethrower",
+                        "move2": "Wing Attack",
+                        "move3": "Slash",
+                        "move4": "Scary Face",
+                        "species": "charizard"
+                      }
+                    }
+                  ],
+                  "type": "trainer",
+                  "use-ai": "trainer"
+                }
+              }
+            ],
+            "value": "true"
+          }
+        },
+        {
+          "propertytype": "cmd-set_flag",
+          "type": "class",
+          "value": {
+            "key": "defeated_rival_route22_late",
+            "value": true
+          }
+        },
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "text": "That loosened me up.\nI'm ready for the POK{e}MON LEAGUE!\n\n{player}, you need more practice.\n\nBut hey, you know that!\nI'm out of here. Smell ya!"
+          }
+        },
+        {
+          "propertytype": "cmd-move_npc",
+          "type": "class",
+          "value": {
+            "anchor": "Route22RivalSpawn",
+            "character": "Route22Rival"
+          }
+        },
+        {
+          "propertytype": "cmd-remove_npc",
+          "type": "class",
+          "value": {
+            "name": "Route22Rival"
+          }
+        }
+      ],
+      "value": "true"
+    }
+  }
+]

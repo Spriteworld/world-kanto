@@ -1,0 +1,262 @@
+[
+  {
+    "propertytype": "cmd-show_exclamation",
+    "type": "class",
+    "value": {
+      "target": "SilphCoRival"
+    }
+  },
+  {
+    "propertytype": "cmd-look-npc",
+    "type": "class",
+    "value": {
+      "direction": "down",
+      "target": "player"
+    }
+  },
+  {
+    "propertytype": "cmd-text",
+    "type": "class",
+    "value": {
+      "text": "{rival}: What kept you, {player}?"
+    }
+  },
+  {
+    "propertytype": "cmd-walk_to_char",
+    "type": "class",
+    "value": {
+      "character1": "SilphCoRival",
+      "character2": "player",
+      "side": "down"
+    }
+  },
+  {
+    "propertytype": "cmd-text",
+    "type": "class",
+    "value": {
+      "text": "{rival}: Hahaha! I thought you'd\nturn up if I waited here!\n\nI guess TEAM ROCKET slowed you\ndown! Not that I care!\n\nI saw you in SAFFRON, so I decided\nto see if you got better!"
+    }
+  },
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "comparison": "eq",
+      "key": "rival_has_squirtle",
+      "then": [
+        {
+          "propertytype": "cmd-start_battle",
+          "type": "class",
+          "value": {
+            "battle-texture": "gary",
+            "name": "{rival}",
+            "post_defeat_text": "Oh, man!\nSo, you are ready for BOSS\nROCKET!",
+            "team": [
+              {
+                "propertytype": "trainer-pokemon",
+                "type": "class",
+                "value": {
+                  "level": 37,
+                  "species": "pidgeot"
+                }
+              },
+              {
+                "propertytype": "trainer-pokemon",
+                "type": "class",
+                "value": {
+                  "level": 38,
+                  "species": "growlithe"
+                }
+              },
+              {
+                "propertytype": "trainer-pokemon",
+                "type": "class",
+                "value": {
+                  "level": 35,
+                  "species": "exeggcute"
+                }
+              },
+              {
+                "propertytype": "trainer-pokemon",
+                "type": "class",
+                "value": {
+                  "level": 35,
+                  "species": "alakazam"
+                }
+              },
+              {
+                "propertytype": "trainer-pokemon",
+                "type": "class",
+                "value": {
+                  "level": 40,
+                  "species": "blastoise"
+                }
+              }
+            ],
+            "type": "trainer",
+            "use-ai": "trainer"
+          }
+        }
+      ],
+      "value": "true"
+    }
+  },
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "comparison": "eq",
+      "key": "rival_has_bulbasaur",
+      "then": [
+        {
+          "propertytype": "cmd-start_battle",
+          "type": "class",
+          "value": {
+            "battle-texture": "gary",
+            "name": "{rival}",
+            "post_defeat_text": "Oh, man!\nSo, you are ready for BOSS\nROCKET!",
+            "team": [
+              {
+                "propertytype": "trainer-pokemon",
+                "type": "class",
+                "value": {
+                  "level": 37,
+                  "species": "pidgeot"
+                }
+              },
+              {
+                "propertytype": "trainer-pokemon",
+                "type": "class",
+                "value": {
+                  "level": 38,
+                  "species": "gyarados"
+                }
+              },
+              {
+                "propertytype": "trainer-pokemon",
+                "type": "class",
+                "value": {
+                  "level": 35,
+                  "species": "growlithe"
+                }
+              },
+              {
+                "propertytype": "trainer-pokemon",
+                "type": "class",
+                "value": {
+                  "level": 35,
+                  "species": "alakazam"
+                }
+              },
+              {
+                "propertytype": "trainer-pokemon",
+                "type": "class",
+                "value": {
+                  "level": 40,
+                  "species": "venusaur"
+                }
+              }
+            ],
+            "type": "trainer",
+            "use-ai": "trainer"
+          }
+        }
+      ],
+      "value": "true"
+    }
+  },
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "comparison": "eq",
+      "key": "rival_has_charmander",
+      "then": [
+        {
+          "propertytype": "cmd-start_battle",
+          "type": "class",
+          "value": {
+            "battle-texture": "gary",
+            "name": "{rival}",
+            "post_defeat_text": "Oh, man!\nSo, you are ready for BOSS\nROCKET!",
+            "team": [
+              {
+                "propertytype": "trainer-pokemon",
+                "type": "class",
+                "value": {
+                  "level": 37,
+                  "species": "pidgeot"
+                }
+              },
+              {
+                "propertytype": "trainer-pokemon",
+                "type": "class",
+                "value": {
+                  "level": 38,
+                  "species": "exeggcute"
+                }
+              },
+              {
+                "propertytype": "trainer-pokemon",
+                "type": "class",
+                "value": {
+                  "level": 35,
+                  "species": "gyarados"
+                }
+              },
+              {
+                "propertytype": "trainer-pokemon",
+                "type": "class",
+                "value": {
+                  "level": 35,
+                  "species": "alakazam"
+                }
+              },
+              {
+                "propertytype": "trainer-pokemon",
+                "type": "class",
+                "value": {
+                  "level": 40,
+                  "species": "charizard"
+                }
+              }
+            ],
+            "type": "trainer",
+            "use-ai": "trainer"
+          }
+        }
+      ],
+      "value": "true"
+    }
+  },
+  {
+    "propertytype": "cmd-set_flag",
+    "type": "class",
+    "value": {
+      "key": "defeated_rival_silph",
+      "value": true
+    }
+  },
+  {
+    "propertytype": "cmd-text",
+    "type": "class",
+    "value": {
+      "text": "Well, {player}!\nI'm moving on up and ahead!\n\nBy checking my POK{e}DEX, I'm\nstarting to see what's strong and\nhow they evolve!\n\nAm I a genius or what?\n\nI'm going to the POK{e}MON LEAGUE to\nboot out the ELITE FOUR.\n\nI'll become the world's most\npowerful TRAINER!\n\n{player}, well, good luck to you!\nDon't sweat it!\nSmell ya!"
+    }
+  },
+  {
+    "propertytype": "cmd-move_npc",
+    "type": "class",
+    "value": {
+      "anchor": "SilphCoRivalExit",
+      "character": "SilphCoRival"
+    }
+  },
+  {
+    "propertytype": "cmd-remove_npc",
+    "type": "class",
+    "value": {
+      "name": "SilphCoRival"
+    }
+  }
+]

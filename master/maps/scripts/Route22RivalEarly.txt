@@ -1,0 +1,233 @@
+[
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "comparison": "eq",
+      "key": "has_pokedex",
+      "then": [
+        {
+          "propertytype": "cmd-if_flag",
+          "type": "class",
+          "value": {
+            "comparison": "neq",
+            "key": "has_earthbadge",
+            "then": [
+              {
+                "propertytype": "cmd-spawn_npc",
+                "type": "class",
+                "value": {
+                  "anchor": "Route22RivalSpawn",
+                  "facing": "right",
+                  "name": "Route22Rival",
+                  "texture": "gary"
+                }
+              },
+              {
+                "propertytype": "cmd-show_exclamation",
+                "type": "class",
+                "value": {
+                  "target": "player"
+                }
+              },
+              {
+                "propertytype": "cmd-walk_to_char",
+                "type": "class",
+                "value": {
+                  "character1": "Route22Rival",
+                  "character2": "player",
+                  "side": "left"
+                }
+              },
+              {
+                "propertytype": "cmd-face_char",
+                "type": "class",
+                "value": {
+                  "character1": "player",
+                  "character2": "Route22Rival"
+                }
+              },
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "text": "{rival}: Hey! {player}!\n\nYou're off to the POK{e}MON LEAGUE?\nForget about it!\n\nYou probably don't have any\nBADGES, do you?\n\nThe guard won't let you through\nwithout them.\n\nBy the way, did your POK{e}MON get\nany stronger?"
+                }
+              },
+              {
+                "propertytype": "cmd-if_flag",
+                "type": "class",
+                "value": {
+                  "comparison": "eq",
+                  "key": "rival_has_squirtle",
+                  "then": [
+                    {
+                      "propertytype": "cmd-start_battle",
+                      "type": "class",
+                      "value": {
+                        "battle-texture": "gary",
+                        "can_lose": true,
+                        "name": "{rival}",
+                        "post_defeat_text": "Awww!\nYou just lucked out!",
+                        "team": [
+                          {
+                            "propertytype": "trainer-pokemon",
+                            "type": "class",
+                            "value": {
+                              "level": 9,
+                              "move1": "Tackle",
+                              "move2": "Sand Attack",
+                              "species": "pidgey"
+                            }
+                          },
+                          {
+                            "propertytype": "trainer-pokemon",
+                            "type": "class",
+                            "value": {
+                              "level": 9,
+                              "move1": "Tackle",
+                              "move2": "Tail Whip",
+                              "species": "squirtle"
+                            }
+                          }
+                        ],
+                        "type": "trainer",
+                        "use-ai": "trainer",
+                        "won_fight_text": "{rival}: Yeah!\nAm I great or what?"
+                      }
+                    }
+                  ],
+                  "value": "true"
+                }
+              },
+              {
+                "propertytype": "cmd-if_flag",
+                "type": "class",
+                "value": {
+                  "comparison": "eq",
+                  "key": "rival_has_bulbasaur",
+                  "then": [
+                    {
+                      "propertytype": "cmd-start_battle",
+                      "type": "class",
+                      "value": {
+                        "battle-texture": "gary",
+                        "can_lose": true,
+                        "name": "{rival}",
+                        "post_defeat_text": "Awww!\nYou just lucked out!",
+                        "team": [
+                          {
+                            "propertytype": "trainer-pokemon",
+                            "type": "class",
+                            "value": {
+                              "level": 9,
+                              "move1": "Tackle",
+                              "move2": "Sand Attack",
+                              "species": "pidgey"
+                            }
+                          },
+                          {
+                            "propertytype": "trainer-pokemon",
+                            "type": "class",
+                            "value": {
+                              "level": 9,
+                              "move1": "Tackle",
+                              "move2": "Growl",
+                              "species": "bulbasaur"
+                            }
+                          }
+                        ],
+                        "type": "trainer",
+                        "use-ai": "trainer",
+                        "won_fight_text": "{rival}: Yeah!\nAm I great or what?"
+                      }
+                    }
+                  ],
+                  "value": "true"
+                }
+              },
+              {
+                "propertytype": "cmd-if_flag",
+                "type": "class",
+                "value": {
+                  "comparison": "eq",
+                  "key": "rival_has_charmander",
+                  "then": [
+                    {
+                      "propertytype": "cmd-start_battle",
+                      "type": "class",
+                      "value": {
+                        "battle-texture": "gary",
+                        "can_lose": true,
+                        "name": "{rival}",
+                        "post_defeat_text": "Awww!\nYou just lucked out!",
+                        "team": [
+                          {
+                            "propertytype": "trainer-pokemon",
+                            "type": "class",
+                            "value": {
+                              "level": 9,
+                              "move1": "Tackle",
+                              "move2": "Sand Attack",
+                              "species": "pidgey"
+                            }
+                          },
+                          {
+                            "propertytype": "trainer-pokemon",
+                            "type": "class",
+                            "value": {
+                              "level": 9,
+                              "move1": "Scratch",
+                              "move2": "Growl",
+                              "species": "charmander"
+                            }
+                          }
+                        ],
+                        "type": "trainer",
+                        "use-ai": "trainer",
+                        "won_fight_text": "{rival}: Yeah!\nAm I great or what?"
+                      }
+                    }
+                  ],
+                  "value": "true"
+                }
+              },
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "text": "I heard the POK{e}MON LEAGUE is\ncrawling with tough TRAINERS.\n\nI have to figure out how to get\npast them.\n\nYou should quit dawdling and get a\nmove on!"
+                }
+              },
+              {
+                "propertytype": "cmd-move_npc",
+                "type": "class",
+                "value": {
+                  "anchor": "Route22RivalEarlyExit",
+                  "character": "Route22Rival"
+                }
+              },
+              {
+                "propertytype": "cmd-remove_npc",
+                "type": "class",
+                "value": {
+                  "name": "Route22Rival"
+                }
+              },
+              {
+                "propertytype": "cmd-set_flag",
+                "type": "class",
+                "value": {
+                  "key": "defeated_rival_route22_early",
+                  "value": true
+                }
+              }
+            ],
+            "value": "true"
+          }
+        }
+      ],
+      "value": "true"
+    }
+  }
+]

@@ -1152,15 +1152,9 @@
       "y": 0,
       "objects": [
         {
+          "height": 32,
           "id": 1,
           "name": "CeladonCityDepartmentStoreF1W0",
-          "type": "warpLocation",
-          "x": 32,
-          "y": 448,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -1172,18 +1166,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 32,
+          "y": 448
         },
         {
+          "height": 32,
           "id": 2,
           "name": "CeladonCityDepartmentStoreF1Warp0",
-          "type": "warp",
-          "x": 32,
-          "y": 480,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -1200,18 +1194,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 32,
+          "y": 480
         },
         {
+          "height": 32,
           "id": 3,
           "name": "CeladonCityDepartmentStoreF1W1",
-          "type": "warpLocation",
-          "x": 64,
-          "y": 416,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -1223,18 +1217,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 64,
+          "y": 416
         },
         {
+          "height": 32,
           "id": 4,
           "name": "CeladonCityDepartmentStoreF1Warp1",
-          "type": "warp",
-          "x": 64,
-          "y": 448,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -1251,18 +1245,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 64,
+          "y": 448
         },
         {
+          "height": 32,
           "id": 5,
           "name": "CeladonCityDepartmentStoreF1W2",
-          "type": "warpLocation",
-          "x": 96,
-          "y": 448,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -1274,18 +1268,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 96,
+          "y": 448
         },
         {
+          "height": 32,
           "id": 6,
           "name": "CeladonCityDepartmentStoreF1Warp2",
-          "type": "warp",
-          "x": 96,
-          "y": 480,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -1302,18 +1296,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 96,
+          "y": 480
         },
         {
+          "height": 32,
           "id": 7,
           "name": "CeladonCityDepartmentStoreF1W3",
-          "type": "warpLocation",
-          "x": 288,
-          "y": 448,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -1325,18 +1319,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 288,
+          "y": 448
         },
         {
+          "height": 32,
           "id": 8,
           "name": "CeladonCityDepartmentStoreF1Warp3",
-          "type": "warp",
-          "x": 288,
-          "y": 480,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -1353,18 +1347,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 288,
+          "y": 480
         },
         {
+          "height": 32,
           "id": 9,
           "name": "CeladonCityDepartmentStoreF1W4",
-          "type": "warpLocation",
-          "x": 320,
-          "y": 416,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -1376,18 +1370,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 320,
+          "y": 416
         },
         {
+          "height": 32,
           "id": 10,
           "name": "CeladonCityDepartmentStoreF1Warp4",
-          "type": "warp",
-          "x": 320,
-          "y": 448,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -1404,18 +1398,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 320,
+          "y": 448
         },
         {
+          "height": 32,
           "id": 11,
           "name": "CeladonCityDepartmentStoreF1W5",
-          "type": "warpLocation",
-          "x": 352,
-          "y": 448,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -1427,18 +1421,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 352,
+          "y": 448
         },
         {
+          "height": 32,
           "id": 12,
           "name": "CeladonCityDepartmentStoreF1Warp5",
-          "type": "warp",
-          "x": 352,
-          "y": 480,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -1455,18 +1449,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 352,
+          "y": 480
         },
         {
+          "height": 32,
           "id": 13,
           "name": "CeladonCityDepartmentStoreF1W6",
-          "type": "warpLocation",
-          "x": 192,
-          "y": 64,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -1478,18 +1472,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 192,
+          "y": 64
         },
         {
+          "height": 32,
           "id": 14,
           "name": "CeladonCityDepartmentStoreF1Warp6",
-          "type": "warp",
-          "x": 192,
-          "y": 32,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -1506,18 +1500,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 192,
+          "y": 32
         },
         {
+          "height": 32,
           "id": 15,
           "name": "CeladonCityDepartmentStoreF1W7",
-          "type": "warpLocation",
-          "x": 128,
-          "y": 96,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -1529,18 +1523,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 128,
+          "y": 96
         },
         {
+          "height": 32,
           "id": 16,
           "name": "CeladonCityDepartmentStoreF1Warp7",
-          "type": "warp",
-          "x": 128,
-          "y": 64,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -1557,18 +1551,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 128,
+          "y": 64
         },
         {
+          "height": 32,
           "id": 17,
           "name": "CeladonCityDepartmentStoreF1WorkerF",
-          "type": "npc",
-          "x": 192,
-          "y": 320,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "overworld-texture",
@@ -1590,18 +1584,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 192,
+          "y": 320
         },
         {
+          "height": 32,
           "id": 18,
           "name": "CeladonCityDepartmentStoreF1Sign",
-          "type": "sign",
-          "x": 288,
-          "y": 352,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "text",
@@ -1613,18 +1607,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 288,
+          "y": 352
         },
         {
+          "height": 32,
           "id": 19,
           "name": "CeladonCityDepartmentStoreF1Sign2",
-          "type": "sign",
-          "x": 256,
-          "y": 32,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "text",
@@ -1636,7 +1630,13 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 256,
+          "y": 32
         }
       ]
     },

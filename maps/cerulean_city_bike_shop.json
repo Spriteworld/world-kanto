@@ -662,15 +662,9 @@
       "y": 0,
       "objects": [
         {
+          "height": 32,
           "id": 1,
           "name": "CeruleanCityBikeShopW0",
-          "type": "warpLocation",
-          "x": 128,
-          "y": 256,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -682,18 +676,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 128,
+          "y": 256
         },
         {
+          "height": 32,
           "id": 2,
           "name": "CeruleanCityBikeShopWarp0",
-          "type": "warp",
-          "x": 128,
-          "y": 288,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -710,18 +704,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 128,
+          "y": 288
         },
         {
+          "height": 32,
           "id": 3,
           "name": "CeruleanCityBikeShopW1",
-          "type": "warpLocation",
-          "x": 160,
-          "y": 224,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -733,18 +727,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 160,
+          "y": 224
         },
         {
+          "height": 32,
           "id": 4,
           "name": "CeruleanCityBikeShopWarp1",
-          "type": "warp",
-          "x": 160,
-          "y": 256,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -761,18 +755,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 160,
+          "y": 256
         },
         {
+          "height": 32,
           "id": 5,
           "name": "CeruleanCityBikeShopW2",
-          "type": "warpLocation",
-          "x": 192,
-          "y": 256,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -784,18 +778,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 192,
+          "y": 256
         },
         {
+          "height": 32,
           "id": 6,
           "name": "CeruleanCityBikeShopWarp2",
-          "type": "warp",
-          "x": 192,
-          "y": 288,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -812,18 +806,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 192,
+          "y": 288
         },
         {
+          "height": 32,
           "id": 7,
           "name": "CeruleanCityBikeShopYoungster",
-          "type": "npc",
-          "x": 288,
-          "y": 224,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "overworld-texture",
@@ -855,18 +849,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 288,
+          "y": 224
         },
         {
+          "height": 32,
           "id": 8,
           "name": "CeruleanCityBikeShopWoman2",
-          "type": "npc",
-          "x": 160,
-          "y": 160,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "overworld-texture",
@@ -893,18 +887,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 160,
+          "y": 160
         },
         {
+          "height": 32,
           "id": 9,
           "name": "CeruleanCityBikeShopSign",
-          "type": "sign",
-          "x": 128,
-          "y": 96,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "text",
@@ -916,18 +910,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 128,
+          "y": 96
         },
         {
+          "height": 32,
           "id": 10,
           "name": "CeruleanCityBikeShopSign2",
-          "type": "sign",
-          "x": 128,
-          "y": 128,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "text",
@@ -939,18 +933,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 128,
+          "y": 128
         },
         {
+          "height": 32,
           "id": 11,
           "name": "CeruleanCityBikeShopSign3",
-          "type": "sign",
-          "x": 128,
-          "y": 160,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "text",
@@ -962,18 +956,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 128,
+          "y": 160
         },
         {
+          "height": 32,
           "id": 12,
           "name": "CeruleanCityBikeShopSign4",
-          "type": "sign",
-          "x": 64,
-          "y": 96,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "text",
@@ -985,18 +979,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 64,
+          "y": 96
         },
         {
+          "height": 32,
           "id": 13,
           "name": "CeruleanCityBikeShopSign5",
-          "type": "sign",
-          "x": 32,
-          "y": 128,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "text",
@@ -1008,18 +1002,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 32,
+          "y": 128
         },
         {
+          "height": 32,
           "id": 14,
           "name": "CeruleanCityBikeShopSign6",
-          "type": "sign",
-          "x": 64,
-          "y": 160,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "text",
@@ -1031,18 +1025,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 64,
+          "y": 160
         },
         {
+          "height": 32,
           "id": 15,
           "name": "CeruleanCityBikeShopSign7",
-          "type": "sign",
-          "x": 64,
-          "y": 224,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "text",
@@ -1054,18 +1048,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 64,
+          "y": 224
         },
         {
+          "height": 32,
           "id": 16,
           "name": "CeruleanCityBikeShopSign8",
-          "type": "sign",
-          "x": 64,
-          "y": 256,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "text",
@@ -1077,7 +1071,13 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 64,
+          "y": 256
         }
       ]
     },

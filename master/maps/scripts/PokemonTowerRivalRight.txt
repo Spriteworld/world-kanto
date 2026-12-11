@@ -1,0 +1,254 @@
+[
+  {
+    "propertytype": "cmd-show_exclamation",
+    "type": "class",
+    "value": {
+      "target": "PokemonTowerRival"
+    }
+  },
+  {
+    "propertytype": "cmd-face_char",
+    "type": "class",
+    "value": {
+      "character1": "PokemonTowerRival",
+      "character2": "player"
+    }
+  },
+  {
+    "propertytype": "cmd-face_char",
+    "type": "class",
+    "value": {
+      "character1": "player",
+      "character2": "PokemonTowerRival"
+    }
+  },
+  {
+    "propertytype": "cmd-text",
+    "type": "class",
+    "value": {
+      "text": "{rival}: Hey, {player}!\nWhat brings you here?\nIs your POK{e}MON dead?\n\nHey! It's alive!\n\nI can at least make them faint!\nLet's go!"
+    }
+  },
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "comparison": "eq",
+      "key": "rival_has_squirtle",
+      "then": [
+        {
+          "propertytype": "cmd-start_battle",
+          "type": "class",
+          "value": {
+            "battle-texture": "gary",
+            "name": "{rival}",
+            "post_defeat_text": "What?\nYou stinker!\n\nI took it easy on you, too!",
+            "team": [
+              {
+                "propertytype": "trainer-pokemon",
+                "type": "class",
+                "value": {
+                  "level": 25,
+                  "species": "pidgeotto"
+                }
+              },
+              {
+                "propertytype": "trainer-pokemon",
+                "type": "class",
+                "value": {
+                  "level": 23,
+                  "species": "growlithe"
+                }
+              },
+              {
+                "propertytype": "trainer-pokemon",
+                "type": "class",
+                "value": {
+                  "level": 22,
+                  "species": "exeggcute"
+                }
+              },
+              {
+                "propertytype": "trainer-pokemon",
+                "type": "class",
+                "value": {
+                  "level": 20,
+                  "species": "kadabra"
+                }
+              },
+              {
+                "propertytype": "trainer-pokemon",
+                "type": "class",
+                "value": {
+                  "level": 25,
+                  "species": "wartortle"
+                }
+              }
+            ],
+            "type": "trainer",
+            "use-ai": "trainer"
+          }
+        }
+      ],
+      "value": "true"
+    }
+  },
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "comparison": "eq",
+      "key": "rival_has_bulbasaur",
+      "then": [
+        {
+          "propertytype": "cmd-start_battle",
+          "type": "class",
+          "value": {
+            "battle-texture": "gary",
+            "name": "{rival}",
+            "post_defeat_text": "What?\nYou stinker!\n\nI took it easy on you, too!",
+            "team": [
+              {
+                "propertytype": "trainer-pokemon",
+                "type": "class",
+                "value": {
+                  "level": 25,
+                  "species": "pidgeotto"
+                }
+              },
+              {
+                "propertytype": "trainer-pokemon",
+                "type": "class",
+                "value": {
+                  "level": 23,
+                  "species": "gyarados"
+                }
+              },
+              {
+                "propertytype": "trainer-pokemon",
+                "type": "class",
+                "value": {
+                  "level": 22,
+                  "species": "growlithe"
+                }
+              },
+              {
+                "propertytype": "trainer-pokemon",
+                "type": "class",
+                "value": {
+                  "level": 20,
+                  "species": "kadabra"
+                }
+              },
+              {
+                "propertytype": "trainer-pokemon",
+                "type": "class",
+                "value": {
+                  "level": 25,
+                  "species": "ivysaur"
+                }
+              }
+            ],
+            "type": "trainer",
+            "use-ai": "trainer"
+          }
+        }
+      ],
+      "value": "true"
+    }
+  },
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "comparison": "eq",
+      "key": "rival_has_charmander",
+      "then": [
+        {
+          "propertytype": "cmd-start_battle",
+          "type": "class",
+          "value": {
+            "battle-texture": "gary",
+            "name": "{rival}",
+            "post_defeat_text": "What?\nYou stinker!\n\nI took it easy on you, too!",
+            "team": [
+              {
+                "propertytype": "trainer-pokemon",
+                "type": "class",
+                "value": {
+                  "level": 25,
+                  "species": "pidgeotto"
+                }
+              },
+              {
+                "propertytype": "trainer-pokemon",
+                "type": "class",
+                "value": {
+                  "level": 23,
+                  "species": "exeggcute"
+                }
+              },
+              {
+                "propertytype": "trainer-pokemon",
+                "type": "class",
+                "value": {
+                  "level": 22,
+                  "species": "gyarados"
+                }
+              },
+              {
+                "propertytype": "trainer-pokemon",
+                "type": "class",
+                "value": {
+                  "level": 20,
+                  "species": "kadabra"
+                }
+              },
+              {
+                "propertytype": "trainer-pokemon",
+                "type": "class",
+                "value": {
+                  "level": 25,
+                  "species": "charmeleon"
+                }
+              }
+            ],
+            "type": "trainer",
+            "use-ai": "trainer"
+          }
+        }
+      ],
+      "value": "true"
+    }
+  },
+  {
+    "propertytype": "cmd-set_flag",
+    "type": "class",
+    "value": {
+      "key": "defeated_rival_pokemon_tower",
+      "value": true
+    }
+  },
+  {
+    "propertytype": "cmd-text",
+    "type": "class",
+    "value": {
+      "text": "How's your POK{e}DEX coming?\nI just caught a CUBONE!\n\nI can't find the bigger MAROWAK.\nWhere could they be?\n\nI bet there aren't any left!\n\nWell, I better get going.\nI've got a lot to accomplish,\nunlike you.\n\nSmell ya later!"
+    }
+  },
+  {
+    "propertytype": "cmd-move_npc",
+    "type": "class",
+    "value": {
+      "anchor": "PokemonTowerRivalExit",
+      "character": "PokemonTowerRival"
+    }
+  },
+  {
+    "propertytype": "cmd-remove_npc",
+    "type": "class",
+    "value": {
+      "name": "PokemonTowerRival"
+    }
+  }
+]

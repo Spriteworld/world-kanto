@@ -4920,16 +4920,16 @@
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "raticate",
-                    "level": 21
+                    "level": 21,
+                    "species": "raticate"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "raticate",
-                    "level": 21
+                    "level": 21,
+                    "species": "raticate"
                   }
                 }
               ]
@@ -4991,16 +4991,16 @@
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "drowzee",
-                    "level": 21
+                    "level": 21,
+                    "species": "drowzee"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "machop",
-                    "level": 21
+                    "level": 21,
+                    "species": "machop"
                   }
                 }
               ]
@@ -5062,32 +5062,32 @@
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "rattata",
-                    "level": 19
+                    "level": 19,
+                    "species": "rattata"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "raticate",
-                    "level": 19
+                    "level": 19,
+                    "species": "raticate"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "raticate",
-                    "level": 19
+                    "level": 19,
+                    "species": "raticate"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "rattata",
-                    "level": 19
+                    "level": 19,
+                    "species": "rattata"
                   }
                 }
               ]
@@ -5149,34 +5149,34 @@
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "grimer",
                     "level": 20,
                     "move1": "Minimize",
                     "move2": "Sludge",
                     "move3": "Disable",
-                    "move4": "Harden"
+                    "move4": "Harden",
+                    "species": "grimer"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "koffing",
                     "level": 20,
                     "move1": "Smog",
                     "move2": "Tackle",
-                    "move3": "Poison Gas"
+                    "move3": "Poison Gas",
+                    "species": "koffing"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "koffing",
                     "level": 20,
                     "move1": "Smog",
                     "move2": "Tackle",
-                    "move3": "Poison Gas"
+                    "move3": "Poison Gas",
+                    "species": "koffing"
                   }
                 }
               ]
@@ -5248,24 +5248,24 @@
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "grimer",
                     "level": 22,
                     "move1": "Minimize",
                     "move2": "Sludge",
                     "move3": "Disable",
-                    "move4": "Harden"
+                    "move4": "Harden",
+                    "species": "grimer"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "koffing",
                     "level": 22,
                     "move1": "Sludge",
                     "move2": "Smog",
                     "move3": "Tackle",
-                    "move4": "Poison Gas"
+                    "move4": "Poison Gas",
+                    "species": "koffing"
                   }
                 }
               ]
@@ -5279,15 +5279,9 @@
           "y": 864
         },
         {
+          "height": 32,
           "id": 6,
           "name": "RocketHideoutBF1W0",
-          "type": "warpLocation",
-          "x": 384,
-          "y": 96,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -5299,18 +5293,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 384,
+          "y": 96
         },
         {
+          "height": 32,
           "id": 7,
           "name": "RocketHideoutBF1Warp0",
-          "type": "warp",
-          "x": 384,
-          "y": 64,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -5327,18 +5321,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 384,
+          "y": 64
         },
         {
+          "height": 32,
           "id": 8,
           "name": "RocketHideoutBF1W1",
-          "type": "warpLocation",
-          "x": 544,
-          "y": 96,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -5350,18 +5344,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 544,
+          "y": 96
         },
         {
+          "height": 32,
           "id": 9,
           "name": "RocketHideoutBF1Warp1",
-          "type": "warp",
-          "x": 544,
-          "y": 64,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -5378,18 +5372,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 544,
+          "y": 64
         },
         {
+          "height": 32,
           "id": 10,
           "name": "RocketHideoutBF1W2",
-          "type": "warpLocation",
-          "x": 480,
-          "y": 992,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -5401,18 +5395,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 480,
+          "y": 992
         },
         {
+          "height": 32,
           "id": 11,
           "name": "RocketHideoutBF1Warp2",
-          "type": "warp",
-          "x": 480,
-          "y": 960,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -5429,18 +5423,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 480,
+          "y": 960
         },
         {
+          "height": 32,
           "id": 12,
           "name": "RocketHideoutBF1W3",
-          "type": "warpLocation",
-          "x": 736,
-          "y": 832,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -5452,18 +5446,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 736,
+          "y": 832
         },
         {
+          "height": 32,
           "id": 13,
           "name": "RocketHideoutBF1Warp3",
-          "type": "warp",
-          "x": 736,
-          "y": 800,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -5480,18 +5474,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 736,
+          "y": 800
         },
         {
+          "height": 32,
           "id": 14,
           "name": "RocketHideoutBF1W4",
-          "type": "warpLocation",
-          "x": 768,
-          "y": 832,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -5503,18 +5497,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 768,
+          "y": 832
         },
         {
+          "height": 32,
           "id": 15,
           "name": "RocketHideoutBF1Warp4",
-          "type": "warp",
-          "x": 768,
-          "y": 800,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -5531,18 +5525,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 768,
+          "y": 800
         },
         {
+          "height": 32,
           "id": 16,
           "name": "RocketHideoutBF1W5",
-          "type": "warpLocation",
-          "x": 800,
-          "y": 832,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -5554,18 +5548,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 800,
+          "y": 832
         },
         {
+          "height": 32,
           "id": 17,
           "name": "RocketHideoutBF1Warp5",
-          "type": "warp",
-          "x": 800,
-          "y": 800,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -5582,18 +5576,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 800,
+          "y": 800
         },
         {
+          "height": 32,
           "id": 18,
           "name": "RocketHideoutBF1EscapeRope",
-          "type": "item",
-          "x": 160,
-          "y": 512,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "item",
@@ -5605,18 +5599,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "item",
+          "visible": true,
+          "width": 32,
+          "x": 160,
+          "y": 512
         },
         {
+          "height": 32,
           "id": 19,
           "name": "RocketHideoutBF1HyperPotion",
-          "type": "item",
-          "x": 32,
-          "y": 704,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "item",
@@ -5628,18 +5622,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "item",
+          "visible": true,
+          "width": 32,
+          "x": 32,
+          "y": 704
         },
         {
+          "height": 32,
           "id": 20,
           "name": "RocketHideoutBF1HiddenPpUp",
-          "type": "item",
-          "x": 512,
-          "y": 544,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "hidden",
@@ -5656,7 +5650,13 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "item",
+          "visible": true,
+          "width": 32,
+          "x": 512,
+          "y": 544
         }
       ]
     },

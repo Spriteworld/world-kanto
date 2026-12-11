@@ -4,7 +4,6 @@
     "type": "class",
     "value": {
       "cmd": "start_battle",
-      "type": "wild",
       "team": [
         {
           "propertytype": "trainer-pokemon",
@@ -14,7 +13,8 @@
             "species": "electrode"
           }
         }
-      ]
+      ],
+      "type": "wild"
     }
   },
   {
@@ -22,9 +22,8 @@
     "type": "class",
     "value": {
       "cmd": "if_var",
-      "key": "battle_result",
       "comparison": "neq",
-      "value": "lost",
+      "key": "battle_result",
       "then": [
         {
           "propertytype": "cmd-set_flag",
@@ -43,7 +42,8 @@
             "name": "PowerPlantElectrode"
           }
         }
-      ]
+      ],
+      "value": "lost"
     }
   }
 ]

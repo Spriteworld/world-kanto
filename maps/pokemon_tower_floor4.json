@@ -2560,16 +2560,16 @@
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "gastly",
-                    "level": 23
+                    "level": 23,
+                    "species": "gastly"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "gastly",
-                    "level": 23
+                    "level": 23,
+                    "species": "gastly"
                   }
                 }
               ]
@@ -2631,8 +2631,8 @@
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "gastly",
-                    "level": 22
+                    "level": 22,
+                    "species": "gastly"
                   }
                 }
               ]
@@ -2694,8 +2694,8 @@
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "gastly",
-                    "level": 24
+                    "level": 24,
+                    "species": "gastly"
                   }
                 }
               ]
@@ -2709,15 +2709,9 @@
           "y": 384
         },
         {
+          "height": 32,
           "id": 4,
           "name": "PokemonTowerF4W0",
-          "type": "warpLocation",
-          "x": 160,
-          "y": 320,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -2729,18 +2723,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 160,
+          "y": 320
         },
         {
+          "height": 32,
           "id": 5,
           "name": "PokemonTowerF4Warp0",
-          "type": "warp",
-          "x": 128,
-          "y": 320,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -2757,18 +2751,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 128,
+          "y": 320
         },
         {
+          "height": 32,
           "id": 6,
           "name": "PokemonTowerF4W1",
-          "type": "warpLocation",
-          "x": 544,
-          "y": 320,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -2780,18 +2774,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 544,
+          "y": 320
         },
         {
+          "height": 32,
           "id": 7,
           "name": "PokemonTowerF4Warp1",
-          "type": "warp",
-          "x": 576,
-          "y": 320,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -2808,18 +2802,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 576,
+          "y": 320
         },
         {
+          "height": 32,
           "id": 8,
           "name": "PokemonTowerF4Elixir",
-          "type": "item",
-          "x": 384,
-          "y": 352,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "item",
@@ -2831,18 +2825,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "item",
+          "visible": true,
+          "width": 32,
+          "x": 384,
+          "y": 352
         },
         {
+          "height": 32,
           "id": 9,
           "name": "PokemonTowerF4Awakening",
-          "type": "item",
-          "x": 256,
-          "y": 352,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "item",
@@ -2854,18 +2848,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "item",
+          "visible": true,
+          "width": 32,
+          "x": 256,
+          "y": 352
         },
         {
+          "height": 32,
           "id": 10,
           "name": "PokemonTowerF4GreatBall",
-          "type": "item",
-          "x": 352,
-          "y": 512,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "item",
@@ -2877,7 +2871,13 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "item",
+          "visible": true,
+          "width": 32,
+          "x": 352,
+          "y": 512
         }
       ]
     },
@@ -2947,7 +2947,6 @@
             "propertytype": "encounterTable",
             "type": "class",
             "value": {
-              "name": "POKEMON_TOWER_4F",
               "cave": [
                 {
                   "propertytype": "encounter-pokemon",
@@ -2979,7 +2978,8 @@
                     "species": "cubone"
                   }
                 }
-              ]
+              ],
+              "name": "POKEMON_TOWER_4F"
             }
           }
         ],

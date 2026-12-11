@@ -3685,59 +3685,59 @@
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "zubat",
                     "level": 17,
                     "move1": "Bite",
                     "move2": "Astonish",
                     "move3": "Supersonic",
-                    "move4": "Leech Life"
+                    "move4": "Leech Life",
+                    "species": "zubat"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "koffing",
                     "level": 17,
                     "move1": "Smog",
                     "move2": "Tackle",
-                    "move3": "Poison Gas"
+                    "move3": "Poison Gas",
+                    "species": "koffing"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "grimer",
                     "level": 17,
                     "move1": "Sludge",
                     "move2": "Disable",
                     "move3": "Harden",
-                    "move4": "Pound"
+                    "move4": "Pound",
+                    "species": "grimer"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "zubat",
                     "level": 17,
                     "move1": "Bite",
                     "move2": "Astonish",
                     "move3": "Supersonic",
-                    "move4": "Leech Life"
+                    "move4": "Leech Life",
+                    "species": "zubat"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "raticate",
                     "level": 17,
                     "move1": "Hyper Fang",
                     "move2": "Quick Attack",
                     "move3": "Tail Whip",
-                    "move4": "Tackle"
+                    "move4": "Tackle",
+                    "species": "raticate"
                   }
                 }
               ]
@@ -3751,15 +3751,9 @@
           "y": 192
         },
         {
+          "height": 32,
           "id": 2,
           "name": "RocketHideoutBF2W0",
-          "type": "warpLocation",
-          "x": 672,
-          "y": 96,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -3771,18 +3765,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 672,
+          "y": 96
         },
         {
+          "height": 32,
           "id": 3,
           "name": "RocketHideoutBF2Warp0",
-          "type": "warp",
-          "x": 672,
-          "y": 64,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -3799,18 +3793,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 672,
+          "y": 64
         },
         {
+          "height": 32,
           "id": 4,
           "name": "RocketHideoutBF2W1",
-          "type": "warpLocation",
-          "x": 896,
-          "y": 96,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -3822,18 +3816,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 896,
+          "y": 96
         },
         {
+          "height": 32,
           "id": 5,
           "name": "RocketHideoutBF2Warp1",
-          "type": "warp",
-          "x": 896,
-          "y": 64,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -3850,18 +3844,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 896,
+          "y": 64
         },
         {
+          "height": 32,
           "id": 6,
           "name": "RocketHideoutBF2W2",
-          "type": "warpLocation",
-          "x": 736,
-          "y": 416,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -3873,18 +3867,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 736,
+          "y": 416
         },
         {
+          "height": 32,
           "id": 7,
           "name": "RocketHideoutBF2Warp2",
-          "type": "warp",
-          "x": 736,
-          "y": 384,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -3901,18 +3895,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 736,
+          "y": 384
         },
         {
+          "height": 32,
           "id": 8,
           "name": "RocketHideoutBF2W3",
-          "type": "warpLocation",
-          "x": 896,
-          "y": 544,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -3924,18 +3918,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 896,
+          "y": 544
         },
         {
+          "height": 32,
           "id": 9,
           "name": "RocketHideoutBF2Warp3",
-          "type": "warp",
-          "x": 896,
-          "y": 512,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -3952,18 +3946,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 896,
+          "y": 512
         },
         {
+          "height": 32,
           "id": 10,
           "name": "RocketHideoutBF2W4",
-          "type": "warpLocation",
-          "x": 928,
-          "y": 544,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -3975,18 +3969,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 928,
+          "y": 544
         },
         {
+          "height": 32,
           "id": 11,
           "name": "RocketHideoutBF2Warp4",
-          "type": "warp",
-          "x": 928,
-          "y": 512,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -4003,18 +3997,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 928,
+          "y": 512
         },
         {
+          "height": 32,
           "id": 12,
           "name": "RocketHideoutBF2XSpeed",
-          "type": "item",
-          "x": 480,
-          "y": 96,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "item",
@@ -4026,18 +4020,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "item",
+          "visible": true,
+          "width": 32,
+          "x": 480,
+          "y": 96
         },
         {
+          "height": 32,
           "id": 13,
           "name": "RocketHideoutBF2MoonStone",
-          "type": "item",
-          "x": 64,
-          "y": 160,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "item",
@@ -4049,18 +4043,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "item",
+          "visible": true,
+          "width": 32,
+          "x": 64,
+          "y": 160
         },
         {
+          "height": 32,
           "id": 14,
           "name": "RocketHideoutBF2Tm12",
-          "type": "item",
-          "x": 160,
-          "y": 224,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "item",
@@ -4072,18 +4066,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "item",
+          "visible": true,
+          "width": 32,
+          "x": 160,
+          "y": 224
         },
         {
+          "height": 32,
           "id": 15,
           "name": "RocketHideoutBF2SuperPotion",
-          "type": "item",
-          "x": 0,
-          "y": 448,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "item",
@@ -4095,7 +4089,13 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "item",
+          "visible": true,
+          "width": 32,
+          "x": 0,
+          "y": 448
         }
       ]
     },

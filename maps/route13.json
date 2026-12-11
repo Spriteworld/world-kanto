@@ -3,7 +3,7 @@
   "height": 37,
   "infinite": false,
   "nextlayerid": 6,
-  "nextobjectid": 25,
+  "nextobjectid": 23,
   "orientation": "orthogonal",
   "renderorder": "right-down",
   "tiledversion": "1.12.1",
@@ -17871,236 +17871,8 @@
           "y": 96
         },
         {
-          "height": 0,
-          "id": 16,
-          "name": "Route13Water4",
-          "opacity": 1,
-          "polygon": [
-            {
-              "x": 0,
-              "y": 0
-            },
-            {
-              "x": 64,
-              "y": 0
-            },
-            {
-              "x": 64,
-              "y": -32
-            },
-            {
-              "x": 128,
-              "y": -32
-            },
-            {
-              "x": 128,
-              "y": -64
-            },
-            {
-              "x": 192,
-              "y": -64
-            },
-            {
-              "x": 192,
-              "y": -32
-            },
-            {
-              "x": 320,
-              "y": -32
-            },
-            {
-              "x": 320,
-              "y": -96
-            },
-            {
-              "x": 352,
-              "y": -96
-            },
-            {
-              "x": 352,
-              "y": -224
-            },
-            {
-              "x": 384,
-              "y": -224
-            },
-            {
-              "x": 384,
-              "y": -352
-            },
-            {
-              "x": 352,
-              "y": -352
-            },
-            {
-              "x": 352,
-              "y": -480
-            },
-            {
-              "x": 384,
-              "y": -480
-            },
-            {
-              "x": 384,
-              "y": -672
-            },
-            {
-              "x": 416,
-              "y": -672
-            },
-            {
-              "x": 416,
-              "y": -800
-            },
-            {
-              "x": 448,
-              "y": -800
-            },
-            {
-              "x": 448,
-              "y": 32
-            },
-            {
-              "x": 0,
-              "y": 32
-            }
-          ],
-          "properties": [
-            {
-              "name": "section",
-              "type": "string",
-              "value": "surf"
-            },
-            {
-              "name": "table-id",
-              "type": "string",
-              "value": "ROUTE_13"
-            }
-          ],
-          "rotation": 0,
-          "type": "encounters",
-          "visible": true,
-          "width": 0,
-          "x": 1664,
-          "y": 960
-        },
-        {
-          "height": 0,
-          "id": 17,
-          "name": "Route13Water5",
-          "opacity": 1,
-          "polygon": [
-            {
-              "x": 0,
-              "y": 0
-            },
-            {
-              "x": 576,
-              "y": 0
-            },
-            {
-              "x": 576,
-              "y": -32
-            },
-            {
-              "x": 1152,
-              "y": -32
-            },
-            {
-              "x": 1152,
-              "y": 32
-            },
-            {
-              "x": 1216,
-              "y": 32
-            },
-            {
-              "x": 1216,
-              "y": 96
-            },
-            {
-              "x": 1408,
-              "y": 96
-            },
-            {
-              "x": 1408,
-              "y": 64
-            },
-            {
-              "x": 1536,
-              "y": 64
-            },
-            {
-              "x": 1536,
-              "y": 96
-            },
-            {
-              "x": 1600,
-              "y": 96
-            },
-            {
-              "x": 1600,
-              "y": 128
-            },
-            {
-              "x": 640,
-              "y": 128
-            },
-            {
-              "x": 640,
-              "y": 64
-            },
-            {
-              "x": 576,
-              "y": 64
-            },
-            {
-              "x": 576,
-              "y": 128
-            },
-            {
-              "x": 96,
-              "y": 128
-            },
-            {
-              "x": 96,
-              "y": 64
-            },
-            {
-              "x": 32,
-              "y": 64
-            },
-            {
-              "x": 32,
-              "y": 128
-            },
-            {
-              "x": 0,
-              "y": 128
-            }
-          ],
-          "properties": [
-            {
-              "name": "section",
-              "type": "string",
-              "value": "surf"
-            },
-            {
-              "name": "table-id",
-              "type": "string",
-              "value": "ROUTE_13"
-            }
-          ],
-          "rotation": 0,
-          "type": "encounters",
-          "visible": true,
-          "width": 0,
-          "x": 0,
-          "y": 864
-        },
-        {
           "height": 128,
-          "id": 18,
+          "id": 16,
           "name": "Route13Grass1",
           "opacity": 1,
           "properties": [
@@ -18124,7 +17896,7 @@
         },
         {
           "height": 32,
-          "id": 19,
+          "id": 17,
           "name": "Route12HiddenRareCandy",
           "opacity": 1,
           "properties": [
@@ -18148,7 +17920,7 @@
         },
         {
           "height": 32,
-          "id": 20,
+          "id": 18,
           "name": "Route13CutTree2",
           "opacity": 1,
           "rotation": 0,
@@ -18160,7 +17932,7 @@
         },
         {
           "height": 32,
-          "id": 21,
+          "id": 19,
           "name": "Route13HiddenPpUp",
           "opacity": 1,
           "properties": [
@@ -18184,7 +17956,7 @@
         },
         {
           "height": 32,
-          "id": 22,
+          "id": 20,
           "name": "Route13Sign",
           "opacity": 1,
           "properties": [
@@ -18208,7 +17980,7 @@
         },
         {
           "height": 32,
-          "id": 23,
+          "id": 21,
           "name": "Route13Sign2",
           "opacity": 1,
           "properties": [
@@ -18232,7 +18004,7 @@
         },
         {
           "height": 32,
-          "id": 24,
+          "id": 22,
           "name": "Route13Sign3",
           "opacity": 1,
           "properties": [

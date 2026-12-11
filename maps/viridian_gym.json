@@ -2647,60 +2647,60 @@
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "rhyhorn",
                     "level": 45,
                     "move1": "Take Down",
                     "move2": "Rock Blast",
                     "move3": "Scary Face",
-                    "move4": "Earthquake"
+                    "move4": "Earthquake",
+                    "species": "rhyhorn"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "dugtrio",
                     "level": 42,
                     "move1": "Slash",
                     "move2": "Sand Tomb",
                     "move3": "Mud-Slap",
-                    "move4": "Earthquake"
+                    "move4": "Earthquake",
+                    "species": "dugtrio"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "nidoqueen",
                     "level": 44,
                     "move1": "Body Slam",
                     "move2": "Double Kick",
                     "move3": "Poison Sting",
-                    "move4": "Earthquake"
+                    "move4": "Earthquake",
+                    "species": "nidoqueen"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "nidoking",
                     "level": 45,
                     "move1": "Thrash",
                     "move2": "Double Kick",
                     "move3": "Poison Sting",
-                    "move4": "Earthquake"
+                    "move4": "Earthquake",
+                    "species": "nidoking"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "rhyhorn",
                     "level": 50,
                     "move1": "Take Down",
                     "move2": "Rock Blast",
                     "move3": "Scary Face",
-                    "move4": "Earthquake"
+                    "move4": "Earthquake",
+                    "species": "rhyhorn"
                   }
                 }
               ]
@@ -2768,60 +2768,60 @@
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "sandslash",
                     "level": 37,
                     "move1": "Slash",
                     "move2": "Swift",
                     "move3": "Sand Attack",
-                    "move4": "Poison Sting"
+                    "move4": "Poison Sting",
+                    "species": "sandslash"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "sandslash",
                     "level": 37,
                     "move1": "Slash",
                     "move2": "Swift",
                     "move3": "Sand Attack",
-                    "move4": "Poison Sting"
+                    "move4": "Poison Sting",
+                    "species": "sandslash"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "rhyhorn",
                     "level": 38,
                     "move1": "Take Down",
                     "move2": "Rock Blast",
                     "move3": "Fury Attack",
-                    "move4": "Scary Face"
+                    "move4": "Scary Face",
+                    "species": "rhyhorn"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "nidorino",
                     "level": 39,
                     "move1": "Fury Attack",
                     "move2": "Horn Attack",
                     "move3": "Poison Sting",
-                    "move4": "Double Kick"
+                    "move4": "Double Kick",
+                    "species": "nidorino"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "nidoking",
                     "level": 39,
                     "move1": "Thrash",
                     "move2": "Double Kick",
                     "move3": "Poison Sting",
-                    "move4": "Focus Energy"
+                    "move4": "Focus Energy",
+                    "species": "nidoking"
                   }
                 }
               ]
@@ -2883,9 +2883,9 @@
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "machoke",
+                    "item": "black_belt",
                     "level": 43,
-                    "item": "black_belt"
+                    "species": "machoke"
                   }
                 }
               ]
@@ -2947,18 +2947,18 @@
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "machop",
+                    "item": "black_belt",
                     "level": 40,
-                    "item": "black_belt"
+                    "species": "machop"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "machoke",
+                    "item": "black_belt",
                     "level": 40,
-                    "item": "black_belt"
+                    "species": "machoke"
                   }
                 }
               ]
@@ -3020,27 +3020,27 @@
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "machoke",
+                    "item": "black_belt",
                     "level": 38,
-                    "item": "black_belt"
+                    "species": "machoke"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "machop",
+                    "item": "black_belt",
                     "level": 38,
-                    "item": "black_belt"
+                    "species": "machop"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "machoke",
+                    "item": "black_belt",
                     "level": 38,
-                    "item": "black_belt"
+                    "species": "machoke"
                   }
                 }
               ]
@@ -3102,60 +3102,60 @@
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "sandslash",
                     "level": 38,
                     "move1": "Slash",
                     "move2": "Swift",
                     "move3": "Sand Attack",
-                    "move4": "Poison Sting"
+                    "move4": "Poison Sting",
+                    "species": "sandslash"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "graveler",
                     "level": 38,
                     "move1": "Rock Blast",
                     "move2": "Magnitude",
                     "move3": "Mud Sport",
-                    "move4": "Defense Curl"
+                    "move4": "Defense Curl",
+                    "species": "graveler"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "onix",
                     "level": 38,
                     "move1": "Dragon Breath",
                     "move2": "Sandstorm",
                     "move3": "Rock Throw",
-                    "move4": "Bind"
+                    "move4": "Bind",
+                    "species": "onix"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "graveler",
                     "level": 38,
                     "move1": "Rock Blast",
                     "move2": "Magnitude",
                     "move3": "Rollout",
-                    "move4": "Defense Curl"
+                    "move4": "Defense Curl",
+                    "species": "graveler"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "marowak",
                     "level": 38,
                     "move1": "Bonemerang",
                     "move2": "Headbutt",
                     "move3": "Leer",
-                    "move4": "Growl"
+                    "move4": "Growl",
+                    "species": "marowak"
                   }
                 }
               ]
@@ -3217,8 +3217,8 @@
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "rhyhorn",
-                    "level": 43
+                    "level": 43,
+                    "species": "rhyhorn"
                   }
                 }
               ]
@@ -3280,60 +3280,60 @@
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "marowak",
                     "level": 37,
                     "move1": "Bonemerang",
                     "move2": "Headbutt",
                     "move3": "Leer",
-                    "move4": "Growl"
+                    "move4": "Growl",
+                    "species": "marowak"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "marowak",
                     "level": 37,
                     "move1": "Bonemerang",
                     "move2": "Headbutt",
                     "move3": "Leer",
-                    "move4": "Growl"
+                    "move4": "Growl",
+                    "species": "marowak"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "rhyhorn",
                     "level": 38,
                     "move1": "Take Down",
                     "move2": "Rock Blast",
                     "move3": "Fury Attack",
-                    "move4": "Scary Face"
+                    "move4": "Scary Face",
+                    "species": "rhyhorn"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "nidorina",
                     "level": 39,
                     "move1": "Fury Swipes",
                     "move2": "Bite",
                     "move3": "Poison Sting",
-                    "move4": "Double Kick"
+                    "move4": "Double Kick",
+                    "species": "nidorina"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "nidoqueen",
                     "level": 39,
                     "move1": "Body Slam",
                     "move2": "Bite",
                     "move3": "Poison Sting",
-                    "move4": "Double Kick"
+                    "move4": "Double Kick",
+                    "species": "nidoqueen"
                   }
                 }
               ]
@@ -3395,16 +3395,16 @@
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "arbok",
-                    "level": 39
+                    "level": 39,
+                    "species": "arbok"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "tauros",
-                    "level": 39
+                    "level": 39,
+                    "species": "tauros"
                   }
                 }
               ]
@@ -3418,15 +3418,9 @@
           "y": 672
         },
         {
+          "height": 32,
           "id": 12,
           "name": "ViridianGymGymGuy",
-          "type": "npc",
-          "x": 512,
-          "y": 640,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "overworld-texture",
@@ -3448,18 +3442,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 512,
+          "y": 640
         },
         {
+          "height": 32,
           "id": 13,
           "name": "ViridianGymSign",
-          "type": "sign",
-          "x": 480,
-          "y": 640,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "text",
@@ -3471,18 +3465,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 480,
+          "y": 640
         },
         {
+          "height": 32,
           "id": 14,
           "name": "ViridianGymSign2",
-          "type": "sign",
-          "x": 608,
-          "y": 640,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "text",
@@ -3494,18 +3488,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 608,
+          "y": 640
         },
         {
+          "height": 32,
           "id": 15,
           "name": "ViridianGymHiddenMachoBrace",
-          "type": "item",
-          "x": 64,
-          "y": 64,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "hidden",
@@ -3522,7 +3516,13 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "item",
+          "visible": true,
+          "width": 32,
+          "x": 64,
+          "y": 64
         }
       ]
     }

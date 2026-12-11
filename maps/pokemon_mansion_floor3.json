@@ -6810,8 +6810,8 @@
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "ninetales",
-                    "level": 38
+                    "level": 38,
+                    "species": "ninetales"
                   }
                 }
               ]
@@ -6873,24 +6873,24 @@
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "magnemite",
-                    "level": 33
+                    "level": 33,
+                    "species": "magnemite"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "magneton",
-                    "level": 33
+                    "level": 33,
+                    "species": "magneton"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "voltorb",
-                    "level": 33
+                    "level": 33,
+                    "species": "voltorb"
                   }
                 }
               ]
@@ -6904,15 +6904,9 @@
           "y": 416
         },
         {
+          "height": 32,
           "id": 3,
           "name": "PokemonMansionF3W0",
-          "type": "warpLocation",
-          "x": 256,
-          "y": 128,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -6924,18 +6918,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 256,
+          "y": 128
         },
         {
+          "height": 32,
           "id": 4,
           "name": "PokemonMansionF3Warp0",
-          "type": "warp",
-          "x": 256,
-          "y": 96,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -6952,18 +6946,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 256,
+          "y": 96
         },
         {
+          "height": 32,
           "id": 5,
           "name": "PokemonMansionF3W1",
-          "type": "warpLocation",
-          "x": 1088,
-          "y": 608,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -6975,18 +6969,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 1088,
+          "y": 608
         },
         {
+          "height": 32,
           "id": 6,
           "name": "PokemonMansionF3Warp1",
-          "type": "warp",
-          "x": 1088,
-          "y": 576,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -7003,18 +6997,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 1088,
+          "y": 576
         },
         {
+          "height": 32,
           "id": 7,
           "name": "PokemonMansionF3W2",
-          "type": "warpLocation",
-          "x": 352,
-          "y": 384,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -7026,18 +7020,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 352,
+          "y": 384
         },
         {
+          "height": 32,
           "id": 8,
           "name": "PokemonMansionF3Warp2",
-          "type": "warp",
-          "x": 352,
-          "y": 352,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -7054,18 +7048,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 352,
+          "y": 352
         },
         {
+          "height": 32,
           "id": 9,
           "name": "PokemonMansionF3W3",
-          "type": "warpLocation",
-          "x": 576,
-          "y": 544,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -7077,18 +7071,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 576,
+          "y": 544
         },
         {
+          "height": 32,
           "id": 10,
           "name": "PokemonMansionF3Warp3",
-          "type": "warp",
-          "x": 576,
-          "y": 576,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -7105,18 +7099,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 576,
+          "y": 576
         },
         {
+          "height": 32,
           "id": 11,
           "name": "PokemonMansionF3W4",
-          "type": "warpLocation",
-          "x": 608,
-          "y": 544,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -7128,18 +7122,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 608,
+          "y": 544
         },
         {
+          "height": 32,
           "id": 12,
           "name": "PokemonMansionF3Warp4",
-          "type": "warp",
-          "x": 608,
-          "y": 576,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -7156,18 +7150,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 608,
+          "y": 576
         },
         {
+          "height": 32,
           "id": 13,
           "name": "PokemonMansionF3W5",
-          "type": "warpLocation",
-          "x": 736,
-          "y": 544,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -7179,18 +7173,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 736,
+          "y": 544
         },
         {
+          "height": 32,
           "id": 14,
           "name": "PokemonMansionF3Warp5",
-          "type": "warp",
-          "x": 736,
-          "y": 576,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -7207,18 +7201,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 736,
+          "y": 576
         },
         {
+          "height": 32,
           "id": 15,
           "name": "PokemonMansionF3W6",
-          "type": "warpLocation",
-          "x": 640,
-          "y": 544,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -7230,18 +7224,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 640,
+          "y": 544
         },
         {
+          "height": 32,
           "id": 16,
           "name": "PokemonMansionF3Warp6",
-          "type": "warp",
-          "x": 640,
-          "y": 576,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -7258,18 +7252,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 640,
+          "y": 576
         },
         {
+          "height": 32,
           "id": 17,
           "name": "PokemonMansionF3W7",
-          "type": "warpLocation",
-          "x": 768,
-          "y": 544,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -7281,18 +7275,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 768,
+          "y": 544
         },
         {
+          "height": 32,
           "id": 18,
           "name": "PokemonMansionF3Warp7",
-          "type": "warp",
-          "x": 768,
-          "y": 576,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -7309,18 +7303,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 768,
+          "y": 576
         },
         {
+          "height": 32,
           "id": 19,
           "name": "PokemonMansionF3MaxPotion",
-          "type": "item",
-          "x": 288,
-          "y": 608,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "item",
@@ -7332,18 +7326,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "item",
+          "visible": true,
+          "width": 32,
+          "x": 288,
+          "y": 608
         },
         {
+          "height": 32,
           "id": 20,
           "name": "PokemonMansionF3Iron",
-          "type": "item",
-          "x": 1024,
-          "y": 192,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "item",
@@ -7355,18 +7349,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "item",
+          "visible": true,
+          "width": 32,
+          "x": 1024,
+          "y": 192
         },
         {
+          "height": 32,
           "id": 21,
           "name": "PokemonMansionF3HiddenRareCandy",
-          "type": "item",
-          "x": 1152,
-          "y": 416,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "hidden",
@@ -7383,18 +7377,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "item",
+          "visible": true,
+          "width": 32,
+          "x": 1152,
+          "y": 416
         },
         {
+          "height": 32,
           "id": 22,
           "name": "PokemonMansionF3Sign",
-          "type": "sign",
-          "x": 256,
-          "y": 512,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "text",
@@ -7406,7 +7400,13 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 256,
+          "y": 512
         }
       ]
     },
@@ -7476,7 +7476,6 @@
             "propertytype": "encounterTable",
             "type": "class",
             "value": {
-              "name": "POKEMON_MANSION_3F",
               "cave": [
                 {
                   "propertytype": "encounter-pokemon",
@@ -7538,7 +7537,8 @@
                     "species": "weezing"
                   }
                 }
-              ]
+              ],
+              "name": "POKEMON_MANSION_3F"
             }
           }
         ],

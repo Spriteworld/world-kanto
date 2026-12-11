@@ -1005,61 +1005,61 @@
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "onix",
                     "level": 51,
                     "move1": "Earthquake",
                     "move2": "Rock Tomb",
                     "move3": "Iron Tail",
-                    "move4": "Roar"
+                    "move4": "Roar",
+                    "species": "onix"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "hitmonchan",
                     "level": 53,
                     "move1": "Sky Uppercut",
                     "move2": "Mach Punch",
                     "move3": "Rock Tomb",
-                    "move4": "Counter"
+                    "move4": "Counter",
+                    "species": "hitmonchan"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "hitmonlee",
                     "level": 53,
                     "move1": "Mega Kick",
                     "move2": "Foresight",
                     "move3": "Brick Break",
-                    "move4": "Facade"
+                    "move4": "Facade",
+                    "species": "hitmonlee"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "onix",
                     "level": 54,
                     "move1": "Double-Edge",
                     "move2": "Earthquake",
                     "move3": "Iron Tail",
-                    "move4": "Sand Tomb"
+                    "move4": "Sand Tomb",
+                    "species": "onix"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "machamp",
-                    "level": 56,
                     "item": "sitrus_berry",
+                    "level": 56,
                     "move1": "Cross Chop",
                     "move2": "Bulk Up",
                     "move3": "Scary Face",
-                    "move4": "Rock Tomb"
+                    "move4": "Rock Tomb",
+                    "species": "machamp"
                   }
                 }
               ]
@@ -1078,15 +1078,9 @@
           "y": 160
         },
         {
+          "height": 32,
           "id": 2,
           "name": "PokemonLeagueBrunosRoomW0",
-          "type": "warpLocation",
-          "x": 192,
-          "y": 320,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -1098,18 +1092,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 192,
+          "y": 320
         },
         {
+          "height": 32,
           "id": 3,
           "name": "PokemonLeagueBrunosRoomWarp0",
-          "type": "warp",
-          "x": 192,
-          "y": 384,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -1126,18 +1120,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 192,
+          "y": 384
         },
         {
+          "height": 32,
           "id": 4,
           "name": "PokemonLeagueBrunosRoomW1",
-          "type": "warpLocation",
-          "x": 192,
-          "y": 96,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -1149,18 +1143,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 192,
+          "y": 96
         },
         {
+          "height": 32,
           "id": 5,
           "name": "PokemonLeagueBrunosRoomWarp1",
-          "type": "warp",
-          "x": 192,
-          "y": 64,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -1177,7 +1171,13 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 192,
+          "y": 64
         }
       ]
     },

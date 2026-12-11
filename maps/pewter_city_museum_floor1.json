@@ -1652,15 +1652,9 @@
       "y": 0,
       "objects": [
         {
+          "height": 32,
           "id": 1,
           "name": "PewterCityMuseumF1W0",
-          "type": "warpLocation",
-          "x": 416,
-          "y": 256,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -1672,18 +1666,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 416,
+          "y": 256
         },
         {
+          "height": 32,
           "id": 2,
           "name": "PewterCityMuseumF1Warp0",
-          "type": "warp",
-          "x": 416,
-          "y": 288,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -1700,18 +1694,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 416,
+          "y": 288
         },
         {
+          "height": 32,
           "id": 3,
           "name": "PewterCityMuseumF1W1",
-          "type": "warpLocation",
-          "x": 448,
-          "y": 256,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -1723,18 +1717,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 448,
+          "y": 256
         },
         {
+          "height": 32,
           "id": 4,
           "name": "PewterCityMuseumF1Warp1",
-          "type": "warp",
-          "x": 448,
-          "y": 288,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -1751,18 +1745,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 448,
+          "y": 288
         },
         {
+          "height": 32,
           "id": 5,
           "name": "PewterCityMuseumF1W2",
-          "type": "warpLocation",
-          "x": 480,
-          "y": 256,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -1774,18 +1768,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 480,
+          "y": 256
         },
         {
+          "height": 32,
           "id": 6,
           "name": "PewterCityMuseumF1Warp2",
-          "type": "warp",
-          "x": 480,
-          "y": 288,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -1802,18 +1796,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 480,
+          "y": 288
         },
         {
+          "height": 32,
           "id": 7,
           "name": "PewterCityMuseumF1W3",
-          "type": "warpLocation",
-          "x": 672,
-          "y": 256,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -1825,18 +1819,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 672,
+          "y": 256
         },
         {
+          "height": 32,
           "id": 8,
           "name": "PewterCityMuseumF1Warp3",
-          "type": "warp",
-          "x": 672,
-          "y": 288,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -1853,18 +1847,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 672,
+          "y": 288
         },
         {
+          "height": 32,
           "id": 9,
           "name": "PewterCityMuseumF1W4",
-          "type": "warpLocation",
-          "x": 704,
-          "y": 256,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -1876,18 +1870,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 704,
+          "y": 256
         },
         {
+          "height": 32,
           "id": 10,
           "name": "PewterCityMuseumF1Warp4",
-          "type": "warp",
-          "x": 704,
-          "y": 288,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -1904,18 +1898,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 704,
+          "y": 288
         },
         {
+          "height": 32,
           "id": 11,
           "name": "PewterCityMuseumF1W5",
-          "type": "warpLocation",
-          "x": 224,
-          "y": 256,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -1927,18 +1921,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 224,
+          "y": 256
         },
         {
+          "height": 32,
           "id": 12,
           "name": "PewterCityMuseumF1Warp5",
-          "type": "warp",
-          "x": 256,
-          "y": 256,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -1955,18 +1949,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 256,
+          "y": 256
         },
         {
+          "height": 32,
           "id": 13,
           "name": "PewterCityMuseumF1OldMan1",
-          "type": "npc",
-          "x": 64,
-          "y": 128,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "overworld-texture",
@@ -1988,18 +1982,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 64,
+          "y": 128
         },
         {
+          "height": 32,
           "id": 14,
           "name": "PewterCityMuseumF1Sign",
-          "type": "sign",
-          "x": 704,
-          "y": 96,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "text",
@@ -2011,18 +2005,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 704,
+          "y": 96
         },
         {
+          "height": 32,
           "id": 15,
           "name": "PewterCityMuseumF1Scientist",
-          "type": "npc",
-          "x": 832,
-          "y": 128,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "overworld-texture",
@@ -2044,18 +2038,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 832,
+          "y": 128
         },
         {
+          "height": 32,
           "id": 16,
           "name": "PewterCityMuseumF1Sign2",
-          "type": "sign",
-          "x": 864,
-          "y": 32,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "text",
@@ -2067,18 +2061,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 864,
+          "y": 32
         },
         {
+          "height": 32,
           "id": 17,
           "name": "PewterCityMuseumF1Sign3",
-          "type": "sign",
-          "x": 832,
-          "y": 32,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "text",
@@ -2090,7 +2084,13 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 832,
+          "y": 32
         }
       ]
     },

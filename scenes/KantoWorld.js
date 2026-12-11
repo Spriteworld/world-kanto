@@ -52,6 +52,22 @@ export default class KantoWorld extends GameMap {
   }
 
   /**
+   * The kanto.json master cell under a tile of this merged map. The Town Map (src/utilities/townMap.js) places the
+   * player with it. Needs no create(): it also places a lastOutdoorLocation on this map while the player is inside.
+   * @param {number} x
+   * @param {number} y
+   * @returns {{x: number, y: number}}
+   */
+  masterTile(x, y) {
+    const minX = Math.min(...WORLD_FILE.maps.map(m => m.x));
+    const minY = Math.min(...WORLD_FILE.maps.map(m => m.y));
+    return {
+      x: x + (minX + KANTO_OFFSET_X) / Tile.WIDTH,
+      y: y + (minY + KANTO_OFFSET_Y) / Tile.HEIGHT,
+    };
+  }
+
+  /**
    * Build location zone rectangles (in merged-world tile space) from the
    * "maps" objectgroup in kanto.json.  Called once in create().
    */

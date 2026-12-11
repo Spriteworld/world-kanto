@@ -28,6 +28,9 @@ export default {
   startScene: 'KantoHeroHouseF2',
   startTile:  { x: 2, y: 6, charLayer: 'ground' },
 
+  /** Where a white-out sends the player before they have a heal location: home, in front of Mom (FRLG). */
+  defaultHealLocation: { map: 'KantoHeroHouseF1', x: 8, y: 6, charLayer: 'ground' },
+
   /**
    * Wild encounter species pool.
    *   'gen_1'    → nat_dex_id 1–151

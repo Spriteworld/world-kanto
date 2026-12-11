@@ -1947,24 +1947,24 @@
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "staryu",
                     "level": 18,
                     "move1": "Tackle",
                     "move2": "Harden",
                     "move3": "Recover",
-                    "move4": "Water Pulse"
+                    "move4": "Water Pulse",
+                    "species": "staryu"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "starmie",
                     "level": 21,
                     "move1": "Swift",
                     "move2": "Recover",
                     "move3": "Rapid Spin",
-                    "move4": "Water Pulse"
+                    "move4": "Water Pulse",
+                    "species": "starmie"
                   }
                 }
               ]
@@ -2123,15 +2123,9 @@
           "y": 384
         },
         {
+          "height": 32,
           "id": 6,
           "name": "CeruleanGymGymGuy",
-          "type": "npc",
-          "x": 224,
-          "y": 512,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "overworld-texture",
@@ -2153,18 +2147,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 224,
+          "y": 512
         },
         {
+          "height": 32,
           "id": 7,
           "name": "CeruleanGymSign",
-          "type": "sign",
-          "x": 192,
-          "y": 544,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "text",
@@ -2176,18 +2170,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 192,
+          "y": 544
         },
         {
+          "height": 32,
           "id": 8,
           "name": "CeruleanGymSign2",
-          "type": "sign",
-          "x": 320,
-          "y": 544,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "text",
@@ -2199,7 +2193,13 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 320,
+          "y": 544
         }
       ]
     }

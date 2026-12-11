@@ -3520,61 +3520,61 @@
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "gyarados",
                     "level": 56,
                     "move1": "Hyper Beam",
                     "move2": "Dragon Rage",
                     "move3": "Twister",
-                    "move4": "Bite"
+                    "move4": "Bite",
+                    "species": "gyarados"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "dragonair",
                     "level": 54,
                     "move1": "Hyper Beam",
                     "move2": "Safeguard",
                     "move3": "Dragon Rage",
-                    "move4": "Outrage"
+                    "move4": "Outrage",
+                    "species": "dragonair"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "dragonair",
                     "level": 54,
                     "move1": "Hyper Beam",
                     "move2": "Safeguard",
                     "move3": "Thunder Wave",
-                    "move4": "Outrage"
+                    "move4": "Outrage",
+                    "species": "dragonair"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "aerodactyl",
                     "level": 58,
                     "move1": "Hyper Beam",
                     "move2": "Ancient Power",
                     "move3": "Wing Attack",
-                    "move4": "Scary Face"
+                    "move4": "Scary Face",
+                    "species": "aerodactyl"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "dragonite",
-                    "level": 60,
                     "item": "sitrus_berry",
+                    "level": 60,
                     "move1": "Hyper Beam",
                     "move2": "Safeguard",
                     "move3": "Outrage",
-                    "move4": "Wing Attack"
+                    "move4": "Wing Attack",
+                    "species": "dragonite"
                   }
                 }
               ]
@@ -3593,15 +3593,9 @@
           "y": 256
         },
         {
+          "height": 32,
           "id": 2,
           "name": "PokemonLeagueLancesRoomW0",
-          "type": "warpLocation",
-          "x": 736,
-          "y": 384,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -3613,18 +3607,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 736,
+          "y": 384
         },
         {
+          "height": 32,
           "id": 3,
           "name": "PokemonLeagueLancesRoomWarp0",
-          "type": "warp",
-          "x": 736,
-          "y": 416,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -3641,18 +3635,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 736,
+          "y": 416
         },
         {
+          "height": 32,
           "id": 4,
           "name": "PokemonLeagueLancesRoomW1",
-          "type": "warpLocation",
-          "x": 192,
-          "y": 192,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -3664,18 +3658,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 192,
+          "y": 192
         },
         {
+          "height": 32,
           "id": 5,
           "name": "PokemonLeagueLancesRoomWarp1",
-          "type": "warp",
-          "x": 192,
-          "y": 160,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -3692,7 +3686,13 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 192,
+          "y": 160
         }
       ]
     },

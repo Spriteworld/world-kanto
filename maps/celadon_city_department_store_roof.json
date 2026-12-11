@@ -11322,15 +11322,9 @@
       "y": 0,
       "objects": [
         {
+          "height": 32,
           "id": 1,
           "name": "CeladonCityDepartmentStoreRoofW0",
-          "type": "warpLocation",
-          "x": 1088,
-          "y": 576,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -11342,18 +11336,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 1088,
+          "y": 576
         },
         {
+          "height": 32,
           "id": 2,
           "name": "CeladonCityDepartmentStoreRoofWarp0",
-          "type": "warp",
-          "x": 1120,
-          "y": 576,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -11370,18 +11364,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 1120,
+          "y": 576
         },
         {
+          "height": 32,
           "id": 3,
           "name": "CeladonCityDepartmentStoreRoofCooltrainerM",
-          "type": "npc",
-          "x": 928,
-          "y": 544,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "overworld-texture",
@@ -11403,18 +11397,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 928,
+          "y": 544
         },
         {
+          "height": 32,
           "id": 4,
           "name": "CeladonCityDepartmentStoreRoofSign",
-          "type": "sign",
-          "x": 1088,
-          "y": 480,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "text",
@@ -11426,7 +11420,13 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 1088,
+          "y": 480
         }
       ]
     },

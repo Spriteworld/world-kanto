@@ -3105,16 +3105,16 @@
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "cubone",
-                    "level": 29
+                    "level": 29,
+                    "species": "cubone"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "cubone",
-                    "level": 29
+                    "level": 29,
+                    "species": "cubone"
                   }
                 }
               ]
@@ -3176,16 +3176,16 @@
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "sandshrew",
-                    "level": 29
+                    "level": 29,
+                    "species": "sandshrew"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "sandslash",
-                    "level": 29
+                    "level": 29,
+                    "species": "sandslash"
                   }
                 }
               ]
@@ -3247,32 +3247,32 @@
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "raticate",
-                    "level": 26
+                    "level": 26,
+                    "species": "raticate"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "zubat",
-                    "level": 26
+                    "level": 26,
+                    "species": "zubat"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "golbat",
-                    "level": 26
+                    "level": 26,
+                    "species": "golbat"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "rattata",
-                    "level": 26
+                    "level": 26,
+                    "species": "rattata"
                   }
                 }
               ]
@@ -3334,16 +3334,16 @@
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "electrode",
-                    "level": 29
+                    "level": 29,
+                    "species": "electrode"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "muk",
-                    "level": 29
+                    "level": 29,
+                    "species": "muk"
                   }
                 }
               ]
@@ -3357,15 +3357,9 @@
           "y": 416
         },
         {
+          "height": 32,
           "id": 5,
           "name": "SilphCoF7W0",
-          "type": "warpLocation",
-          "x": 608,
-          "y": 96,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -3377,18 +3371,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 608,
+          "y": 96
         },
         {
+          "height": 32,
           "id": 6,
           "name": "SilphCoF7Warp0",
-          "type": "warp",
-          "x": 608,
-          "y": 64,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -3405,18 +3399,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 608,
+          "y": 64
         },
         {
+          "height": 32,
           "id": 7,
           "name": "SilphCoF7W1",
-          "type": "warpLocation",
-          "x": 128,
-          "y": 256,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -3428,18 +3422,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 128,
+          "y": 256
         },
         {
+          "height": 32,
           "id": 8,
           "name": "SilphCoF7Warp1",
-          "type": "warp",
-          "x": 160,
-          "y": 256,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -3456,18 +3450,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 160,
+          "y": 256
         },
         {
+          "height": 32,
           "id": 9,
           "name": "SilphCoF7W2",
-          "type": "warpLocation",
-          "x": 800,
-          "y": 576,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -3479,18 +3473,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 800,
+          "y": 576
         },
         {
+          "height": 32,
           "id": 10,
           "name": "SilphCoF7Warp2",
-          "type": "warp",
-          "x": 800,
-          "y": 544,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -3507,18 +3501,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 800,
+          "y": 544
         },
         {
+          "height": 32,
           "id": 11,
           "name": "SilphCoF7W3",
-          "type": "warpLocation",
-          "x": 864,
-          "y": 96,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -3530,18 +3524,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 864,
+          "y": 96
         },
         {
+          "height": 32,
           "id": 12,
           "name": "SilphCoF7Warp3",
-          "type": "warp",
-          "x": 864,
-          "y": 64,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -3558,18 +3552,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 864,
+          "y": 64
         },
         {
+          "height": 32,
           "id": 13,
           "name": "SilphCoF7W4",
-          "type": "warpLocation",
-          "x": 160,
-          "y": 160,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -3581,18 +3575,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 160,
+          "y": 160
         },
         {
+          "height": 32,
           "id": 14,
           "name": "SilphCoF7Warp4",
-          "type": "warp",
-          "x": 160,
-          "y": 128,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -3609,18 +3603,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 160,
+          "y": 128
         },
         {
+          "height": 32,
           "id": 15,
           "name": "SilphCoF7W5",
-          "type": "warpLocation",
-          "x": 736,
-          "y": 128,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -3632,18 +3626,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 736,
+          "y": 128
         },
         {
+          "height": 32,
           "id": 16,
           "name": "SilphCoF7Warp5",
-          "type": "warp",
-          "x": 736,
-          "y": 96,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -3660,18 +3654,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 736,
+          "y": 96
         },
         {
+          "height": 32,
           "id": 17,
           "name": "SilphCoF7Calcium",
-          "type": "item",
-          "x": 0,
-          "y": 384,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "item",
@@ -3683,18 +3677,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "item",
+          "visible": true,
+          "width": 32,
+          "x": 0,
+          "y": 384
         },
         {
+          "height": 32,
           "id": 18,
           "name": "SilphCoF7Tm08",
-          "type": "item",
-          "x": 960,
-          "y": 352,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "item",
@@ -3706,18 +3700,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "item",
+          "visible": true,
+          "width": 32,
+          "x": 960,
+          "y": 352
         },
         {
+          "height": 32,
           "id": 19,
           "name": "SilphCoF7HiddenZinc",
-          "type": "item",
-          "x": 704,
-          "y": 352,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "hidden",
@@ -3734,18 +3728,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "item",
+          "visible": true,
+          "width": 32,
+          "x": 704,
+          "y": 352
         },
         {
+          "height": 32,
           "id": 20,
           "name": "SilphCoF7WorkerF",
-          "type": "npc",
-          "x": 320,
-          "y": 320,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "overworld-texture",
@@ -3772,18 +3766,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 320,
+          "y": 320
         },
         {
+          "height": 32,
           "id": 21,
           "name": "SilphCoF7WorkerM",
-          "type": "npc",
-          "x": 416,
-          "y": 448,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "overworld-texture",
@@ -3805,18 +3799,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 416,
+          "y": 448
         },
         {
+          "height": 32,
           "id": 22,
           "name": "SilphCoF7WorkerM2",
-          "type": "npc",
-          "x": 288,
-          "y": 448,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "overworld-texture",
@@ -3848,18 +3842,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 288,
+          "y": 448
         },
         {
+          "height": 32,
           "id": 23,
           "name": "SilphCoF7Sign",
-          "type": "sign",
-          "x": 640,
-          "y": 32,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "text",
@@ -3871,7 +3865,376 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 640,
+          "y": 32
+        },
+        {
+          "height": 32,
+          "id": 24,
+          "name": "SilphCoRival",
+          "properties": [
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "eq",
+                "key": "defeated_rival_silph",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "false"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "gary"
+            },
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "up"
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 64,
+          "y": 192
+        },
+        {
+          "height": 32,
+          "id": 25,
+          "name": "SilphCoRivalExit",
+          "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "up"
+            }
+          ],
+          "rotation": 0,
+          "type": "location-anchor",
+          "visible": true,
+          "width": 32,
+          "x": 160,
+          "y": 160
+        },
+        {
+          "height": 64,
+          "id": 26,
+          "name": "SilphCoRival7F",
+          "properties": [
+            {
+              "name": "once",
+              "type": "bool",
+              "value": false
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "eq",
+                "key": "defeated_rival_silph",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "false"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-show_exclamation",
+                  "type": "class",
+                  "value": {
+                    "target": "SilphCoRival"
+                  }
+                },
+                {
+                  "propertytype": "cmd-look-npc",
+                  "type": "class",
+                  "value": {
+                    "direction": "down",
+                    "target": "player"
+                  }
+                },
+                {
+                  "propertytype": "cmd-text",
+                  "type": "class",
+                  "value": {
+                    "text": "{rival}: What kept you, {player}?"
+                  }
+                },
+                {
+                  "propertytype": "cmd-walk_to_char",
+                  "type": "class",
+                  "value": {
+                    "character1": "SilphCoRival",
+                    "character2": "player",
+                    "side": "down"
+                  }
+                },
+                {
+                  "propertytype": "cmd-text",
+                  "type": "class",
+                  "value": {
+                    "text": "{rival}: Hahaha! I thought you'd\nturn up if I waited here!\n\nI guess TEAM ROCKET slowed you\ndown! Not that I care!\n\nI saw you in SAFFRON, so I decided\nto see if you got better!"
+                  }
+                },
+                {
+                  "propertytype": "cmd-if_flag",
+                  "type": "class",
+                  "value": {
+                    "comparison": "eq",
+                    "key": "rival_has_squirtle",
+                    "then": [
+                      {
+                        "propertytype": "cmd-start_battle",
+                        "type": "class",
+                        "value": {
+                          "battle-texture": "gary",
+                          "name": "{rival}",
+                          "post_defeat_text": "Oh, man!\nSo, you are ready for BOSS\nROCKET!",
+                          "team": [
+                            {
+                              "propertytype": "trainer-pokemon",
+                              "type": "class",
+                              "value": {
+                                "level": 37,
+                                "species": "pidgeot"
+                              }
+                            },
+                            {
+                              "propertytype": "trainer-pokemon",
+                              "type": "class",
+                              "value": {
+                                "level": 38,
+                                "species": "growlithe"
+                              }
+                            },
+                            {
+                              "propertytype": "trainer-pokemon",
+                              "type": "class",
+                              "value": {
+                                "level": 35,
+                                "species": "exeggcute"
+                              }
+                            },
+                            {
+                              "propertytype": "trainer-pokemon",
+                              "type": "class",
+                              "value": {
+                                "level": 35,
+                                "species": "alakazam"
+                              }
+                            },
+                            {
+                              "propertytype": "trainer-pokemon",
+                              "type": "class",
+                              "value": {
+                                "level": 40,
+                                "species": "blastoise"
+                              }
+                            }
+                          ],
+                          "type": "trainer",
+                          "use-ai": "trainer"
+                        }
+                      }
+                    ],
+                    "value": "true"
+                  }
+                },
+                {
+                  "propertytype": "cmd-if_flag",
+                  "type": "class",
+                  "value": {
+                    "comparison": "eq",
+                    "key": "rival_has_bulbasaur",
+                    "then": [
+                      {
+                        "propertytype": "cmd-start_battle",
+                        "type": "class",
+                        "value": {
+                          "battle-texture": "gary",
+                          "name": "{rival}",
+                          "post_defeat_text": "Oh, man!\nSo, you are ready for BOSS\nROCKET!",
+                          "team": [
+                            {
+                              "propertytype": "trainer-pokemon",
+                              "type": "class",
+                              "value": {
+                                "level": 37,
+                                "species": "pidgeot"
+                              }
+                            },
+                            {
+                              "propertytype": "trainer-pokemon",
+                              "type": "class",
+                              "value": {
+                                "level": 38,
+                                "species": "gyarados"
+                              }
+                            },
+                            {
+                              "propertytype": "trainer-pokemon",
+                              "type": "class",
+                              "value": {
+                                "level": 35,
+                                "species": "growlithe"
+                              }
+                            },
+                            {
+                              "propertytype": "trainer-pokemon",
+                              "type": "class",
+                              "value": {
+                                "level": 35,
+                                "species": "alakazam"
+                              }
+                            },
+                            {
+                              "propertytype": "trainer-pokemon",
+                              "type": "class",
+                              "value": {
+                                "level": 40,
+                                "species": "venusaur"
+                              }
+                            }
+                          ],
+                          "type": "trainer",
+                          "use-ai": "trainer"
+                        }
+                      }
+                    ],
+                    "value": "true"
+                  }
+                },
+                {
+                  "propertytype": "cmd-if_flag",
+                  "type": "class",
+                  "value": {
+                    "comparison": "eq",
+                    "key": "rival_has_charmander",
+                    "then": [
+                      {
+                        "propertytype": "cmd-start_battle",
+                        "type": "class",
+                        "value": {
+                          "battle-texture": "gary",
+                          "name": "{rival}",
+                          "post_defeat_text": "Oh, man!\nSo, you are ready for BOSS\nROCKET!",
+                          "team": [
+                            {
+                              "propertytype": "trainer-pokemon",
+                              "type": "class",
+                              "value": {
+                                "level": 37,
+                                "species": "pidgeot"
+                              }
+                            },
+                            {
+                              "propertytype": "trainer-pokemon",
+                              "type": "class",
+                              "value": {
+                                "level": 38,
+                                "species": "exeggcute"
+                              }
+                            },
+                            {
+                              "propertytype": "trainer-pokemon",
+                              "type": "class",
+                              "value": {
+                                "level": 35,
+                                "species": "gyarados"
+                              }
+                            },
+                            {
+                              "propertytype": "trainer-pokemon",
+                              "type": "class",
+                              "value": {
+                                "level": 35,
+                                "species": "alakazam"
+                              }
+                            },
+                            {
+                              "propertytype": "trainer-pokemon",
+                              "type": "class",
+                              "value": {
+                                "level": 40,
+                                "species": "charizard"
+                              }
+                            }
+                          ],
+                          "type": "trainer",
+                          "use-ai": "trainer"
+                        }
+                      }
+                    ],
+                    "value": "true"
+                  }
+                },
+                {
+                  "propertytype": "cmd-set_flag",
+                  "type": "class",
+                  "value": {
+                    "key": "defeated_rival_silph",
+                    "value": true
+                  }
+                },
+                {
+                  "propertytype": "cmd-text",
+                  "type": "class",
+                  "value": {
+                    "text": "Well, {player}!\nI'm moving on up and ahead!\n\nBy checking my POK{e}DEX, I'm\nstarting to see what's strong and\nhow they evolve!\n\nAm I a genius or what?\n\nI'm going to the POK{e}MON LEAGUE to\nboot out the ELITE FOUR.\n\nI'll become the world's most\npowerful TRAINER!\n\n{player}, well, good luck to you!\nDon't sweat it!\nSmell ya!"
+                  }
+                },
+                {
+                  "propertytype": "cmd-move_npc",
+                  "type": "class",
+                  "value": {
+                    "anchor": "SilphCoRivalExit",
+                    "character": "SilphCoRival"
+                  }
+                },
+                {
+                  "propertytype": "cmd-remove_npc",
+                  "type": "class",
+                  "value": {
+                    "name": "SilphCoRival"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "trigger",
+              "propertytype": "trigger-list",
+              "type": "string",
+              "value": "enter"
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
+          "visible": true,
+          "width": 32,
+          "x": 64,
+          "y": 128
         }
       ]
     },
@@ -3925,7 +4288,7 @@
   "infinite": false,
   "compressionlevel": -1,
   "nextlayerid": 9,
-  "nextobjectid": 24,
+  "nextobjectid": 27,
   "properties": [
     {
       "name": "map-settings",

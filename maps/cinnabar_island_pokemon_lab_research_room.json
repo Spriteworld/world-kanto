@@ -937,15 +937,9 @@
       "y": 0,
       "objects": [
         {
+          "height": 32,
           "id": 1,
           "name": "CinnabarIslandPokemonLabResearchRoomW0",
-          "type": "warpLocation",
-          "x": 224,
-          "y": 256,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -957,18 +951,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 224,
+          "y": 256
         },
         {
+          "height": 32,
           "id": 2,
           "name": "CinnabarIslandPokemonLabResearchRoomWarp0",
-          "type": "warp",
-          "x": 224,
-          "y": 288,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -985,18 +979,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 224,
+          "y": 288
         },
         {
+          "height": 32,
           "id": 3,
           "name": "CinnabarIslandPokemonLabResearchRoomScientist",
-          "type": "npc",
-          "x": 320,
-          "y": 96,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "overworld-texture",
@@ -1028,18 +1022,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 320,
+          "y": 96
         },
         {
+          "height": 32,
           "id": 4,
           "name": "CinnabarIslandPokemonLabResearchRoomSign",
-          "type": "sign",
-          "x": 192,
-          "y": 32,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "text",
@@ -1051,18 +1045,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 192,
+          "y": 32
         },
         {
+          "height": 32,
           "id": 5,
           "name": "CinnabarIslandPokemonLabResearchRoomSign2",
-          "type": "sign",
-          "x": 96,
-          "y": 32,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "text",
@@ -1074,7 +1068,13 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 96,
+          "y": 32
         }
       ]
     },

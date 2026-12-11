@@ -9912,15 +9912,9 @@
       "y": 0,
       "objects": [
         {
+          "height": 32,
           "id": 1,
           "name": "PowerPlantW0",
-          "type": "warpLocation",
-          "x": 128,
-          "y": 1216,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -9932,18 +9926,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 128,
+          "y": 1216
         },
         {
+          "height": 32,
           "id": 2,
           "name": "PowerPlantWarp0",
-          "type": "warp",
-          "x": 128,
-          "y": 1248,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -9960,18 +9954,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 128,
+          "y": 1248
         },
         {
+          "height": 32,
           "id": 3,
           "name": "PowerPlantW1",
-          "type": "warpLocation",
-          "x": 160,
-          "y": 1184,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -9983,18 +9977,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 160,
+          "y": 1184
         },
         {
+          "height": 32,
           "id": 4,
           "name": "PowerPlantWarp1",
-          "type": "warp",
-          "x": 160,
-          "y": 1216,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -10011,18 +10005,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 160,
+          "y": 1216
         },
         {
+          "height": 32,
           "id": 5,
           "name": "PowerPlantW2",
-          "type": "warpLocation",
-          "x": 192,
-          "y": 1216,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -10034,18 +10028,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 192,
+          "y": 1216
         },
         {
+          "height": 32,
           "id": 6,
           "name": "PowerPlantWarp2",
-          "type": "warp",
-          "x": 192,
-          "y": 1248,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -10062,18 +10056,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 192,
+          "y": 1248
         },
         {
+          "height": 32,
           "id": 7,
           "name": "PowerPlantW3",
-          "type": "warpLocation",
-          "x": 64,
-          "y": 352,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -10085,18 +10079,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 64,
+          "y": 352
         },
         {
+          "height": 32,
           "id": 8,
           "name": "PowerPlantWarp3",
-          "type": "warp",
-          "x": 32,
-          "y": 352,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -10113,18 +10107,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 32,
+          "y": 352
         },
         {
+          "height": 32,
           "id": 9,
           "name": "PowerPlantW4",
-          "type": "warpLocation",
-          "x": 32,
-          "y": 416,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -10136,18 +10130,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 32,
+          "y": 416
         },
         {
+          "height": 32,
           "id": 10,
           "name": "PowerPlantWarp4",
-          "type": "warp",
-          "x": 0,
-          "y": 416,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -10164,18 +10158,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 0,
+          "y": 416
         },
         {
+          "height": 32,
           "id": 11,
           "name": "PowerPlantMaxPotion",
-          "type": "item",
-          "x": 224,
-          "y": 864,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "item",
@@ -10187,18 +10181,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "item",
+          "visible": true,
+          "width": 32,
+          "x": 224,
+          "y": 864
         },
         {
+          "height": 32,
           "id": 12,
           "name": "PowerPlantTm17",
-          "type": "item",
-          "x": 1280,
-          "y": 704,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "item",
@@ -10210,18 +10204,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "item",
+          "visible": true,
+          "width": 32,
+          "x": 1280,
+          "y": 704
         },
         {
+          "height": 32,
           "id": 13,
           "name": "PowerPlantTm25",
-          "type": "item",
-          "x": 1472,
-          "y": 1184,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "item",
@@ -10233,18 +10227,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "item",
+          "visible": true,
+          "width": 32,
+          "x": 1472,
+          "y": 1184
         },
         {
+          "height": 32,
           "id": 14,
           "name": "PowerPlantThunderStone",
-          "type": "item",
-          "x": 1440,
-          "y": 128,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "item",
@@ -10256,18 +10250,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "item",
+          "visible": true,
+          "width": 32,
+          "x": 1440,
+          "y": 128
         },
         {
+          "height": 32,
           "id": 15,
           "name": "PowerPlantElixir",
-          "type": "item",
-          "x": 832,
-          "y": 704,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "item",
@@ -10279,18 +10273,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "item",
+          "visible": true,
+          "width": 32,
+          "x": 832,
+          "y": 704
         },
         {
+          "height": 32,
           "id": 16,
           "name": "PowerPlantHiddenMaxElixir",
-          "type": "item",
-          "x": 928,
-          "y": 512,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "hidden",
@@ -10307,18 +10301,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "item",
+          "visible": true,
+          "width": 32,
+          "x": 928,
+          "y": 512
         },
         {
+          "height": 32,
           "id": 17,
           "name": "PowerPlantHiddenThunderStone",
-          "type": "item",
-          "x": 256,
-          "y": 384,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "hidden",
@@ -10335,18 +10329,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "item",
+          "visible": true,
+          "width": 32,
+          "x": 256,
+          "y": 384
         },
         {
+          "height": 32,
           "id": 18,
           "name": "PowerPlantZapdos",
-          "type": "pkmn",
-          "x": 160,
-          "y": 352,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "only_if",
@@ -10379,7 +10373,6 @@
                   "type": "class",
                   "value": {
                     "cmd": "start_battle",
-                    "type": "wild",
                     "team": [
                       {
                         "propertytype": "trainer-pokemon",
@@ -10389,7 +10382,8 @@
                           "species": "zapdos"
                         }
                       }
-                    ]
+                    ],
+                    "type": "wild"
                   }
                 },
                 {
@@ -10397,9 +10391,8 @@
                   "type": "class",
                   "value": {
                     "cmd": "if_var",
-                    "key": "battle_result",
                     "comparison": "neq",
-                    "value": "lost",
+                    "key": "battle_result",
                     "then": [
                       {
                         "propertytype": "cmd-set_flag",
@@ -10418,7 +10411,8 @@
                           "name": "PowerPlantZapdos"
                         }
                       }
-                    ]
+                    ],
+                    "value": "lost"
                   }
                 }
               ]
@@ -10438,18 +10432,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "pkmn",
+          "visible": true,
+          "width": 32,
+          "x": 160,
+          "y": 352
         },
         {
+          "height": 32,
           "id": 19,
           "name": "PowerPlantElectrode",
-          "type": "npc",
-          "x": 1152,
-          "y": 160,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "only_if",
@@ -10474,7 +10468,6 @@
                   "type": "class",
                   "value": {
                     "cmd": "start_battle",
-                    "type": "wild",
                     "team": [
                       {
                         "propertytype": "trainer-pokemon",
@@ -10484,7 +10477,8 @@
                           "species": "electrode"
                         }
                       }
-                    ]
+                    ],
+                    "type": "wild"
                   }
                 },
                 {
@@ -10492,9 +10486,8 @@
                   "type": "class",
                   "value": {
                     "cmd": "if_var",
-                    "key": "battle_result",
                     "comparison": "neq",
-                    "value": "lost",
+                    "key": "battle_result",
                     "then": [
                       {
                         "propertytype": "cmd-set_flag",
@@ -10513,7 +10506,8 @@
                           "name": "PowerPlantElectrode"
                         }
                       }
-                    ]
+                    ],
+                    "value": "lost"
                   }
                 }
               ]
@@ -10533,18 +10527,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 1152,
+          "y": 160
         },
         {
+          "height": 32,
           "id": 20,
           "name": "PowerPlantElectrode2",
-          "type": "npc",
-          "x": 960,
-          "y": 1216,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "only_if",
@@ -10569,7 +10563,6 @@
                   "type": "class",
                   "value": {
                     "cmd": "start_battle",
-                    "type": "wild",
                     "team": [
                       {
                         "propertytype": "trainer-pokemon",
@@ -10579,7 +10572,8 @@
                           "species": "electrode"
                         }
                       }
-                    ]
+                    ],
+                    "type": "wild"
                   }
                 },
                 {
@@ -10587,9 +10581,8 @@
                   "type": "class",
                   "value": {
                     "cmd": "if_var",
-                    "key": "battle_result",
                     "comparison": "neq",
-                    "value": "lost",
+                    "key": "battle_result",
                     "then": [
                       {
                         "propertytype": "cmd-set_flag",
@@ -10608,7 +10601,8 @@
                           "name": "PowerPlantElectrode2"
                         }
                       }
-                    ]
+                    ],
+                    "value": "lost"
                   }
                 }
               ]
@@ -10628,7 +10622,13 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 960,
+          "y": 1216
         }
       ]
     },
@@ -10698,7 +10698,6 @@
             "propertytype": "encounterTable",
             "type": "class",
             "value": {
-              "name": "POWER_PLANT",
               "cave": [
                 {
                   "propertytype": "encounter-pokemon",
@@ -10750,7 +10749,8 @@
                     "species": "electabuzz"
                   }
                 }
-              ]
+              ],
+              "name": "POWER_PLANT"
             }
           }
         ],

@@ -753,15 +753,9 @@
           "y": 96
         },
         {
+          "height": 32,
           "id": 4,
           "name": "HeroHouseF2Sign",
-          "type": "sign",
-          "x": 192,
-          "y": 192,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "text",
@@ -773,18 +767,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 192,
+          "y": 192
         },
         {
+          "height": 32,
           "id": 5,
           "name": "HeroHouseF2Sign2",
-          "type": "sign",
-          "x": 352,
-          "y": 64,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "text",
@@ -796,7 +790,13 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 352,
+          "y": 64
         }
       ],
       "opacity": 1,

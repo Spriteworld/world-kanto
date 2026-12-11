@@ -2362,15 +2362,9 @@
       "y": 0,
       "objects": [
         {
+          "height": 32,
           "id": 1,
           "name": "IndigoPlateauPokemonCenterF1W0",
-          "type": "warpLocation",
-          "x": 352,
-          "y": 480,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -2382,18 +2376,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 352,
+          "y": 480
         },
         {
+          "height": 32,
           "id": 2,
           "name": "IndigoPlateauPokemonCenterF1Warp0",
-          "type": "warp",
-          "x": 352,
-          "y": 512,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -2410,18 +2404,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 352,
+          "y": 512
         },
         {
+          "height": 32,
           "id": 3,
           "name": "IndigoPlateauPokemonCenterF1W1",
-          "type": "warpLocation",
-          "x": 128,
-          "y": 64,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -2433,18 +2427,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 128,
+          "y": 64
         },
         {
+          "height": 32,
           "id": 4,
           "name": "IndigoPlateauPokemonCenterF1Warp1",
-          "type": "warp",
-          "x": 128,
-          "y": 32,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -2461,18 +2455,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 128,
+          "y": 32
         },
         {
+          "height": 32,
           "id": 5,
           "name": "IndigoPlateauPokemonCenterF1W2",
-          "type": "warpLocation",
-          "x": 64,
-          "y": 448,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -2484,36 +2478,36 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 64,
+          "y": 448
         },
         {
+          "height": 32,
           "id": 6,
           "name": "IndigoPlateauPokemonCenterF1Warp2",
-          "type": "warp",
-          "x": 32,
-          "y": 448,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 32,
+          "y": 448
         },
         {
+          "height": 32,
           "id": 7,
           "name": "IndigoPlateauPokemonCenterF1GymGuy",
-          "type": "npc",
-          "x": 224,
-          "y": 448,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "overworld-texture",
@@ -2535,7 +2529,13 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 224,
+          "y": 448
         }
       ]
     },

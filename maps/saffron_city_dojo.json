@@ -1200,27 +1200,27 @@
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "machop",
+                    "item": "black_belt",
                     "level": 31,
-                    "item": "black_belt"
+                    "species": "machop"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "mankey",
+                    "item": "black_belt",
                     "level": 31,
-                    "item": "black_belt"
+                    "species": "mankey"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "primeape",
+                    "item": "black_belt",
                     "level": 31,
-                    "item": "black_belt"
+                    "species": "primeape"
                   }
                 }
               ]
@@ -1282,18 +1282,18 @@
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "machop",
+                    "item": "black_belt",
                     "level": 32,
-                    "item": "black_belt"
+                    "species": "machop"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "machoke",
+                    "item": "black_belt",
                     "level": 32,
-                    "item": "black_belt"
+                    "species": "machoke"
                   }
                 }
               ]
@@ -1355,9 +1355,9 @@
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "primeape",
+                    "item": "black_belt",
                     "level": 36,
-                    "item": "black_belt"
+                    "species": "primeape"
                   }
                 }
               ]
@@ -1419,27 +1419,27 @@
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "mankey",
+                    "item": "black_belt",
                     "level": 31,
-                    "item": "black_belt"
+                    "species": "mankey"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "mankey",
+                    "item": "black_belt",
                     "level": 31,
-                    "item": "black_belt"
+                    "species": "mankey"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "primeape",
+                    "item": "black_belt",
                     "level": 31,
-                    "item": "black_belt"
+                    "species": "primeape"
                   }
                 }
               ]
@@ -1501,18 +1501,18 @@
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "hitmonlee",
+                    "item": "black_belt",
                     "level": 37,
-                    "item": "black_belt"
+                    "species": "hitmonlee"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "hitmonchan",
+                    "item": "black_belt",
                     "level": 37,
-                    "item": "black_belt"
+                    "species": "hitmonchan"
                   }
                 }
               ]
@@ -1526,15 +1526,9 @@
           "y": 160
         },
         {
+          "height": 32,
           "id": 6,
           "name": "SaffronCityDojoW0",
-          "type": "warpLocation",
-          "x": 160,
-          "y": 416,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -1546,18 +1540,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 160,
+          "y": 416
         },
         {
+          "height": 32,
           "id": 7,
           "name": "SaffronCityDojoWarp0",
-          "type": "warp",
-          "x": 160,
-          "y": 448,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -1574,18 +1568,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 160,
+          "y": 448
         },
         {
+          "height": 32,
           "id": 8,
           "name": "SaffronCityDojoW1",
-          "type": "warpLocation",
-          "x": 192,
-          "y": 416,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -1597,18 +1591,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 192,
+          "y": 416
         },
         {
+          "height": 32,
           "id": 9,
           "name": "SaffronCityDojoWarp1",
-          "type": "warp",
-          "x": 192,
-          "y": 448,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -1625,18 +1619,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 192,
+          "y": 448
         },
         {
+          "height": 32,
           "id": 10,
           "name": "SaffronCityDojoW2",
-          "type": "warpLocation",
-          "x": 224,
-          "y": 416,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -1648,18 +1642,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 224,
+          "y": 416
         },
         {
+          "height": 32,
           "id": 11,
           "name": "SaffronCityDojoWarp2",
-          "type": "warp",
-          "x": 224,
-          "y": 448,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -1676,18 +1670,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 224,
+          "y": 448
         },
         {
+          "height": 32,
           "id": 12,
           "name": "SaffronCityDojoSign",
-          "type": "sign",
-          "x": 96,
-          "y": 416,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "text",
@@ -1699,18 +1693,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 96,
+          "y": 416
         },
         {
+          "height": 32,
           "id": 13,
           "name": "SaffronCityDojoSign2",
-          "type": "sign",
-          "x": 288,
-          "y": 416,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "text",
@@ -1722,18 +1716,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 288,
+          "y": 416
         },
         {
+          "height": 32,
           "id": 14,
           "name": "SaffronCityDojoSign3",
-          "type": "sign",
-          "x": 160,
-          "y": 64,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "text",
@@ -1745,18 +1739,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 160,
+          "y": 64
         },
         {
+          "height": 32,
           "id": 15,
           "name": "SaffronCityDojoSign4",
-          "type": "sign",
-          "x": 224,
-          "y": 64,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "text",
@@ -1768,7 +1762,13 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 224,
+          "y": 64
         }
       ]
     },

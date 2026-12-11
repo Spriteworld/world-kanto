@@ -12802,15 +12802,9 @@
       "y": 0,
       "objects": [
         {
+          "height": 32,
           "id": 1,
           "name": "CeladonCityCondominiumsRoofW0",
-          "type": "warpLocation",
-          "x": 768,
-          "y": 480,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -12822,18 +12816,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 768,
+          "y": 480
         },
         {
+          "height": 32,
           "id": 2,
           "name": "CeladonCityCondominiumsRoofWarp0",
-          "type": "warp",
-          "x": 768,
-          "y": 448,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -12850,18 +12844,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 768,
+          "y": 448
         },
         {
+          "height": 32,
           "id": 3,
           "name": "CeladonCityCondominiumsRoofW1",
-          "type": "warpLocation",
-          "x": 960,
-          "y": 480,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -12873,18 +12867,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 960,
+          "y": 480
         },
         {
+          "height": 32,
           "id": 4,
           "name": "CeladonCityCondominiumsRoofWarp1",
-          "type": "warp",
-          "x": 960,
-          "y": 448,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -12901,18 +12895,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 960,
+          "y": 448
         },
         {
+          "height": 32,
           "id": 5,
           "name": "CeladonCityCondominiumsRoofW2",
-          "type": "warpLocation",
-          "x": 704,
-          "y": 800,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -12924,18 +12918,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 704,
+          "y": 800
         },
         {
+          "height": 32,
           "id": 6,
           "name": "CeladonCityCondominiumsRoofWarp2",
-          "type": "warp",
-          "x": 704,
-          "y": 768,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -12952,18 +12946,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 704,
+          "y": 768
         },
         {
+          "height": 32,
           "id": 7,
           "name": "CeladonCityCondominiumsRoofSign",
-          "type": "sign",
-          "x": 768,
-          "y": 768,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "text",
@@ -12975,18 +12969,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 768,
+          "y": 768
         },
         {
+          "height": 32,
           "id": 8,
           "name": "CeladonCityCondominiumsRoofSign2",
-          "type": "sign",
-          "x": 736,
-          "y": 768,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "text",
@@ -12998,7 +12992,13 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 736,
+          "y": 768
         }
       ]
     },

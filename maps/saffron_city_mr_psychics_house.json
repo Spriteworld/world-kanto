@@ -607,15 +607,9 @@
       "y": 0,
       "objects": [
         {
+          "height": 32,
           "id": 1,
           "name": "SaffronCityMrPsychicsHouseW0",
-          "type": "warpLocation",
-          "x": 96,
-          "y": 192,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -627,18 +621,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 96,
+          "y": 192
         },
         {
+          "height": 32,
           "id": 2,
           "name": "SaffronCityMrPsychicsHouseWarp0",
-          "type": "warp",
-          "x": 96,
-          "y": 224,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -655,18 +649,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 96,
+          "y": 224
         },
         {
+          "height": 32,
           "id": 3,
           "name": "SaffronCityMrPsychicsHouseW1",
-          "type": "warpLocation",
-          "x": 128,
-          "y": 192,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -678,18 +672,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 128,
+          "y": 192
         },
         {
+          "height": 32,
           "id": 4,
           "name": "SaffronCityMrPsychicsHouseWarp1",
-          "type": "warp",
-          "x": 128,
-          "y": 224,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -706,18 +700,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 128,
+          "y": 224
         },
         {
+          "height": 32,
           "id": 5,
           "name": "SaffronCityMrPsychicsHouseW2",
-          "type": "warpLocation",
-          "x": 160,
-          "y": 192,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -729,18 +723,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 160,
+          "y": 192
         },
         {
+          "height": 32,
           "id": 6,
           "name": "SaffronCityMrPsychicsHouseWarp2",
-          "type": "warp",
-          "x": 160,
-          "y": 224,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -757,7 +751,13 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 160,
+          "y": 224
         }
       ]
     },

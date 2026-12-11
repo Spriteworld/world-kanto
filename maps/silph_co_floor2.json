@@ -4120,40 +4120,40 @@
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "golbat",
-                    "level": 25
+                    "level": 25,
+                    "species": "golbat"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "zubat",
-                    "level": 25
+                    "level": 25,
+                    "species": "zubat"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "zubat",
-                    "level": 25
+                    "level": 25,
+                    "species": "zubat"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "raticate",
-                    "level": 25
+                    "level": 25,
+                    "species": "raticate"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "zubat",
-                    "level": 25
+                    "level": 25,
+                    "species": "zubat"
                   }
                 }
               ]
@@ -4225,24 +4225,24 @@
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "magnemite",
-                    "level": 28
+                    "level": 28,
+                    "species": "magnemite"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "voltorb",
-                    "level": 28
+                    "level": 28,
+                    "species": "voltorb"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "magneton",
-                    "level": 28
+                    "level": 28,
+                    "species": "magneton"
                   }
                 }
               ]
@@ -4314,16 +4314,16 @@
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "cubone",
-                    "level": 29
+                    "level": 29,
+                    "species": "cubone"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "zubat",
-                    "level": 29
+                    "level": 29,
+                    "species": "zubat"
                   }
                 }
               ]
@@ -4390,48 +4390,48 @@
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "grimer",
                     "level": 26,
                     "move1": "Screech",
                     "move2": "Minimize",
                     "move3": "Sludge",
-                    "move4": "Disable"
+                    "move4": "Disable",
+                    "species": "grimer"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "weezing",
                     "level": 26,
                     "move1": "Smokescreen",
                     "move2": "Sludge",
                     "move3": "Smog",
-                    "move4": "Tackle"
+                    "move4": "Tackle",
+                    "species": "weezing"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "koffing",
                     "level": 26,
                     "move1": "Smokescreen",
                     "move2": "Sludge",
                     "move3": "Smog",
-                    "move4": "Self-Destruct"
+                    "move4": "Self-Destruct",
+                    "species": "koffing"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "weezing",
                     "level": 26,
                     "move1": "Smokescreen",
                     "move2": "Sludge",
                     "move3": "Smog",
-                    "move4": "Tackle"
+                    "move4": "Tackle",
+                    "species": "weezing"
                   }
                 }
               ]
@@ -4445,15 +4445,9 @@
           "y": 608
         },
         {
+          "height": 32,
           "id": 5,
           "name": "SilphCoF2W0",
-          "type": "warpLocation",
-          "x": 896,
-          "y": 96,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -4465,18 +4459,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 896,
+          "y": 96
         },
         {
+          "height": 32,
           "id": 6,
           "name": "SilphCoF2Warp0",
-          "type": "warp",
-          "x": 896,
-          "y": 64,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -4493,18 +4487,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 896,
+          "y": 64
         },
         {
+          "height": 32,
           "id": 7,
           "name": "SilphCoF2W1",
-          "type": "warpLocation",
-          "x": 64,
-          "y": 224,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -4516,18 +4510,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 64,
+          "y": 224
         },
         {
+          "height": 32,
           "id": 8,
           "name": "SilphCoF2Warp1",
-          "type": "warp",
-          "x": 64,
-          "y": 192,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -4544,18 +4538,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 64,
+          "y": 192
         },
         {
+          "height": 32,
           "id": 9,
           "name": "SilphCoF2W2",
-          "type": "warpLocation",
-          "x": 480,
-          "y": 224,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -4567,18 +4561,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 480,
+          "y": 224
         },
         {
+          "height": 32,
           "id": 10,
           "name": "SilphCoF2Warp2",
-          "type": "warp",
-          "x": 480,
-          "y": 192,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -4595,18 +4589,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 480,
+          "y": 192
         },
         {
+          "height": 32,
           "id": 11,
           "name": "SilphCoF2W3",
-          "type": "warpLocation",
-          "x": 960,
-          "y": 96,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -4618,18 +4612,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 960,
+          "y": 96
         },
         {
+          "height": 32,
           "id": 12,
           "name": "SilphCoF2Warp3",
-          "type": "warp",
-          "x": 960,
-          "y": 64,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -4646,18 +4640,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 960,
+          "y": 64
         },
         {
+          "height": 32,
           "id": 13,
           "name": "SilphCoF2W4",
-          "type": "warpLocation",
-          "x": 224,
-          "y": 640,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -4669,18 +4663,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 224,
+          "y": 640
         },
         {
+          "height": 32,
           "id": 14,
           "name": "SilphCoF2Warp4",
-          "type": "warp",
-          "x": 224,
-          "y": 608,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -4697,18 +4691,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 224,
+          "y": 608
         },
         {
+          "height": 32,
           "id": 15,
           "name": "SilphCoF2W5",
-          "type": "warpLocation",
-          "x": 1056,
-          "y": 640,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -4720,18 +4714,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 1056,
+          "y": 640
         },
         {
+          "height": 32,
           "id": 16,
           "name": "SilphCoF2Warp5",
-          "type": "warp",
-          "x": 1056,
-          "y": 608,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -4748,18 +4742,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 1056,
+          "y": 608
         },
         {
+          "height": 32,
           "id": 17,
           "name": "SilphCoF2W6",
-          "type": "warpLocation",
-          "x": 704,
-          "y": 128,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -4771,18 +4765,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 704,
+          "y": 128
         },
         {
+          "height": 32,
           "id": 18,
           "name": "SilphCoF2Warp6",
-          "type": "warp",
-          "x": 704,
-          "y": 96,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -4799,18 +4793,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 704,
+          "y": 96
         },
         {
+          "height": 32,
           "id": 19,
           "name": "SilphCoF2HiddenUltraBall",
-          "type": "item",
-          "x": 352,
-          "y": 672,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "hidden",
@@ -4827,18 +4821,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "item",
+          "visible": true,
+          "width": 32,
+          "x": 352,
+          "y": 672
         },
         {
+          "height": 32,
           "id": 20,
           "name": "SilphCoF2Sign",
-          "type": "sign",
-          "x": 928,
-          "y": 32,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "text",
@@ -4850,7 +4844,13 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 928,
+          "y": 32
         }
       ]
     },

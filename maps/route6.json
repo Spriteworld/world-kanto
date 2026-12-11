@@ -3,7 +3,7 @@
   "height": 40,
   "infinite": false,
   "nextlayerid": 6,
-  "nextobjectid": 23,
+  "nextobjectid": 22,
   "orientation": "orthogonal",
   "renderorder": "right-down",
   "tiledversion": "1.12.1",
@@ -10298,32 +10298,8 @@
           "y": 736
         },
         {
-          "height": 64,
-          "id": 11,
-          "name": "Route6Water2",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "section",
-              "type": "string",
-              "value": "surf"
-            },
-            {
-              "name": "table-id",
-              "type": "string",
-              "value": "ROUTE_6"
-            }
-          ],
-          "rotation": 0,
-          "type": "encounters",
-          "visible": true,
-          "width": 288,
-          "x": 384,
-          "y": 1216
-        },
-        {
           "height": 32,
-          "id": 12,
+          "id": 11,
           "name": "Route6HiddenSitrusBerry",
           "opacity": 1,
           "properties": [
@@ -10347,7 +10323,7 @@
         },
         {
           "height": 32,
-          "id": 13,
+          "id": 12,
           "name": "Route6HiddenRareCandy",
           "opacity": 1,
           "properties": [
@@ -10371,7 +10347,7 @@
         },
         {
           "height": 32,
-          "id": 14,
+          "id": 13,
           "name": "UndergroundPathSouthEntranceW0Out",
           "opacity": 1,
           "properties": [
@@ -10395,7 +10371,7 @@
         },
         {
           "height": 32,
-          "id": 15,
+          "id": 14,
           "name": "UndergroundPathSouthEntranceW0Door",
           "opacity": 1,
           "properties": [
@@ -10424,7 +10400,7 @@
         },
         {
           "height": 32,
-          "id": 16,
+          "id": 15,
           "name": "UndergroundPathSouthEntranceW1Out",
           "opacity": 1,
           "properties": [
@@ -10448,7 +10424,7 @@
         },
         {
           "height": 32,
-          "id": 17,
+          "id": 16,
           "name": "UndergroundPathSouthEntranceW2Out",
           "opacity": 1,
           "properties": [
@@ -10472,7 +10448,7 @@
         },
         {
           "height": 32,
-          "id": 18,
+          "id": 17,
           "name": "Route6NorthEntranceW2Out",
           "opacity": 1,
           "properties": [
@@ -10496,7 +10472,7 @@
         },
         {
           "height": 32,
-          "id": 19,
+          "id": 18,
           "name": "Route6NorthEntranceW2Door",
           "opacity": 1,
           "properties": [
@@ -10525,7 +10501,7 @@
         },
         {
           "height": 32,
-          "id": 20,
+          "id": 19,
           "name": "Route6NorthEntranceW2Door1",
           "opacity": 1,
           "properties": [
@@ -10554,7 +10530,7 @@
         },
         {
           "height": 32,
-          "id": 21,
+          "id": 20,
           "name": "Route6NorthEntranceW3Out",
           "opacity": 1,
           "properties": [
@@ -10578,7 +10554,7 @@
         },
         {
           "height": 32,
-          "id": 22,
+          "id": 21,
           "name": "Route6Sign",
           "opacity": 1,
           "properties": [

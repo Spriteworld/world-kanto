@@ -1612,15 +1612,9 @@
       "y": 0,
       "objects": [
         {
+          "height": 32,
           "id": 1,
           "name": "CeladonCityCondominiumsF1W0",
-          "type": "warpLocation",
-          "x": 352,
-          "y": 576,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -1632,18 +1626,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 352,
+          "y": 576
         },
         {
+          "height": 32,
           "id": 2,
           "name": "CeladonCityCondominiumsF1Warp0",
-          "type": "warp",
-          "x": 352,
-          "y": 608,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -1660,18 +1654,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 352,
+          "y": 608
         },
         {
+          "height": 32,
           "id": 3,
           "name": "CeladonCityCondominiumsF1W1",
-          "type": "warpLocation",
-          "x": 384,
-          "y": 544,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -1683,18 +1677,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 384,
+          "y": 544
         },
         {
+          "height": 32,
           "id": 4,
           "name": "CeladonCityCondominiumsF1Warp1",
-          "type": "warp",
-          "x": 384,
-          "y": 576,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -1711,18 +1705,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 384,
+          "y": 576
         },
         {
+          "height": 32,
           "id": 5,
           "name": "CeladonCityCondominiumsF1W2",
-          "type": "warpLocation",
-          "x": 416,
-          "y": 576,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -1734,18 +1728,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 416,
+          "y": 576
         },
         {
+          "height": 32,
           "id": 6,
           "name": "CeladonCityCondominiumsF1Warp2",
-          "type": "warp",
-          "x": 416,
-          "y": 608,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -1762,18 +1756,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 416,
+          "y": 608
         },
         {
+          "height": 32,
           "id": 7,
           "name": "CeladonCityCondominiumsF1W3",
-          "type": "warpLocation",
-          "x": 128,
-          "y": 96,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -1785,18 +1779,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 128,
+          "y": 96
         },
         {
+          "height": 32,
           "id": 8,
           "name": "CeladonCityCondominiumsF1Warp3",
-          "type": "warp",
-          "x": 128,
-          "y": 64,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -1813,18 +1807,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 128,
+          "y": 64
         },
         {
+          "height": 32,
           "id": 9,
           "name": "CeladonCityCondominiumsF1W4",
-          "type": "warpLocation",
-          "x": 384,
-          "y": 96,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -1836,18 +1830,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 384,
+          "y": 96
         },
         {
+          "height": 32,
           "id": 10,
           "name": "CeladonCityCondominiumsF1Warp4",
-          "type": "warp",
-          "x": 384,
-          "y": 64,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -1864,18 +1858,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 384,
+          "y": 64
         },
         {
+          "height": 32,
           "id": 11,
           "name": "CeladonCityCondominiumsF1W5",
-          "type": "warpLocation",
-          "x": 64,
-          "y": 64,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -1887,18 +1881,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 64,
+          "y": 64
         },
         {
+          "height": 32,
           "id": 12,
           "name": "CeladonCityCondominiumsF1Warp5",
-          "type": "warp",
-          "x": 64,
-          "y": 32,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -1915,18 +1909,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 64,
+          "y": 32
         },
         {
+          "height": 32,
           "id": 13,
           "name": "CeladonCityCondominiumsF1Meowth",
-          "type": "pkmn",
-          "x": 32,
-          "y": 288,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "texture",
@@ -1948,18 +1942,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "pkmn",
+          "visible": true,
+          "width": 32,
+          "x": 32,
+          "y": 288
         },
         {
+          "height": 32,
           "id": 14,
           "name": "CeladonCityCondominiumsF1Clefairy",
-          "type": "pkmn",
-          "x": 160,
-          "y": 416,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "texture",
@@ -1991,18 +1985,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "pkmn",
+          "visible": true,
+          "width": 32,
+          "x": 160,
+          "y": 416
         },
         {
+          "height": 32,
           "id": 15,
           "name": "CeladonCityCondominiumsF1NidoranF",
-          "type": "pkmn",
-          "x": 160,
-          "y": 256,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "texture",
@@ -2034,18 +2028,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "pkmn",
+          "visible": true,
+          "width": 32,
+          "x": 160,
+          "y": 256
         },
         {
+          "height": 32,
           "id": 16,
           "name": "CeladonCityCondominiumsF1Sign",
-          "type": "sign",
-          "x": 256,
-          "y": 384,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "text",
@@ -2057,18 +2051,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 256,
+          "y": 384
         },
         {
+          "height": 32,
           "id": 17,
           "name": "CeladonCityCondominiumsF1Sign2",
-          "type": "sign",
-          "x": 224,
-          "y": 384,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "text",
@@ -2080,7 +2074,13 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 224,
+          "y": 384
         }
       ]
     },

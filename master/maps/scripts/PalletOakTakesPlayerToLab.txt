@@ -13,6 +13,13 @@
     }
   },
   {
+    "propertytype": "cmd-text",
+    "type": "class",
+    "value": {
+      "text": "OAK: Hey! Wait!\nDon't go out!"
+    }
+  },
+  {
     "propertytype": "cmd-show_exclamation",
     "type": "class",
     "value": {
@@ -38,25 +45,27 @@
     }
   },
   {
-    "propertytype": "cmd-text",
+    "propertytype": "cmd-walk_to_char",
     "type": "class",
     "value": {
-      "text": "OAK: Hey Wait! Dont go out!"
+      "character1": "Oak",
+      "character2": "player",
+      "side": "down"
     }
   },
   {
     "propertytype": "cmd-face_char",
     "type": "class",
     "value": {
-      "character1": "Oak",
-      "character2": "player"
+      "character1": "player",
+      "character2": "Oak"
     }
   },
   {
     "propertytype": "cmd-text",
     "type": "class",
     "value": {
-      "text": "OAK: It's unsafe! Wild POK{e}MON live in tall grass!\nYou need your own POK{e}MON for your protection. I know!\nWhy dont you come with me? I have an extra POK{e}MON at my lab!"
+      "text": "OAK: It's unsafe!\nWild POK{e}MON live in tall grass!\nYou need your own POK{e}MON for\nyour protection.\nI know!\nHere, come with me!"
     }
   },
   {
@@ -77,6 +86,13 @@
     }
   },
   {
+    "propertytype": "cmd-wait",
+    "type": "class",
+    "value": {
+      "duration": 400
+    }
+  },
+  {
     "propertytype": "cmd-movement_behavior",
     "type": "class",
     "value": {
@@ -85,19 +101,25 @@
     }
   },
   {
-    "propertytype": "cmd-warp_npc",
+    "propertytype": "cmd-remove_npc",
     "type": "class",
     "value": {
-      "anchor": "OakAway",
-      "character": "Oak"
+      "name": "Oak"
     }
   },
   {
-    "propertytype": "cmd-set_var",
+    "propertytype": "cmd-move_player",
     "type": "class",
     "value": {
-      "key": "lab_variant",
-      "value": "oak_gives_mon"
+      "anchor": "ProfessorLabExit"
+    }
+  },
+  {
+    "propertytype": "cmd-look-npc",
+    "type": "class",
+    "value": {
+      "direction": "up",
+      "target": "player"
     }
   },
   {
@@ -108,32 +130,5 @@
       "map": "KantoProfessorLab",
       "variant": "oak_gives_mon"
     }
-  },
-  {
-    "propertytype": "cmd-move_player",
-    "type": "class",
-    "value": {
-      "anchor": "playerAnchor"
-    }
-  },
-  {
-    "propertytype": "cmd-text",
-    "type": "class",
-    "value": {
-      "text": "{rival}: Gramps!\nI'm fed up with waiting!\nOak: {rival}?\nLet me think...\nOh, that's right, I told you to come! Just wait!\nHere, {player}.\nThere are three POK{e}MON here.\nHAHA!\nThe POK{e}MON are held inside these POK{e} BALLS.\nWhen I was young, I was a serious POK{e}MON TRAINER.\nBut now, in my old age, I have only these three left.\nYou can have one.\nGo on, choose!"
-    }
-  },
-  {
-    "propertytype": "cmd-set_var",
-    "type": "class",
-    "value": {
-      "key": "lock_lab",
-      "value": "true"
-    }
-  },
-  {
-    "propertytype": "cmd-enable_input",
-    "type": "class",
-    "value": {}
   }
 ]

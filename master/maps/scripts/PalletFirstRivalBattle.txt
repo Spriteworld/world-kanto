@@ -33,7 +33,9 @@
           "type": "class",
           "value": {
             "battle-texture": "gary",
-            "name": "Gary",
+            "can_lose": true,
+            "name": "{rival}",
+            "post_defeat_text": "WHAT?\nUnbelievable!\nI picked the wrong POKéMON!",
             "team": [
               {
                 "propertytype": "trainer-pokemon",
@@ -45,7 +47,8 @@
               }
             ],
             "type": "trainer",
-            "use-ai": "trainer"
+            "use-ai": "trainer",
+            "won_fight_text": "Yeah!\nAm I great or what?"
           }
         }
       ]
@@ -62,7 +65,9 @@
           "type": "class",
           "value": {
             "battle-texture": "gary",
-            "name": "Gary",
+            "can_lose": true,
+            "name": "{rival}",
+            "post_defeat_text": "WHAT?\nUnbelievable!\nI picked the wrong POKéMON!",
             "team": [
               {
                 "propertytype": "trainer-pokemon",
@@ -74,7 +79,8 @@
               }
             ],
             "type": "trainer",
-            "use-ai": "trainer"
+            "use-ai": "trainer",
+            "won_fight_text": "Yeah!\nAm I great or what?"
           }
         }
       ]
@@ -91,7 +97,9 @@
           "type": "class",
           "value": {
             "battle-texture": "gary",
-            "name": "Gary",
+            "can_lose": true,
+            "name": "{rival}",
+            "post_defeat_text": "WHAT?\nUnbelievable!\nI picked the wrong POKéMON!",
             "team": [
               {
                 "propertytype": "trainer-pokemon",
@@ -103,11 +111,17 @@
               }
             ],
             "type": "trainer",
-            "use-ai": "trainer"
+            "use-ai": "trainer",
+            "won_fight_text": "Yeah!\nAm I great or what?"
           }
         }
       ]
     }
+  },
+  {
+    "propertytype": "cmd-heal_party",
+    "type": "class",
+    "value": {}
   },
   {
     "propertytype": "cmd-set_var",

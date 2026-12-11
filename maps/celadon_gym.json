@@ -1547,36 +1547,36 @@
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "victreebel",
                     "level": 29,
                     "move1": "Stun Spore",
                     "move2": "Acid",
                     "move3": "Poison Powder",
-                    "move4": "Giga Drain"
+                    "move4": "Giga Drain",
+                    "species": "victreebel"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "tangela",
                     "level": 24,
                     "move1": "Poison Powder",
                     "move2": "Constrict",
                     "move3": "Ingrain",
-                    "move4": "Giga Drain"
+                    "move4": "Giga Drain",
+                    "species": "tangela"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "vileplume",
                     "level": 29,
                     "move1": "Sleep Powder",
                     "move2": "Acid",
                     "move3": "Stun Spore",
-                    "move4": "Giga Drain"
+                    "move4": "Giga Drain",
+                    "species": "vileplume"
                   }
                 }
               ]
@@ -1643,32 +1643,32 @@
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "oddish",
-                    "level": 21
+                    "level": 21,
+                    "species": "oddish"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "bellsprout",
-                    "level": 21
+                    "level": 21,
+                    "species": "bellsprout"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "oddish",
-                    "level": 21
+                    "level": 21,
+                    "species": "oddish"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "bellsprout",
-                    "level": 21
+                    "level": 21,
+                    "species": "bellsprout"
                   }
                 }
               ]
@@ -1730,16 +1730,16 @@
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "bellsprout",
-                    "level": 23
+                    "level": 23,
+                    "species": "bellsprout"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "weepinbell",
-                    "level": 23
+                    "level": 23,
+                    "species": "weepinbell"
                   }
                 }
               ]
@@ -1801,16 +1801,16 @@
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "bulbasaur",
-                    "level": 24
+                    "level": 24,
+                    "species": "bulbasaur"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "ivysaur",
-                    "level": 24
+                    "level": 24,
+                    "species": "ivysaur"
                   }
                 }
               ]
@@ -1872,16 +1872,16 @@
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "bellsprout",
-                    "level": 24
+                    "level": 24,
+                    "species": "bellsprout"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "bellsprout",
-                    "level": 24
+                    "level": 24,
+                    "species": "bellsprout"
                   }
                 }
               ]
@@ -1943,8 +1943,8 @@
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "exeggcute",
-                    "level": 24
+                    "level": 24,
+                    "species": "exeggcute"
                   }
                 }
               ]
@@ -2006,60 +2006,60 @@
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "bellsprout",
                     "level": 22,
                     "move1": "Wrap",
                     "move2": "Stun Spore",
                     "move3": "Poison Powder",
-                    "move4": "Growth"
+                    "move4": "Growth",
+                    "species": "bellsprout"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "oddish",
                     "level": 22,
                     "move1": "Poison Powder",
                     "move2": "Stun Spore",
                     "move3": "Absorb",
-                    "move4": "Sweet Scent"
+                    "move4": "Sweet Scent",
+                    "species": "oddish"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "weepinbell",
                     "level": 22,
                     "move1": "Vine Whip",
                     "move2": "Stun Spore",
                     "move3": "Poison Powder",
-                    "move4": "Growth"
+                    "move4": "Growth",
+                    "species": "weepinbell"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "gloom",
                     "level": 22,
                     "move1": "Absorb",
                     "move2": "Stun Spore",
                     "move3": "Poison Powder",
-                    "move4": "Sweet Scent"
+                    "move4": "Sweet Scent",
+                    "species": "gloom"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "ivysaur",
                     "level": 22,
                     "move1": "Razor Leaf",
                     "move2": "Sleep Powder",
                     "move3": "Vine Whip",
-                    "move4": "Leech Seed"
+                    "move4": "Leech Seed",
+                    "species": "ivysaur"
                   }
                 }
               ]
@@ -2121,16 +2121,16 @@
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "oddish",
-                    "level": 23
+                    "level": 23,
+                    "species": "oddish"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "gloom",
-                    "level": 23
+                    "level": 23,
+                    "species": "gloom"
                   }
                 }
               ]
@@ -2144,15 +2144,9 @@
           "y": 128
         },
         {
+          "height": 32,
           "id": 11,
           "name": "CeladonGymSign",
-          "type": "sign",
-          "x": 128,
-          "y": 512,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "text",
@@ -2164,18 +2158,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 128,
+          "y": 512
         },
         {
+          "height": 32,
           "id": 12,
           "name": "CeladonGymSign2",
-          "type": "sign",
-          "x": 256,
-          "y": 512,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "text",
@@ -2187,7 +2181,13 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 256,
+          "y": 512
         }
       ]
     }

@@ -2560,24 +2560,24 @@
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "gastly",
-                    "level": 22
+                    "level": 22,
+                    "species": "gastly"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "gastly",
-                    "level": 22
+                    "level": 22,
+                    "species": "gastly"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "gastly",
-                    "level": 22
+                    "level": 22,
+                    "species": "gastly"
                   }
                 }
               ]
@@ -2639,8 +2639,8 @@
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "gastly",
-                    "level": 24
+                    "level": 24,
+                    "species": "gastly"
                   }
                 }
               ]
@@ -2702,8 +2702,8 @@
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "gastly",
-                    "level": 24
+                    "level": 24,
+                    "species": "gastly"
                   }
                 }
               ]
@@ -2717,15 +2717,9 @@
           "y": 192
         },
         {
+          "height": 32,
           "id": 4,
           "name": "PokemonTowerF6W0",
-          "type": "warpLocation",
-          "x": 384,
-          "y": 512,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -2737,18 +2731,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 384,
+          "y": 512
         },
         {
+          "height": 32,
           "id": 5,
           "name": "PokemonTowerF6Warp0",
-          "type": "warp",
-          "x": 352,
-          "y": 512,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -2765,18 +2759,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 352,
+          "y": 512
         },
         {
+          "height": 32,
           "id": 6,
           "name": "PokemonTowerF6W1",
-          "type": "warpLocation",
-          "x": 544,
-          "y": 320,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -2788,18 +2782,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 544,
+          "y": 320
         },
         {
+          "height": 32,
           "id": 7,
           "name": "PokemonTowerF6Warp1",
-          "type": "warp",
-          "x": 576,
-          "y": 320,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -2816,18 +2810,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 576,
+          "y": 320
         },
         {
+          "height": 32,
           "id": 8,
           "name": "PokemonTowerF6RareCandy",
-          "type": "item",
-          "x": 160,
-          "y": 480,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "item",
@@ -2839,18 +2833,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "item",
+          "visible": true,
+          "width": 32,
+          "x": 160,
+          "y": 480
         },
         {
+          "height": 32,
           "id": 9,
           "name": "PokemonTowerF6XAccuracy",
-          "type": "item",
-          "x": 480,
-          "y": 480,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "item",
@@ -2862,7 +2856,13 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "item",
+          "visible": true,
+          "width": 32,
+          "x": 480,
+          "y": 480
         }
       ]
     },
@@ -2932,7 +2932,6 @@
             "propertytype": "encounterTable",
             "type": "class",
             "value": {
-              "name": "POKEMON_TOWER_6F",
               "cave": [
                 {
                   "propertytype": "encounter-pokemon",
@@ -2964,7 +2963,8 @@
                     "species": "cubone"
                   }
                 }
-              ]
+              ],
+              "name": "POKEMON_TOWER_6F"
             }
           }
         ],

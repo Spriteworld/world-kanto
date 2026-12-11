@@ -1010,61 +1010,61 @@
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "gengar",
                     "level": 54,
                     "move1": "Shadow Punch",
                     "move2": "Confuse Ray",
                     "move3": "Toxic",
-                    "move4": "Double Team"
+                    "move4": "Double Team",
+                    "species": "gengar"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "golbat",
                     "level": 54,
                     "move1": "Confuse Ray",
                     "move2": "Poison Fang",
                     "move3": "Air Cutter",
-                    "move4": "Bite"
+                    "move4": "Bite",
+                    "species": "golbat"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "haunter",
                     "level": 53,
                     "move1": "Hypnosis",
                     "move2": "Dream Eater",
                     "move3": "Curse",
-                    "move4": "Mean Look"
+                    "move4": "Mean Look",
+                    "species": "haunter"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "arbok",
                     "level": 56,
                     "move1": "Sludge Bomb",
                     "move2": "Screech",
                     "move3": "Iron Tail",
-                    "move4": "Bite"
+                    "move4": "Bite",
+                    "species": "arbok"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "gengar",
-                    "level": 58,
                     "item": "sitrus_berry",
+                    "level": 58,
                     "move1": "Shadow Ball",
                     "move2": "Sludge Bomb",
                     "move3": "Hypnosis",
-                    "move4": "Nightmare"
+                    "move4": "Nightmare",
+                    "species": "gengar"
                   }
                 }
               ]
@@ -1083,15 +1083,9 @@
           "y": 160
         },
         {
+          "height": 32,
           "id": 2,
           "name": "PokemonLeagueAgathasRoomW0",
-          "type": "warpLocation",
-          "x": 192,
-          "y": 320,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -1103,18 +1097,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 192,
+          "y": 320
         },
         {
+          "height": 32,
           "id": 3,
           "name": "PokemonLeagueAgathasRoomWarp0",
-          "type": "warp",
-          "x": 192,
-          "y": 384,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -1131,18 +1125,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 192,
+          "y": 384
         },
         {
+          "height": 32,
           "id": 4,
           "name": "PokemonLeagueAgathasRoomW1",
-          "type": "warpLocation",
-          "x": 192,
-          "y": 96,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -1154,18 +1148,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 192,
+          "y": 96
         },
         {
+          "height": 32,
           "id": 5,
           "name": "PokemonLeagueAgathasRoomWarp1",
-          "type": "warp",
-          "x": 192,
-          "y": 64,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -1182,7 +1176,13 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 192,
+          "y": 64
         }
       ]
     },

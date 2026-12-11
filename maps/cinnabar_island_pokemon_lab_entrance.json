@@ -1652,15 +1652,9 @@
       "y": 0,
       "objects": [
         {
+          "height": 32,
           "id": 1,
           "name": "CinnabarIslandPokemonLabEntranceW0",
-          "type": "warpLocation",
-          "x": 96,
-          "y": 256,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -1672,18 +1666,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 96,
+          "y": 256
         },
         {
+          "height": 32,
           "id": 2,
           "name": "CinnabarIslandPokemonLabEntranceWarp0",
-          "type": "warp",
-          "x": 96,
-          "y": 288,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -1700,18 +1694,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 96,
+          "y": 288
         },
         {
+          "height": 32,
           "id": 3,
           "name": "CinnabarIslandPokemonLabEntranceW1",
-          "type": "warpLocation",
-          "x": 128,
-          "y": 256,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -1723,18 +1717,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 128,
+          "y": 256
         },
         {
+          "height": 32,
           "id": 4,
           "name": "CinnabarIslandPokemonLabEntranceWarp1",
-          "type": "warp",
-          "x": 128,
-          "y": 288,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -1751,18 +1745,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 128,
+          "y": 288
         },
         {
+          "height": 32,
           "id": 5,
           "name": "CinnabarIslandPokemonLabEntranceW2",
-          "type": "warpLocation",
-          "x": 160,
-          "y": 256,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -1774,18 +1768,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 160,
+          "y": 256
         },
         {
+          "height": 32,
           "id": 6,
           "name": "CinnabarIslandPokemonLabEntranceWarp2",
-          "type": "warp",
-          "x": 160,
-          "y": 288,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -1802,18 +1796,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 160,
+          "y": 288
         },
         {
+          "height": 32,
           "id": 7,
           "name": "CinnabarIslandPokemonLabEntranceW3",
-          "type": "warpLocation",
-          "x": 416,
-          "y": 192,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -1825,18 +1819,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 416,
+          "y": 192
         },
         {
+          "height": 32,
           "id": 8,
           "name": "CinnabarIslandPokemonLabEntranceWarp3",
-          "type": "warp",
-          "x": 416,
-          "y": 160,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -1853,18 +1847,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 416,
+          "y": 160
         },
         {
+          "height": 32,
           "id": 9,
           "name": "CinnabarIslandPokemonLabEntranceW4",
-          "type": "warpLocation",
-          "x": 608,
-          "y": 192,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -1876,18 +1870,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 608,
+          "y": 192
         },
         {
+          "height": 32,
           "id": 10,
           "name": "CinnabarIslandPokemonLabEntranceWarp4",
-          "type": "warp",
-          "x": 608,
-          "y": 160,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -1904,18 +1898,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 608,
+          "y": 160
         },
         {
+          "height": 32,
           "id": 11,
           "name": "CinnabarIslandPokemonLabEntranceW5",
-          "type": "warpLocation",
-          "x": 800,
-          "y": 192,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -1927,18 +1921,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 800,
+          "y": 192
         },
         {
+          "height": 32,
           "id": 12,
           "name": "CinnabarIslandPokemonLabEntranceWarp5",
-          "type": "warp",
-          "x": 800,
-          "y": 160,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -1955,18 +1949,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 800,
+          "y": 160
         },
         {
+          "height": 32,
           "id": 13,
           "name": "CinnabarIslandPokemonLabEntranceScientist",
-          "type": "npc",
-          "x": 64,
-          "y": 128,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "overworld-texture",
@@ -1998,18 +1992,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 64,
+          "y": 128
         },
         {
+          "height": 32,
           "id": 14,
           "name": "CinnabarIslandPokemonLabEntranceSign",
-          "type": "sign",
-          "x": 128,
-          "y": 32,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "text",
@@ -2021,18 +2015,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 128,
+          "y": 32
         },
         {
+          "height": 32,
           "id": 15,
           "name": "CinnabarIslandPokemonLabEntranceSign2",
-          "type": "sign",
-          "x": 384,
-          "y": 160,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "text",
@@ -2044,18 +2038,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 384,
+          "y": 160
         },
         {
+          "height": 32,
           "id": 16,
           "name": "CinnabarIslandPokemonLabEntranceSign3",
-          "type": "sign",
-          "x": 576,
-          "y": 160,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "text",
@@ -2067,18 +2061,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 576,
+          "y": 160
         },
         {
+          "height": 32,
           "id": 17,
           "name": "CinnabarIslandPokemonLabEntranceSign4",
-          "type": "sign",
-          "x": 768,
-          "y": 160,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "text",
@@ -2090,7 +2084,13 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 768,
+          "y": 160
         }
       ]
     },

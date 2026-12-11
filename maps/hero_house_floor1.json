@@ -876,15 +876,9 @@
           "y": 160
         },
         {
+          "height": 32,
           "id": 6,
           "name": "HeroHouseF1Sign",
-          "type": "sign",
-          "x": 192,
-          "y": 64,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "text",
@@ -896,7 +890,13 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 192,
+          "y": 64
         }
       ],
       "opacity": 1,

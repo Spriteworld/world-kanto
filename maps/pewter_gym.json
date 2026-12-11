@@ -1294,21 +1294,21 @@
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "geodude",
                     "level": 12,
                     "move1": "Tackle",
-                    "move2": "Defense Curl"
+                    "move2": "Defense Curl",
+                    "species": "geodude"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "onix",
                     "level": 14,
                     "move1": "Tackle",
                     "move2": "Bind",
-                    "move3": "Rock Tomb"
+                    "move3": "Rock Tomb",
+                    "species": "onix"
                   }
                 }
               ]
@@ -1376,21 +1376,21 @@
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "geodude",
                     "level": 10,
                     "move1": "Tackle",
-                    "move2": "Defense Curl"
+                    "move2": "Defense Curl",
+                    "species": "geodude"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "sandshrew",
                     "level": 11,
                     "move1": "Scratch",
                     "move2": "Defense Curl",
-                    "move3": "Sand Attack"
+                    "move3": "Sand Attack",
+                    "species": "sandshrew"
                   }
                 }
               ]
@@ -1404,15 +1404,9 @@
           "y": 256
         },
         {
+          "height": 32,
           "id": 5,
           "name": "PewterGymSign",
-          "type": "sign",
-          "x": 128,
-          "y": 384,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "text",
@@ -1424,18 +1418,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 128,
+          "y": 384
         },
         {
+          "height": 32,
           "id": 6,
           "name": "PewterGymSign2",
-          "type": "sign",
-          "x": 256,
-          "y": 384,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "text",
@@ -1447,7 +1441,13 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 256,
+          "y": 384
         }
       ]
     }

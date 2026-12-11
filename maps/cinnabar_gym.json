@@ -4372,48 +4372,48 @@
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "growlithe",
                     "level": 42,
                     "move1": "Bite",
                     "move2": "Roar",
                     "move3": "Take Down",
-                    "move4": "Fire Blast"
+                    "move4": "Fire Blast",
+                    "species": "growlithe"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "ponyta",
                     "level": 40,
                     "move1": "Stomp",
                     "move2": "Bounce",
                     "move3": "Fire Spin",
-                    "move4": "Fire Blast"
+                    "move4": "Fire Blast",
+                    "species": "ponyta"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "rapidash",
                     "level": 42,
                     "move1": "Stomp",
                     "move2": "Bounce",
                     "move3": "Fire Spin",
-                    "move4": "Fire Blast"
+                    "move4": "Fire Blast",
+                    "species": "rapidash"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "arcanine",
                     "level": 47,
                     "move1": "Bite",
                     "move2": "Roar",
                     "move3": "Take Down",
-                    "move4": "Fire Blast"
+                    "move4": "Fire Blast",
+                    "species": "arcanine"
                   }
                 }
               ]
@@ -4481,24 +4481,24 @@
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "growlithe",
-                    "level": 36
+                    "level": 36,
+                    "species": "growlithe"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "vulpix",
-                    "level": 36
+                    "level": 36,
+                    "species": "vulpix"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "ninetales",
-                    "level": 36
+                    "level": 36,
+                    "species": "ninetales"
                   }
                 }
               ]
@@ -4639,16 +4639,16 @@
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "growlithe",
-                    "level": 37
+                    "level": 37,
+                    "species": "growlithe"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "vulpix",
-                    "level": 37
+                    "level": 37,
+                    "species": "vulpix"
                   }
                 }
               ]
@@ -4710,8 +4710,8 @@
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "ponyta",
-                    "level": 41
+                    "level": 41,
+                    "species": "ponyta"
                   }
                 }
               ]
@@ -4773,16 +4773,16 @@
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "vulpix",
-                    "level": 37
+                    "level": 37,
+                    "species": "vulpix"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "growlithe",
-                    "level": 37
+                    "level": 37,
+                    "species": "growlithe"
                   }
                 }
               ]
@@ -4844,32 +4844,32 @@
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "ponyta",
-                    "level": 34
+                    "level": 34,
+                    "species": "ponyta"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "charmander",
-                    "level": 34
+                    "level": 34,
+                    "species": "charmander"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "vulpix",
-                    "level": 34
+                    "level": 34,
+                    "species": "vulpix"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "growlithe",
-                    "level": 34
+                    "level": 34,
+                    "species": "growlithe"
                   }
                 }
               ]
@@ -4931,8 +4931,8 @@
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "rapidash",
-                    "level": 41
+                    "level": 41,
+                    "species": "rapidash"
                   }
                 }
               ]
@@ -4946,15 +4946,9 @@
           "y": 576
         },
         {
+          "height": 32,
           "id": 11,
           "name": "CinnabarGymGymGuy",
-          "type": "npc",
-          "x": 768,
-          "y": 640,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "overworld-texture",
@@ -4976,18 +4970,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 768,
+          "y": 640
         },
         {
+          "height": 32,
           "id": 12,
           "name": "CinnabarGymSign",
-          "type": "sign",
-          "x": 736,
-          "y": 640,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "text",
@@ -4999,18 +4993,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 736,
+          "y": 640
         },
         {
+          "height": 32,
           "id": 13,
           "name": "CinnabarGymSign2",
-          "type": "sign",
-          "x": 864,
-          "y": 640,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "text",
@@ -5022,18 +5016,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 864,
+          "y": 640
         },
         {
+          "height": 32,
           "id": 14,
           "name": "CinnabarGymSign3",
-          "type": "sign",
-          "x": 96,
-          "y": 32,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "text",
@@ -5045,7 +5039,13 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 96,
+          "y": 32
         }
       ]
     },

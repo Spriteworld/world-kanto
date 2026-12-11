@@ -1062,15 +1062,9 @@
       "y": 0,
       "objects": [
         {
+          "height": 32,
           "id": 1,
           "name": "PewterCityMuseumF2W0",
-          "type": "warpLocation",
-          "x": 384,
-          "y": 256,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -1082,18 +1076,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 384,
+          "y": 256
         },
         {
+          "height": 32,
           "id": 2,
           "name": "PewterCityMuseumF2Warp0",
-          "type": "warp",
-          "x": 352,
-          "y": 256,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -1110,18 +1104,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 352,
+          "y": 256
         },
         {
+          "height": 32,
           "id": 3,
           "name": "PewterCityMuseumF2Scientist",
-          "type": "npc",
-          "x": 320,
-          "y": 160,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "overworld-texture",
@@ -1143,18 +1137,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 320,
+          "y": 160
         },
         {
+          "height": 32,
           "id": 4,
           "name": "PewterCityMuseumF2Man",
-          "type": "npc",
-          "x": 128,
-          "y": 288,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "overworld-texture",
@@ -1186,18 +1180,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 128,
+          "y": 288
         },
         {
+          "height": 32,
           "id": 5,
           "name": "PewterCityMuseumF2OldMan2",
-          "type": "npc",
-          "x": 0,
-          "y": 192,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "overworld-texture",
@@ -1224,18 +1218,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 0,
+          "y": 192
         },
         {
+          "height": 32,
           "id": 6,
           "name": "PewterCityMuseumF2LittleGirl",
-          "type": "npc",
-          "x": 480,
-          "y": 256,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "overworld-texture",
@@ -1257,18 +1251,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 480,
+          "y": 256
         },
         {
+          "height": 32,
           "id": 7,
           "name": "PewterCityMuseumF2BaldingMan",
-          "type": "npc",
-          "x": 512,
-          "y": 256,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "overworld-texture",
@@ -1290,18 +1284,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 512,
+          "y": 256
         },
         {
+          "height": 32,
           "id": 8,
           "name": "PewterCityMuseumF2Sign",
-          "type": "sign",
-          "x": 96,
-          "y": 192,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "text",
@@ -1313,18 +1307,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 96,
+          "y": 192
         },
         {
+          "height": 32,
           "id": 9,
           "name": "PewterCityMuseumF2Sign2",
-          "type": "sign",
-          "x": 480,
-          "y": 160,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "text",
@@ -1336,18 +1330,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 480,
+          "y": 160
         },
         {
+          "height": 32,
           "id": 10,
           "name": "PewterCityMuseumF2Sign3",
-          "type": "sign",
-          "x": 448,
-          "y": 160,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "text",
@@ -1359,18 +1353,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 448,
+          "y": 160
         },
         {
+          "height": 32,
           "id": 11,
           "name": "PewterCityMuseumF2Sign4",
-          "type": "sign",
-          "x": 512,
-          "y": 160,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "text",
@@ -1382,18 +1376,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 512,
+          "y": 160
         },
         {
+          "height": 32,
           "id": 12,
           "name": "PewterCityMuseumF2Sign5",
-          "type": "sign",
-          "x": 448,
-          "y": 128,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "text",
@@ -1405,18 +1399,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 448,
+          "y": 128
         },
         {
+          "height": 32,
           "id": 13,
           "name": "PewterCityMuseumF2Sign6",
-          "type": "sign",
-          "x": 480,
-          "y": 128,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "text",
@@ -1428,18 +1422,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 480,
+          "y": 128
         },
         {
+          "height": 32,
           "id": 14,
           "name": "PewterCityMuseumF2Sign7",
-          "type": "sign",
-          "x": 512,
-          "y": 128,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "text",
@@ -1451,18 +1445,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 512,
+          "y": 128
         },
         {
+          "height": 32,
           "id": 15,
           "name": "PewterCityMuseumF2Sign8",
-          "type": "sign",
-          "x": 96,
-          "y": 160,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "text",
@@ -1474,7 +1468,13 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 96,
+          "y": 160
         }
       ]
     },

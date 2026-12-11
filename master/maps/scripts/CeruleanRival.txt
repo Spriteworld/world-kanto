@@ -1,0 +1,278 @@
+[
+  {
+    "propertytype": "cmd-spawn_npc",
+    "type": "class",
+    "value": {
+      "anchor": "CeruleanRivalSpawn",
+      "facing": "down",
+      "name": "CeruleanRival",
+      "texture": "gary"
+    }
+  },
+  {
+    "propertytype": "cmd-look-npc",
+    "type": "class",
+    "value": {
+      "direction": "up",
+      "target": "player"
+    }
+  },
+  {
+    "propertytype": "cmd-walk_to_char",
+    "type": "class",
+    "value": {
+      "character1": "CeruleanRival",
+      "character2": "player",
+      "side": "up"
+    }
+  },
+  {
+    "propertytype": "cmd-text",
+    "type": "class",
+    "value": {
+      "text": "{rival}: Yo! {player}!\n\nYou're still struggling along back\nhere?\n\nI'm doing great! I caught a bunch\nof strong and smart POK{e}MON!\n\nHere, let me see what you caught,\n{player}!"
+    }
+  },
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "comparison": "eq",
+      "key": "rival_has_squirtle",
+      "then": [
+        {
+          "propertytype": "cmd-start_battle",
+          "type": "class",
+          "value": {
+            "battle-texture": "gary",
+            "name": "{rival}",
+            "post_defeat_text": "Hey!\nTake it easy!\nYou won already!",
+            "team": [
+              {
+                "propertytype": "trainer-pokemon",
+                "type": "class",
+                "value": {
+                  "level": 17,
+                  "move1": "Tackle",
+                  "move2": "Sand Attack",
+                  "move3": "Gust",
+                  "move4": "Quick Attack",
+                  "species": "pidgeotto"
+                }
+              },
+              {
+                "propertytype": "trainer-pokemon",
+                "type": "class",
+                "value": {
+                  "level": 16,
+                  "move1": "Teleport",
+                  "species": "abra"
+                }
+              },
+              {
+                "propertytype": "trainer-pokemon",
+                "type": "class",
+                "value": {
+                  "level": 15,
+                  "move1": "Tackle",
+                  "move2": "Tail Whip",
+                  "move3": "Quick Attack",
+                  "species": "rattata"
+                }
+              },
+              {
+                "propertytype": "trainer-pokemon",
+                "type": "class",
+                "value": {
+                  "level": 18,
+                  "move1": "Tackle",
+                  "move2": "Tail Whip",
+                  "move3": "Withdraw",
+                  "move4": "Water Gun",
+                  "species": "squirtle"
+                }
+              }
+            ],
+            "type": "trainer",
+            "use-ai": "trainer"
+          }
+        }
+      ],
+      "value": "true"
+    }
+  },
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "comparison": "eq",
+      "key": "rival_has_bulbasaur",
+      "then": [
+        {
+          "propertytype": "cmd-start_battle",
+          "type": "class",
+          "value": {
+            "battle-texture": "gary",
+            "name": "{rival}",
+            "post_defeat_text": "Hey!\nTake it easy!\nYou won already!",
+            "team": [
+              {
+                "propertytype": "trainer-pokemon",
+                "type": "class",
+                "value": {
+                  "level": 17,
+                  "move1": "Tackle",
+                  "move2": "Sand Attack",
+                  "move3": "Gust",
+                  "move4": "Quick Attack",
+                  "species": "pidgeotto"
+                }
+              },
+              {
+                "propertytype": "trainer-pokemon",
+                "type": "class",
+                "value": {
+                  "level": 16,
+                  "move1": "Teleport",
+                  "species": "abra"
+                }
+              },
+              {
+                "propertytype": "trainer-pokemon",
+                "type": "class",
+                "value": {
+                  "level": 15,
+                  "move1": "Tackle",
+                  "move2": "Tail Whip",
+                  "move3": "Quick Attack",
+                  "species": "rattata"
+                }
+              },
+              {
+                "propertytype": "trainer-pokemon",
+                "type": "class",
+                "value": {
+                  "level": 18,
+                  "move1": "Sleep Powder",
+                  "move2": "Poison Powder",
+                  "move3": "Vine Whip",
+                  "move4": "Leech Seed",
+                  "species": "bulbasaur"
+                }
+              }
+            ],
+            "type": "trainer",
+            "use-ai": "trainer"
+          }
+        }
+      ],
+      "value": "true"
+    }
+  },
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "comparison": "eq",
+      "key": "rival_has_charmander",
+      "then": [
+        {
+          "propertytype": "cmd-start_battle",
+          "type": "class",
+          "value": {
+            "battle-texture": "gary",
+            "name": "{rival}",
+            "post_defeat_text": "Hey!\nTake it easy!\nYou won already!",
+            "team": [
+              {
+                "propertytype": "trainer-pokemon",
+                "type": "class",
+                "value": {
+                  "level": 17,
+                  "move1": "Tackle",
+                  "move2": "Sand Attack",
+                  "move3": "Gust",
+                  "move4": "Quick Attack",
+                  "species": "pidgeotto"
+                }
+              },
+              {
+                "propertytype": "trainer-pokemon",
+                "type": "class",
+                "value": {
+                  "level": 16,
+                  "move1": "Teleport",
+                  "species": "abra"
+                }
+              },
+              {
+                "propertytype": "trainer-pokemon",
+                "type": "class",
+                "value": {
+                  "level": 15,
+                  "move1": "Tackle",
+                  "move2": "Tail Whip",
+                  "move3": "Quick Attack",
+                  "species": "rattata"
+                }
+              },
+              {
+                "propertytype": "trainer-pokemon",
+                "type": "class",
+                "value": {
+                  "level": 18,
+                  "move1": "Metal Claw",
+                  "move2": "Ember",
+                  "move3": "Growl",
+                  "move4": "Scratch",
+                  "species": "charmander"
+                }
+              }
+            ],
+            "type": "trainer",
+            "use-ai": "trainer"
+          }
+        }
+      ],
+      "value": "true"
+    }
+  },
+  {
+    "propertytype": "cmd-set_flag",
+    "type": "class",
+    "value": {
+      "key": "defeated_rival_cerulean",
+      "value": true
+    }
+  },
+  {
+    "propertytype": "cmd-set_flag",
+    "type": "class",
+    "value": {
+      "key": "defeated_rival_route22_early",
+      "value": true
+    }
+  },
+  {
+    "propertytype": "cmd-text",
+    "type": "class",
+    "value": {
+      "text": "{rival}: Hey, guess what?\n\nI went to BILL's and got him to\nshow me his rare POK{e}MON.\n\nThat added a lot of pages to my\nPOK{e}DEX!\n\nAfter all, BILL's world famous as a\nPOK{e}MANIAC.\n\nHe invented the POK{e}MON Storage\nSystem on PC, too.\n\nSince you're using his system,\nyou should go thank him.\n\nWell, I better get rolling!\nSmell ya later!"
+    }
+  },
+  {
+    "propertytype": "cmd-move_npc",
+    "type": "class",
+    "value": {
+      "anchor": "CeruleanRivalExit",
+      "character": "CeruleanRival"
+    }
+  },
+  {
+    "propertytype": "cmd-remove_npc",
+    "type": "class",
+    "value": {
+      "name": "CeruleanRival"
+    }
+  }
+]

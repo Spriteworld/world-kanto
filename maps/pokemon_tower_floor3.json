@@ -2560,8 +2560,8 @@
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "gastly",
-                    "level": 22
+                    "level": 22,
+                    "species": "gastly"
                   }
                 }
               ]
@@ -2623,8 +2623,8 @@
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "gastly",
-                    "level": 24
+                    "level": 24,
+                    "species": "gastly"
                   }
                 }
               ]
@@ -2696,8 +2696,8 @@
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "gastly",
-                    "level": 23
+                    "level": 23,
+                    "species": "gastly"
                   }
                 }
               ]
@@ -2711,15 +2711,9 @@
           "y": 128
         },
         {
+          "height": 32,
           "id": 4,
           "name": "PokemonTowerF3W0",
-          "type": "warpLocation",
-          "x": 160,
-          "y": 320,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -2731,18 +2725,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 160,
+          "y": 320
         },
         {
+          "height": 32,
           "id": 5,
           "name": "PokemonTowerF3Warp0",
-          "type": "warp",
-          "x": 128,
-          "y": 320,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -2759,18 +2753,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 128,
+          "y": 320
         },
         {
+          "height": 32,
           "id": 6,
           "name": "PokemonTowerF3W1",
-          "type": "warpLocation",
-          "x": 544,
-          "y": 320,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -2782,18 +2776,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 544,
+          "y": 320
         },
         {
+          "height": 32,
           "id": 7,
           "name": "PokemonTowerF3Warp1",
-          "type": "warp",
-          "x": 576,
-          "y": 320,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -2810,18 +2804,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 576,
+          "y": 320
         },
         {
+          "height": 32,
           "id": 8,
           "name": "PokemonTowerF3EscapeRope",
-          "type": "item",
-          "x": 416,
-          "y": 64,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "item",
@@ -2833,7 +2827,13 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "item",
+          "visible": true,
+          "width": 32,
+          "x": 416,
+          "y": 64
         }
       ]
     },
@@ -2903,7 +2903,6 @@
             "propertytype": "encounterTable",
             "type": "class",
             "value": {
-              "name": "POKEMON_TOWER_3F",
               "cave": [
                 {
                   "propertytype": "encounter-pokemon",
@@ -2935,7 +2934,8 @@
                     "species": "haunter"
                   }
                 }
-              ]
+              ],
+              "name": "POKEMON_TOWER_3F"
             }
           }
         ],

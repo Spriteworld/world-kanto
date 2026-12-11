@@ -11979,32 +11979,8 @@
           "y": 512
         },
         {
-          "height": 128,
-          "id": 13,
-          "name": "CeruleanCityWater2",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "section",
-              "type": "string",
-              "value": "surf"
-            },
-            {
-              "name": "table-id",
-              "type": "string",
-              "value": "CERULEAN_CITY"
-            }
-          ],
-          "rotation": 0,
-          "type": "encounters",
-          "visible": true,
-          "width": 576,
-          "x": 960,
-          "y": 0
-        },
-        {
           "height": 32,
-          "id": 14,
+          "id": 13,
           "name": "CeruleanCityHiddenRareCandy",
           "opacity": 1,
           "properties": [
@@ -12028,7 +12004,7 @@
         },
         {
           "height": 32,
-          "id": 15,
+          "id": 14,
           "name": "CeruleanCaveF1W0Out",
           "opacity": 1,
           "properties": [
@@ -12052,7 +12028,7 @@
         },
         {
           "height": 32,
-          "id": 16,
+          "id": 15,
           "name": "CeruleanCaveF1W0Door",
           "opacity": 1,
           "properties": [
@@ -12081,7 +12057,7 @@
         },
         {
           "height": 32,
-          "id": 17,
+          "id": 16,
           "name": "CeruleanCityHouse1W0Out",
           "opacity": 1,
           "properties": [
@@ -12105,7 +12081,7 @@
         },
         {
           "height": 32,
-          "id": 18,
+          "id": 17,
           "name": "CeruleanCityHouse1W0Door",
           "opacity": 1,
           "properties": [
@@ -12134,7 +12110,7 @@
         },
         {
           "height": 32,
-          "id": 19,
+          "id": 18,
           "name": "CeruleanCityHouse1W1Out",
           "opacity": 1,
           "properties": [
@@ -12158,7 +12134,7 @@
         },
         {
           "height": 32,
-          "id": 20,
+          "id": 19,
           "name": "CeruleanCityHouse1W2Out",
           "opacity": 1,
           "properties": [
@@ -12182,7 +12158,7 @@
         },
         {
           "height": 32,
-          "id": 21,
+          "id": 20,
           "name": "CeruleanCityHouse1W3Out",
           "opacity": 1,
           "properties": [
@@ -12206,7 +12182,7 @@
         },
         {
           "height": 32,
-          "id": 22,
+          "id": 21,
           "name": "CeruleanCityHouse1W3Door",
           "opacity": 1,
           "properties": [
@@ -12235,7 +12211,7 @@
         },
         {
           "height": 32,
-          "id": 23,
+          "id": 22,
           "name": "CeruleanCityHouse2W0Out",
           "opacity": 1,
           "properties": [
@@ -12259,7 +12235,7 @@
         },
         {
           "height": 32,
-          "id": 24,
+          "id": 23,
           "name": "CeruleanCityHouse2W0Door",
           "opacity": 1,
           "properties": [
@@ -12288,7 +12264,7 @@
         },
         {
           "height": 32,
-          "id": 25,
+          "id": 24,
           "name": "CeruleanCityHouse2W1Out",
           "opacity": 1,
           "properties": [
@@ -12312,7 +12288,7 @@
         },
         {
           "height": 32,
-          "id": 26,
+          "id": 25,
           "name": "CeruleanCityHouse2W2Out",
           "opacity": 1,
           "properties": [
@@ -12336,7 +12312,7 @@
         },
         {
           "height": 32,
-          "id": 27,
+          "id": 26,
           "name": "CeruleanCityHouse2W3Out",
           "opacity": 1,
           "properties": [
@@ -12360,7 +12336,7 @@
         },
         {
           "height": 32,
-          "id": 28,
+          "id": 27,
           "name": "CeruleanCityHouse2W3Door",
           "opacity": 1,
           "properties": [
@@ -12389,7 +12365,7 @@
         },
         {
           "height": 32,
-          "id": 29,
+          "id": 28,
           "name": "CeruleanCityHouse2W3Door1",
           "opacity": 1,
           "properties": [
@@ -12418,7 +12394,7 @@
         },
         {
           "height": 32,
-          "id": 30,
+          "id": 29,
           "name": "CeruleanCityHouse3W0Out",
           "opacity": 1,
           "properties": [
@@ -12442,7 +12418,7 @@
         },
         {
           "height": 32,
-          "id": 31,
+          "id": 30,
           "name": "CeruleanCityHouse3W0Door",
           "opacity": 1,
           "properties": [
@@ -12471,7 +12447,7 @@
         },
         {
           "height": 32,
-          "id": 32,
+          "id": 31,
           "name": "CeruleanCityHouse3W1Out",
           "opacity": 1,
           "properties": [
@@ -12495,7 +12471,7 @@
         },
         {
           "height": 32,
-          "id": 33,
+          "id": 32,
           "name": "CeruleanCityHouse3W2Out",
           "opacity": 1,
           "properties": [
@@ -12519,7 +12495,7 @@
         },
         {
           "height": 32,
-          "id": 34,
+          "id": 33,
           "name": "CeruleanCityBikeShopW0Out",
           "opacity": 1,
           "properties": [
@@ -12543,7 +12519,7 @@
         },
         {
           "height": 32,
-          "id": 35,
+          "id": 34,
           "name": "CeruleanCityBikeShopW0Door",
           "opacity": 1,
           "properties": [
@@ -12572,7 +12548,7 @@
         },
         {
           "height": 32,
-          "id": 36,
+          "id": 35,
           "name": "CeruleanCityBikeShopW0Door1",
           "opacity": 1,
           "properties": [
@@ -12601,7 +12577,7 @@
         },
         {
           "height": 32,
-          "id": 37,
+          "id": 36,
           "name": "CeruleanCityBikeShopW1Out",
           "opacity": 1,
           "properties": [
@@ -12625,7 +12601,7 @@
         },
         {
           "height": 32,
-          "id": 38,
+          "id": 37,
           "name": "CeruleanCityBikeShopW2Out",
           "opacity": 1,
           "properties": [
@@ -12649,7 +12625,7 @@
         },
         {
           "height": 32,
-          "id": 39,
+          "id": 38,
           "name": "CeruleanCityHouse4W0Out",
           "opacity": 1,
           "properties": [
@@ -12673,7 +12649,7 @@
         },
         {
           "height": 32,
-          "id": 40,
+          "id": 39,
           "name": "CeruleanCityHouse4W0Door",
           "opacity": 1,
           "properties": [
@@ -12702,7 +12678,7 @@
         },
         {
           "height": 32,
-          "id": 41,
+          "id": 40,
           "name": "CeruleanCityHouse5W0Out",
           "opacity": 1,
           "properties": [
@@ -12726,7 +12702,7 @@
         },
         {
           "height": 32,
-          "id": 42,
+          "id": 41,
           "name": "CeruleanCityHouse5W0Door",
           "opacity": 1,
           "properties": [
@@ -12755,7 +12731,7 @@
         },
         {
           "height": 32,
-          "id": 43,
+          "id": 42,
           "name": "CeruleanCityGrunt",
           "opacity": 1,
           "properties": [
@@ -12831,7 +12807,7 @@
         },
         {
           "height": 32,
-          "id": 44,
+          "id": 43,
           "name": "CeruleanCityPoliceman",
           "opacity": 1,
           "properties": [
@@ -12865,7 +12841,7 @@
         },
         {
           "height": 32,
-          "id": 45,
+          "id": 44,
           "name": "CeruleanCityLittleBoy",
           "opacity": 1,
           "properties": [
@@ -12909,7 +12885,7 @@
         },
         {
           "height": 32,
-          "id": 46,
+          "id": 45,
           "name": "CeruleanCityBaldingMan",
           "opacity": 1,
           "properties": [
@@ -12953,7 +12929,7 @@
         },
         {
           "height": 32,
-          "id": 47,
+          "id": 46,
           "name": "CeruleanCityYoungster",
           "opacity": 1,
           "properties": [
@@ -12987,7 +12963,7 @@
         },
         {
           "height": 32,
-          "id": 48,
+          "id": 47,
           "name": "CeruleanCityWoman1",
           "opacity": 1,
           "properties": [
@@ -13021,7 +12997,7 @@
         },
         {
           "height": 32,
-          "id": 49,
+          "id": 48,
           "name": "CeruleanCityCooltrainerM",
           "opacity": 1,
           "properties": [
@@ -13069,7 +13045,7 @@
         },
         {
           "height": 32,
-          "id": 50,
+          "id": 49,
           "name": "CeruleanCitySign2",
           "opacity": 1,
           "properties": [
@@ -13093,7 +13069,7 @@
         },
         {
           "height": 32,
-          "id": 51,
+          "id": 50,
           "name": "CeruleanCitySign3",
           "opacity": 1,
           "properties": [
@@ -13117,7 +13093,7 @@
         },
         {
           "height": 32,
-          "id": 52,
+          "id": 51,
           "name": "CeruleanCitySign4",
           "opacity": 1,
           "properties": [
@@ -13138,6 +13114,364 @@
           "width": 32,
           "x": 352,
           "y": 832
+        },
+        {
+          "height": 32,
+          "id": 52,
+          "name": "CeruleanRivalSpawn",
+          "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "down"
+            }
+          ],
+          "rotation": 0,
+          "type": "location-anchor",
+          "visible": true,
+          "width": 32,
+          "x": 736,
+          "y": 0
+        },
+        {
+          "height": 32,
+          "id": 53,
+          "name": "CeruleanRivalExit",
+          "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "down"
+            }
+          ],
+          "rotation": 0,
+          "type": "location-anchor",
+          "visible": true,
+          "width": 32,
+          "x": 736,
+          "y": 448
+        },
+        {
+          "height": 32,
+          "id": 54,
+          "name": "CeruleanRival",
+          "properties": [
+            {
+              "name": "once",
+              "type": "bool",
+              "value": false
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "eq",
+                "key": "defeated_rival_cerulean",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "false"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-spawn_npc",
+                  "type": "class",
+                  "value": {
+                    "anchor": "CeruleanRivalSpawn",
+                    "facing": "down",
+                    "name": "CeruleanRival",
+                    "texture": "gary"
+                  }
+                },
+                {
+                  "propertytype": "cmd-look-npc",
+                  "type": "class",
+                  "value": {
+                    "direction": "up",
+                    "target": "player"
+                  }
+                },
+                {
+                  "propertytype": "cmd-walk_to_char",
+                  "type": "class",
+                  "value": {
+                    "character1": "CeruleanRival",
+                    "character2": "player",
+                    "side": "up"
+                  }
+                },
+                {
+                  "propertytype": "cmd-text",
+                  "type": "class",
+                  "value": {
+                    "text": "{rival}: Yo! {player}!\n\nYou're still struggling along back\nhere?\n\nI'm doing great! I caught a bunch\nof strong and smart POK{e}MON!\n\nHere, let me see what you caught,\n{player}!"
+                  }
+                },
+                {
+                  "propertytype": "cmd-if_flag",
+                  "type": "class",
+                  "value": {
+                    "comparison": "eq",
+                    "key": "rival_has_squirtle",
+                    "then": [
+                      {
+                        "propertytype": "cmd-start_battle",
+                        "type": "class",
+                        "value": {
+                          "battle-texture": "gary",
+                          "name": "{rival}",
+                          "post_defeat_text": "Hey!\nTake it easy!\nYou won already!",
+                          "team": [
+                            {
+                              "propertytype": "trainer-pokemon",
+                              "type": "class",
+                              "value": {
+                                "level": 17,
+                                "move1": "Tackle",
+                                "move2": "Sand Attack",
+                                "move3": "Gust",
+                                "move4": "Quick Attack",
+                                "species": "pidgeotto"
+                              }
+                            },
+                            {
+                              "propertytype": "trainer-pokemon",
+                              "type": "class",
+                              "value": {
+                                "level": 16,
+                                "move1": "Teleport",
+                                "species": "abra"
+                              }
+                            },
+                            {
+                              "propertytype": "trainer-pokemon",
+                              "type": "class",
+                              "value": {
+                                "level": 15,
+                                "move1": "Tackle",
+                                "move2": "Tail Whip",
+                                "move3": "Quick Attack",
+                                "species": "rattata"
+                              }
+                            },
+                            {
+                              "propertytype": "trainer-pokemon",
+                              "type": "class",
+                              "value": {
+                                "level": 18,
+                                "move1": "Tackle",
+                                "move2": "Tail Whip",
+                                "move3": "Withdraw",
+                                "move4": "Water Gun",
+                                "species": "squirtle"
+                              }
+                            }
+                          ],
+                          "type": "trainer",
+                          "use-ai": "trainer"
+                        }
+                      }
+                    ],
+                    "value": "true"
+                  }
+                },
+                {
+                  "propertytype": "cmd-if_flag",
+                  "type": "class",
+                  "value": {
+                    "comparison": "eq",
+                    "key": "rival_has_bulbasaur",
+                    "then": [
+                      {
+                        "propertytype": "cmd-start_battle",
+                        "type": "class",
+                        "value": {
+                          "battle-texture": "gary",
+                          "name": "{rival}",
+                          "post_defeat_text": "Hey!\nTake it easy!\nYou won already!",
+                          "team": [
+                            {
+                              "propertytype": "trainer-pokemon",
+                              "type": "class",
+                              "value": {
+                                "level": 17,
+                                "move1": "Tackle",
+                                "move2": "Sand Attack",
+                                "move3": "Gust",
+                                "move4": "Quick Attack",
+                                "species": "pidgeotto"
+                              }
+                            },
+                            {
+                              "propertytype": "trainer-pokemon",
+                              "type": "class",
+                              "value": {
+                                "level": 16,
+                                "move1": "Teleport",
+                                "species": "abra"
+                              }
+                            },
+                            {
+                              "propertytype": "trainer-pokemon",
+                              "type": "class",
+                              "value": {
+                                "level": 15,
+                                "move1": "Tackle",
+                                "move2": "Tail Whip",
+                                "move3": "Quick Attack",
+                                "species": "rattata"
+                              }
+                            },
+                            {
+                              "propertytype": "trainer-pokemon",
+                              "type": "class",
+                              "value": {
+                                "level": 18,
+                                "move1": "Sleep Powder",
+                                "move2": "Poison Powder",
+                                "move3": "Vine Whip",
+                                "move4": "Leech Seed",
+                                "species": "bulbasaur"
+                              }
+                            }
+                          ],
+                          "type": "trainer",
+                          "use-ai": "trainer"
+                        }
+                      }
+                    ],
+                    "value": "true"
+                  }
+                },
+                {
+                  "propertytype": "cmd-if_flag",
+                  "type": "class",
+                  "value": {
+                    "comparison": "eq",
+                    "key": "rival_has_charmander",
+                    "then": [
+                      {
+                        "propertytype": "cmd-start_battle",
+                        "type": "class",
+                        "value": {
+                          "battle-texture": "gary",
+                          "name": "{rival}",
+                          "post_defeat_text": "Hey!\nTake it easy!\nYou won already!",
+                          "team": [
+                            {
+                              "propertytype": "trainer-pokemon",
+                              "type": "class",
+                              "value": {
+                                "level": 17,
+                                "move1": "Tackle",
+                                "move2": "Sand Attack",
+                                "move3": "Gust",
+                                "move4": "Quick Attack",
+                                "species": "pidgeotto"
+                              }
+                            },
+                            {
+                              "propertytype": "trainer-pokemon",
+                              "type": "class",
+                              "value": {
+                                "level": 16,
+                                "move1": "Teleport",
+                                "species": "abra"
+                              }
+                            },
+                            {
+                              "propertytype": "trainer-pokemon",
+                              "type": "class",
+                              "value": {
+                                "level": 15,
+                                "move1": "Tackle",
+                                "move2": "Tail Whip",
+                                "move3": "Quick Attack",
+                                "species": "rattata"
+                              }
+                            },
+                            {
+                              "propertytype": "trainer-pokemon",
+                              "type": "class",
+                              "value": {
+                                "level": 18,
+                                "move1": "Metal Claw",
+                                "move2": "Ember",
+                                "move3": "Growl",
+                                "move4": "Scratch",
+                                "species": "charmander"
+                              }
+                            }
+                          ],
+                          "type": "trainer",
+                          "use-ai": "trainer"
+                        }
+                      }
+                    ],
+                    "value": "true"
+                  }
+                },
+                {
+                  "propertytype": "cmd-set_flag",
+                  "type": "class",
+                  "value": {
+                    "key": "defeated_rival_cerulean",
+                    "value": true
+                  }
+                },
+                {
+                  "propertytype": "cmd-set_flag",
+                  "type": "class",
+                  "value": {
+                    "key": "defeated_rival_route22_early",
+                    "value": true
+                  }
+                },
+                {
+                  "propertytype": "cmd-text",
+                  "type": "class",
+                  "value": {
+                    "text": "{rival}: Hey, guess what?\n\nI went to BILL's and got him to\nshow me his rare POK{e}MON.\n\nThat added a lot of pages to my\nPOK{e}DEX!\n\nAfter all, BILL's world famous as a\nPOK{e}MANIAC.\n\nHe invented the POK{e}MON Storage\nSystem on PC, too.\n\nSince you're using his system,\nyou should go thank him.\n\nWell, I better get rolling!\nSmell ya later!"
+                  }
+                },
+                {
+                  "propertytype": "cmd-move_npc",
+                  "type": "class",
+                  "value": {
+                    "anchor": "CeruleanRivalExit",
+                    "character": "CeruleanRival"
+                  }
+                },
+                {
+                  "propertytype": "cmd-remove_npc",
+                  "type": "class",
+                  "value": {
+                    "name": "CeruleanRival"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "trigger",
+              "propertytype": "trigger-list",
+              "type": "string",
+              "value": "enter"
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
+          "visible": true,
+          "width": 96,
+          "x": 704,
+          "y": 192
         }
       ],
       "opacity": 1,
@@ -13148,7 +13482,7 @@
     }
   ],
   "nextlayerid": 1,
-  "nextobjectid": 53,
+  "nextobjectid": 55,
   "orientation": "orthogonal",
   "renderorder": "right-down",
   "tiledversion": "1.12.1",

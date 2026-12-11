@@ -925,15 +925,9 @@
           "y": 320
         },
         {
+          "height": 32,
           "id": 3,
           "name": "ViridianCityHouseBaldingMan",
-          "type": "npc",
-          "x": 256,
-          "y": 160,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "overworld-texture",
@@ -955,18 +949,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 256,
+          "y": 160
         },
         {
+          "height": 32,
           "id": 4,
           "name": "ViridianCityHouseLittleGirl",
-          "type": "npc",
-          "x": 96,
-          "y": 192,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "overworld-texture",
@@ -998,18 +992,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 96,
+          "y": 192
         },
         {
+          "height": 32,
           "id": 5,
           "name": "ViridianCityHouseSpearow",
-          "type": "pkmn",
-          "x": 224,
-          "y": 224,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "texture",
@@ -1041,18 +1035,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "pkmn",
+          "visible": true,
+          "width": 32,
+          "x": 224,
+          "y": 224
         },
         {
+          "height": 32,
           "id": 6,
           "name": "ViridianCityHouseSign",
-          "type": "sign",
-          "x": 256,
-          "y": 64,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "text",
@@ -1064,7 +1058,13 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 256,
+          "y": 64
         }
       ]
     }

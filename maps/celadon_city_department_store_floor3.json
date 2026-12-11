@@ -1087,15 +1087,9 @@
       "y": 0,
       "objects": [
         {
+          "height": 32,
           "id": 1,
           "name": "CeladonCityDepartmentStoreF3W0",
-          "type": "warpLocation",
-          "x": 192,
-          "y": 64,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -1107,18 +1101,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 192,
+          "y": 64
         },
         {
+          "height": 32,
           "id": 2,
           "name": "CeladonCityDepartmentStoreF3Warp0",
-          "type": "warp",
-          "x": 192,
-          "y": 32,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -1135,18 +1129,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 192,
+          "y": 32
         },
         {
+          "height": 32,
           "id": 3,
           "name": "CeladonCityDepartmentStoreF3W1",
-          "type": "warpLocation",
-          "x": 288,
-          "y": 96,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -1158,18 +1152,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 288,
+          "y": 96
         },
         {
+          "height": 32,
           "id": 4,
           "name": "CeladonCityDepartmentStoreF3Warp1",
-          "type": "warp",
-          "x": 288,
-          "y": 64,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -1186,18 +1180,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 288,
+          "y": 64
         },
         {
+          "height": 32,
           "id": 5,
           "name": "CeladonCityDepartmentStoreF3W2",
-          "type": "warpLocation",
-          "x": 96,
-          "y": 96,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -1209,18 +1203,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 96,
+          "y": 96
         },
         {
+          "height": 32,
           "id": 6,
           "name": "CeladonCityDepartmentStoreF3Warp2",
-          "type": "warp",
-          "x": 96,
-          "y": 64,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -1237,18 +1231,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 96,
+          "y": 64
         },
         {
+          "height": 32,
           "id": 7,
           "name": "CeladonCityDepartmentStoreF3GbaKid",
-          "type": "npc",
-          "x": 352,
-          "y": 192,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "overworld-texture",
@@ -1270,18 +1264,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 352,
+          "y": 192
         },
         {
+          "height": 32,
           "id": 8,
           "name": "CeladonCityDepartmentStoreF3GbaKid2",
-          "type": "npc",
-          "x": 128,
-          "y": 288,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "overworld-texture",
@@ -1303,18 +1297,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 128,
+          "y": 288
         },
         {
+          "height": 32,
           "id": 9,
           "name": "CeladonCityDepartmentStoreF3GbaKid3",
-          "type": "npc",
-          "x": 32,
-          "y": 288,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "overworld-texture",
@@ -1336,18 +1330,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 32,
+          "y": 288
         },
         {
+          "height": 32,
           "id": 10,
           "name": "CeladonCityDepartmentStoreF3LittleGirl",
-          "type": "npc",
-          "x": 288,
-          "y": 448,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "overworld-texture",
@@ -1384,18 +1378,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 288,
+          "y": 448
         },
         {
+          "height": 32,
           "id": 11,
           "name": "CeladonCityDepartmentStoreF3Sign",
-          "type": "sign",
-          "x": 256,
-          "y": 32,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "text",
@@ -1407,18 +1401,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 256,
+          "y": 32
         },
         {
+          "height": 32,
           "id": 12,
           "name": "CeladonCityDepartmentStoreF3Sign2",
-          "type": "sign",
-          "x": 64,
-          "y": 256,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "text",
@@ -1430,18 +1424,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 64,
+          "y": 256
         },
         {
+          "height": 32,
           "id": 13,
           "name": "CeladonCityDepartmentStoreF3Sign3",
-          "type": "sign",
-          "x": 160,
-          "y": 256,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "text",
@@ -1453,18 +1447,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 160,
+          "y": 256
         },
         {
+          "height": 32,
           "id": 14,
           "name": "CeladonCityDepartmentStoreF3Sign4",
-          "type": "sign",
-          "x": 64,
-          "y": 352,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "text",
@@ -1476,18 +1470,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 64,
+          "y": 352
         },
         {
+          "height": 32,
           "id": 15,
           "name": "CeladonCityDepartmentStoreF3Sign5",
-          "type": "sign",
-          "x": 160,
-          "y": 352,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "text",
@@ -1499,18 +1493,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 160,
+          "y": 352
         },
         {
+          "height": 32,
           "id": 16,
           "name": "CeladonCityDepartmentStoreF3Sign6",
-          "type": "sign",
-          "x": 32,
-          "y": 256,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "text",
@@ -1522,18 +1516,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 32,
+          "y": 256
         },
         {
+          "height": 32,
           "id": 17,
           "name": "CeladonCityDepartmentStoreF3Sign7",
-          "type": "sign",
-          "x": 32,
-          "y": 352,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "text",
@@ -1545,18 +1539,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 32,
+          "y": 352
         },
         {
+          "height": 32,
           "id": 18,
           "name": "CeladonCityDepartmentStoreF3Sign8",
-          "type": "sign",
-          "x": 128,
-          "y": 256,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "text",
@@ -1568,18 +1562,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 128,
+          "y": 256
         },
         {
+          "height": 32,
           "id": 19,
           "name": "CeladonCityDepartmentStoreF3Sign9",
-          "type": "sign",
-          "x": 128,
-          "y": 352,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "text",
@@ -1591,18 +1585,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 128,
+          "y": 352
         },
         {
+          "height": 32,
           "id": 20,
           "name": "CeladonCityDepartmentStoreF3Sign10",
-          "type": "sign",
-          "x": 64,
-          "y": 128,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "text",
@@ -1614,18 +1608,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 64,
+          "y": 128
         },
         {
+          "height": 32,
           "id": 21,
           "name": "CeladonCityDepartmentStoreF3Sign11",
-          "type": "sign",
-          "x": 0,
-          "y": 128,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "text",
@@ -1637,7 +1631,13 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 0,
+          "y": 128
         }
       ]
     },

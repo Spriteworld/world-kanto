@@ -476,6 +476,10 @@ import kantoSounds from './sounds.json';
 // Items
 import kantoItems from './items.js';
 
+// Town Map (worlds/_mapbuild/townmap.py)
+import kantoTownMap from './townmap/kanto.json';
+import kantoTownMapImage from './townmap/kanto.png';
+
 // GameDef
 import gameDef from './gameDef.js';
 
@@ -1173,5 +1177,6 @@ registerWorld({
   trainerSprites: kantoTrainerSprites,
   sounds: kantoSounds,
   items: kantoItems,
+  townMap: { data: kantoTownMap, image: kantoTownMapImage },
   gameDef,
 });

@@ -1860,40 +1860,40 @@
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "rattata",
-                    "level": 25
+                    "level": 25,
+                    "species": "rattata"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "rattata",
-                    "level": 25
+                    "level": 25,
+                    "species": "rattata"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "zubat",
-                    "level": 25
+                    "level": 25,
+                    "species": "zubat"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "rattata",
-                    "level": 25
+                    "level": 25,
+                    "species": "rattata"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "ekans",
-                    "level": 25
+                    "level": 25,
+                    "species": "ekans"
                   }
                 }
               ]
@@ -1955,24 +1955,24 @@
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "cubone",
-                    "level": 32
+                    "level": 32,
+                    "species": "cubone"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "drowzee",
-                    "level": 32
+                    "level": 32,
+                    "species": "drowzee"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "marowak",
-                    "level": 32
+                    "level": 32,
+                    "species": "marowak"
                   }
                 }
               ]
@@ -1986,15 +1986,9 @@
           "y": 608
         },
         {
+          "height": 32,
           "id": 3,
           "name": "SilphCoF11W0",
-          "type": "warpLocation",
-          "x": 224,
-          "y": 96,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -2006,18 +2000,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 224,
+          "y": 96
         },
         {
+          "height": 32,
           "id": 4,
           "name": "SilphCoF11Warp0",
-          "type": "warp",
-          "x": 224,
-          "y": 64,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -2034,18 +2028,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 224,
+          "y": 64
         },
         {
+          "height": 32,
           "id": 5,
           "name": "SilphCoF11W1",
-          "type": "warpLocation",
-          "x": 32,
-          "y": 160,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -2057,18 +2051,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 32,
+          "y": 160
         },
         {
+          "height": 32,
           "id": 6,
           "name": "SilphCoF11Warp1",
-          "type": "warp",
-          "x": 64,
-          "y": 160,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -2085,18 +2079,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 64,
+          "y": 160
         },
         {
+          "height": 32,
           "id": 7,
           "name": "SilphCoF11W2",
-          "type": "warpLocation",
-          "x": 416,
-          "y": 128,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -2108,18 +2102,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 416,
+          "y": 128
         },
         {
+          "height": 32,
           "id": 8,
           "name": "SilphCoF11Warp2",
-          "type": "warp",
-          "x": 416,
-          "y": 96,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -2136,18 +2130,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 416,
+          "y": 96
         },
         {
+          "height": 32,
           "id": 9,
           "name": "SilphCoF11Zinc",
-          "type": "item",
-          "x": 512,
-          "y": 576,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "item",
@@ -2159,18 +2153,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "item",
+          "visible": true,
+          "width": 32,
+          "x": 512,
+          "y": 576
         },
         {
+          "height": 32,
           "id": 10,
           "name": "SilphCoF11HiddenRevive",
-          "type": "item",
-          "x": 320,
-          "y": 576,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "hidden",
@@ -2187,18 +2181,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "item",
+          "visible": true,
+          "width": 32,
+          "x": 320,
+          "y": 576
         },
         {
+          "height": 32,
           "id": 11,
           "name": "SilphCoF11WorkerF",
-          "type": "npc",
-          "x": 352,
-          "y": 288,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "overworld-texture",
@@ -2220,18 +2214,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 352,
+          "y": 288
         },
         {
+          "height": 32,
           "id": 12,
           "name": "SilphCoF11Sign",
-          "type": "sign",
-          "x": 256,
-          "y": 32,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "text",
@@ -2243,7 +2237,13 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 256,
+          "y": 32
         }
       ]
     },

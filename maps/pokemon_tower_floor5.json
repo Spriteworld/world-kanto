@@ -2565,8 +2565,8 @@
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "gastly",
-                    "level": 22
+                    "level": 22,
+                    "species": "gastly"
                   }
                 }
               ]
@@ -2628,8 +2628,8 @@
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "haunter",
-                    "level": 23
+                    "level": 23,
+                    "species": "haunter"
                   }
                 }
               ]
@@ -2691,8 +2691,8 @@
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "gastly",
-                    "level": 24
+                    "level": 24,
+                    "species": "gastly"
                   }
                 }
               ]
@@ -2759,8 +2759,8 @@
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "gastly",
-                    "level": 22
+                    "level": 22,
+                    "species": "gastly"
                   }
                 }
               ]
@@ -2774,15 +2774,9 @@
           "y": 512
         },
         {
+          "height": 32,
           "id": 5,
           "name": "PokemonTowerF5W0",
-          "type": "warpLocation",
-          "x": 128,
-          "y": 352,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -2794,18 +2788,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 128,
+          "y": 352
         },
         {
+          "height": 32,
           "id": 6,
           "name": "PokemonTowerF5Warp0",
-          "type": "warp",
-          "x": 128,
-          "y": 320,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -2822,18 +2816,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 128,
+          "y": 320
         },
         {
+          "height": 32,
           "id": 7,
           "name": "PokemonTowerF5W1",
-          "type": "warpLocation",
-          "x": 576,
-          "y": 352,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -2845,18 +2839,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 576,
+          "y": 352
         },
         {
+          "height": 32,
           "id": 8,
           "name": "PokemonTowerF5Warp1",
-          "type": "warp",
-          "x": 576,
-          "y": 320,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -2873,18 +2867,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 576,
+          "y": 320
         },
         {
+          "height": 32,
           "id": 9,
           "name": "PokemonTowerF5Nugget",
-          "type": "item",
-          "x": 192,
-          "y": 512,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "item",
@@ -2896,18 +2890,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "item",
+          "visible": true,
+          "width": 32,
+          "x": 192,
+          "y": 512
         },
         {
+          "height": 32,
           "id": 10,
           "name": "PokemonTowerF5CleanseTag",
-          "type": "item",
-          "x": 352,
-          "y": 288,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "item",
@@ -2919,18 +2913,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "item",
+          "visible": true,
+          "width": 32,
+          "x": 352,
+          "y": 288
         },
         {
+          "height": 32,
           "id": 11,
           "name": "PokemonTowerF5HiddenBigMushroom",
-          "type": "item",
-          "x": 224,
-          "y": 96,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "hidden",
@@ -2947,18 +2941,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "item",
+          "visible": true,
+          "width": 32,
+          "x": 224,
+          "y": 96
         },
         {
+          "height": 32,
           "id": 12,
           "name": "PokemonTowerF5Channeler",
-          "type": "npc",
-          "x": 384,
-          "y": 256,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "overworld-texture",
@@ -2980,7 +2974,13 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 384,
+          "y": 256
         }
       ]
     },
@@ -3050,7 +3050,6 @@
             "propertytype": "encounterTable",
             "type": "class",
             "value": {
-              "name": "POKEMON_TOWER_5F",
               "cave": [
                 {
                   "propertytype": "encounter-pokemon",
@@ -3082,7 +3081,8 @@
                     "species": "cubone"
                   }
                 }
-              ]
+              ],
+              "name": "POKEMON_TOWER_5F"
             }
           }
         ],

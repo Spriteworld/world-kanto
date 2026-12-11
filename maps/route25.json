@@ -3,7 +3,7 @@
   "height": 46,
   "infinite": false,
   "nextlayerid": 6,
-  "nextobjectid": 26,
+  "nextobjectid": 25,
   "orientation": "orthogonal",
   "renderorder": "right-down",
   "tiledversion": "1.12.1",
@@ -15945,90 +15945,8 @@
           "y": 352
         },
         {
-          "height": 0,
-          "id": 10,
-          "name": "Route25Water1",
-          "opacity": 1,
-          "polygon": [
-            {
-              "x": 0,
-              "y": 0
-            },
-            {
-              "x": 672,
-              "y": 0
-            },
-            {
-              "x": 672,
-              "y": -352
-            },
-            {
-              "x": 768,
-              "y": -352
-            },
-            {
-              "x": 768,
-              "y": -320
-            },
-            {
-              "x": 800,
-              "y": -320
-            },
-            {
-              "x": 800,
-              "y": -224
-            },
-            {
-              "x": 864,
-              "y": -224
-            },
-            {
-              "x": 864,
-              "y": -192
-            },
-            {
-              "x": 960,
-              "y": -192
-            },
-            {
-              "x": 960,
-              "y": -160
-            },
-            {
-              "x": 992,
-              "y": -160
-            },
-            {
-              "x": 992,
-              "y": 192
-            },
-            {
-              "x": 0,
-              "y": 192
-            }
-          ],
-          "properties": [
-            {
-              "name": "section",
-              "type": "string",
-              "value": "surf"
-            },
-            {
-              "name": "table-id",
-              "type": "string",
-              "value": "ROUTE_25"
-            }
-          ],
-          "rotation": 0,
-          "type": "encounters",
-          "visible": true,
-          "width": 0,
-          "x": 1120,
-          "y": 640
-        },
-        {
           "height": 96,
-          "id": 11,
+          "id": 10,
           "name": "Route25Water2",
           "opacity": 1,
           "properties": [
@@ -16052,7 +15970,7 @@
         },
         {
           "height": 96,
-          "id": 12,
+          "id": 11,
           "name": "Route25Water3",
           "opacity": 1,
           "properties": [
@@ -16076,7 +15994,7 @@
         },
         {
           "height": 32,
-          "id": 13,
+          "id": 12,
           "name": "Route25Tm43",
           "opacity": 1,
           "properties": [
@@ -16095,7 +16013,7 @@
         },
         {
           "height": 32,
-          "id": 14,
+          "id": 13,
           "name": "Route25CutTree1",
           "opacity": 1,
           "rotation": 0,
@@ -16107,7 +16025,7 @@
         },
         {
           "height": 32,
-          "id": 15,
+          "id": 14,
           "name": "Route25HiddenElixir",
           "opacity": 1,
           "properties": [
@@ -16131,7 +16049,7 @@
         },
         {
           "height": 32,
-          "id": 16,
+          "id": 15,
           "name": "Route25HiddenEther",
           "opacity": 1,
           "properties": [
@@ -16155,7 +16073,7 @@
         },
         {
           "height": 32,
-          "id": 17,
+          "id": 16,
           "name": "Route25HiddenOranBerry",
           "opacity": 1,
           "properties": [
@@ -16179,7 +16097,7 @@
         },
         {
           "height": 32,
-          "id": 18,
+          "id": 17,
           "name": "Route25HiddenBlukBerry",
           "opacity": 1,
           "properties": [
@@ -16203,7 +16121,7 @@
         },
         {
           "height": 32,
-          "id": 19,
+          "id": 18,
           "name": "Route25SeaCottageW0Out",
           "opacity": 1,
           "properties": [
@@ -16227,7 +16145,7 @@
         },
         {
           "height": 32,
-          "id": 20,
+          "id": 19,
           "name": "Route25SeaCottageW0Door",
           "opacity": 1,
           "properties": [
@@ -16256,7 +16174,7 @@
         },
         {
           "height": 32,
-          "id": 21,
+          "id": 20,
           "name": "Route25SeaCottageW1Out",
           "opacity": 1,
           "properties": [
@@ -16280,7 +16198,7 @@
         },
         {
           "height": 32,
-          "id": 22,
+          "id": 21,
           "name": "Route25SeaCottageW2Out",
           "opacity": 1,
           "properties": [
@@ -16304,7 +16222,7 @@
         },
         {
           "height": 32,
-          "id": 23,
+          "id": 22,
           "name": "Route25Beauty",
           "opacity": 1,
           "properties": [
@@ -16338,7 +16256,7 @@
         },
         {
           "height": 32,
-          "id": 24,
+          "id": 23,
           "name": "Route25Man",
           "opacity": 1,
           "properties": [
@@ -16372,7 +16290,7 @@
         },
         {
           "height": 32,
-          "id": 25,
+          "id": 24,
           "name": "Route25Sign",
           "opacity": 1,
           "properties": [

@@ -1,0 +1,245 @@
+[
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "comparison": "neq",
+      "key": "visited_lavender",
+      "then": [
+        {
+          "propertytype": "cmd-spawn_npc",
+          "type": "class",
+          "value": {
+            "anchor": "SSAnneRivalSpawn",
+            "facing": "down",
+            "name": "SSAnneRival",
+            "texture": "gary"
+          }
+        },
+        {
+          "propertytype": "cmd-look-npc",
+          "type": "class",
+          "value": {
+            "direction": "up",
+            "target": "player"
+          }
+        },
+        {
+          "propertytype": "cmd-walk_to_char",
+          "type": "class",
+          "value": {
+            "character1": "SSAnneRival",
+            "character2": "player",
+            "side": "up"
+          }
+        },
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "text": "{rival}: Bonjour!\n{player}!\n\nImagine seeing you here!\n{player}, were you really invited?\n\nSo how's your POK{e}DEX coming?\n\nI already caught 40 kinds, pal.\nDifferent kinds are everywhere.\n\nCrawl around in grassy areas, and\nlook hard for them."
+          }
+        },
+        {
+          "propertytype": "cmd-if_flag",
+          "type": "class",
+          "value": {
+            "comparison": "eq",
+            "key": "rival_has_squirtle",
+            "then": [
+              {
+                "propertytype": "cmd-start_battle",
+                "type": "class",
+                "value": {
+                  "battle-texture": "gary",
+                  "name": "{rival}",
+                  "post_defeat_text": "Humph!\n\nAt least you're raising your\nPOK{e}MON!",
+                  "team": [
+                    {
+                      "propertytype": "trainer-pokemon",
+                      "type": "class",
+                      "value": {
+                        "level": 19,
+                        "species": "pidgeotto"
+                      }
+                    },
+                    {
+                      "propertytype": "trainer-pokemon",
+                      "type": "class",
+                      "value": {
+                        "level": 16,
+                        "species": "raticate"
+                      }
+                    },
+                    {
+                      "propertytype": "trainer-pokemon",
+                      "type": "class",
+                      "value": {
+                        "level": 18,
+                        "species": "kadabra"
+                      }
+                    },
+                    {
+                      "propertytype": "trainer-pokemon",
+                      "type": "class",
+                      "value": {
+                        "level": 20,
+                        "species": "wartortle"
+                      }
+                    }
+                  ],
+                  "type": "trainer",
+                  "use-ai": "trainer"
+                }
+              }
+            ],
+            "value": "true"
+          }
+        },
+        {
+          "propertytype": "cmd-if_flag",
+          "type": "class",
+          "value": {
+            "comparison": "eq",
+            "key": "rival_has_bulbasaur",
+            "then": [
+              {
+                "propertytype": "cmd-start_battle",
+                "type": "class",
+                "value": {
+                  "battle-texture": "gary",
+                  "name": "{rival}",
+                  "post_defeat_text": "Humph!\n\nAt least you're raising your\nPOK{e}MON!",
+                  "team": [
+                    {
+                      "propertytype": "trainer-pokemon",
+                      "type": "class",
+                      "value": {
+                        "level": 19,
+                        "species": "pidgeotto"
+                      }
+                    },
+                    {
+                      "propertytype": "trainer-pokemon",
+                      "type": "class",
+                      "value": {
+                        "level": 16,
+                        "species": "raticate"
+                      }
+                    },
+                    {
+                      "propertytype": "trainer-pokemon",
+                      "type": "class",
+                      "value": {
+                        "level": 18,
+                        "species": "kadabra"
+                      }
+                    },
+                    {
+                      "propertytype": "trainer-pokemon",
+                      "type": "class",
+                      "value": {
+                        "level": 20,
+                        "species": "ivysaur"
+                      }
+                    }
+                  ],
+                  "type": "trainer",
+                  "use-ai": "trainer"
+                }
+              }
+            ],
+            "value": "true"
+          }
+        },
+        {
+          "propertytype": "cmd-if_flag",
+          "type": "class",
+          "value": {
+            "comparison": "eq",
+            "key": "rival_has_charmander",
+            "then": [
+              {
+                "propertytype": "cmd-start_battle",
+                "type": "class",
+                "value": {
+                  "battle-texture": "gary",
+                  "name": "{rival}",
+                  "post_defeat_text": "Humph!\n\nAt least you're raising your\nPOK{e}MON!",
+                  "team": [
+                    {
+                      "propertytype": "trainer-pokemon",
+                      "type": "class",
+                      "value": {
+                        "level": 19,
+                        "species": "pidgeotto"
+                      }
+                    },
+                    {
+                      "propertytype": "trainer-pokemon",
+                      "type": "class",
+                      "value": {
+                        "level": 16,
+                        "species": "raticate"
+                      }
+                    },
+                    {
+                      "propertytype": "trainer-pokemon",
+                      "type": "class",
+                      "value": {
+                        "level": 18,
+                        "species": "kadabra"
+                      }
+                    },
+                    {
+                      "propertytype": "trainer-pokemon",
+                      "type": "class",
+                      "value": {
+                        "level": 20,
+                        "species": "charmeleon"
+                      }
+                    }
+                  ],
+                  "type": "trainer",
+                  "use-ai": "trainer"
+                }
+              }
+            ],
+            "value": "true"
+          }
+        },
+        {
+          "propertytype": "cmd-set_flag",
+          "type": "class",
+          "value": {
+            "key": "defeated_rival_ss_anne",
+            "value": true
+          }
+        },
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "text": "{rival}: I heard there was a CUT\nmaster on board.\n\nBut he was just a seasick old man!\n\nCUT itself is really useful.\nYup, it'll be handy.\n\nYou should go see him, too.\nSmell ya!"
+          }
+        },
+        {
+          "propertytype": "cmd-move_npc",
+          "type": "class",
+          "value": {
+            "anchor": "SSAnneRivalExit",
+            "character": "SSAnneRival"
+          }
+        },
+        {
+          "propertytype": "cmd-remove_npc",
+          "type": "class",
+          "value": {
+            "name": "SSAnneRival"
+          }
+        }
+      ],
+      "value": "true"
+    }
+  }
+]

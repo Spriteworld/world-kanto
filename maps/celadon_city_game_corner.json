@@ -1510,16 +1510,16 @@
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "raticate",
-                    "level": 20
+                    "level": 20,
+                    "species": "raticate"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "zubat",
-                    "level": 20
+                    "level": 20,
+                    "species": "zubat"
                   }
                 }
               ]
@@ -1533,15 +1533,9 @@
           "y": 64
         },
         {
+          "height": 32,
           "id": 2,
           "name": "CeladonCityGameCornerW0",
-          "type": "warpLocation",
-          "x": 288,
-          "y": 384,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -1553,18 +1547,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 288,
+          "y": 384
         },
         {
+          "height": 32,
           "id": 3,
           "name": "CeladonCityGameCornerWarp0",
-          "type": "warp",
-          "x": 288,
-          "y": 416,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -1581,18 +1575,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 288,
+          "y": 416
         },
         {
+          "height": 32,
           "id": 4,
           "name": "CeladonCityGameCornerW1",
-          "type": "warpLocation",
-          "x": 320,
-          "y": 384,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -1604,18 +1598,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 320,
+          "y": 384
         },
         {
+          "height": 32,
           "id": 5,
           "name": "CeladonCityGameCornerWarp1",
-          "type": "warp",
-          "x": 320,
-          "y": 416,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -1632,18 +1626,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 320,
+          "y": 416
         },
         {
+          "height": 32,
           "id": 6,
           "name": "CeladonCityGameCornerW2",
-          "type": "warpLocation",
-          "x": 352,
-          "y": 384,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -1655,18 +1649,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 352,
+          "y": 384
         },
         {
+          "height": 32,
           "id": 7,
           "name": "CeladonCityGameCornerWarp2",
-          "type": "warp",
-          "x": 352,
-          "y": 416,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -1683,18 +1677,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 352,
+          "y": 416
         },
         {
+          "height": 32,
           "id": 8,
           "name": "CeladonCityGameCornerW3",
-          "type": "warpLocation",
-          "x": 448,
-          "y": 64,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -1706,18 +1700,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 448,
+          "y": 64
         },
         {
+          "height": 32,
           "id": 9,
           "name": "CeladonCityGameCornerWarp3",
-          "type": "warp",
-          "x": 480,
-          "y": 64,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -1734,18 +1728,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 480,
+          "y": 64
         },
         {
+          "height": 32,
           "id": 10,
           "name": "CeladonCityGameCornerHiddenNone",
-          "type": "item",
-          "x": 64,
-          "y": 128,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "hidden",
@@ -1762,18 +1756,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "item",
+          "visible": true,
+          "width": 32,
+          "x": 64,
+          "y": 128
         },
         {
+          "height": 32,
           "id": 11,
           "name": "CeladonCityGameCornerHiddenNone2",
-          "type": "item",
-          "x": 96,
-          "y": 256,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "hidden",
@@ -1790,18 +1784,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "item",
+          "visible": true,
+          "width": 32,
+          "x": 96,
+          "y": 256
         },
         {
+          "height": 32,
           "id": 12,
           "name": "CeladonCityGameCornerHiddenNone3",
-          "type": "item",
-          "x": 64,
-          "y": 352,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "hidden",
@@ -1818,18 +1812,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "item",
+          "visible": true,
+          "width": 32,
+          "x": 64,
+          "y": 352
         },
         {
+          "height": 32,
           "id": 13,
           "name": "CeladonCityGameCornerHiddenNone4",
-          "type": "item",
-          "x": 192,
-          "y": 384,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "hidden",
@@ -1846,18 +1840,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "item",
+          "visible": true,
+          "width": 32,
+          "x": 192,
+          "y": 384
         },
         {
+          "height": 32,
           "id": 14,
           "name": "CeladonCityGameCornerHiddenNone5",
-          "type": "item",
-          "x": 288,
-          "y": 288,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "hidden",
@@ -1874,18 +1868,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "item",
+          "visible": true,
+          "width": 32,
+          "x": 288,
+          "y": 288
         },
         {
+          "height": 32,
           "id": 15,
           "name": "CeladonCityGameCornerHiddenNone6",
-          "type": "item",
-          "x": 256,
-          "y": 160,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "hidden",
@@ -1902,18 +1896,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "item",
+          "visible": true,
+          "width": 32,
+          "x": 256,
+          "y": 160
         },
         {
+          "height": 32,
           "id": 16,
           "name": "CeladonCityGameCornerHiddenNone7",
-          "type": "item",
-          "x": 320,
-          "y": 128,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "hidden",
@@ -1930,18 +1924,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "item",
+          "visible": true,
+          "width": 32,
+          "x": 320,
+          "y": 128
         },
         {
+          "height": 32,
           "id": 17,
           "name": "CeladonCityGameCornerHiddenNone8",
-          "type": "item",
-          "x": 416,
-          "y": 96,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "hidden",
@@ -1958,18 +1952,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "item",
+          "visible": true,
+          "width": 32,
+          "x": 416,
+          "y": 96
         },
         {
+          "height": 32,
           "id": 18,
           "name": "CeladonCityGameCornerHiddenNone9",
-          "type": "item",
-          "x": 480,
-          "y": 160,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "hidden",
@@ -1986,18 +1980,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "item",
+          "visible": true,
+          "width": 32,
+          "x": 480,
+          "y": 160
         },
         {
+          "height": 32,
           "id": 19,
           "name": "CeladonCityGameCornerHiddenNone10",
-          "type": "item",
-          "x": 544,
-          "y": 160,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "hidden",
@@ -2014,18 +2008,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "item",
+          "visible": true,
+          "width": 32,
+          "x": 544,
+          "y": 160
         },
         {
+          "height": 32,
           "id": 20,
           "name": "CeladonCityGameCornerHiddenNone11",
-          "type": "item",
-          "x": 480,
-          "y": 416,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "hidden",
@@ -2042,18 +2036,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "item",
+          "visible": true,
+          "width": 32,
+          "x": 480,
+          "y": 416
         },
         {
+          "height": 32,
           "id": 21,
           "name": "CeladonCityGameCornerHiddenNone12",
-          "type": "item",
-          "x": 384,
-          "y": 384,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "hidden",
@@ -2070,18 +2064,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "item",
+          "visible": true,
+          "width": 32,
+          "x": 384,
+          "y": 384
         },
         {
+          "height": 32,
           "id": 22,
           "name": "CeladonCityGameCornerWorkerF",
-          "type": "npc",
-          "x": 128,
-          "y": 64,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "overworld-texture",
@@ -2103,18 +2097,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 128,
+          "y": 64
         },
         {
+          "height": 32,
           "id": 23,
           "name": "CeladonCityGameCornerBaldingMan",
-          "type": "npc",
-          "x": 32,
-          "y": 192,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "overworld-texture",
@@ -2136,18 +2130,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 32,
+          "y": 192
         },
         {
+          "height": 32,
           "id": 24,
           "name": "CeladonCityGameCornerWoman2",
-          "type": "npc",
-          "x": 32,
-          "y": 256,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "overworld-texture",
@@ -2169,18 +2163,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 32,
+          "y": 256
         },
         {
+          "height": 32,
           "id": 25,
           "name": "CeladonCityGameCornerFisher",
-          "type": "npc",
-          "x": 128,
-          "y": 224,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "overworld-texture",
@@ -2202,18 +2196,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 128,
+          "y": 224
         },
         {
+          "height": 32,
           "id": 26,
           "name": "CeladonCityGameCornerGymGuy",
-          "type": "npc",
-          "x": 224,
-          "y": 320,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "overworld-texture",
@@ -2235,18 +2229,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 224,
+          "y": 320
         },
         {
+          "height": 32,
           "id": 27,
           "name": "CeladonCityGameCornerWoman1",
-          "type": "npc",
-          "x": 224,
-          "y": 256,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "overworld-texture",
@@ -2268,18 +2262,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 224,
+          "y": 256
         },
         {
+          "height": 32,
           "id": 28,
           "name": "CeladonCityGameCornerOldMan2",
-          "type": "npc",
-          "x": 320,
-          "y": 288,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "overworld-texture",
@@ -2301,18 +2295,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 320,
+          "y": 288
         },
         {
+          "height": 32,
           "id": 29,
           "name": "CeladonCityGameCornerScientist",
-          "type": "npc",
-          "x": 416,
-          "y": 224,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "overworld-texture",
@@ -2334,18 +2328,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 416,
+          "y": 224
         },
         {
+          "height": 32,
           "id": 30,
           "name": "CeladonCityGameCornerGentleman",
-          "type": "npc",
-          "x": 512,
-          "y": 320,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "overworld-texture",
@@ -2367,18 +2361,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 512,
+          "y": 320
         },
         {
+          "height": 32,
           "id": 31,
           "name": "CeladonCityGameCornerSign",
-          "type": "sign",
-          "x": 160,
-          "y": 256,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "text",
@@ -2390,18 +2384,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 160,
+          "y": 256
         },
         {
+          "height": 32,
           "id": 32,
           "name": "CeladonCityGameCornerSign2",
-          "type": "sign",
-          "x": 384,
-          "y": 256,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "text",
@@ -2413,18 +2407,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 384,
+          "y": 256
         },
         {
+          "height": 32,
           "id": 33,
           "name": "CeladonCityGameCornerSign3",
-          "type": "sign",
-          "x": 544,
-          "y": 192,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "text",
@@ -2436,7 +2430,13 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 544,
+          "y": 192
         }
       ]
     },

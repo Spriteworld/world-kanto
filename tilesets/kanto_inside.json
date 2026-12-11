@@ -572,16 +572,6 @@
    ]
   },
   {
-   "id": 56,
-   "properties": [
-    {
-     "name": "ge_collide",
-     "type": "bool",
-     "value": true
-    }
-   ]
-  },
-  {
    "id": 57,
    "properties": [
     {
@@ -31183,6 +31173,16 @@
      "name": "ge_collide",
      "type": "bool",
      "value": false
+    }
+   ]
+  },
+  {
+   "id": 3081,
+   "properties": [
+    {
+     "name": "ge_collide",
+     "type": "bool",
+     "value": true
     }
    ]
   }

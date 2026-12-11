@@ -2047,48 +2047,48 @@
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "koffing",
                     "level": 37,
                     "move1": "Self-Destruct",
                     "move2": "Sludge",
                     "move3": "Smokescreen",
-                    "move4": "Toxic"
+                    "move4": "Toxic",
+                    "species": "koffing"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "muk",
                     "level": 39,
                     "move1": "Minimize",
                     "move2": "Sludge",
                     "move3": "Acid Armor",
-                    "move4": "Toxic"
+                    "move4": "Toxic",
+                    "species": "muk"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "koffing",
                     "level": 37,
                     "move1": "Self-Destruct",
                     "move2": "Sludge",
                     "move3": "Smokescreen",
-                    "move4": "Toxic"
+                    "move4": "Toxic",
+                    "species": "koffing"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "weezing",
                     "level": 43,
                     "move1": "Tackle",
                     "move2": "Sludge",
                     "move3": "Smokescreen",
-                    "move4": "Toxic"
+                    "move4": "Toxic",
+                    "species": "weezing"
                   }
                 }
               ]
@@ -2547,16 +2547,16 @@
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "sandslash",
-                    "level": 34
+                    "level": 34,
+                    "species": "sandslash"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "arbok",
-                    "level": 34
+                    "level": 34,
+                    "species": "arbok"
                   }
                 }
               ]
@@ -2570,15 +2570,9 @@
           "y": 192
         },
         {
+          "height": 32,
           "id": 10,
           "name": "FushsiaGymGymGuy",
-          "type": "npc",
-          "x": 352,
-          "y": 608,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "overworld-texture",
@@ -2600,18 +2594,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 352,
+          "y": 608
         },
         {
+          "height": 32,
           "id": 11,
           "name": "FushsiaGymSign",
-          "type": "sign",
-          "x": 128,
-          "y": 640,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "text",
@@ -2623,18 +2617,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 128,
+          "y": 640
         },
         {
+          "height": 32,
           "id": 12,
           "name": "FushsiaGymSign2",
-          "type": "sign",
-          "x": 320,
-          "y": 640,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "text",
@@ -2646,7 +2640,13 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 320,
+          "y": 640
         }
       ]
     }

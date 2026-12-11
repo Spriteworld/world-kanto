@@ -2384,36 +2384,36 @@
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "voltorb",
                     "level": 21,
                     "move1": "Sonic Boom",
                     "move2": "Tackle",
                     "move3": "Screech",
-                    "move4": "Shock Wave"
+                    "move4": "Shock Wave",
+                    "species": "voltorb"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "pikachu",
                     "level": 18,
                     "move1": "Quick Attack",
                     "move2": "Thunder Wave",
                     "move3": "Double Team",
-                    "move4": "Shock Wave"
+                    "move4": "Shock Wave",
+                    "species": "pikachu"
                   }
                 },
                 {
                   "propertytype": "trainer-pokemon",
                   "type": "class",
                   "value": {
-                    "species": "raichu",
                     "level": 24,
                     "move1": "Quick Attack",
                     "move2": "Thunder Wave",
                     "move3": "Double Team",
-                    "move4": "Shock Wave"
+                    "move4": "Shock Wave",
+                    "species": "raichu"
                   }
                 }
               ]
@@ -2648,15 +2648,9 @@
           "y": 256
         },
         {
+          "height": 32,
           "id": 25,
           "name": "VermilionGymGymGuy",
-          "type": "npc",
-          "x": 128,
-          "y": 544,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "overworld-texture",
@@ -2678,18 +2672,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 128,
+          "y": 544
         },
         {
+          "height": 32,
           "id": 26,
           "name": "VermilionGymSign",
-          "type": "sign",
-          "x": 96,
-          "y": 544,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "text",
@@ -2701,18 +2695,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 96,
+          "y": 544
         },
         {
+          "height": 32,
           "id": 27,
           "name": "VermilionGymSign2",
-          "type": "sign",
-          "x": 224,
-          "y": 544,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "text",
@@ -2724,7 +2718,13 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 224,
+          "y": 544
         }
       ],
       "opacity": 1,

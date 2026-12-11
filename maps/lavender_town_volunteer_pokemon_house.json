@@ -652,15 +652,9 @@
       "y": 0,
       "objects": [
         {
+          "height": 32,
           "id": 1,
           "name": "LavenderTownVolunteerPokemonHouseW0",
-          "type": "warpLocation",
-          "x": 96,
-          "y": 192,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -672,18 +666,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 96,
+          "y": 192
         },
         {
+          "height": 32,
           "id": 2,
           "name": "LavenderTownVolunteerPokemonHouseWarp0",
-          "type": "warp",
-          "x": 96,
-          "y": 224,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -700,18 +694,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 96,
+          "y": 224
         },
         {
+          "height": 32,
           "id": 3,
           "name": "LavenderTownVolunteerPokemonHouseW1",
-          "type": "warpLocation",
-          "x": 128,
-          "y": 192,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -723,18 +717,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 128,
+          "y": 192
         },
         {
+          "height": 32,
           "id": 4,
           "name": "LavenderTownVolunteerPokemonHouseWarp1",
-          "type": "warp",
-          "x": 128,
-          "y": 224,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -751,18 +745,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 128,
+          "y": 224
         },
         {
+          "height": 32,
           "id": 5,
           "name": "LavenderTownVolunteerPokemonHouseW2",
-          "type": "warpLocation",
-          "x": 160,
-          "y": 192,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp-dir",
@@ -774,18 +768,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 160,
+          "y": 192
         },
         {
+          "height": 32,
           "id": 6,
           "name": "LavenderTownVolunteerPokemonHouseWarp2",
-          "type": "warp",
-          "x": 160,
-          "y": 224,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "warp",
@@ -802,18 +796,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 160,
+          "y": 224
         },
         {
+          "height": 32,
           "id": 7,
           "name": "LavenderTownVolunteerPokemonHouseNidorino",
-          "type": "pkmn",
-          "x": 32,
-          "y": 128,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "texture",
@@ -840,18 +834,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "pkmn",
+          "visible": true,
+          "width": 32,
+          "x": 32,
+          "y": 128
         },
         {
+          "height": 32,
           "id": 8,
           "name": "LavenderTownVolunteerPokemonHousePsyduck",
-          "type": "pkmn",
-          "x": 288,
-          "y": 192,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "texture",
@@ -873,18 +867,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "pkmn",
+          "visible": true,
+          "width": 32,
+          "x": 288,
+          "y": 192
         },
         {
+          "height": 32,
           "id": 9,
           "name": "LavenderTownVolunteerPokemonHouseLittleBoy",
-          "type": "npc",
-          "x": 288,
-          "y": 160,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "overworld-texture",
@@ -906,18 +900,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 288,
+          "y": 160
         },
         {
+          "height": 32,
           "id": 10,
           "name": "LavenderTownVolunteerPokemonHouseYoungster",
-          "type": "npc",
-          "x": 96,
-          "y": 160,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "overworld-texture",
@@ -944,18 +938,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 96,
+          "y": 160
         },
         {
+          "height": 32,
           "id": 11,
           "name": "LavenderTownVolunteerPokemonHouseLittleGirl",
-          "type": "npc",
-          "x": 224,
-          "y": 64,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "overworld-texture",
@@ -982,18 +976,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 224,
+          "y": 64
         },
         {
+          "height": 32,
           "id": 12,
           "name": "LavenderTownVolunteerPokemonHouseSign",
-          "type": "sign",
-          "x": 160,
-          "y": 128,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "text",
@@ -1005,18 +999,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 160,
+          "y": 128
         },
         {
+          "height": 32,
           "id": 13,
           "name": "LavenderTownVolunteerPokemonHouseSign2",
-          "type": "sign",
-          "x": 96,
-          "y": 32,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "text",
@@ -1028,18 +1022,18 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 96,
+          "y": 32
         },
         {
+          "height": 32,
           "id": 14,
           "name": "LavenderTownVolunteerPokemonHouseSign3",
-          "type": "sign",
-          "x": 128,
-          "y": 32,
-          "width": 32,
-          "height": 32,
-          "rotation": 0,
-          "visible": true,
           "properties": [
             {
               "name": "text",
@@ -1051,7 +1045,13 @@
               "type": "bool",
               "value": true
             }
-          ]
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 128,
+          "y": 32
         }
       ]
     },
