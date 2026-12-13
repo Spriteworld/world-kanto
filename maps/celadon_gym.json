@@ -1535,6 +1535,28 @@
               "value": "You are cataloging POK{e}MON?\nI must say I'm impressed.\nI would never collect POK{e}MON if\nthey were unattractive."
             },
             {
+              "name": "trainer-items",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "inventory-entry",
+                  "type": "class",
+                  "value": {
+                    "name": "hyper_potion",
+                    "qty": 1
+                  }
+                },
+                {
+                  "propertytype": "inventory-entry",
+                  "type": "class",
+                  "value": {
+                    "name": "full_heal",
+                    "qty": 1
+                  }
+                }
+              ]
+            },
+            {
               "name": "trainer-name",
               "type": "string",
               "value": "Erika"
@@ -1992,6 +2014,20 @@
               "name": "text-post-defeat",
               "type": "string",
               "value": "I didn't bring my best POK{e}MON.\nWait until next time!"
+            },
+            {
+              "name": "trainer-items",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "inventory-entry",
+                  "type": "class",
+                  "value": {
+                    "name": "super_potion",
+                    "qty": 1
+                  }
+                }
+              ]
             },
             {
               "name": "trainer-name",

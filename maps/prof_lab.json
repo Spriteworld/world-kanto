@@ -1462,7 +1462,7 @@
         {
           "height": 32,
           "id": 12,
-          "name": "Daisy",
+          "name": "aide3",
           "opacity": 1,
           "properties": [
             {
@@ -1477,87 +1477,24 @@
               "value": true
             },
             {
+              "name": "move-radius",
+              "type": "int",
+              "value": 4
+            },
+            {
+              "name": "move-rate",
+              "type": "int",
+              "value": 1800
+            },
+            {
               "name": "overworld-texture",
               "type": "string",
-              "value": "daisy"
+              "value": "psychic_f"
             },
             {
-              "name": "script",
-              "type": "list",
-              "value": [
-                {
-                  "propertytype": "cmd-if_has_item",
-                  "type": "class",
-                  "value": {
-                    "else": [
-                      {
-                        "propertytype": "cmd-if_flag",
-                        "type": "class",
-                        "value": {
-                          "else": [
-                            {
-                              "propertytype": "cmd-text",
-                              "type": "class",
-                              "value": {
-                                "text": "PROF. OAK may not look like much,\nbut he's the authority on POK{e}MON.\nMany POK{e}MON TRAINERS hold him in\nhigh regard."
-                              }
-                            }
-                          ],
-                          "key": "has_pokedex",
-                          "then": [
-                            {
-                              "propertytype": "cmd-text",
-                              "type": "class",
-                              "value": {
-                                "text": "Grandpa asked you to run an\nerrand? Here, this will help you!"
-                              }
-                            },
-                            {
-                              "propertytype": "cmd-give_item",
-                              "type": "class",
-                              "value": {
-                                "item": {
-                                  "item": "town_map"
-                                }
-                              }
-                            },
-                            {
-                              "propertytype": "cmd-text",
-                              "type": "class",
-                              "value": {
-                                "text": "{player} received a TOWN MAP\nfrom DAISY."
-                              }
-                            },
-                            {
-                              "propertytype": "cmd-text",
-                              "type": "class",
-                              "value": {
-                                "text": "Use the TOWN MAP to find out\nwhere you are."
-                              }
-                            }
-                          ],
-                          "value": "true"
-                        }
-                      }
-                    ],
-                    "item": "town_map",
-                    "then": [
-                      {
-                        "propertytype": "cmd-text",
-                        "type": "class",
-                        "value": {
-                          "text": "Use the TOWN MAP to find out\nwhere you are."
-                        }
-                      }
-                    ]
-                  }
-                }
-              ]
-            },
-            {
-              "name": "script-repeatable",
-              "type": "bool",
-              "value": true
+              "name": "text",
+              "type": "string",
+              "value": "PROF. OAK may not look like much,\nbut he's the authority on POK{e}MON.\n\nMany POK{e}MON TRAINERS hold him in\nhigh regard."
             }
           ],
           "rotation": 0,

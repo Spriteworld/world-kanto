@@ -2372,6 +2372,28 @@
               "value": "A little word of advice, kid!\n\nElectricity is sure powerful!\n\nBut, it's useless against GROUND-\ntype POK{e}MON!"
             },
             {
+              "name": "trainer-items",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "inventory-entry",
+                  "type": "class",
+                  "value": {
+                    "name": "super_potion",
+                    "qty": 1
+                  }
+                },
+                {
+                  "propertytype": "inventory-entry",
+                  "type": "class",
+                  "value": {
+                    "name": "full_heal",
+                    "qty": 1
+                  }
+                }
+              ]
+            },
+            {
               "name": "trainer-name",
               "type": "string",
               "value": "Lt. Surge"

@@ -264,10 +264,13 @@ class Trainers:
             g = lambda k: (re.search(r'\.' + k + r'\s*=\s*([^\n]+?),?\n', body) or [None, None])[1]
             name = re.search(r'\.trainerName\s*=\s*_\("(.*)"\)', body)
             party = re.search(r'\.party\s*=\s*\w+\((\w+)\)', body)
+            items = re.search(r'\.items\s*=\s*\{([^}]*)\}', body)
             self.info[m.group(1)] = {
                 'class': g('trainerClass'), 'pic': g('trainerPic'),
                 'name': name.group(1) if name else '', 'double': 'TRUE' in (g('doubleBattle') or ''),
                 'party': self.parties.get(party.group(1), []) if party else [],
+                'items': [x.strip() for x in items.group(1).split(',')
+                          if x.strip() not in ('', 'ITEM_NONE')] if items else [],
             }
 
     def team(self, const):
@@ -280,6 +283,18 @@ class Trainers:
             for i, mv in enumerate(mon.get('moves', [])[:4]):
                 v[f'move{i + 1}'] = move_name(mv)
             out.append({'propertytype': 'trainer-pokemon', 'type': 'class', 'value': v})
+        return out
+
+    def items(self, const):
+        """The trainer's battle items (trainers.h `.items`, used by the enemy AI) as an inventory-entry list
+        for `trainer-items` / start_battle `items`: one entry per item, in order, repeats counted."""
+        out = []
+        for it in self.info.get(const, {}).get('items', []):
+            iid = item_id(it)
+            if out and out[-1]['value']['name'] == iid:
+                out[-1]['value']['qty'] += 1
+            else:
+                out.append({'propertytype': 'inventory-entry', 'type': 'class', 'value': {'name': iid, 'qty': 1}})
         return out
 
 

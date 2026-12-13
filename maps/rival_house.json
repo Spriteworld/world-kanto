@@ -941,9 +941,101 @@
               "value": "gary_sister"
             },
             {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_has_item",
+                  "type": "class",
+                  "value": {
+                    "else": [
+                      {
+                        "propertytype": "cmd-if_flag",
+                        "type": "class",
+                        "value": {
+                          "else": [
+                            {
+                              "propertytype": "cmd-if_flag",
+                              "type": "class",
+                              "value": {
+                                "else": [
+                                  {
+                                    "propertytype": "cmd-text",
+                                    "type": "class",
+                                    "value": {
+                                      "text": "DAISY: Hi, {player}!\n\nMy brother, {rival}, is out at\nGrandpa's LAB."
+                                    }
+                                  }
+                                ],
+                                "key": "has_pokemon",
+                                "then": [
+                                  {
+                                    "propertytype": "cmd-text",
+                                    "type": "class",
+                                    "value": {
+                                      "text": "DAISY: {player}, I heard you had\na battle against {rival}.\n\nI wish I'd seen that!"
+                                    }
+                                  }
+                                ],
+                                "value": "true"
+                              }
+                            }
+                          ],
+                          "key": "has_pokedex",
+                          "then": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "text": "Grandpa asked you to run an\nerrand?\n\nGee, that's lazy of him.\nHere, this will help you."
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-give_item",
+                              "type": "class",
+                              "value": {
+                                "item": {
+                                  "item": "town_map"
+                                }
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "text": "{player} received a TOWN MAP\nfrom DAISY."
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "text": "You can use the TOWN MAP to find\nout where you are, or check the\nnames of places."
+                              }
+                            }
+                          ],
+                          "value": "true"
+                        }
+                      }
+                    ],
+                    "item": "town_map",
+                    "then": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "text": "DAISY: Just like people, POK{e}MON\nare living things.\n\nWhen they get tired, please give\nthem a rest."
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
               "name": "script-repeatable",
               "type": "bool",
-              "value": false
+              "value": true
             }
           ],
           "rotation": 0,

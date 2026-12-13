@@ -3215,7 +3215,7 @@
                 {
                  "height":32,
                  "id":20,
-                 "name":"Daisy",
+                 "name":"aide3",
                  "opacity":1,
                  "properties":[
                         {
@@ -3230,91 +3230,24 @@
                          "value":true
                         }, 
                         {
+                         "name":"move-radius",
+                         "type":"int",
+                         "value":4
+                        }, 
+                        {
+                         "name":"move-rate",
+                         "type":"int",
+                         "value":1800
+                        }, 
+                        {
                          "name":"overworld-texture",
                          "type":"string",
-                         "value":"daisy"
+                         "value":"psychic_f"
                         }, 
                         {
-                         "name":"script",
-                         "type":"list",
-                         "value":[
-                                {
-                                 "propertytype":"cmd-if_has_item",
-                                 "type":"class",
-                                 "value":
-                                    {
-                                     "else":[
-                                            {
-                                             "propertytype":"cmd-if_flag",
-                                             "type":"class",
-                                             "value":
-                                                {
-                                                 "else":[
-                                                        {
-                                                         "propertytype":"cmd-text",
-                                                         "type":"class",
-                                                         "value":
-                                                            {
-                                                             "text":"PROF. OAK may not look like much,\nbut he's the authority on POK{e}MON.\nMany POK{e}MON TRAINERS hold him in\nhigh regard."
-                                                            }
-                                                        }],
-                                                 "key":"has_pokedex",
-                                                 "then":[
-                                                        {
-                                                         "propertytype":"cmd-text",
-                                                         "type":"class",
-                                                         "value":
-                                                            {
-                                                             "text":"Grandpa asked you to run an\nerrand? Here, this will help you!"
-                                                            }
-                                                        }, 
-                                                        {
-                                                         "propertytype":"cmd-give_item",
-                                                         "type":"class",
-                                                         "value":
-                                                            {
-                                                             "item":
-                                                                {
-                                                                 "item":"town_map"
-                                                                }
-                                                            }
-                                                        }, 
-                                                        {
-                                                         "propertytype":"cmd-text",
-                                                         "type":"class",
-                                                         "value":
-                                                            {
-                                                             "text":"{player} received a TOWN MAP\nfrom DAISY."
-                                                            }
-                                                        }, 
-                                                        {
-                                                         "propertytype":"cmd-text",
-                                                         "type":"class",
-                                                         "value":
-                                                            {
-                                                             "text":"Use the TOWN MAP to find out\nwhere you are."
-                                                            }
-                                                        }],
-                                                 "value":"true"
-                                                }
-                                            }],
-                                     "item":"town_map",
-                                     "then":[
-                                            {
-                                             "propertytype":"cmd-text",
-                                             "type":"class",
-                                             "value":
-                                                {
-                                                 "text":"Use the TOWN MAP to find out\nwhere you are."
-                                                }
-                                            }]
-                                    }
-                                }]
-                        }, 
-                        {
-                         "name":"script-repeatable",
-                         "type":"bool",
-                         "value":true
+                         "name":"text",
+                         "type":"string",
+                         "value":"PROF. OAK may not look like much,\nbut he's the authority on POK{e}MON.\n\nMany POK{e}MON TRAINERS hold him in\nhigh regard."
                         }],
                  "rotation":0,
                  "type":"npc",
@@ -3648,9 +3581,105 @@
                          "value":"gary_sister"
                         }, 
                         {
+                         "name":"script",
+                         "type":"list",
+                         "value":[
+                                {
+                                 "propertytype":"cmd-if_has_item",
+                                 "type":"class",
+                                 "value":
+                                    {
+                                     "else":[
+                                            {
+                                             "propertytype":"cmd-if_flag",
+                                             "type":"class",
+                                             "value":
+                                                {
+                                                 "else":[
+                                                        {
+                                                         "propertytype":"cmd-if_flag",
+                                                         "type":"class",
+                                                         "value":
+                                                            {
+                                                             "else":[
+                                                                    {
+                                                                     "propertytype":"cmd-text",
+                                                                     "type":"class",
+                                                                     "value":
+                                                                        {
+                                                                         "text":"DAISY: Hi, {player}!\n\nMy brother, {rival}, is out at\nGrandpa's LAB."
+                                                                        }
+                                                                    }],
+                                                             "key":"has_pokemon",
+                                                             "then":[
+                                                                    {
+                                                                     "propertytype":"cmd-text",
+                                                                     "type":"class",
+                                                                     "value":
+                                                                        {
+                                                                         "text":"DAISY: {player}, I heard you had\na battle against {rival}.\n\nI wish I'd seen that!"
+                                                                        }
+                                                                    }],
+                                                             "value":"true"
+                                                            }
+                                                        }],
+                                                 "key":"has_pokedex",
+                                                 "then":[
+                                                        {
+                                                         "propertytype":"cmd-text",
+                                                         "type":"class",
+                                                         "value":
+                                                            {
+                                                             "text":"Grandpa asked you to run an\nerrand?\n\nGee, that's lazy of him.\nHere, this will help you."
+                                                            }
+                                                        }, 
+                                                        {
+                                                         "propertytype":"cmd-give_item",
+                                                         "type":"class",
+                                                         "value":
+                                                            {
+                                                             "item":
+                                                                {
+                                                                 "item":"town_map"
+                                                                }
+                                                            }
+                                                        }, 
+                                                        {
+                                                         "propertytype":"cmd-text",
+                                                         "type":"class",
+                                                         "value":
+                                                            {
+                                                             "text":"{player} received a TOWN MAP\nfrom DAISY."
+                                                            }
+                                                        }, 
+                                                        {
+                                                         "propertytype":"cmd-text",
+                                                         "type":"class",
+                                                         "value":
+                                                            {
+                                                             "text":"You can use the TOWN MAP to find\nout where you are, or check the\nnames of places."
+                                                            }
+                                                        }],
+                                                 "value":"true"
+                                                }
+                                            }],
+                                     "item":"town_map",
+                                     "then":[
+                                            {
+                                             "propertytype":"cmd-text",
+                                             "type":"class",
+                                             "value":
+                                                {
+                                                 "text":"DAISY: Just like people, POK{e}MON\nare living things.\n\nWhen they get tired, please give\nthem a rest."
+                                                }
+                                            }]
+                                    }
+                                }]
+                        }, 
+                        {
                          "name":"script-repeatable",
                          "type":"bool",
-                         "value":false
+                         "value":true
                         }],
                  "rotation":0,
                  "type":"npc",
@@ -5073,6 +5102,20 @@
                          "value":"TM03 teaches WATER PULSE.\n\nUse it on an aquatic POK{e}MON!"
                         }, 
                         {
+                         "name":"trainer-items",
+                         "type":"list",
+                         "value":[
+                                {
+                                 "propertytype":"inventory-entry",
+                                 "type":"class",
+                                 "value":
+                                    {
+                                     "name":"super_potion",
+                                     "qty":1
+                                    }
+                                }]
+                        }, 
+                        {
                          "name":"trainer-name",
                          "type":"string",
                          "value":"Misty"
@@ -5351,6 +5394,29 @@
                          "name":"text-post-defeat",
                          "type":"string",
                          "value":"A little word of advice, kid!\n\nElectricity is sure powerful!\n\nBut, it's useless against GROUND-\ntype POK{e}MON!"
+                        }, 
+                        {
+                         "name":"trainer-items",
+                         "type":"list",
+                         "value":[
+                                {
+                                 "propertytype":"inventory-entry",
+                                 "type":"class",
+                                 "value":
+                                    {
+                                     "name":"super_potion",
+                                     "qty":1
+                                    }
+                                }, 
+                                {
+                                 "propertytype":"inventory-entry",
+                                 "type":"class",
+                                 "value":
+                                    {
+                                     "name":"full_heal",
+                                     "qty":1
+                                    }
+                                }]
                         }, 
                         {
                          "name":"trainer-name",
@@ -5720,6 +5786,29 @@
                          "name":"text-post-defeat",
                          "type":"string",
                          "value":"You are cataloging POK{e}MON?\nI must say I'm impressed.\nI would never collect POK{e}MON if\nthey were unattractive."
+                        }, 
+                        {
+                         "name":"trainer-items",
+                         "type":"list",
+                         "value":[
+                                {
+                                 "propertytype":"inventory-entry",
+                                 "type":"class",
+                                 "value":
+                                    {
+                                     "name":"hyper_potion",
+                                     "qty":1
+                                    }
+                                }, 
+                                {
+                                 "propertytype":"inventory-entry",
+                                 "type":"class",
+                                 "value":
+                                    {
+                                     "name":"full_heal",
+                                     "qty":1
+                                    }
+                                }]
                         }, 
                         {
                          "name":"trainer-name",
@@ -6183,6 +6272,20 @@
                          "value":"I didn't bring my best POK{e}MON.\nWait until next time!"
                         }, 
                         {
+                         "name":"trainer-items",
+                         "type":"list",
+                         "value":[
+                                {
+                                 "propertytype":"inventory-entry",
+                                 "type":"class",
+                                 "value":
+                                    {
+                                     "name":"super_potion",
+                                     "qty":1
+                                    }
+                                }]
+                        }, 
+                        {
                          "name":"trainer-name",
                          "type":"string",
                          "value":"Mary"
@@ -6356,6 +6459,29 @@
                          "name":"text-post-defeat",
                          "type":"string",
                          "value":"When afflicted by TOXIC, a POK{e}MON\nsuffers more and more.\nIt suffers worsening damage as the\nbattle wears on!\nIt will surely terrorize foes!"
+                        }, 
+                        {
+                         "name":"trainer-items",
+                         "type":"list",
+                         "value":[
+                                {
+                                 "propertytype":"inventory-entry",
+                                 "type":"class",
+                                 "value":
+                                    {
+                                     "name":"hyper_potion",
+                                     "qty":2
+                                    }
+                                }, 
+                                {
+                                 "propertytype":"inventory-entry",
+                                 "type":"class",
+                                 "value":
+                                    {
+                                     "name":"full_heal",
+                                     "qty":1
+                                    }
+                                }]
                         }, 
                         {
                          "name":"trainer-name",
@@ -6912,6 +7038,29 @@
                          "name":"text-post-defeat",
                          "type":"string",
                          "value":"TM04 is CALM MIND.\n\nIt makes the POK{e}MON concentrate\nto raise both SP. ATK and SP. DEF."
+                        }, 
+                        {
+                         "name":"trainer-items",
+                         "type":"list",
+                         "value":[
+                                {
+                                 "propertytype":"inventory-entry",
+                                 "type":"class",
+                                 "value":
+                                    {
+                                     "name":"hyper_potion",
+                                     "qty":2
+                                    }
+                                }, 
+                                {
+                                 "propertytype":"inventory-entry",
+                                 "type":"class",
+                                 "value":
+                                    {
+                                     "name":"full_heal",
+                                     "qty":1
+                                    }
+                                }]
                         }, 
                         {
                          "name":"trainer-name",
@@ -7515,6 +7664,29 @@
                          "name":"text-post-defeat",
                          "type":"string",
                          "value":"TM38 contains FIRE BLAST.\nTeach it to FIRE-type POK{e}MON.\nVULPIX or CHARMELEON would be\nideal for that move."
+                        }, 
+                        {
+                         "name":"trainer-items",
+                         "type":"list",
+                         "value":[
+                                {
+                                 "propertytype":"inventory-entry",
+                                 "type":"class",
+                                 "value":
+                                    {
+                                     "name":"hyper_potion",
+                                     "qty":2
+                                    }
+                                }, 
+                                {
+                                 "propertytype":"inventory-entry",
+                                 "type":"class",
+                                 "value":
+                                    {
+                                     "name":"full_heal",
+                                     "qty":1
+                                    }
+                                }]
                         }, 
                         {
                          "name":"trainer-name",
@@ -8138,6 +8310,29 @@
                          "value":"Having lost in this fashion,\nI can't face my followers.\nI have betrayed their trust.\n\nAs of today, TEAM ROCKET is\nfinished forever!\nAs for myself, I shall dedicate\nmy life to training again.\nLet us meet again someday!\nFarewell!"
                         }, 
                         {
+                         "name":"trainer-items",
+                         "type":"list",
+                         "value":[
+                                {
+                                 "propertytype":"inventory-entry",
+                                 "type":"class",
+                                 "value":
+                                    {
+                                     "name":"hyper_potion",
+                                     "qty":2
+                                    }
+                                }, 
+                                {
+                                 "propertytype":"inventory-entry",
+                                 "type":"class",
+                                 "value":
+                                    {
+                                     "name":"full_heal",
+                                     "qty":1
+                                    }
+                                }]
+                        }, 
+                        {
                          "name":"trainer-name",
                          "type":"string",
                          "value":"Giovanni"
@@ -8260,6 +8455,20 @@
                          "name":"text-post-defeat",
                          "type":"string",
                          "value":"You can go on to the POK{e}MON\nLEAGUE only by defeating our GYM\nLEADER!"
+                        }, 
+                        {
+                         "name":"trainer-items",
+                         "type":"list",
+                         "value":[
+                                {
+                                 "propertytype":"inventory-entry",
+                                 "type":"class",
+                                 "value":
+                                    {
+                                     "name":"super_potion",
+                                     "qty":1
+                                    }
+                                }]
                         }, 
                         {
                          "name":"trainer-name",
@@ -8599,6 +8808,20 @@
                          "value":"You'll need power to keep up with\nour GYM LEADER."
                         }, 
                         {
+                         "name":"trainer-items",
+                         "type":"list",
+                         "value":[
+                                {
+                                 "propertytype":"inventory-entry",
+                                 "type":"class",
+                                 "value":
+                                    {
+                                     "name":"hyper_potion",
+                                     "qty":1
+                                    }
+                                }]
+                        }, 
+                        {
                          "name":"trainer-name",
                          "type":"string",
                          "value":"Yuji"
@@ -8777,6 +9000,20 @@
                          "name":"text-post-defeat",
                          "type":"string",
                          "value":"The LEADER will scold me for\nlosing this way\u2026"
+                        }, 
+                        {
+                         "name":"trainer-items",
+                         "type":"list",
+                         "value":[
+                                {
+                                 "propertytype":"inventory-entry",
+                                 "type":"class",
+                                 "value":
+                                    {
+                                     "name":"hyper_potion",
+                                     "qty":1
+                                    }
+                                }]
                         }, 
                         {
                          "name":"trainer-name",
@@ -13280,6 +13517,20 @@
                          "value":"You're better than I thought.\nGo on ahead.\n\nYou only got a taste of the\nPOK{e}MON LEAGUE's power."
                         }, 
                         {
+                         "name":"trainer-items",
+                         "type":"list",
+                         "value":[
+                                {
+                                 "propertytype":"inventory-entry",
+                                 "type":"class",
+                                 "value":
+                                    {
+                                     "name":"full_restore",
+                                     "qty":2
+                                    }
+                                }]
+                        }, 
+                        {
                          "name":"trainer-name",
                          "type":"string",
                          "value":"Lorelei"
@@ -13402,6 +13653,20 @@
                          "name":"text-post-defeat",
                          "type":"string",
                          "value":"My job is done.\nGo face your next challenge."
+                        }, 
+                        {
+                         "name":"trainer-items",
+                         "type":"list",
+                         "value":[
+                                {
+                                 "propertytype":"inventory-entry",
+                                 "type":"class",
+                                 "value":
+                                    {
+                                     "name":"full_restore",
+                                     "qty":2
+                                    }
+                                }]
                         }, 
                         {
                          "name":"trainer-name",
@@ -13533,6 +13798,20 @@
                          "value":"You win!\n\nI see what the old duff sees in\nyou now.\n\nI have nothing else to say.\nRun along now, child!"
                         }, 
                         {
+                         "name":"trainer-items",
+                         "type":"list",
+                         "value":[
+                                {
+                                 "propertytype":"inventory-entry",
+                                 "type":"class",
+                                 "value":
+                                    {
+                                     "name":"full_restore",
+                                     "qty":2
+                                    }
+                                }]
+                        }, 
+                        {
                          "name":"trainer-name",
                          "type":"string",
                          "value":"Agatha"
@@ -13655,6 +13934,20 @@
                          "name":"text-post-defeat",
                          "type":"string",
                          "value":"I still can't believe my dragons\nlost to you, {player}.\n\nYou are now the POK{e}MON LEAGUE\nCHAMPION!\n\n\u2026Or, you would have been, but\nyou have one more challenge left.\n\nThere is one more TRAINER to face!\nHis name is\u2026\n\n{rival}!\n\nHe beat the ELITE FOUR before\nyou.\n\nHe is the real POK{e}MON LEAGUE\nCHAMPION."
+                        }, 
+                        {
+                         "name":"trainer-items",
+                         "type":"list",
+                         "value":[
+                                {
+                                 "propertytype":"inventory-entry",
+                                 "type":"class",
+                                 "value":
+                                    {
+                                     "name":"full_restore",
+                                     "qty":2
+                                    }
+                                }]
                         }, 
                         {
                          "name":"trainer-name",
@@ -48237,6 +48530,16 @@
                                              "value":
                                                 {
                                                  "battle-texture":"gary",
+                                                 "items":[
+                                                        {
+                                                         "propertytype":"inventory-entry",
+                                                         "type":"class",
+                                                         "value":
+                                                            {
+                                                             "name":"full_restore",
+                                                             "qty":4
+                                                            }
+                                                        }],
                                                  "name":"{rival}",
                                                  "post_defeat_text":"NO!\nThat can't be!\nYou beat me at my best!\n\nAfter all that work to become\nthe LEAGUE CHAMP?\n\nMy reign is over already?\nIt's not fair!",
                                                  "team":[
@@ -48340,6 +48643,16 @@
                                              "value":
                                                 {
                                                  "battle-texture":"gary",
+                                                 "items":[
+                                                        {
+                                                         "propertytype":"inventory-entry",
+                                                         "type":"class",
+                                                         "value":
+                                                            {
+                                                             "name":"full_restore",
+                                                             "qty":4
+                                                            }
+                                                        }],
                                                  "name":"{rival}",
                                                  "post_defeat_text":"NO!\nThat can't be!\nYou beat me at my best!\n\nAfter all that work to become\nthe LEAGUE CHAMP?\n\nMy reign is over already?\nIt's not fair!",
                                                  "team":[
@@ -48443,6 +48756,16 @@
                                              "value":
                                                 {
                                                  "battle-texture":"gary",
+                                                 "items":[
+                                                        {
+                                                         "propertytype":"inventory-entry",
+                                                         "type":"class",
+                                                         "value":
+                                                            {
+                                                             "name":"full_restore",
+                                                             "qty":4
+                                                            }
+                                                        }],
                                                  "name":"{rival}",
                                                  "post_defeat_text":"NO!\nThat can't be!\nYou beat me at my best!\n\nAfter all that work to become\nthe LEAGUE CHAMP?\n\nMy reign is over already?\nIt's not fair!",
                                                  "team":[

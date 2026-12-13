@@ -866,6 +866,8 @@ class Events:
                 self.skipped['double battle (placed as single)'].append(f'{fn} {const}')
             o = obj(nxt(), uniq(base + camel(info.get('name', 'trainer').replace(' ', '_'))), 'trainer', x, y, p)
             o['properties'].insert(-1, {'name': 'trainer-pokemon', 'type': 'list', 'value': self.trainers.team(const)})
+            if self.trainers.items(const):
+                o['properties'].insert(-1, {'name': 'trainer-items', 'type': 'list', 'value': self.trainers.items(const)})
             o['properties'][:-1] = sorted(o['properties'][:-1], key=lambda q: q['name'])
             return o
         if e.kind == 'npc':

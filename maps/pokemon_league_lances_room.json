@@ -3508,6 +3508,20 @@
               "value": "I still can't believe my dragons\nlost to you, {player}.\n\nYou are now the POK{e}MON LEAGUE\nCHAMPION!\n\n\u2026Or, you would have been, but\nyou have one more challenge left.\n\nThere is one more TRAINER to face!\nHis name is\u2026\n\n{rival}!\n\nHe beat the ELITE FOUR before\nyou.\n\nHe is the real POK{e}MON LEAGUE\nCHAMPION."
             },
             {
+              "name": "trainer-items",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "inventory-entry",
+                  "type": "class",
+                  "value": {
+                    "name": "full_restore",
+                    "qty": 2
+                  }
+                }
+              ]
+            },
+            {
               "name": "trainer-name",
               "type": "string",
               "value": "Lance"

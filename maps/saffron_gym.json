@@ -3860,6 +3860,28 @@
               "value": "TM04 is CALM MIND.\n\nIt makes the POK{e}MON concentrate\nto raise both SP. ATK and SP. DEF."
             },
             {
+              "name": "trainer-items",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "inventory-entry",
+                  "type": "class",
+                  "value": {
+                    "name": "hyper_potion",
+                    "qty": 2
+                  }
+                },
+                {
+                  "propertytype": "inventory-entry",
+                  "type": "class",
+                  "value": {
+                    "name": "full_heal",
+                    "qty": 1
+                  }
+                }
+              ]
+            },
+            {
               "name": "trainer-name",
               "type": "string",
               "value": "Sabrina"

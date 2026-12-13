@@ -20392,6 +20392,20 @@
               "value": "Tch!\nI concede, you are better than I!"
             },
             {
+              "name": "trainer-items",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "inventory-entry",
+                  "type": "class",
+                  "value": {
+                    "name": "hyper_potion",
+                    "qty": 1
+                  }
+                }
+              ]
+            },
+            {
               "name": "trainer-name",
               "type": "string",
               "value": "Rolando"
@@ -20505,6 +20519,20 @@
               "name": "text-post-defeat",
               "type": "string",
               "value": "I never wanted to lose to anybody,\nespecially to a younger kid\u2026"
+            },
+            {
+              "name": "trainer-items",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "inventory-entry",
+                  "type": "class",
+                  "value": {
+                    "name": "hyper_potion",
+                    "qty": 1
+                  }
+                }
+              ]
             },
             {
               "name": "trainer-name",

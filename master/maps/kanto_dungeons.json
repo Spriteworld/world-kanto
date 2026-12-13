@@ -7201,6 +7201,20 @@
                          "value":"Tch!\nI concede, you are better than I!"
                         }, 
                         {
+                         "name":"trainer-items",
+                         "type":"list",
+                         "value":[
+                                {
+                                 "propertytype":"inventory-entry",
+                                 "type":"class",
+                                 "value":
+                                    {
+                                     "name":"hyper_potion",
+                                     "qty":1
+                                    }
+                                }]
+                        }, 
+                        {
                          "name":"trainer-name",
                          "type":"string",
                          "value":"Rolando"
@@ -7317,6 +7331,20 @@
                          "name":"text-post-defeat",
                          "type":"string",
                          "value":"I never wanted to lose to anybody,\nespecially to a younger kid\u2026"
+                        }, 
+                        {
+                         "name":"trainer-items",
+                         "type":"list",
+                         "value":[
+                                {
+                                 "propertytype":"inventory-entry",
+                                 "type":"class",
+                                 "value":
+                                    {
+                                     "name":"hyper_potion",
+                                     "qty":1
+                                    }
+                                }]
                         }, 
                         {
                          "name":"trainer-name",
@@ -7836,6 +7864,20 @@
                          "value":"So, it was you who beat GIOVANNI\nof TEAM ROCKET?"
                         }, 
                         {
+                         "name":"trainer-items",
+                         "type":"list",
+                         "value":[
+                                {
+                                 "propertytype":"inventory-entry",
+                                 "type":"class",
+                                 "value":
+                                    {
+                                     "name":"hyper_potion",
+                                     "qty":1
+                                    }
+                                }]
+                        }, 
+                        {
                          "name":"trainer-name",
                          "type":"string",
                          "value":"George"
@@ -7952,6 +7994,20 @@
                          "name":"text-post-defeat",
                          "type":"string",
                          "value":"By fighting tough battles, you get\nstronger."
+                        }, 
+                        {
+                         "name":"trainer-items",
+                         "type":"list",
+                         "value":[
+                                {
+                                 "propertytype":"inventory-entry",
+                                 "type":"class",
+                                 "value":
+                                    {
+                                     "name":"full_restore",
+                                     "qty":1
+                                    }
+                                }]
                         }, 
                         {
                          "name":"trainer-name",
@@ -8072,6 +8128,20 @@
                          "value":"All TRAINERS here are headed to\nthe POK{e}MON LEAGUE.\n\nDon't let down your guard."
                         }, 
                         {
+                         "name":"trainer-items",
+                         "type":"list",
+                         "value":[
+                                {
+                                 "propertytype":"inventory-entry",
+                                 "type":"class",
+                                 "value":
+                                    {
+                                     "name":"hyper_potion",
+                                     "qty":1
+                                    }
+                                }]
+                        }, 
+                        {
                          "name":"trainer-name",
                          "type":"string",
                          "value":"Colby"
@@ -8188,6 +8258,20 @@
                          "name":"text-post-defeat",
                          "type":"string",
                          "value":"You showed me just how good\nI was\u2026"
+                        }, 
+                        {
+                         "name":"trainer-items",
+                         "type":"list",
+                         "value":[
+                                {
+                                 "propertytype":"inventory-entry",
+                                 "type":"class",
+                                 "value":
+                                    {
+                                     "name":"hyper_potion",
+                                     "qty":1
+                                    }
+                                }]
                         }, 
                         {
                          "name":"trainer-name",

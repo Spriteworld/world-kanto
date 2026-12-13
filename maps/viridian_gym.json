@@ -2635,6 +2635,28 @@
               "value": "Having lost in this fashion,\nI can't face my followers.\nI have betrayed their trust.\n\nAs of today, TEAM ROCKET is\nfinished forever!\nAs for myself, I shall dedicate\nmy life to training again.\nLet us meet again someday!\nFarewell!"
             },
             {
+              "name": "trainer-items",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "inventory-entry",
+                  "type": "class",
+                  "value": {
+                    "name": "hyper_potion",
+                    "qty": 2
+                  }
+                },
+                {
+                  "propertytype": "inventory-entry",
+                  "type": "class",
+                  "value": {
+                    "name": "full_heal",
+                    "qty": 1
+                  }
+                }
+              ]
+            },
+            {
               "name": "trainer-name",
               "type": "string",
               "value": "Giovanni"
@@ -2754,6 +2776,20 @@
               "name": "text-post-defeat",
               "type": "string",
               "value": "You can go on to the POK{e}MON\nLEAGUE only by defeating our GYM\nLEADER!"
+            },
+            {
+              "name": "trainer-items",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "inventory-entry",
+                  "type": "class",
+                  "value": {
+                    "name": "super_potion",
+                    "qty": 1
+                  }
+                }
+              ]
             },
             {
               "name": "trainer-name",
@@ -3090,6 +3126,20 @@
               "value": "You'll need power to keep up with\nour GYM LEADER."
             },
             {
+              "name": "trainer-items",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "inventory-entry",
+                  "type": "class",
+                  "value": {
+                    "name": "hyper_potion",
+                    "qty": 1
+                  }
+                }
+              ]
+            },
+            {
               "name": "trainer-name",
               "type": "string",
               "value": "Yuji"
@@ -3266,6 +3316,20 @@
               "name": "text-post-defeat",
               "type": "string",
               "value": "The LEADER will scold me for\nlosing this way\u2026"
+            },
+            {
+              "name": "trainer-items",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "inventory-entry",
+                  "type": "class",
+                  "value": {
+                    "name": "hyper_potion",
+                    "qty": 1
+                  }
+                }
+              ]
             },
             {
               "name": "trainer-name",

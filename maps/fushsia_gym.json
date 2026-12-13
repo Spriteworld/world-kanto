@@ -2035,6 +2035,28 @@
               "value": "When afflicted by TOXIC, a POK{e}MON\nsuffers more and more.\nIt suffers worsening damage as the\nbattle wears on!\nIt will surely terrorize foes!"
             },
             {
+              "name": "trainer-items",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "inventory-entry",
+                  "type": "class",
+                  "value": {
+                    "name": "hyper_potion",
+                    "qty": 2
+                  }
+                },
+                {
+                  "propertytype": "inventory-entry",
+                  "type": "class",
+                  "value": {
+                    "name": "full_heal",
+                    "qty": 1
+                  }
+                }
+              ]
+            },
+            {
               "name": "trainer-name",
               "type": "string",
               "value": "Koga"

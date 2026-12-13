@@ -993,6 +993,20 @@
               "value": "You're better than I thought.\nGo on ahead.\n\nYou only got a taste of the\nPOK{e}MON LEAGUE's power."
             },
             {
+              "name": "trainer-items",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "inventory-entry",
+                  "type": "class",
+                  "value": {
+                    "name": "full_restore",
+                    "qty": 2
+                  }
+                }
+              ]
+            },
+            {
               "name": "trainer-name",
               "type": "string",
               "value": "Lorelei"

@@ -32,6 +32,16 @@
           "type": "class",
           "value": {
             "battle-texture": "gary",
+            "items": [
+              {
+                "propertytype": "inventory-entry",
+                "type": "class",
+                "value": {
+                  "name": "full_restore",
+                  "qty": 4
+                }
+              }
+            ],
             "name": "{rival}",
             "post_defeat_text": "NO!\nThat can't be!\nYou beat me at my best!\n\nAfter all that work to become\nthe LEAGUE CHAMP?\n\nMy reign is over already?\nIt's not fair!",
             "team": [
@@ -129,6 +139,16 @@
           "type": "class",
           "value": {
             "battle-texture": "gary",
+            "items": [
+              {
+                "propertytype": "inventory-entry",
+                "type": "class",
+                "value": {
+                  "name": "full_restore",
+                  "qty": 4
+                }
+              }
+            ],
             "name": "{rival}",
             "post_defeat_text": "NO!\nThat can't be!\nYou beat me at my best!\n\nAfter all that work to become\nthe LEAGUE CHAMP?\n\nMy reign is over already?\nIt's not fair!",
             "team": [
@@ -226,6 +246,16 @@
           "type": "class",
           "value": {
             "battle-texture": "gary",
+            "items": [
+              {
+                "propertytype": "inventory-entry",
+                "type": "class",
+                "value": {
+                  "name": "full_restore",
+                  "qty": 4
+                }
+              }
+            ],
             "name": "{rival}",
             "post_defeat_text": "NO!\nThat can't be!\nYou beat me at my best!\n\nAfter all that work to become\nthe LEAGUE CHAMP?\n\nMy reign is over already?\nIt's not fair!",
             "team": [

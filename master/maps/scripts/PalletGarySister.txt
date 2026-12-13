@@ -10,10 +10,29 @@
           "value": {
             "else": [
               {
-                "propertytype": "cmd-text",
+                "propertytype": "cmd-if_flag",
                 "type": "class",
                 "value": {
-                  "text": "PROF. OAK may not look like much,\nbut he's the authority on POK{e}MON.\nMany POK{e}MON TRAINERS hold him in\nhigh regard."
+                  "else": [
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "text": "DAISY: Hi, {player}!\n\nMy brother, {rival}, is out at\nGrandpa's LAB."
+                      }
+                    }
+                  ],
+                  "key": "has_pokemon",
+                  "then": [
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "text": "DAISY: {player}, I heard you had\na battle against {rival}.\n\nI wish I'd seen that!"
+                      }
+                    }
+                  ],
+                  "value": "true"
                 }
               }
             ],
@@ -23,7 +42,7 @@
                 "propertytype": "cmd-text",
                 "type": "class",
                 "value": {
-                  "text": "Grandpa asked you to run an\nerrand? Here, this will help you!"
+                  "text": "Grandpa asked you to run an\nerrand?\n\nGee, that's lazy of him.\nHere, this will help you."
                 }
               },
               {
@@ -46,7 +65,7 @@
                 "propertytype": "cmd-text",
                 "type": "class",
                 "value": {
-                  "text": "Use the TOWN MAP to find out\nwhere you are."
+                  "text": "You can use the TOWN MAP to find\nout where you are, or check the\nnames of places."
                 }
               }
             ],
@@ -60,7 +79,7 @@
           "propertytype": "cmd-text",
           "type": "class",
           "value": {
-            "text": "Use the TOWN MAP to find out\nwhere you are."
+            "text": "DAISY: Just like people, POK{e}MON\nare living things.\n\nWhen they get tired, please give\nthem a rest."
           }
         }
       ]

@@ -1935,6 +1935,20 @@
               "value": "TM03 teaches WATER PULSE.\n\nUse it on an aquatic POK{e}MON!"
             },
             {
+              "name": "trainer-items",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "inventory-entry",
+                  "type": "class",
+                  "value": {
+                    "name": "super_potion",
+                    "qty": 1
+                  }
+                }
+              ]
+            },
+            {
               "name": "trainer-name",
               "type": "string",
               "value": "Misty"

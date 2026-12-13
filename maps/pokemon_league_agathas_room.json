@@ -998,6 +998,20 @@
               "value": "You win!\n\nI see what the old duff sees in\nyou now.\n\nI have nothing else to say.\nRun along now, child!"
             },
             {
+              "name": "trainer-items",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "inventory-entry",
+                  "type": "class",
+                  "value": {
+                    "name": "full_restore",
+                    "qty": 2
+                  }
+                }
+              ]
+            },
+            {
               "name": "trainer-name",
               "type": "string",
               "value": "Agatha"
