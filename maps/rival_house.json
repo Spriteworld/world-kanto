@@ -1049,16 +1049,17 @@
           "height": 32,
           "id": 4,
           "name": "RivalHouseSign",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "It's a big map of the KANTO region.\nNow this would be useful!"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "It's a big map of the KANTO region.\nNow this would be useful!"
             }
           ],
           "rotation": 0,
@@ -1072,16 +1073,17 @@
           "height": 32,
           "id": 5,
           "name": "RivalHouseSign2",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "The shelves are crammed full of\nbooks on POK{e}MON."
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "The shelves are crammed full of\nbooks on POK{e}MON."
             }
           ],
           "rotation": 0,
@@ -1095,16 +1097,17 @@
           "height": 32,
           "id": 6,
           "name": "RivalHouseSign3",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "The shelves are crammed full of\nbooks on POK{e}MON."
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "The shelves are crammed full of\nbooks on POK{e}MON."
             }
           ],
           "rotation": 0,
@@ -1118,16 +1121,17 @@
           "height": 32,
           "id": 7,
           "name": "RivalHouseSign4",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "\u201cThe lovely and sweet\nCLEFAIRY\u201d"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "\u201cThe lovely and sweet\nCLEFAIRY\u201d"
             }
           ],
           "rotation": 0,

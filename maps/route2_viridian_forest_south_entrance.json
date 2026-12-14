@@ -1015,16 +1015,17 @@
           "height": 32,
           "id": 1,
           "name": "Route2ViridianForestSouthEntranceW0",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
             }
           ],
           "rotation": 0,
@@ -1038,7 +1039,13 @@
           "height": 32,
           "id": 2,
           "name": "Route2ViridianForestSouthEntranceWarp0",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -1048,11 +1055,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "Route2ViridianForestSouthEntranceW0Out"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -1066,16 +1068,17 @@
           "height": 32,
           "id": 3,
           "name": "Route2ViridianForestSouthEntranceW1",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
             }
           ],
           "rotation": 0,
@@ -1089,7 +1092,13 @@
           "height": 32,
           "id": 4,
           "name": "Route2ViridianForestSouthEntranceWarp1",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -1099,11 +1108,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "Route2ViridianForestSouthEntranceW1Out"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -1117,16 +1121,17 @@
           "height": 32,
           "id": 5,
           "name": "Route2ViridianForestSouthEntranceW2",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
             }
           ],
           "rotation": 0,
@@ -1140,7 +1145,13 @@
           "height": 32,
           "id": 6,
           "name": "Route2ViridianForestSouthEntranceWarp2",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -1150,11 +1161,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "Route2ViridianForestSouthEntranceW2Out"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -1168,16 +1174,17 @@
           "height": 32,
           "id": 7,
           "name": "Route2ViridianForestSouthEntranceW3",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "down"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "down"
             }
           ],
           "rotation": 0,
@@ -1191,7 +1198,13 @@
           "height": 32,
           "id": 8,
           "name": "Route2ViridianForestSouthEntranceWarp3",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -1201,11 +1214,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "SouthEntry"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -1219,17 +1227,8 @@
           "height": 32,
           "id": 9,
           "name": "Route2ViridianForestSouthEntranceWoman2",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "psychic_f"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "Are you going to VIRIDIAN FOREST?\nIt's a natural maze in there.\nBe careful you don't get lost."
-            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -1239,6 +1238,16 @@
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "psychic_f"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Are you going to VIRIDIAN FOREST?\nIt's a natural maze in there.\nBe careful you don't get lost."
             }
           ],
           "rotation": 0,
@@ -1252,16 +1261,12 @@
           "height": 32,
           "id": 10,
           "name": "Route2ViridianForestSouthEntranceWoman1",
+          "opacity": 1,
           "properties": [
             {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "psychic_f"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "RATTATA may be small, but don't\nunderestimate its wicked bite.\n\nHave you caught one already?"
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
             },
             {
               "name": "move",
@@ -1279,9 +1284,14 @@
               "value": 1800
             },
             {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "psychic_f"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "RATTATA may be small, but don't\nunderestimate its wicked bite.\n\nHave you caught one already?"
             }
           ],
           "rotation": 0,
@@ -1346,6 +1356,11 @@
   "nextobjectid": 11,
   "properties": [
     {
+      "name": "frlg-gen",
+      "type": "bool",
+      "value": true
+    },
+    {
       "name": "map-settings",
       "propertytype": "map-settings",
       "type": "class",
@@ -1355,11 +1370,6 @@
         "can_run": true,
         "can_see": true
       }
-    },
-    {
-      "name": "frlg-gen",
-      "type": "bool",
-      "value": true
     }
   ]
 }

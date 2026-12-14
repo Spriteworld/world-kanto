@@ -610,16 +610,17 @@
           "height": 32,
           "id": 1,
           "name": "CeladonCityHouse1W0",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
             }
           ],
           "rotation": 0,
@@ -633,7 +634,13 @@
           "height": 32,
           "id": 2,
           "name": "CeladonCityHouse1Warp0",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -643,11 +650,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "CeladonCityHouse1W0Out"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -661,16 +663,17 @@
           "height": 32,
           "id": 3,
           "name": "CeladonCityHouse1W1",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
             }
           ],
           "rotation": 0,
@@ -684,7 +687,13 @@
           "height": 32,
           "id": 4,
           "name": "CeladonCityHouse1Warp1",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -694,11 +703,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "CeladonCityHouse1W1Out"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -712,16 +716,17 @@
           "height": 32,
           "id": 5,
           "name": "CeladonCityHouse1W2",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
             }
           ],
           "rotation": 0,
@@ -735,7 +740,13 @@
           "height": 32,
           "id": 6,
           "name": "CeladonCityHouse1Warp2",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -745,11 +756,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "CeladonCityHouse1W2Out"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -763,17 +769,8 @@
           "height": 32,
           "id": 7,
           "name": "CeladonCityHouse1OldMan2",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "old_man"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "Hehehe!\n\nThe slots just reel in the dough,\nbig-time!"
-            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -783,6 +780,16 @@
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "old_man"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Hehehe!\n\nThe slots just reel in the dough,\nbig-time!"
             }
           ],
           "rotation": 0,
@@ -796,16 +803,12 @@
           "height": 32,
           "id": 8,
           "name": "CeladonCityHouse1RocketM",
+          "opacity": 1,
           "properties": [
             {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "gentleman"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "CHIEF!\n\nWe just shipped two thousand\nmore POK{e}MON as slot prizes\nagain today!"
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
             },
             {
               "name": "move",
@@ -823,9 +826,14 @@
               "value": 1800
             },
             {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "gentleman"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "CHIEF!\n\nWe just shipped two thousand\nmore POK{e}MON as slot prizes\nagain today!"
             }
           ],
           "rotation": 0,
@@ -839,16 +847,12 @@
           "height": 32,
           "id": 9,
           "name": "CeladonCityHouse1RocketM2",
+          "opacity": 1,
           "properties": [
             {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "gentleman"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "Don't touch the poster at the GAME\nCORNER!\n\nThere's no secret switch behind it!"
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
             },
             {
               "name": "move",
@@ -866,9 +870,14 @@
               "value": 1800
             },
             {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "gentleman"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Don't touch the poster at the GAME\nCORNER!\n\nThere's no secret switch behind it!"
             }
           ],
           "rotation": 0,
@@ -933,6 +942,11 @@
   "nextobjectid": 10,
   "properties": [
     {
+      "name": "frlg-gen",
+      "type": "bool",
+      "value": true
+    },
+    {
       "name": "map-settings",
       "propertytype": "map-settings",
       "type": "class",
@@ -942,11 +956,6 @@
         "can_run": false,
         "can_see": true
       }
-    },
-    {
-      "name": "frlg-gen",
-      "type": "bool",
-      "value": true
     }
   ]
 }

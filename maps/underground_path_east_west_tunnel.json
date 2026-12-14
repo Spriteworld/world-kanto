@@ -2915,16 +2915,17 @@
           "height": 32,
           "id": 1,
           "name": "UndergroundPathEastWestTunnelW0",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "left"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "left"
             }
           ],
           "rotation": 0,
@@ -2938,7 +2939,13 @@
           "height": 32,
           "id": 2,
           "name": "UndergroundPathEastWestTunnelWarp0",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -2948,11 +2955,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "UndergroundPathEastEntranceW3"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -2966,16 +2968,17 @@
           "height": 32,
           "id": 3,
           "name": "UndergroundPathEastWestTunnelW1",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "right"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "right"
             }
           ],
           "rotation": 0,
@@ -2989,7 +2992,13 @@
           "height": 32,
           "id": 4,
           "name": "UndergroundPathEastWestTunnelWarp1",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -2999,11 +3008,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "UndergroundPathWestEntranceW3"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -3017,7 +3021,13 @@
           "height": 32,
           "id": 5,
           "name": "UndergroundPathEastWestTunnelHiddenPotion",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "hidden",
               "type": "bool",
@@ -3027,11 +3037,6 @@
               "name": "item",
               "type": "string",
               "value": "potion"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -3045,7 +3050,13 @@
           "height": 32,
           "id": 6,
           "name": "UndergroundPathEastWestTunnelHiddenParalyzeHeal",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "hidden",
               "type": "bool",
@@ -3055,11 +3066,6 @@
               "name": "item",
               "type": "string",
               "value": "parlyz_heal"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -3073,7 +3079,13 @@
           "height": 32,
           "id": 7,
           "name": "UndergroundPathEastWestTunnelHiddenAwakening",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "hidden",
               "type": "bool",
@@ -3083,11 +3095,6 @@
               "name": "item",
               "type": "string",
               "value": "awakening"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -3101,7 +3108,13 @@
           "height": 32,
           "id": 8,
           "name": "UndergroundPathEastWestTunnelHiddenBurnHeal",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "hidden",
               "type": "bool",
@@ -3111,11 +3124,6 @@
               "name": "item",
               "type": "string",
               "value": "burn_heal"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -3129,7 +3137,13 @@
           "height": 32,
           "id": 9,
           "name": "UndergroundPathEastWestTunnelHiddenIceHeal",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "hidden",
               "type": "bool",
@@ -3139,11 +3153,6 @@
               "name": "item",
               "type": "string",
               "value": "ice_heal"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -3157,7 +3166,13 @@
           "height": 32,
           "id": 10,
           "name": "UndergroundPathEastWestTunnelHiddenEther",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "hidden",
               "type": "bool",
@@ -3167,11 +3182,6 @@
               "name": "item",
               "type": "string",
               "value": "ether"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -3185,7 +3195,13 @@
           "height": 32,
           "id": 11,
           "name": "UndergroundPathEastWestTunnelHiddenAntidote",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "hidden",
               "type": "bool",
@@ -3195,11 +3211,6 @@
               "name": "item",
               "type": "string",
               "value": "antidote"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -3264,6 +3275,11 @@
   "nextobjectid": 12,
   "properties": [
     {
+      "name": "frlg-gen",
+      "type": "bool",
+      "value": true
+    },
+    {
       "name": "map-settings",
       "propertytype": "map-settings",
       "type": "class",
@@ -3273,11 +3289,6 @@
         "can_run": true,
         "can_see": true
       }
-    },
-    {
-      "name": "frlg-gen",
-      "type": "bool",
-      "value": true
     }
   ]
 }

@@ -830,16 +830,17 @@
           "height": 32,
           "id": 1,
           "name": "SafariZoneNorthRestHouseW0",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
             }
           ],
           "rotation": 0,
@@ -853,7 +854,13 @@
           "height": 32,
           "id": 2,
           "name": "SafariZoneNorthRestHouseWarp0",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -863,11 +870,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "SafariZoneNorthW12"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -881,16 +883,17 @@
           "height": 32,
           "id": 3,
           "name": "SafariZoneNorthRestHouseW1",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
             }
           ],
           "rotation": 0,
@@ -904,7 +907,13 @@
           "height": 32,
           "id": 4,
           "name": "SafariZoneNorthRestHouseWarp1",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -914,11 +923,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "SafariZoneNorthW12"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -932,16 +936,17 @@
           "height": 32,
           "id": 5,
           "name": "SafariZoneNorthRestHouseW2",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
             }
           ],
           "rotation": 0,
@@ -955,7 +960,13 @@
           "height": 32,
           "id": 6,
           "name": "SafariZoneNorthRestHouseWarp2",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -965,11 +976,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "SafariZoneNorthW12"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -983,16 +989,12 @@
           "height": 32,
           "id": 7,
           "name": "SafariZoneNorthRestHouseGentleman",
+          "opacity": 1,
           "properties": [
             {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "gentleman"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "My EEVEE evolved into FLAREON.\n\nBut, a friend's EEVEE turned into a\nVAPOREON. I wonder why?"
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
             },
             {
               "name": "move",
@@ -1010,9 +1012,14 @@
               "value": 1800
             },
             {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "gentleman"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "My EEVEE evolved into FLAREON.\n\nBut, a friend's EEVEE turned into a\nVAPOREON. I wonder why?"
             }
           ],
           "rotation": 0,
@@ -1026,16 +1033,12 @@
           "height": 32,
           "id": 8,
           "name": "SafariZoneNorthRestHouseScientist",
+          "opacity": 1,
           "properties": [
             {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "scientist"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "You can keep any item you find in\nthe SAFARI ZONE.\n\nBut, you'll run out of time if you\ntry for all of them at once."
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
             },
             {
               "name": "move",
@@ -1053,9 +1056,14 @@
               "value": 1800
             },
             {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "scientist"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "You can keep any item you find in\nthe SAFARI ZONE.\n\nBut, you'll run out of time if you\ntry for all of them at once."
             }
           ],
           "rotation": 0,
@@ -1069,16 +1077,12 @@
           "height": 32,
           "id": 9,
           "name": "SafariZoneNorthRestHouseFisher",
+          "opacity": 1,
           "properties": [
             {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "fisherman"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "Go to the deepest part of the\nSAFARI ZONE. You will win a prize!"
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
             },
             {
               "name": "movement-behavior",
@@ -1086,14 +1090,19 @@
               "value": "spinner"
             },
             {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "fisherman"
+            },
+            {
               "name": "spin-rate",
               "type": "int",
               "value": 2000
             },
             {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
+              "name": "text",
+              "type": "string",
+              "value": "Go to the deepest part of the\nSAFARI ZONE. You will win a prize!"
             }
           ],
           "rotation": 0,
@@ -1107,17 +1116,8 @@
           "height": 32,
           "id": 10,
           "name": "SafariZoneNorthRestHouseBaldingMan",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "gentleman"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "The SAFARI ZONE's huge, wouldn't\nyou say?\n\nFUCHSIA's GYM LEADER, KOGA, \npatrols the grounds every so often.\n\nThanks to him, we can play here\nknowing that we're safe."
-            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -1127,6 +1127,16 @@
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "gentleman"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "The SAFARI ZONE's huge, wouldn't\nyou say?\n\nFUCHSIA's GYM LEADER, KOGA, \npatrols the grounds every so often.\n\nThanks to him, we can play here\nknowing that we're safe."
             }
           ],
           "rotation": 0,
@@ -1191,6 +1201,11 @@
   "nextobjectid": 11,
   "properties": [
     {
+      "name": "frlg-gen",
+      "type": "bool",
+      "value": true
+    },
+    {
       "name": "map-settings",
       "propertytype": "map-settings",
       "type": "class",
@@ -1200,11 +1215,6 @@
         "can_run": false,
         "can_see": true
       }
-    },
-    {
-      "name": "frlg-gen",
-      "type": "bool",
-      "value": true
     }
   ]
 }

@@ -2183,16 +2183,17 @@
           "height": 32,
           "id": 11,
           "name": "CeladonGymSign",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "CELADON POK{e}MON GYM\nLEADER: ERIKA\n\nWINNING TRAINERS:\n{rival}"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "CELADON POK{e}MON GYM\nLEADER: ERIKA\n\nWINNING TRAINERS:\n{rival}"
             }
           ],
           "rotation": 0,
@@ -2206,16 +2207,17 @@
           "height": 32,
           "id": 12,
           "name": "CeladonGymSign2",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "CELADON POK{e}MON GYM\nLEADER: ERIKA\n\nWINNING TRAINERS:\n{rival}"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "CELADON POK{e}MON GYM\nLEADER: ERIKA\n\nWINNING TRAINERS:\n{rival}"
             }
           ],
           "rotation": 0,

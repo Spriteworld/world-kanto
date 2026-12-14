@@ -2752,16 +2752,17 @@
           "height": 32,
           "id": 4,
           "name": "PokemonTowerF7W0",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "right"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "right"
             }
           ],
           "rotation": 0,
@@ -2775,7 +2776,13 @@
           "height": 32,
           "id": 5,
           "name": "PokemonTowerF7Warp0",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -2785,11 +2792,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "PokemonTowerF6W0"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -2803,7 +2805,13 @@
           "height": 32,
           "id": 6,
           "name": "PokemonTowerF7HiddenSootheBell",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "hidden",
               "type": "bool",
@@ -2813,11 +2821,6 @@
               "name": "item",
               "type": "string",
               "value": "soothe_bell"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -2882,6 +2885,11 @@
   "nextobjectid": 7,
   "properties": [
     {
+      "name": "frlg-gen",
+      "type": "bool",
+      "value": true
+    },
+    {
       "name": "map-settings",
       "propertytype": "map-settings",
       "type": "class",
@@ -2933,11 +2941,6 @@
         ],
         "isCave": true
       }
-    },
-    {
-      "name": "frlg-gen",
-      "type": "bool",
-      "value": true
     }
   ]
 }

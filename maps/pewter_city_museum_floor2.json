@@ -1065,16 +1065,17 @@
           "height": 32,
           "id": 1,
           "name": "PewterCityMuseumF2W0",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "right"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "right"
             }
           ],
           "rotation": 0,
@@ -1088,7 +1089,13 @@
           "height": 32,
           "id": 2,
           "name": "PewterCityMuseumF2Warp0",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -1098,11 +1105,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "PewterCityMuseumF1W5"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -1116,17 +1118,8 @@
           "height": 32,
           "id": 3,
           "name": "PewterCityMuseumF2Scientist",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "scientist"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "This month, we're running a space\nexhibit."
-            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -1136,6 +1129,16 @@
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "scientist"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "This month, we're running a space\nexhibit."
             }
           ],
           "rotation": 0,
@@ -1149,16 +1152,12 @@
           "height": 32,
           "id": 4,
           "name": "PewterCityMuseumF2Man",
+          "opacity": 1,
           "properties": [
             {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "gentleman"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "MOON STONE, huh?\n\nWhat's so special about it?\nLooks like an ordinary rock to me."
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
             },
             {
               "name": "move",
@@ -1176,9 +1175,14 @@
               "value": 1800
             },
             {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "gentleman"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "MOON STONE, huh?\n\nWhat's so special about it?\nLooks like an ordinary rock to me."
             }
           ],
           "rotation": 0,
@@ -1192,16 +1196,12 @@
           "height": 32,
           "id": 5,
           "name": "PewterCityMuseumF2OldMan2",
+          "opacity": 1,
           "properties": [
             {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "old_man"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "July 20, 1969!\n\nHumankind first set foot on the\nmoon that day.\n\nI bought a color TV just so I\ncould watch that news."
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
             },
             {
               "name": "movement-behavior",
@@ -1209,14 +1209,19 @@
               "value": "spinner"
             },
             {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "old_man"
+            },
+            {
               "name": "spin-rate",
               "type": "int",
               "value": 2000
             },
             {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
+              "name": "text",
+              "type": "string",
+              "value": "July 20, 1969!\n\nHumankind first set foot on the\nmoon that day.\n\nI bought a color TV just so I\ncould watch that news."
             }
           ],
           "rotation": 0,
@@ -1230,17 +1235,8 @@
           "height": 32,
           "id": 6,
           "name": "PewterCityMuseumF2LittleGirl",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "lass"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "I want a PIKACHU!\nIt's so cute!\n\nI asked my daddy to catch me one!"
-            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -1250,6 +1246,16 @@
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "lass"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "I want a PIKACHU!\nIt's so cute!\n\nI asked my daddy to catch me one!"
             }
           ],
           "rotation": 0,
@@ -1263,17 +1269,8 @@
           "height": 32,
           "id": 7,
           "name": "PewterCityMuseumF2BaldingMan",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "gentleman"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "Yeah, a PIKACHU soon, I promise!"
-            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -1283,6 +1280,16 @@
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "gentleman"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Yeah, a PIKACHU soon, I promise!"
             }
           ],
           "rotation": 0,
@@ -1296,16 +1303,17 @@
           "height": 32,
           "id": 8,
           "name": "PewterCityMuseumF2Sign",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "A meteorite that fell on MT. MOON.\nIt is thought to be a MOON STONE."
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "A meteorite that fell on MT. MOON.\nIt is thought to be a MOON STONE."
             }
           ],
           "rotation": 0,
@@ -1319,16 +1327,17 @@
           "height": 32,
           "id": 9,
           "name": "PewterCityMuseumF2Sign2",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "Space Shuttle"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Space Shuttle"
             }
           ],
           "rotation": 0,
@@ -1342,16 +1351,17 @@
           "height": 32,
           "id": 10,
           "name": "PewterCityMuseumF2Sign3",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "Space Shuttle"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Space Shuttle"
             }
           ],
           "rotation": 0,
@@ -1365,16 +1375,17 @@
           "height": 32,
           "id": 11,
           "name": "PewterCityMuseumF2Sign4",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "Space Shuttle"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Space Shuttle"
             }
           ],
           "rotation": 0,
@@ -1388,16 +1399,17 @@
           "height": 32,
           "id": 12,
           "name": "PewterCityMuseumF2Sign5",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "Space Shuttle"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Space Shuttle"
             }
           ],
           "rotation": 0,
@@ -1411,16 +1423,17 @@
           "height": 32,
           "id": 13,
           "name": "PewterCityMuseumF2Sign6",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "Space Shuttle"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Space Shuttle"
             }
           ],
           "rotation": 0,
@@ -1434,16 +1447,17 @@
           "height": 32,
           "id": 14,
           "name": "PewterCityMuseumF2Sign7",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "Space Shuttle"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Space Shuttle"
             }
           ],
           "rotation": 0,
@@ -1457,16 +1471,17 @@
           "height": 32,
           "id": 15,
           "name": "PewterCityMuseumF2Sign8",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "A meteorite that fell on MT. MOON.\nIt is thought to be a MOON STONE."
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "A meteorite that fell on MT. MOON.\nIt is thought to be a MOON STONE."
             }
           ],
           "rotation": 0,
@@ -1531,6 +1546,11 @@
   "nextobjectid": 16,
   "properties": [
     {
+      "name": "frlg-gen",
+      "type": "bool",
+      "value": true
+    },
+    {
       "name": "map-settings",
       "propertytype": "map-settings",
       "type": "class",
@@ -1540,11 +1560,6 @@
         "can_run": false,
         "can_see": true
       }
-    },
-    {
-      "name": "frlg-gen",
-      "type": "bool",
-      "value": true
     }
   ]
 }

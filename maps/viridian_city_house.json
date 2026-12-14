@@ -928,17 +928,8 @@
           "height": 32,
           "id": 3,
           "name": "ViridianCityHouseBaldingMan",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "gentleman"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "Coming up with nicknames is fun,\nbut it's not so easy to do.\n\nClever names are nice, but simple\nnames are easier to remember."
-            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -948,6 +939,16 @@
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "gentleman"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Coming up with nicknames is fun,\nbut it's not so easy to do.\n\nClever names are nice, but simple\nnames are easier to remember."
             }
           ],
           "rotation": 0,
@@ -961,16 +962,12 @@
           "height": 32,
           "id": 4,
           "name": "ViridianCityHouseLittleGirl",
+          "opacity": 1,
           "properties": [
             {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "lass"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "My daddy loves POK{e}MON, too."
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
             },
             {
               "name": "move",
@@ -988,9 +985,14 @@
               "value": 1800
             },
             {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "lass"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "My daddy loves POK{e}MON, too."
             }
           ],
           "rotation": 0,
@@ -1004,16 +1006,12 @@
           "height": 32,
           "id": 5,
           "name": "ViridianCityHouseSpearow",
+          "opacity": 1,
           "properties": [
             {
-              "name": "texture",
-              "type": "string",
-              "value": "21"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "SPEARY: Tetweet!"
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
             },
             {
               "name": "move",
@@ -1031,9 +1029,14 @@
               "value": 1800
             },
             {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
+              "name": "text",
+              "type": "string",
+              "value": "SPEARY: Tetweet!"
+            },
+            {
+              "name": "texture",
+              "type": "string",
+              "value": "21"
             }
           ],
           "rotation": 0,
@@ -1047,16 +1050,17 @@
           "height": 32,
           "id": 6,
           "name": "ViridianCityHouseSign",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "SPEAROW\nName: SPEARY"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "SPEAROW\nName: SPEARY"
             }
           ],
           "rotation": 0,

@@ -940,16 +940,17 @@
           "height": 32,
           "id": 1,
           "name": "CinnabarIslandPokemonLabLoungeW0",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
             }
           ],
           "rotation": 0,
@@ -963,7 +964,13 @@
           "height": 32,
           "id": 2,
           "name": "CinnabarIslandPokemonLabLoungeWarp0",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -973,11 +980,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "CinnabarIslandPokemonLabEntranceW3"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -991,16 +993,12 @@
           "height": 32,
           "id": 3,
           "name": "CinnabarIslandPokemonLabLoungeScientist",
+          "opacity": 1,
           "properties": [
             {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "scientist"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "I found this most remarkable fossil\ninside MT. MOON.\n\nI think it's of a rare, prehistoric\nPOK{e}MON."
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
             },
             {
               "name": "move",
@@ -1018,9 +1016,14 @@
               "value": 1800
             },
             {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "scientist"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "I found this most remarkable fossil\ninside MT. MOON.\n\nI think it's of a rare, prehistoric\nPOK{e}MON."
             }
           ],
           "rotation": 0,
@@ -1085,6 +1088,11 @@
   "nextobjectid": 4,
   "properties": [
     {
+      "name": "frlg-gen",
+      "type": "bool",
+      "value": true
+    },
+    {
       "name": "map-settings",
       "propertytype": "map-settings",
       "type": "class",
@@ -1094,11 +1102,6 @@
         "can_run": false,
         "can_see": true
       }
-    },
-    {
-      "name": "frlg-gen",
-      "type": "bool",
-      "value": true
     }
   ]
 }

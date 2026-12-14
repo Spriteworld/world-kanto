@@ -610,16 +610,17 @@
           "height": 32,
           "id": 1,
           "name": "FuchsiaCityHouse3W0",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
             }
           ],
           "rotation": 0,
@@ -633,7 +634,13 @@
           "height": 32,
           "id": 2,
           "name": "FuchsiaCityHouse3Warp0",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -643,11 +650,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "FuchsiaCityHouse3W0Out"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -712,6 +714,11 @@
   "nextobjectid": 3,
   "properties": [
     {
+      "name": "frlg-gen",
+      "type": "bool",
+      "value": true
+    },
+    {
       "name": "map-settings",
       "propertytype": "map-settings",
       "type": "class",
@@ -721,11 +728,6 @@
         "can_run": false,
         "can_see": true
       }
-    },
-    {
-      "name": "frlg-gen",
-      "type": "bool",
-      "value": true
     }
   ]
 }

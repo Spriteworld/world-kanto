@@ -9647,14 +9647,58 @@
               "value": 400
             },
             {
-              "name": "text",
-              "type": "string",
-              "value": "Hi!\nI work at a POK{e}MON MART.\nIt's part of a convenient chain\nselling all sorts of items.\nPlease, visit us in VIRIDIAN CITY.\n\nI know, I'll give you a sample.\nHere you go!"
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_flag",
+                  "type": "class",
+                  "value": {
+                    "else": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "text": "Hi!\nI work at a POK{e}MON MART.\nIt's part of a convenient chain\nselling all sorts of items.\nPlease, visit us in VIRIDIAN CITY.\n\nI know, I'll give you a sample.\nHere you go!"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-give_item",
+                        "type": "class",
+                        "value": {
+                          "item": {
+                            "item": "potion"
+                          }
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-set_flag",
+                        "type": "class",
+                        "value": {
+                          "key": "got_route1_potion",
+                          "value": true
+                        }
+                      }
+                    ],
+                    "key": "got_route1_potion",
+                    "then": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "text": "Please come see us if you need\nPOK{e} BALLS for catching POK{e}MON."
+                        }
+                      }
+                    ],
+                    "value": "true"
+                  }
+                }
+              ]
             },
             {
-              "name": "text-onComplete",
-              "type": "string",
-              "value": "item:potion"
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,

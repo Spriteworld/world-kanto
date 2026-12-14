@@ -765,16 +765,17 @@
           "height": 32,
           "id": 1,
           "name": "UndergroundPathWestEntranceW0",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
             }
           ],
           "rotation": 0,
@@ -788,7 +789,13 @@
           "height": 32,
           "id": 2,
           "name": "UndergroundPathWestEntranceWarp0",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -798,11 +805,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "UndergroundPathWestEntranceW0Out"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -816,16 +818,17 @@
           "height": 32,
           "id": 3,
           "name": "UndergroundPathWestEntranceW1",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
             }
           ],
           "rotation": 0,
@@ -839,7 +842,13 @@
           "height": 32,
           "id": 4,
           "name": "UndergroundPathWestEntranceWarp1",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -849,11 +858,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "UndergroundPathWestEntranceW1Out"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -867,16 +871,17 @@
           "height": 32,
           "id": 5,
           "name": "UndergroundPathWestEntranceW2",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
             }
           ],
           "rotation": 0,
@@ -890,7 +895,13 @@
           "height": 32,
           "id": 6,
           "name": "UndergroundPathWestEntranceWarp2",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -900,11 +911,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "UndergroundPathWestEntranceW2Out"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -918,16 +924,17 @@
           "height": 32,
           "id": 7,
           "name": "UndergroundPathWestEntranceW3",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "right"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "right"
             }
           ],
           "rotation": 0,
@@ -941,7 +948,13 @@
           "height": 32,
           "id": 8,
           "name": "UndergroundPathWestEntranceWarp3",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -951,11 +964,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "UndergroundPathEastWestTunnelW1"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -969,16 +977,12 @@
           "height": 32,
           "id": 9,
           "name": "UndergroundPathWestEntranceBaldingMan",
+          "opacity": 1,
           "properties": [
             {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "gentleman"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "I heard a sleepy POK{e}MON appeared\nout near CELADON CITY, too."
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
             },
             {
               "name": "movement-behavior",
@@ -986,14 +990,19 @@
               "value": "spinner"
             },
             {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "gentleman"
+            },
+            {
               "name": "spin-rate",
               "type": "int",
               "value": 2000
             },
             {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
+              "name": "text",
+              "type": "string",
+              "value": "I heard a sleepy POK{e}MON appeared\nout near CELADON CITY, too."
             }
           ],
           "rotation": 0,
@@ -1058,6 +1067,11 @@
   "nextobjectid": 10,
   "properties": [
     {
+      "name": "frlg-gen",
+      "type": "bool",
+      "value": true
+    },
+    {
       "name": "map-settings",
       "propertytype": "map-settings",
       "type": "class",
@@ -1067,11 +1081,6 @@
         "can_run": true,
         "can_see": true
       }
-    },
-    {
-      "name": "frlg-gen",
-      "type": "bool",
-      "value": true
     }
   ]
 }

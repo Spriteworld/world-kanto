@@ -1536,16 +1536,17 @@
           "height": 32,
           "id": 2,
           "name": "CeladonCityGameCornerW0",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
             }
           ],
           "rotation": 0,
@@ -1559,7 +1560,13 @@
           "height": 32,
           "id": 3,
           "name": "CeladonCityGameCornerWarp0",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -1569,11 +1576,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "CeladonCityGameCornerW0Out"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -1587,16 +1589,17 @@
           "height": 32,
           "id": 4,
           "name": "CeladonCityGameCornerW1",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
             }
           ],
           "rotation": 0,
@@ -1610,7 +1613,13 @@
           "height": 32,
           "id": 5,
           "name": "CeladonCityGameCornerWarp1",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -1620,11 +1629,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "CeladonCityGameCornerW1Out"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -1638,16 +1642,17 @@
           "height": 32,
           "id": 6,
           "name": "CeladonCityGameCornerW2",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
             }
           ],
           "rotation": 0,
@@ -1661,7 +1666,13 @@
           "height": 32,
           "id": 7,
           "name": "CeladonCityGameCornerWarp2",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -1671,11 +1682,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "CeladonCityGameCornerW2Out"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -1689,16 +1695,17 @@
           "height": 32,
           "id": 8,
           "name": "CeladonCityGameCornerW3",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "left"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "left"
             }
           ],
           "rotation": 0,
@@ -1712,7 +1719,13 @@
           "height": 32,
           "id": 9,
           "name": "CeladonCityGameCornerWarp3",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -1722,11 +1735,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "RocketHideoutBF1W0"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -1740,7 +1748,13 @@
           "height": 32,
           "id": 10,
           "name": "CeladonCityGameCornerHiddenNone",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "hidden",
               "type": "bool",
@@ -1750,11 +1764,6 @@
               "name": "item",
               "type": "string",
               "value": "none"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -1768,7 +1777,13 @@
           "height": 32,
           "id": 11,
           "name": "CeladonCityGameCornerHiddenNone2",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "hidden",
               "type": "bool",
@@ -1778,11 +1793,6 @@
               "name": "item",
               "type": "string",
               "value": "none"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -1796,7 +1806,13 @@
           "height": 32,
           "id": 12,
           "name": "CeladonCityGameCornerHiddenNone3",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "hidden",
               "type": "bool",
@@ -1806,11 +1822,6 @@
               "name": "item",
               "type": "string",
               "value": "none"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -1824,7 +1835,13 @@
           "height": 32,
           "id": 13,
           "name": "CeladonCityGameCornerHiddenNone4",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "hidden",
               "type": "bool",
@@ -1834,11 +1851,6 @@
               "name": "item",
               "type": "string",
               "value": "none"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -1852,7 +1864,13 @@
           "height": 32,
           "id": 14,
           "name": "CeladonCityGameCornerHiddenNone5",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "hidden",
               "type": "bool",
@@ -1862,11 +1880,6 @@
               "name": "item",
               "type": "string",
               "value": "none"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -1880,7 +1893,13 @@
           "height": 32,
           "id": 15,
           "name": "CeladonCityGameCornerHiddenNone6",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "hidden",
               "type": "bool",
@@ -1890,11 +1909,6 @@
               "name": "item",
               "type": "string",
               "value": "none"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -1908,7 +1922,13 @@
           "height": 32,
           "id": 16,
           "name": "CeladonCityGameCornerHiddenNone7",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "hidden",
               "type": "bool",
@@ -1918,11 +1938,6 @@
               "name": "item",
               "type": "string",
               "value": "none"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -1936,7 +1951,13 @@
           "height": 32,
           "id": 17,
           "name": "CeladonCityGameCornerHiddenNone8",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "hidden",
               "type": "bool",
@@ -1946,11 +1967,6 @@
               "name": "item",
               "type": "string",
               "value": "none"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -1964,7 +1980,13 @@
           "height": 32,
           "id": 18,
           "name": "CeladonCityGameCornerHiddenNone9",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "hidden",
               "type": "bool",
@@ -1974,11 +1996,6 @@
               "name": "item",
               "type": "string",
               "value": "none"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -1992,7 +2009,13 @@
           "height": 32,
           "id": 19,
           "name": "CeladonCityGameCornerHiddenNone10",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "hidden",
               "type": "bool",
@@ -2002,11 +2025,6 @@
               "name": "item",
               "type": "string",
               "value": "none"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -2020,7 +2038,13 @@
           "height": 32,
           "id": 20,
           "name": "CeladonCityGameCornerHiddenNone11",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "hidden",
               "type": "bool",
@@ -2030,11 +2054,6 @@
               "name": "item",
               "type": "string",
               "value": "none"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -2048,7 +2067,13 @@
           "height": 32,
           "id": 21,
           "name": "CeladonCityGameCornerHiddenNone12",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "hidden",
               "type": "bool",
@@ -2058,11 +2083,6 @@
               "name": "item",
               "type": "string",
               "value": "none"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -2076,17 +2096,8 @@
           "height": 32,
           "id": 22,
           "name": "CeladonCityGameCornerWorkerF",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "psychic_f"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "Welcome!\n\nYou can exchange your COINS for\nfabulous prizes next door."
-            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -2096,6 +2107,16 @@
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "psychic_f"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Welcome!\n\nYou can exchange your COINS for\nfabulous prizes next door."
             }
           ],
           "rotation": 0,
@@ -2109,17 +2130,8 @@
           "height": 32,
           "id": 23,
           "name": "CeladonCityGameCornerBaldingMan",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "gentleman"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "Keep this quiet.\n\nIt's rumored that this place is run\nby TEAM ROCKET."
-            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -2129,6 +2141,16 @@
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "gentleman"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Keep this quiet.\n\nIt's rumored that this place is run\nby TEAM ROCKET."
             }
           ],
           "rotation": 0,
@@ -2142,17 +2164,8 @@
           "height": 32,
           "id": 24,
           "name": "CeladonCityGameCornerWoman2",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "psychic_f"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "I think these machines have\ndifferent odds."
-            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -2162,6 +2175,16 @@
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "psychic_f"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "I think these machines have\ndifferent odds."
             }
           ],
           "rotation": 0,
@@ -2175,17 +2198,8 @@
           "height": 32,
           "id": 25,
           "name": "CeladonCityGameCornerFisher",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "fisherman"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "Kid, do you want to play?"
-            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -2195,6 +2209,16 @@
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "fisherman"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Kid, do you want to play?"
             }
           ],
           "rotation": 0,
@@ -2208,17 +2232,8 @@
           "height": 32,
           "id": 26,
           "name": "CeladonCityGameCornerGymGuy",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "fat_man"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "Hey!\n\nYou have better things to do,\nchamp in the making!\n\nCELADON GYM's LEADER is ERIKA.\n\nShe is a user of GRASS-type\nPOK{e}MON, and at one with nature.\n\nShe might appear docile because of\nher flower arranging\u2026\n\nBut she's not one to be taken\nlightly!"
-            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -2228,6 +2243,16 @@
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "fat_man"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Hey!\n\nYou have better things to do,\nchamp in the making!\n\nCELADON GYM's LEADER is ERIKA.\n\nShe is a user of GRASS-type\nPOK{e}MON, and at one with nature.\n\nShe might appear docile because of\nher flower arranging\u2026\n\nBut she's not one to be taken\nlightly!"
             }
           ],
           "rotation": 0,
@@ -2241,17 +2266,8 @@
           "height": 32,
           "id": 27,
           "name": "CeladonCityGameCornerWoman1",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "psychic_f"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "These slot games\u2026\nWin or lose, it's only by luck."
-            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -2261,6 +2277,16 @@
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "psychic_f"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "These slot games\u2026\nWin or lose, it's only by luck."
             }
           ],
           "rotation": 0,
@@ -2274,17 +2300,8 @@
           "height": 32,
           "id": 28,
           "name": "CeladonCityGameCornerOldMan2",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "old_man"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "Games are scary!\nIt's so easy to get hooked!"
-            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -2294,6 +2311,16 @@
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "old_man"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Games are scary!\nIt's so easy to get hooked!"
             }
           ],
           "rotation": 0,
@@ -2307,17 +2334,8 @@
           "height": 32,
           "id": 29,
           "name": "CeladonCityGameCornerScientist",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "scientist"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "What's up?\nWant some COINS?"
-            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -2327,6 +2345,16 @@
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "scientist"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "What's up?\nWant some COINS?"
             }
           ],
           "rotation": 0,
@@ -2340,17 +2368,8 @@
           "height": 32,
           "id": 30,
           "name": "CeladonCityGameCornerGentleman",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "gentleman"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "Hey, what? You're throwing me off!\nHere are some COINS, so shoo!"
-            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -2360,6 +2379,16 @@
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "gentleman"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Hey, what? You're throwing me off!\nHere are some COINS, so shoo!"
             }
           ],
           "rotation": 0,
@@ -2373,16 +2402,17 @@
           "height": 32,
           "id": 31,
           "name": "CeladonCityGameCornerSign",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "OUT OF ORDER\nThis is broken."
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "OUT OF ORDER\nThis is broken."
             }
           ],
           "rotation": 0,
@@ -2396,16 +2426,17 @@
           "height": 32,
           "id": 32,
           "name": "CeladonCityGameCornerSign2",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "OUT TO LUNCH\nThis is reserved."
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "OUT TO LUNCH\nThis is reserved."
             }
           ],
           "rotation": 0,
@@ -2419,16 +2450,17 @@
           "height": 32,
           "id": 33,
           "name": "CeladonCityGameCornerSign3",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "Someone's keys!\nThey'll be back."
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Someone's keys!\nThey'll be back."
             }
           ],
           "rotation": 0,
@@ -2493,6 +2525,11 @@
   "nextobjectid": 34,
   "properties": [
     {
+      "name": "frlg-gen",
+      "type": "bool",
+      "value": true
+    },
+    {
       "name": "map-settings",
       "propertytype": "map-settings",
       "type": "class",
@@ -2502,11 +2539,6 @@
         "can_run": false,
         "can_see": true
       }
-    },
-    {
-      "name": "frlg-gen",
-      "type": "bool",
-      "value": true
     }
   ]
 }

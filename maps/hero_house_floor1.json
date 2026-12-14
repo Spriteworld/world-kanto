@@ -879,16 +879,17 @@
           "height": 32,
           "id": 6,
           "name": "HeroHouseF1Sign",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "Oops, wrong side\u2026"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Oops, wrong side\u2026"
             }
           ],
           "rotation": 0,

@@ -610,16 +610,17 @@
           "height": 32,
           "id": 1,
           "name": "Route2HouseW0",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
             }
           ],
           "rotation": 0,
@@ -633,7 +634,13 @@
           "height": 32,
           "id": 2,
           "name": "Route2HouseWarp0",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -643,11 +650,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "Route2HouseW0Out"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -661,16 +663,17 @@
           "height": 32,
           "id": 3,
           "name": "Route2HouseW1",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
             }
           ],
           "rotation": 0,
@@ -684,7 +687,13 @@
           "height": 32,
           "id": 4,
           "name": "Route2HouseWarp1",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -694,11 +703,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "Route2HouseW1Out"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -712,16 +716,17 @@
           "height": 32,
           "id": 5,
           "name": "Route2HouseW2",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
             }
           ],
           "rotation": 0,
@@ -735,7 +740,13 @@
           "height": 32,
           "id": 6,
           "name": "Route2HouseWarp2",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -745,11 +756,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "Route2HouseW2Out"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -763,17 +769,8 @@
           "height": 32,
           "id": 7,
           "name": "Route2HouseScientist",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "scientist"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "A fainted POK{e}MON just has no\nenergy left to battle.\n\nIt can still use moves like CUT\noutside of battle."
-            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -783,6 +780,16 @@
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "scientist"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "A fainted POK{e}MON just has no\nenergy left to battle.\n\nIt can still use moves like CUT\noutside of battle."
             }
           ],
           "rotation": 0,
@@ -847,6 +854,11 @@
   "nextobjectid": 8,
   "properties": [
     {
+      "name": "frlg-gen",
+      "type": "bool",
+      "value": true
+    },
+    {
       "name": "map-settings",
       "propertytype": "map-settings",
       "type": "class",
@@ -856,11 +868,6 @@
         "can_run": false,
         "can_see": true
       }
-    },
-    {
-      "name": "frlg-gen",
-      "type": "bool",
-      "value": true
     }
   ]
 }

@@ -2714,16 +2714,17 @@
           "height": 32,
           "id": 4,
           "name": "PokemonTowerF3W0",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "right"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "right"
             }
           ],
           "rotation": 0,
@@ -2737,7 +2738,13 @@
           "height": 32,
           "id": 5,
           "name": "PokemonTowerF3Warp0",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -2747,11 +2754,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "PokemonTowerF2W0"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -2765,16 +2767,17 @@
           "height": 32,
           "id": 6,
           "name": "PokemonTowerF3W1",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "left"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "left"
             }
           ],
           "rotation": 0,
@@ -2788,7 +2791,13 @@
           "height": 32,
           "id": 7,
           "name": "PokemonTowerF3Warp1",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -2798,11 +2807,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "PokemonTowerF4W1"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -2816,16 +2820,17 @@
           "height": 32,
           "id": 8,
           "name": "PokemonTowerF3EscapeRope",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "item",
-              "type": "string",
-              "value": "escape_rope"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "item",
+              "type": "string",
+              "value": "escape_rope"
             }
           ],
           "rotation": 0,
@@ -2890,6 +2895,11 @@
   "nextobjectid": 9,
   "properties": [
     {
+      "name": "frlg-gen",
+      "type": "bool",
+      "value": true
+    },
+    {
       "name": "map-settings",
       "propertytype": "map-settings",
       "type": "class",
@@ -2941,11 +2951,6 @@
         ],
         "isCave": true
       }
-    },
-    {
-      "name": "frlg-gen",
-      "type": "bool",
-      "value": true
     }
   ]
 }

@@ -610,16 +610,17 @@
           "height": 32,
           "id": 1,
           "name": "Route16HouseW0",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
             }
           ],
           "rotation": 0,
@@ -633,7 +634,13 @@
           "height": 32,
           "id": 2,
           "name": "Route16HouseWarp0",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -643,11 +650,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "Route16HouseW0Out"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -661,16 +663,17 @@
           "height": 32,
           "id": 3,
           "name": "Route16HouseW1",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
             }
           ],
           "rotation": 0,
@@ -684,7 +687,13 @@
           "height": 32,
           "id": 4,
           "name": "Route16HouseWarp1",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -694,11 +703,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "Route16HouseW1Out"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -712,16 +716,17 @@
           "height": 32,
           "id": 5,
           "name": "Route16HouseW2",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
             }
           ],
           "rotation": 0,
@@ -735,7 +740,13 @@
           "height": 32,
           "id": 6,
           "name": "Route16HouseWarp2",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -745,11 +756,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "Route16HouseW2Out"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -763,16 +769,12 @@
           "height": 32,
           "id": 7,
           "name": "Route16HouseFearow",
+          "opacity": 1,
           "properties": [
             {
-              "name": "texture",
-              "type": "string",
-              "value": "22"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "FEAROW: Kyueen!"
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
             },
             {
               "name": "move",
@@ -790,9 +792,14 @@
               "value": 1800
             },
             {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
+              "name": "text",
+              "type": "string",
+              "value": "FEAROW: Kyueen!"
+            },
+            {
+              "name": "texture",
+              "type": "string",
+              "value": "22"
             }
           ],
           "rotation": 0,
@@ -857,6 +864,11 @@
   "nextobjectid": 8,
   "properties": [
     {
+      "name": "frlg-gen",
+      "type": "bool",
+      "value": true
+    },
+    {
       "name": "map-settings",
       "propertytype": "map-settings",
       "type": "class",
@@ -866,11 +878,6 @@
         "can_run": false,
         "can_see": true
       }
-    },
-    {
-      "name": "frlg-gen",
-      "type": "bool",
-      "value": true
     }
   ]
 }

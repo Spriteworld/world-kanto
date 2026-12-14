@@ -1050,16 +1050,17 @@
           "height": 32,
           "id": 1,
           "name": "CeladonCityHotelW0",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
             }
           ],
           "rotation": 0,
@@ -1073,7 +1074,13 @@
           "height": 32,
           "id": 2,
           "name": "CeladonCityHotelWarp0",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -1083,11 +1090,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "CeladonCityHotelW0Out"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -1101,16 +1103,17 @@
           "height": 32,
           "id": 3,
           "name": "CeladonCityHotelW1",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
             }
           ],
           "rotation": 0,
@@ -1124,7 +1127,13 @@
           "height": 32,
           "id": 4,
           "name": "CeladonCityHotelWarp1",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -1134,11 +1143,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "CeladonCityHotelW1Out"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -1152,16 +1156,17 @@
           "height": 32,
           "id": 5,
           "name": "CeladonCityHotelW2",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
             }
           ],
           "rotation": 0,
@@ -1175,7 +1180,13 @@
           "height": 32,
           "id": 6,
           "name": "CeladonCityHotelWarp2",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -1185,11 +1196,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "CeladonCityHotelW2Out"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -1203,17 +1209,8 @@
           "height": 32,
           "id": 7,
           "name": "CeladonCityHotelOldWoman",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "psychic_f"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "POK{e}MON?\nNo, this is a hotel for people.\n\nWe're full up, unfortunately."
-            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -1223,6 +1220,16 @@
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "psychic_f"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "POK{e}MON?\nNo, this is a hotel for people.\n\nWe're full up, unfortunately."
             }
           ],
           "rotation": 0,
@@ -1236,16 +1243,12 @@
           "height": 32,
           "id": 8,
           "name": "CeladonCityHotelBeauty",
+          "opacity": 1,
           "properties": [
             {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "psychic_f"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "I'm on vacation with my brother and\nboyfriend.\n\nCELADON is such a pretty city!"
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
             },
             {
               "name": "movement-behavior",
@@ -1253,14 +1256,19 @@
               "value": "spinner"
             },
             {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "psychic_f"
+            },
+            {
               "name": "spin-rate",
               "type": "int",
               "value": 2000
             },
             {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
+              "name": "text",
+              "type": "string",
+              "value": "I'm on vacation with my brother and\nboyfriend.\n\nCELADON is such a pretty city!"
             }
           ],
           "rotation": 0,
@@ -1274,16 +1282,12 @@
           "height": 32,
           "id": 9,
           "name": "CeladonCityHotelMan",
+          "opacity": 1,
           "properties": [
             {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "gentleman"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "Why?\nWhy did she bring her brother?"
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
             },
             {
               "name": "move",
@@ -1301,9 +1305,14 @@
               "value": 1800
             },
             {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "gentleman"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Why?\nWhy did she bring her brother?"
             }
           ],
           "rotation": 0,
@@ -1317,17 +1326,8 @@
           "height": 32,
           "id": 10,
           "name": "CeladonCityHotelLittleBoy",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "youngster"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "Yippee! I'm on vacation!\nMy sis brought me along! Awesome!"
-            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -1337,6 +1337,16 @@
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "youngster"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Yippee! I'm on vacation!\nMy sis brought me along! Awesome!"
             }
           ],
           "rotation": 0,
@@ -1401,6 +1411,11 @@
   "nextobjectid": 11,
   "properties": [
     {
+      "name": "frlg-gen",
+      "type": "bool",
+      "value": true
+    },
+    {
       "name": "map-settings",
       "propertytype": "map-settings",
       "type": "class",
@@ -1410,11 +1425,6 @@
         "can_run": false,
         "can_see": true
       }
-    },
-    {
-      "name": "frlg-gen",
-      "type": "bool",
-      "value": true
     }
   ]
 }

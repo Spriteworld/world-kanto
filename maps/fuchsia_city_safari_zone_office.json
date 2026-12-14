@@ -1215,16 +1215,17 @@
           "height": 32,
           "id": 1,
           "name": "FuchsiaCitySafariZoneOfficeW0",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
             }
           ],
           "rotation": 0,
@@ -1238,7 +1239,13 @@
           "height": 32,
           "id": 2,
           "name": "FuchsiaCitySafariZoneOfficeWarp0",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -1248,11 +1255,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "FuchsiaCitySafariZoneOfficeW0Out"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -1266,16 +1268,17 @@
           "height": 32,
           "id": 3,
           "name": "FuchsiaCitySafariZoneOfficeW1",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
             }
           ],
           "rotation": 0,
@@ -1289,7 +1292,13 @@
           "height": 32,
           "id": 4,
           "name": "FuchsiaCitySafariZoneOfficeWarp1",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -1299,11 +1308,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "FuchsiaCitySafariZoneOfficeW1Out"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -1317,16 +1321,17 @@
           "height": 32,
           "id": 5,
           "name": "FuchsiaCitySafariZoneOfficeW2",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
             }
           ],
           "rotation": 0,
@@ -1340,7 +1345,13 @@
           "height": 32,
           "id": 6,
           "name": "FuchsiaCitySafariZoneOfficeWarp2",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -1350,11 +1361,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "FuchsiaCitySafariZoneOfficeW2Out"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -1368,17 +1374,8 @@
           "height": 32,
           "id": 7,
           "name": "FuchsiaCitySafariZoneOfficeWorkerM",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "engineer"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "WARDEN SLOWPOKE is very\nknowledgeable about POK{e}MON.\n\nHe even has some fossils of rare,\nextinct POK{e}MON."
-            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -1388,6 +1385,16 @@
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "engineer"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "WARDEN SLOWPOKE is very\nknowledgeable about POK{e}MON.\n\nHe even has some fossils of rare,\nextinct POK{e}MON."
             }
           ],
           "rotation": 0,
@@ -1401,16 +1408,12 @@
           "height": 32,
           "id": 8,
           "name": "FuchsiaCitySafariZoneOfficeWorkerM2",
+          "opacity": 1,
           "properties": [
             {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "engineer"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "WARDEN SLOWPOKE came in, but\nI couldn't understand him.\n\nI think he's got a speech problem!"
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
             },
             {
               "name": "move",
@@ -1428,9 +1431,14 @@
               "value": 1800
             },
             {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "engineer"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "WARDEN SLOWPOKE came in, but\nI couldn't understand him.\n\nI think he's got a speech problem!"
             }
           ],
           "rotation": 0,
@@ -1444,17 +1452,8 @@
           "height": 32,
           "id": 9,
           "name": "FuchsiaCitySafariZoneOfficeWorkerM3",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "engineer"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "We nicknamed the WARDEN\n\u201cSLOWPOKE.\u201d\n\nYou know, he has that vacant look\nlike a SLOWPOKE."
-            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -1464,6 +1463,16 @@
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "engineer"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "We nicknamed the WARDEN\n\u201cSLOWPOKE.\u201d\n\nYou know, he has that vacant look\nlike a SLOWPOKE."
             }
           ],
           "rotation": 0,
@@ -1477,17 +1486,8 @@
           "height": 32,
           "id": 10,
           "name": "FuchsiaCitySafariZoneOfficeWorkerM4",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "engineer"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "WARDEN SLOWPOKE is running a\npromotion campaign right now.\n\nTry to get to the farthest corner\nof the SAFARI ZONE.\n\nIf you can make it, you'll win a\nvery convenient prize."
-            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -1497,6 +1497,16 @@
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "engineer"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "WARDEN SLOWPOKE is running a\npromotion campaign right now.\n\nTry to get to the farthest corner\nof the SAFARI ZONE.\n\nIf you can make it, you'll win a\nvery convenient prize."
             }
           ],
           "rotation": 0,
@@ -1561,6 +1571,11 @@
   "nextobjectid": 11,
   "properties": [
     {
+      "name": "frlg-gen",
+      "type": "bool",
+      "value": true
+    },
+    {
       "name": "map-settings",
       "propertytype": "map-settings",
       "type": "class",
@@ -1570,11 +1585,6 @@
         "can_run": false,
         "can_see": true
       }
-    },
-    {
-      "name": "frlg-gen",
-      "type": "bool",
-      "value": true
     }
   ]
 }

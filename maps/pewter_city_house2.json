@@ -610,16 +610,17 @@
           "height": 32,
           "id": 1,
           "name": "PewterCityHouse2W0",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
             }
           ],
           "rotation": 0,
@@ -633,7 +634,13 @@
           "height": 32,
           "id": 2,
           "name": "PewterCityHouse2Warp0",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -643,11 +650,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "PewterCityHouse2W0Out"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -661,16 +663,17 @@
           "height": 32,
           "id": 3,
           "name": "PewterCityHouse2W1",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
             }
           ],
           "rotation": 0,
@@ -684,7 +687,13 @@
           "height": 32,
           "id": 4,
           "name": "PewterCityHouse2Warp1",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -694,11 +703,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "PewterCityHouse2W1Out"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -712,16 +716,17 @@
           "height": 32,
           "id": 5,
           "name": "PewterCityHouse2W2",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
             }
           ],
           "rotation": 0,
@@ -735,7 +740,13 @@
           "height": 32,
           "id": 6,
           "name": "PewterCityHouse2Warp2",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -745,11 +756,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "PewterCityHouse2W2Out"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -763,17 +769,8 @@
           "height": 32,
           "id": 7,
           "name": "PewterCityHouse2OldMan1",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "old_man"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "POK{e}MON learn new techniques as\nthey grow.\n\nBut some moves must be taught to\nthem by people."
-            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -783,6 +780,16 @@
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "old_man"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "POK{e}MON learn new techniques as\nthey grow.\n\nBut some moves must be taught to\nthem by people."
             }
           ],
           "rotation": 0,
@@ -796,21 +803,17 @@
           "height": 32,
           "id": 8,
           "name": "PewterCityHouse2LittleBoy",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "youngster"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "A POK{e}MON becomes easier to \ncatch if it has a status problem.\n\nSleep, poison, burn, or paralysis\u2026\nThose are all effective.\n\nBut catching POK{e}MON is never\na sure thing!"
-            },
             {
               "name": "facing-direction",
               "type": "string",
               "value": "down"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
             },
             {
               "name": "movement-behavior",
@@ -818,9 +821,9 @@
               "value": "spinner"
             },
             {
-              "name": "spin-rate",
-              "type": "int",
-              "value": 2000
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "youngster"
             },
             {
               "name": "spin-directions",
@@ -828,9 +831,14 @@
               "value": "down,up"
             },
             {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
+              "name": "spin-rate",
+              "type": "int",
+              "value": 2000
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "A POK{e}MON becomes easier to \ncatch if it has a status problem.\n\nSleep, poison, burn, or paralysis\u2026\nThose are all effective.\n\nBut catching POK{e}MON is never\na sure thing!"
             }
           ],
           "rotation": 0,
@@ -895,6 +903,11 @@
   "nextobjectid": 9,
   "properties": [
     {
+      "name": "frlg-gen",
+      "type": "bool",
+      "value": true
+    },
+    {
       "name": "map-settings",
       "propertytype": "map-settings",
       "type": "class",
@@ -904,11 +917,6 @@
         "can_run": false,
         "can_see": true
       }
-    },
-    {
-      "name": "frlg-gen",
-      "type": "bool",
-      "value": true
     }
   ]
 }

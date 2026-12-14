@@ -765,16 +765,17 @@
           "height": 32,
           "id": 1,
           "name": "SaffronCityCopycatsHouseF1W0",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
             }
           ],
           "rotation": 0,
@@ -788,7 +789,13 @@
           "height": 32,
           "id": 2,
           "name": "SaffronCityCopycatsHouseF1Warp0",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -798,11 +805,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "SaffronCityCopycatsHouseF1W0Out"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -816,16 +818,17 @@
           "height": 32,
           "id": 3,
           "name": "SaffronCityCopycatsHouseF1W1",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
             }
           ],
           "rotation": 0,
@@ -839,7 +842,13 @@
           "height": 32,
           "id": 4,
           "name": "SaffronCityCopycatsHouseF1Warp1",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -849,11 +858,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "SaffronCityCopycatsHouseF1W1Out"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -867,16 +871,17 @@
           "height": 32,
           "id": 5,
           "name": "SaffronCityCopycatsHouseF1W2",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
             }
           ],
           "rotation": 0,
@@ -890,7 +895,13 @@
           "height": 32,
           "id": 6,
           "name": "SaffronCityCopycatsHouseF1Warp2",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -900,11 +911,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "SaffronCityCopycatsHouseF1W2Out"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -918,16 +924,17 @@
           "height": 32,
           "id": 7,
           "name": "SaffronCityCopycatsHouseF1W3",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "down"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "down"
             }
           ],
           "rotation": 0,
@@ -941,7 +948,13 @@
           "height": 32,
           "id": 8,
           "name": "SaffronCityCopycatsHouseF1Warp3",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -951,11 +964,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "SaffronCityCopycatsHouseF2W0"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -969,17 +977,8 @@
           "height": 32,
           "id": 9,
           "name": "SaffronCityCopycatsHouseF1BaldingMan",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "gentleman"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "My daughter likes to mimic people.\nIt's rather vexing.\n\nHer mimicry has earned her the\nnickname COPYCAT around here."
-            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -989,6 +988,16 @@
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "gentleman"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "My daughter likes to mimic people.\nIt's rather vexing.\n\nHer mimicry has earned her the\nnickname COPYCAT around here."
             }
           ],
           "rotation": 0,
@@ -1002,17 +1011,8 @@
           "height": 32,
           "id": 10,
           "name": "SaffronCityCopycatsHouseF1Woman3",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "lass"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "My daughter is so self-centered.\nShe has but a few friends."
-            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -1022,6 +1022,16 @@
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "lass"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "My daughter is so self-centered.\nShe has but a few friends."
             }
           ],
           "rotation": 0,
@@ -1035,16 +1045,12 @@
           "height": 32,
           "id": 11,
           "name": "SaffronCityCopycatsHouseF1Chansey",
+          "opacity": 1,
           "properties": [
             {
-              "name": "texture",
-              "type": "string",
-              "value": "113"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "CHANSEY: Chaan! Sii!"
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
             },
             {
               "name": "move",
@@ -1062,9 +1068,14 @@
               "value": 1800
             },
             {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
+              "name": "text",
+              "type": "string",
+              "value": "CHANSEY: Chaan! Sii!"
+            },
+            {
+              "name": "texture",
+              "type": "string",
+              "value": "113"
             }
           ],
           "rotation": 0,
@@ -1129,6 +1140,11 @@
   "nextobjectid": 12,
   "properties": [
     {
+      "name": "frlg-gen",
+      "type": "bool",
+      "value": true
+    },
+    {
       "name": "map-settings",
       "propertytype": "map-settings",
       "type": "class",
@@ -1138,11 +1154,6 @@
         "can_run": false,
         "can_see": true
       }
-    },
-    {
-      "name": "frlg-gen",
-      "type": "bool",
-      "value": true
     }
   ]
 }

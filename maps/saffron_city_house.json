@@ -610,16 +610,17 @@
           "height": 32,
           "id": 1,
           "name": "SaffronCityHouseW0",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
             }
           ],
           "rotation": 0,
@@ -633,7 +634,13 @@
           "height": 32,
           "id": 2,
           "name": "SaffronCityHouseWarp0",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -643,11 +650,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "SaffronCityHouseW0Out"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -661,16 +663,17 @@
           "height": 32,
           "id": 3,
           "name": "SaffronCityHouseW1",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
             }
           ],
           "rotation": 0,
@@ -684,7 +687,13 @@
           "height": 32,
           "id": 4,
           "name": "SaffronCityHouseWarp1",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -694,11 +703,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "SaffronCityHouseW1Out"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -712,16 +716,17 @@
           "height": 32,
           "id": 5,
           "name": "SaffronCityHouseW2",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
             }
           ],
           "rotation": 0,
@@ -735,7 +740,13 @@
           "height": 32,
           "id": 6,
           "name": "SaffronCityHouseWarp2",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -745,11 +756,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "SaffronCityHouseW2Out"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -763,16 +769,12 @@
           "height": 32,
           "id": 7,
           "name": "SaffronCityHousePidgey",
+          "opacity": 1,
           "properties": [
             {
-              "name": "texture",
-              "type": "string",
-              "value": "16"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "PIDGEY: Kurukkoo!"
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
             },
             {
               "name": "move",
@@ -790,9 +792,14 @@
               "value": 1800
             },
             {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
+              "name": "text",
+              "type": "string",
+              "value": "PIDGEY: Kurukkoo!"
+            },
+            {
+              "name": "texture",
+              "type": "string",
+              "value": "16"
             }
           ],
           "rotation": 0,
@@ -806,17 +813,8 @@
           "height": 32,
           "id": 8,
           "name": "SaffronCityHouseLass",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "lass"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "\u2026Thank you for writing.\nI hope to see you soon!\n\n\u2026Hey!\nDon't look at my letter!"
-            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -826,6 +824,16 @@
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "lass"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "\u2026Thank you for writing.\nI hope to see you soon!\n\n\u2026Hey!\nDon't look at my letter!"
             }
           ],
           "rotation": 0,
@@ -839,17 +847,8 @@
           "height": 32,
           "id": 9,
           "name": "SaffronCityHouseYoungster",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "youngster"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "The COPYCAT is cute!\nI'm getting her a POK{e} DOLL."
-            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -859,6 +858,16 @@
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "youngster"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "The COPYCAT is cute!\nI'm getting her a POK{e} DOLL."
             }
           ],
           "rotation": 0,
@@ -872,16 +881,17 @@
           "height": 32,
           "id": 10,
           "name": "SaffronCityHouseSign",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "I was given a PP UP as a gift.\n\nIt's used to increase the PP of\na POK{e}MON's move.\n\nI should use it on a powerful move\nwith only a few PP."
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "I was given a PP UP as a gift.\n\nIt's used to increase the PP of\na POK{e}MON's move.\n\nI should use it on a powerful move\nwith only a few PP."
             }
           ],
           "rotation": 0,
@@ -946,6 +956,11 @@
   "nextobjectid": 11,
   "properties": [
     {
+      "name": "frlg-gen",
+      "type": "bool",
+      "value": true
+    },
+    {
       "name": "map-settings",
       "propertytype": "map-settings",
       "type": "class",
@@ -955,11 +970,6 @@
         "can_run": false,
         "can_see": true
       }
-    },
-    {
-      "name": "frlg-gen",
-      "type": "bool",
-      "value": true
     }
   ]
 }

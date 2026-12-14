@@ -21960,42 +21960,6 @@
         {
           "height": 32,
           "id": 1,
-          "name": "MtMoonF1East",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "warp",
-              "type": "string",
-              "value": "KantoMtMoonF2"
-            },
-            {
-              "name": "warp-location",
-              "type": "string",
-              "value": "MtMoonF2Entry"
-            }
-          ],
-          "rotation": 0,
-          "type": "warp",
-          "visible": true,
-          "width": 32,
-          "x": 160,
-          "y": 416
-        },
-        {
-          "height": 32,
-          "id": 2,
-          "name": "MtMoonEastExit",
-          "opacity": 1,
-          "rotation": 0,
-          "type": "warpLocation",
-          "visible": true,
-          "width": 32,
-          "x": 160,
-          "y": 448
-        },
-        {
-          "height": 32,
-          "id": 3,
           "name": "Route4Crissy",
           "opacity": 1,
           "properties": [
@@ -22074,7 +22038,7 @@
         },
         {
           "height": 0,
-          "id": 4,
+          "id": 2,
           "name": "Route4Grass1",
           "opacity": 1,
           "polygon": [
@@ -22140,7 +22104,7 @@
         },
         {
           "height": 96,
-          "id": 5,
+          "id": 3,
           "name": "Route4Water1",
           "opacity": 1,
           "properties": [
@@ -22164,7 +22128,7 @@
         },
         {
           "height": 32,
-          "id": 6,
+          "id": 4,
           "name": "Route4Tm05",
           "opacity": 1,
           "properties": [
@@ -22183,7 +22147,7 @@
         },
         {
           "height": 32,
-          "id": 7,
+          "id": 5,
           "name": "Route4HiddenGreatBall",
           "opacity": 1,
           "properties": [
@@ -22207,7 +22171,7 @@
         },
         {
           "height": 32,
-          "id": 8,
+          "id": 6,
           "name": "Route4HiddenRazzBerry",
           "opacity": 1,
           "properties": [
@@ -22228,6 +22192,59 @@
           "width": 32,
           "x": 1280,
           "y": 800
+        },
+        {
+          "height": 32,
+          "id": 7,
+          "name": "MtMoonBF1W7Out",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "down"
+            }
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 160,
+          "y": 448
+        },
+        {
+          "height": 32,
+          "id": 8,
+          "name": "MtMoonBF1W7Door",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "warp",
+              "type": "string",
+              "value": "KantoMtMoonBF1"
+            },
+            {
+              "name": "warp-location",
+              "type": "string",
+              "value": "MtMoonBF1W7"
+            }
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 160,
+          "y": 416
         },
         {
           "height": 32,

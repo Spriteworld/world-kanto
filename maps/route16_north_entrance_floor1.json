@@ -1285,16 +1285,17 @@
           "height": 32,
           "id": 1,
           "name": "Route16NorthEntranceF1W0",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "right"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "right"
             }
           ],
           "rotation": 0,
@@ -1308,7 +1309,13 @@
           "height": 32,
           "id": 2,
           "name": "Route16NorthEntranceF1Warp0",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -1318,11 +1325,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "Route16NorthEntranceF1W0Out"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -1336,16 +1338,17 @@
           "height": 32,
           "id": 3,
           "name": "Route16NorthEntranceF1W1",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "left"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "left"
             }
           ],
           "rotation": 0,
@@ -1359,7 +1362,13 @@
           "height": 32,
           "id": 4,
           "name": "Route16NorthEntranceF1Warp1",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -1369,11 +1378,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "Route16NorthEntranceF1W1Out"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -1387,16 +1391,17 @@
           "height": 32,
           "id": 5,
           "name": "Route16NorthEntranceF1W2",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "right"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "right"
             }
           ],
           "rotation": 0,
@@ -1410,7 +1415,13 @@
           "height": 32,
           "id": 6,
           "name": "Route16NorthEntranceF1Warp2",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -1420,11 +1431,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "Route16NorthEntranceF1W2Out"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -1438,16 +1444,17 @@
           "height": 32,
           "id": 7,
           "name": "Route16NorthEntranceF1W3",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "left"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "left"
             }
           ],
           "rotation": 0,
@@ -1461,7 +1468,13 @@
           "height": 32,
           "id": 8,
           "name": "Route16NorthEntranceF1Warp3",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -1471,11 +1484,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "Route16NorthEntranceF1W3Out"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -1489,16 +1497,17 @@
           "height": 32,
           "id": 9,
           "name": "Route16NorthEntranceF1W4",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "left"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "left"
             }
           ],
           "rotation": 0,
@@ -1512,7 +1521,13 @@
           "height": 32,
           "id": 10,
           "name": "Route16NorthEntranceF1Warp4",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -1522,11 +1537,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "Route16NorthEntranceF2W0"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -1540,17 +1550,8 @@
           "height": 32,
           "id": 11,
           "name": "Route16NorthEntranceF1Policeman",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "police_man"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "CYCLING ROAD is a downhill course\nby the sea. It's a great ride."
-            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -1560,6 +1561,16 @@
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "police_man"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "CYCLING ROAD is a downhill course\nby the sea. It's a great ride."
             }
           ],
           "rotation": 0,
@@ -1573,16 +1584,12 @@
           "height": 32,
           "id": 12,
           "name": "Route16NorthEntranceF1OldMan1",
+          "opacity": 1,
           "properties": [
             {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "old_man"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "How'd you get in?\nGood effort!"
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
             },
             {
               "name": "move",
@@ -1600,9 +1607,14 @@
               "value": 1800
             },
             {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "old_man"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "How'd you get in?\nGood effort!"
             }
           ],
           "rotation": 0,
@@ -1667,6 +1679,11 @@
   "nextobjectid": 13,
   "properties": [
     {
+      "name": "frlg-gen",
+      "type": "bool",
+      "value": true
+    },
+    {
       "name": "map-settings",
       "propertytype": "map-settings",
       "type": "class",
@@ -1676,11 +1693,6 @@
         "can_run": true,
         "can_see": true
       }
-    },
-    {
-      "name": "frlg-gen",
-      "type": "bool",
-      "value": true
     }
   ]
 }

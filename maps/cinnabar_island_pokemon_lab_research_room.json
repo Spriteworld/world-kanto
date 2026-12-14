@@ -940,16 +940,17 @@
           "height": 32,
           "id": 1,
           "name": "CinnabarIslandPokemonLabResearchRoomW0",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
             }
           ],
           "rotation": 0,
@@ -963,7 +964,13 @@
           "height": 32,
           "id": 2,
           "name": "CinnabarIslandPokemonLabResearchRoomWarp0",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -973,11 +980,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "CinnabarIslandPokemonLabEntranceW4"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -991,16 +993,12 @@
           "height": 32,
           "id": 3,
           "name": "CinnabarIslandPokemonLabResearchRoomScientist",
+          "opacity": 1,
           "properties": [
             {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "scientist"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "EEVEE can evolve into one of three\nkinds of POK{e}MON."
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
             },
             {
               "name": "move",
@@ -1018,9 +1016,14 @@
               "value": 1800
             },
             {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "scientist"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "EEVEE can evolve into one of three\nkinds of POK{e}MON."
             }
           ],
           "rotation": 0,
@@ -1034,16 +1037,17 @@
           "height": 32,
           "id": 4,
           "name": "CinnabarIslandPokemonLabResearchRoomSign",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "An amber pipe!"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "An amber pipe!"
             }
           ],
           "rotation": 0,
@@ -1057,16 +1061,17 @@
           "height": 32,
           "id": 5,
           "name": "CinnabarIslandPokemonLabResearchRoomSign2",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "There's an e-mail message.\n\n\u2026 \u2026 \u2026\n\nThere are three legendary bird\nPOK{e}MON.\n\nThey are ARTICUNO, ZAPDOS, and\nMOLTRES.\n\nTheir whereabouts are unknown.\n\nWe plan to explore the cavern\nclose to CERULEAN.\n\nFrom: POK{e}MON RESEARCH TEAM\u2026"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "There's an e-mail message.\n\n\u2026 \u2026 \u2026\n\nThere are three legendary bird\nPOK{e}MON.\n\nThey are ARTICUNO, ZAPDOS, and\nMOLTRES.\n\nTheir whereabouts are unknown.\n\nWe plan to explore the cavern\nclose to CERULEAN.\n\nFrom: POK{e}MON RESEARCH TEAM\u2026"
             }
           ],
           "rotation": 0,
@@ -1131,6 +1136,11 @@
   "nextobjectid": 6,
   "properties": [
     {
+      "name": "frlg-gen",
+      "type": "bool",
+      "value": true
+    },
+    {
       "name": "map-settings",
       "propertytype": "map-settings",
       "type": "class",
@@ -1140,11 +1150,6 @@
         "can_run": false,
         "can_see": true
       }
-    },
-    {
-      "name": "frlg-gen",
-      "type": "bool",
-      "value": true
     }
   ]
 }

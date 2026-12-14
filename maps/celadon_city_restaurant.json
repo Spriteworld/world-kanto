@@ -940,16 +940,17 @@
           "height": 32,
           "id": 1,
           "name": "CeladonCityRestaurantW0",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
             }
           ],
           "rotation": 0,
@@ -963,7 +964,13 @@
           "height": 32,
           "id": 2,
           "name": "CeladonCityRestaurantWarp0",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -973,11 +980,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "CeladonCityRestaurantW0Out"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -991,16 +993,17 @@
           "height": 32,
           "id": 3,
           "name": "CeladonCityRestaurantW1",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
             }
           ],
           "rotation": 0,
@@ -1014,7 +1017,13 @@
           "height": 32,
           "id": 4,
           "name": "CeladonCityRestaurantWarp1",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -1024,11 +1033,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "CeladonCityRestaurantW1Out"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -1042,16 +1046,17 @@
           "height": 32,
           "id": 5,
           "name": "CeladonCityRestaurantW2",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
             }
           ],
           "rotation": 0,
@@ -1065,7 +1070,13 @@
           "height": 32,
           "id": 6,
           "name": "CeladonCityRestaurantWarp2",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -1075,11 +1086,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "CeladonCityRestaurantW2Out"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -1093,16 +1099,12 @@
           "height": 32,
           "id": 7,
           "name": "CeladonCityRestaurantChef",
+          "opacity": 1,
           "properties": [
             {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "scientist"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "Hi!\n\nSorry, but we're taking a break\nright now."
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
             },
             {
               "name": "move",
@@ -1120,9 +1122,14 @@
               "value": 1800
             },
             {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "scientist"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Hi!\n\nSorry, but we're taking a break\nright now."
             }
           ],
           "rotation": 0,
@@ -1136,16 +1143,12 @@
           "height": 32,
           "id": 8,
           "name": "CeladonCityRestaurantWoman2",
+          "opacity": 1,
           "properties": [
             {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "psychic_f"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "My POK{e}MON are weak, so I often\nhave to go to the DRUGSTORE."
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
             },
             {
               "name": "move",
@@ -1163,9 +1166,14 @@
               "value": 1800
             },
             {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "psychic_f"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "My POK{e}MON are weak, so I often\nhave to go to the DRUGSTORE."
             }
           ],
           "rotation": 0,
@@ -1179,17 +1187,8 @@
           "height": 32,
           "id": 9,
           "name": "CeladonCityRestaurantFatMan",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "fat_man"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "Munch\u2026\n\nThe man at that table lost it all\nat the slots."
-            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -1199,6 +1198,16 @@
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "fat_man"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Munch\u2026\n\nThe man at that table lost it all\nat the slots."
             }
           ],
           "rotation": 0,
@@ -1212,17 +1221,8 @@
           "height": 32,
           "id": 10,
           "name": "CeladonCityRestaurantWorkerM",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "engineer"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "Psst! There's a basement under the\nGAME CORNER, I hear."
-            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -1232,6 +1232,16 @@
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "engineer"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Psst! There's a basement under the\nGAME CORNER, I hear."
             }
           ],
           "rotation": 0,
@@ -1296,6 +1306,11 @@
   "nextobjectid": 11,
   "properties": [
     {
+      "name": "frlg-gen",
+      "type": "bool",
+      "value": true
+    },
+    {
       "name": "map-settings",
       "propertytype": "map-settings",
       "type": "class",
@@ -1305,11 +1320,6 @@
         "can_run": false,
         "can_see": true
       }
-    },
-    {
-      "name": "frlg-gen",
-      "type": "bool",
-      "value": true
     }
   ]
 }

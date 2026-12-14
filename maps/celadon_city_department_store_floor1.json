@@ -1155,16 +1155,17 @@
           "height": 32,
           "id": 1,
           "name": "CeladonCityDepartmentStoreF1W0",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
             }
           ],
           "rotation": 0,
@@ -1178,7 +1179,13 @@
           "height": 32,
           "id": 2,
           "name": "CeladonCityDepartmentStoreF1Warp0",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -1188,11 +1195,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "CeladonCityDepartmentStoreF1W0Out"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -1206,16 +1208,17 @@
           "height": 32,
           "id": 3,
           "name": "CeladonCityDepartmentStoreF1W1",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
             }
           ],
           "rotation": 0,
@@ -1229,7 +1232,13 @@
           "height": 32,
           "id": 4,
           "name": "CeladonCityDepartmentStoreF1Warp1",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -1239,11 +1248,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "CeladonCityDepartmentStoreF1W1Out"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -1257,16 +1261,17 @@
           "height": 32,
           "id": 5,
           "name": "CeladonCityDepartmentStoreF1W2",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
             }
           ],
           "rotation": 0,
@@ -1280,7 +1285,13 @@
           "height": 32,
           "id": 6,
           "name": "CeladonCityDepartmentStoreF1Warp2",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -1290,11 +1301,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "CeladonCityDepartmentStoreF1W2Out"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -1308,16 +1314,17 @@
           "height": 32,
           "id": 7,
           "name": "CeladonCityDepartmentStoreF1W3",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
             }
           ],
           "rotation": 0,
@@ -1331,7 +1338,13 @@
           "height": 32,
           "id": 8,
           "name": "CeladonCityDepartmentStoreF1Warp3",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -1341,11 +1354,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "CeladonCityDepartmentStoreF1W3Out"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -1359,16 +1367,17 @@
           "height": 32,
           "id": 9,
           "name": "CeladonCityDepartmentStoreF1W4",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
             }
           ],
           "rotation": 0,
@@ -1382,7 +1391,13 @@
           "height": 32,
           "id": 10,
           "name": "CeladonCityDepartmentStoreF1Warp4",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -1392,11 +1407,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "CeladonCityDepartmentStoreF1W4Out"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -1410,16 +1420,17 @@
           "height": 32,
           "id": 11,
           "name": "CeladonCityDepartmentStoreF1W5",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
             }
           ],
           "rotation": 0,
@@ -1433,7 +1444,13 @@
           "height": 32,
           "id": 12,
           "name": "CeladonCityDepartmentStoreF1Warp5",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -1443,11 +1460,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "CeladonCityDepartmentStoreF1W5Out"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -1461,16 +1473,17 @@
           "height": 32,
           "id": 13,
           "name": "CeladonCityDepartmentStoreF1W6",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "down"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "down"
             }
           ],
           "rotation": 0,
@@ -1484,7 +1497,13 @@
           "height": 32,
           "id": 14,
           "name": "CeladonCityDepartmentStoreF1Warp6",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -1494,11 +1513,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "CeladonCityDepartmentStoreElevatorW0"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -1512,16 +1526,17 @@
           "height": 32,
           "id": 15,
           "name": "CeladonCityDepartmentStoreF1W7",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "down"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "down"
             }
           ],
           "rotation": 0,
@@ -1535,7 +1550,13 @@
           "height": 32,
           "id": 16,
           "name": "CeladonCityDepartmentStoreF1Warp7",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -1545,11 +1566,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "CeladonCityDepartmentStoreF2W1"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -1563,17 +1579,8 @@
           "height": 32,
           "id": 17,
           "name": "CeladonCityDepartmentStoreF1WorkerF",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "psychic_f"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "Hello!\nWelcome to CELADON DEPT. STORE.\n\nThe board on the right describes\nthe store layout."
-            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -1583,6 +1590,16 @@
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "psychic_f"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Hello!\nWelcome to CELADON DEPT. STORE.\n\nThe board on the right describes\nthe store layout."
             }
           ],
           "rotation": 0,
@@ -1596,16 +1613,17 @@
           "height": 32,
           "id": 18,
           "name": "CeladonCityDepartmentStoreF1Sign",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "1F: SERVICE COUNTER\n\n2F: TRAINER'S MARKET\n\n3F: TV GAME SHOP\n\n4F: WISE MAN GIFTS\n\n5F: DRUGSTORE\n\nROOFTOP SQUARE: VENDING MACHINES"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "1F: SERVICE COUNTER\n\n2F: TRAINER'S MARKET\n\n3F: TV GAME SHOP\n\n4F: WISE MAN GIFTS\n\n5F: DRUGSTORE\n\nROOFTOP SQUARE: VENDING MACHINES"
             }
           ],
           "rotation": 0,
@@ -1619,16 +1637,17 @@
           "height": 32,
           "id": 19,
           "name": "CeladonCityDepartmentStoreF1Sign2",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "1F: SERVICE COUNTER"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "1F: SERVICE COUNTER"
             }
           ],
           "rotation": 0,
@@ -1693,6 +1712,11 @@
   "nextobjectid": 20,
   "properties": [
     {
+      "name": "frlg-gen",
+      "type": "bool",
+      "value": true
+    },
+    {
       "name": "map-settings",
       "propertytype": "map-settings",
       "type": "class",
@@ -1702,11 +1726,6 @@
         "can_run": false,
         "can_see": true
       }
-    },
-    {
-      "name": "frlg-gen",
-      "type": "bool",
-      "value": true
     }
   ]
 }

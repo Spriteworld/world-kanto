@@ -655,16 +655,17 @@
           "height": 32,
           "id": 1,
           "name": "SaffronCityCopycatsHouseF2W0",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "down"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "down"
             }
           ],
           "rotation": 0,
@@ -678,7 +679,13 @@
           "height": 32,
           "id": 2,
           "name": "SaffronCityCopycatsHouseF2Warp0",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -688,11 +695,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "SaffronCityCopycatsHouseF1W3"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -706,7 +708,13 @@
           "height": 32,
           "id": 3,
           "name": "SaffronCityCopycatsHouseF2HiddenNugget",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "hidden",
               "type": "bool",
@@ -716,11 +724,6 @@
               "name": "item",
               "type": "string",
               "value": "nugget"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -734,16 +737,12 @@
           "height": 32,
           "id": 4,
           "name": "SaffronCityCopycatsHouseF2Doduo",
+          "opacity": 1,
           "properties": [
             {
-              "name": "texture",
-              "type": "string",
-              "value": "84"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "DODUO: Giiih!\n\nPRETTY MIRROR LOOK AT ME,\nSEE HOW PRETTY I CAN BE?"
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
             },
             {
               "name": "move",
@@ -761,9 +760,14 @@
               "value": 1800
             },
             {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
+              "name": "text",
+              "type": "string",
+              "value": "DODUO: Giiih!\n\nPRETTY MIRROR LOOK AT ME,\nSEE HOW PRETTY I CAN BE?"
+            },
+            {
+              "name": "texture",
+              "type": "string",
+              "value": "84"
             }
           ],
           "rotation": 0,
@@ -777,17 +781,8 @@
           "height": 32,
           "id": 5,
           "name": "SaffronCityCopycatsHouseF2Pikachu",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "texture",
-              "type": "string",
-              "value": "25"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "This is a rare POK{e}MON!\nHuh? It's only a doll!"
-            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -797,6 +792,16 @@
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "This is a rare POK{e}MON!\nHuh? It's only a doll!"
+            },
+            {
+              "name": "texture",
+              "type": "string",
+              "value": "25"
             }
           ],
           "rotation": 0,
@@ -810,17 +815,8 @@
           "height": 32,
           "id": 6,
           "name": "SaffronCityCopycatsHouseF2Jigglypuff",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "texture",
-              "type": "string",
-              "value": "39"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "This is a rare POK{e}MON!\nHuh? It's only a doll!"
-            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -830,6 +826,16 @@
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "This is a rare POK{e}MON!\nHuh? It's only a doll!"
+            },
+            {
+              "name": "texture",
+              "type": "string",
+              "value": "39"
             }
           ],
           "rotation": 0,
@@ -843,16 +849,17 @@
           "height": 32,
           "id": 7,
           "name": "SaffronCityCopycatsHouseF2Sign",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "\u2026\n\nMy Secrets!\n\nSkill: Mimicry!\nHobby: Collecting dolls!\nFavorite POK{e}MON: CLEFAIRY!"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "\u2026\n\nMy Secrets!\n\nSkill: Mimicry!\nHobby: Collecting dolls!\nFavorite POK{e}MON: CLEFAIRY!"
             }
           ],
           "rotation": 0,
@@ -866,16 +873,17 @@
           "height": 32,
           "id": 8,
           "name": "SaffronCityCopycatsHouseF2Sign2",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "A game with MARIO wearing a bucket\non his head!"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "A game with MARIO wearing a bucket\non his head!"
             }
           ],
           "rotation": 0,
@@ -940,6 +948,11 @@
   "nextobjectid": 9,
   "properties": [
     {
+      "name": "frlg-gen",
+      "type": "bool",
+      "value": true
+    },
+    {
       "name": "map-settings",
       "propertytype": "map-settings",
       "type": "class",
@@ -949,11 +962,6 @@
         "can_run": false,
         "can_see": true
       }
-    },
-    {
-      "name": "frlg-gen",
-      "type": "bool",
-      "value": true
     }
   ]
 }

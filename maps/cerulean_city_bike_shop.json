@@ -665,16 +665,17 @@
           "height": 32,
           "id": 1,
           "name": "CeruleanCityBikeShopW0",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
             }
           ],
           "rotation": 0,
@@ -688,7 +689,13 @@
           "height": 32,
           "id": 2,
           "name": "CeruleanCityBikeShopWarp0",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -698,11 +705,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "CeruleanCityBikeShopW0Out"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -716,16 +718,17 @@
           "height": 32,
           "id": 3,
           "name": "CeruleanCityBikeShopW1",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
             }
           ],
           "rotation": 0,
@@ -739,7 +742,13 @@
           "height": 32,
           "id": 4,
           "name": "CeruleanCityBikeShopWarp1",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -749,11 +758,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "CeruleanCityBikeShopW1Out"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -767,16 +771,17 @@
           "height": 32,
           "id": 5,
           "name": "CeruleanCityBikeShopW2",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
             }
           ],
           "rotation": 0,
@@ -790,7 +795,13 @@
           "height": 32,
           "id": 6,
           "name": "CeruleanCityBikeShopWarp2",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -800,11 +811,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "CeruleanCityBikeShopW2Out"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -818,16 +824,12 @@
           "height": 32,
           "id": 7,
           "name": "CeruleanCityBikeShopYoungster",
+          "opacity": 1,
           "properties": [
             {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "youngster"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "These bikes are cool, but they're\nway expensive!"
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
             },
             {
               "name": "move",
@@ -845,9 +847,14 @@
               "value": 1800
             },
             {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "youngster"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "These bikes are cool, but they're\nway expensive!"
             }
           ],
           "rotation": 0,
@@ -861,16 +868,12 @@
           "height": 32,
           "id": 8,
           "name": "CeruleanCityBikeShopWoman2",
+          "opacity": 1,
           "properties": [
             {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "psychic_f"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "A plain city bike is good enough\nfor me.\n\nAfter all, you can't put a shopping\nbasket on a mountain bike."
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
             },
             {
               "name": "movement-behavior",
@@ -878,14 +881,19 @@
               "value": "spinner"
             },
             {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "psychic_f"
+            },
+            {
               "name": "spin-rate",
               "type": "int",
               "value": 2000
             },
             {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
+              "name": "text",
+              "type": "string",
+              "value": "A plain city bike is good enough\nfor me.\n\nAfter all, you can't put a shopping\nbasket on a mountain bike."
             }
           ],
           "rotation": 0,
@@ -899,16 +907,17 @@
           "height": 32,
           "id": 9,
           "name": "CeruleanCityBikeShopSign",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "A shiny new BICYCLE!"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "A shiny new BICYCLE!"
             }
           ],
           "rotation": 0,
@@ -922,16 +931,17 @@
           "height": 32,
           "id": 10,
           "name": "CeruleanCityBikeShopSign2",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "A shiny new BICYCLE!"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "A shiny new BICYCLE!"
             }
           ],
           "rotation": 0,
@@ -945,16 +955,17 @@
           "height": 32,
           "id": 11,
           "name": "CeruleanCityBikeShopSign3",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "A shiny new BICYCLE!"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "A shiny new BICYCLE!"
             }
           ],
           "rotation": 0,
@@ -968,16 +979,17 @@
           "height": 32,
           "id": 12,
           "name": "CeruleanCityBikeShopSign4",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "A shiny new BICYCLE!"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "A shiny new BICYCLE!"
             }
           ],
           "rotation": 0,
@@ -991,16 +1003,17 @@
           "height": 32,
           "id": 13,
           "name": "CeruleanCityBikeShopSign5",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "A shiny new BICYCLE!"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "A shiny new BICYCLE!"
             }
           ],
           "rotation": 0,
@@ -1014,16 +1027,17 @@
           "height": 32,
           "id": 14,
           "name": "CeruleanCityBikeShopSign6",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "A shiny new BICYCLE!"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "A shiny new BICYCLE!"
             }
           ],
           "rotation": 0,
@@ -1037,16 +1051,17 @@
           "height": 32,
           "id": 15,
           "name": "CeruleanCityBikeShopSign7",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "A shiny new BICYCLE!"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "A shiny new BICYCLE!"
             }
           ],
           "rotation": 0,
@@ -1060,16 +1075,17 @@
           "height": 32,
           "id": 16,
           "name": "CeruleanCityBikeShopSign8",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "A shiny new BICYCLE!"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "A shiny new BICYCLE!"
             }
           ],
           "rotation": 0,
@@ -1134,6 +1150,11 @@
   "nextobjectid": 17,
   "properties": [
     {
+      "name": "frlg-gen",
+      "type": "bool",
+      "value": true
+    },
+    {
       "name": "map-settings",
       "propertytype": "map-settings",
       "type": "class",
@@ -1143,11 +1164,6 @@
         "can_run": false,
         "can_see": true
       }
-    },
-    {
-      "name": "frlg-gen",
-      "type": "bool",
-      "value": true
     }
   ]
 }

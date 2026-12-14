@@ -1529,16 +1529,17 @@
           "height": 32,
           "id": 6,
           "name": "SaffronCityDojoW0",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
             }
           ],
           "rotation": 0,
@@ -1552,7 +1553,13 @@
           "height": 32,
           "id": 7,
           "name": "SaffronCityDojoWarp0",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -1562,11 +1569,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "SaffronCityDojoW0Out"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -1580,16 +1582,17 @@
           "height": 32,
           "id": 8,
           "name": "SaffronCityDojoW1",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
             }
           ],
           "rotation": 0,
@@ -1603,7 +1606,13 @@
           "height": 32,
           "id": 9,
           "name": "SaffronCityDojoWarp1",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -1613,11 +1622,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "SaffronCityDojoW1Out"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -1631,16 +1635,17 @@
           "height": 32,
           "id": 10,
           "name": "SaffronCityDojoW2",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
             }
           ],
           "rotation": 0,
@@ -1654,7 +1659,13 @@
           "height": 32,
           "id": 11,
           "name": "SaffronCityDojoWarp2",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -1664,11 +1675,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "SaffronCityDojoW2Out"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -1682,16 +1688,17 @@
           "height": 32,
           "id": 12,
           "name": "SaffronCityDojoSign",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "FIGHTING DOJO"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "FIGHTING DOJO"
             }
           ],
           "rotation": 0,
@@ -1705,16 +1712,17 @@
           "height": 32,
           "id": 13,
           "name": "SaffronCityDojoSign2",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "FIGHTING DOJO"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "FIGHTING DOJO"
             }
           ],
           "rotation": 0,
@@ -1728,16 +1736,17 @@
           "height": 32,
           "id": 14,
           "name": "SaffronCityDojoSign3",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "Enemies on every side!"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Enemies on every side!"
             }
           ],
           "rotation": 0,
@@ -1751,16 +1760,17 @@
           "height": 32,
           "id": 15,
           "name": "SaffronCityDojoSign4",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "What goes around comes around."
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "What goes around comes around."
             }
           ],
           "rotation": 0,
@@ -1825,6 +1835,11 @@
   "nextobjectid": 16,
   "properties": [
     {
+      "name": "frlg-gen",
+      "type": "bool",
+      "value": true
+    },
+    {
       "name": "map-settings",
       "propertytype": "map-settings",
       "type": "class",
@@ -1834,11 +1849,6 @@
         "can_run": false,
         "can_see": true
       }
-    },
-    {
-      "name": "frlg-gen",
-      "type": "bool",
-      "value": true
     }
   ]
 }

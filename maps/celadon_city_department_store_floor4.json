@@ -1090,16 +1090,17 @@
           "height": 32,
           "id": 1,
           "name": "CeladonCityDepartmentStoreF4W0",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "down"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "down"
             }
           ],
           "rotation": 0,
@@ -1113,7 +1114,13 @@
           "height": 32,
           "id": 2,
           "name": "CeladonCityDepartmentStoreF4Warp0",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -1123,11 +1130,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "CeladonCityDepartmentStoreElevatorW0"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -1141,16 +1143,17 @@
           "height": 32,
           "id": 3,
           "name": "CeladonCityDepartmentStoreF4W1",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "down"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "down"
             }
           ],
           "rotation": 0,
@@ -1164,7 +1167,13 @@
           "height": 32,
           "id": 4,
           "name": "CeladonCityDepartmentStoreF4Warp1",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -1174,11 +1183,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "CeladonCityDepartmentStoreF3W2"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -1192,16 +1196,17 @@
           "height": 32,
           "id": 5,
           "name": "CeladonCityDepartmentStoreF4W2",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "down"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "down"
             }
           ],
           "rotation": 0,
@@ -1215,7 +1220,13 @@
           "height": 32,
           "id": 6,
           "name": "CeladonCityDepartmentStoreF4Warp2",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -1225,11 +1236,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "CeladonCityDepartmentStoreF5W1"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -1243,17 +1249,8 @@
           "height": 32,
           "id": 7,
           "name": "CeladonCityDepartmentStoreF4Man",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "gentleman"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "I'm getting a present for my\ngirlfriend.\n\nI guess a POK{e} DOLL will be it.\nIt's the popular thing."
-            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -1263,6 +1260,16 @@
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "gentleman"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "I'm getting a present for my\ngirlfriend.\n\nI guess a POK{e} DOLL will be it.\nIt's the popular thing."
             }
           ],
           "rotation": 0,
@@ -1276,16 +1283,12 @@
           "height": 32,
           "id": 8,
           "name": "CeladonCityDepartmentStoreF4Youngster",
+          "opacity": 1,
           "properties": [
             {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "youngster"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "I heard something useful.\n\nIf a wild POK{e}MON appears, you can\ndistract it with a POK{e} DOLL.\n\nYou can run away while the wild\nPOK{e}MON is distracted."
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
             },
             {
               "name": "move",
@@ -1303,9 +1306,14 @@
               "value": 1800
             },
             {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "youngster"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "I heard something useful.\n\nIf a wild POK{e}MON appears, you can\ndistract it with a POK{e} DOLL.\n\nYou can run away while the wild\nPOK{e}MON is distracted."
             }
           ],
           "rotation": 0,
@@ -1319,16 +1327,17 @@
           "height": 32,
           "id": 9,
           "name": "CeladonCityDepartmentStoreF4Sign",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "Express yourself with gifts!\n4F: WISE MAN GIFTS\n\nEvolution Special!\nElement STONES on sale now!"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Express yourself with gifts!\n4F: WISE MAN GIFTS\n\nEvolution Special!\nElement STONES on sale now!"
             }
           ],
           "rotation": 0,
@@ -1393,6 +1402,11 @@
   "nextobjectid": 10,
   "properties": [
     {
+      "name": "frlg-gen",
+      "type": "bool",
+      "value": true
+    },
+    {
       "name": "map-settings",
       "propertytype": "map-settings",
       "type": "class",
@@ -1402,11 +1416,6 @@
         "can_run": false,
         "can_see": true
       }
-    },
-    {
-      "name": "frlg-gen",
-      "type": "bool",
-      "value": true
     }
   ]
 }

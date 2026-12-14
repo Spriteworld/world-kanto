@@ -565,16 +565,17 @@
           "height": 32,
           "id": 1,
           "name": "CeladonCityGameCornerPrizeRoomW0",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
             }
           ],
           "rotation": 0,
@@ -588,7 +589,13 @@
           "height": 32,
           "id": 2,
           "name": "CeladonCityGameCornerPrizeRoomWarp0",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -598,11 +605,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "CeladonCityGameCornerPrizeRoomW0Out"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -616,16 +618,17 @@
           "height": 32,
           "id": 3,
           "name": "CeladonCityGameCornerPrizeRoomW1",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
             }
           ],
           "rotation": 0,
@@ -639,7 +642,13 @@
           "height": 32,
           "id": 4,
           "name": "CeladonCityGameCornerPrizeRoomWarp1",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -649,11 +658,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "CeladonCityGameCornerPrizeRoomW1Out"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -667,16 +671,17 @@
           "height": 32,
           "id": 5,
           "name": "CeladonCityGameCornerPrizeRoomW2",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
             }
           ],
           "rotation": 0,
@@ -690,7 +695,13 @@
           "height": 32,
           "id": 6,
           "name": "CeladonCityGameCornerPrizeRoomWarp2",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -700,11 +711,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "CeladonCityGameCornerPrizeRoomW2Out"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -718,16 +724,12 @@
           "height": 32,
           "id": 7,
           "name": "CeladonCityGameCornerPrizeRoomBaldingMan",
+          "opacity": 1,
           "properties": [
             {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "gentleman"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "I sure do fancy that PORYGON!\nBut, it's hard to win at slots!"
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
             },
             {
               "name": "move",
@@ -745,9 +747,14 @@
               "value": 1800
             },
             {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "gentleman"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "I sure do fancy that PORYGON!\nBut, it's hard to win at slots!"
             }
           ],
           "rotation": 0,
@@ -761,16 +768,12 @@
           "height": 32,
           "id": 8,
           "name": "CeladonCityGameCornerPrizeRoomOldMan2",
+          "opacity": 1,
           "properties": [
             {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "old_man"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "Gahaha! I raked it in today!\nIf only every day were like this\u2026"
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
             },
             {
               "name": "movement-behavior",
@@ -778,14 +781,19 @@
               "value": "spinner"
             },
             {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "old_man"
+            },
+            {
               "name": "spin-rate",
               "type": "int",
               "value": 2000
             },
             {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
+              "name": "text",
+              "type": "string",
+              "value": "Gahaha! I raked it in today!\nIf only every day were like this\u2026"
             }
           ],
           "rotation": 0,
@@ -850,6 +858,11 @@
   "nextobjectid": 9,
   "properties": [
     {
+      "name": "frlg-gen",
+      "type": "bool",
+      "value": true
+    },
+    {
       "name": "map-settings",
       "propertytype": "map-settings",
       "type": "class",
@@ -859,11 +872,6 @@
         "can_run": false,
         "can_see": true
       }
-    },
-    {
-      "name": "frlg-gen",
-      "type": "bool",
-      "value": true
     }
   ]
 }

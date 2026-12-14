@@ -756,16 +756,17 @@
           "height": 32,
           "id": 4,
           "name": "HeroHouseF2Sign",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "{player} played with the NES.\n\n\u2026Okay!\nIt's time to go!"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "{player} played with the NES.\n\n\u2026Okay!\nIt's time to go!"
             }
           ],
           "rotation": 0,
@@ -779,16 +780,17 @@
           "height": 32,
           "id": 5,
           "name": "HeroHouseF2Sign2",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "It's a posted notice\u2026\n\nIf you're confused, ask for HELP!\nPress the L or R Button!"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "It's a posted notice\u2026\n\nIf you're confused, ask for HELP!\nPress the L or R Button!"
             }
           ],
           "rotation": 0,

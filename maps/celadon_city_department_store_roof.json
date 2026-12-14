@@ -11325,16 +11325,17 @@
           "height": 32,
           "id": 1,
           "name": "CeladonCityDepartmentStoreRoofW0",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "left"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "left"
             }
           ],
           "rotation": 0,
@@ -11348,7 +11349,13 @@
           "height": 32,
           "id": 2,
           "name": "CeladonCityDepartmentStoreRoofWarp0",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -11358,11 +11365,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "CeladonCityDepartmentStoreF5W2"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -11376,17 +11378,8 @@
           "height": 32,
           "id": 3,
           "name": "CeladonCityDepartmentStoreRoofCooltrainerM",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "ace_trainer"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "My sister is a TRAINER, believe it\nor not.\n\nBut, she's so immature, she drives\nme nuts!"
-            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -11396,6 +11389,16 @@
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "ace_trainer"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "My sister is a TRAINER, believe it\nor not.\n\nBut, she's so immature, she drives\nme nuts!"
             }
           ],
           "rotation": 0,
@@ -11409,16 +11412,17 @@
           "height": 32,
           "id": 4,
           "name": "CeladonCityDepartmentStoreRoofSign",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "ROOFTOP SQUARE:\nVENDING MACHINES"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "ROOFTOP SQUARE:\nVENDING MACHINES"
             }
           ],
           "rotation": 0,
@@ -11483,6 +11487,11 @@
   "nextobjectid": 5,
   "properties": [
     {
+      "name": "frlg-gen",
+      "type": "bool",
+      "value": true
+    },
+    {
       "name": "map-settings",
       "propertytype": "map-settings",
       "type": "class",
@@ -11492,11 +11501,6 @@
         "can_run": false,
         "can_see": true
       }
-    },
-    {
-      "name": "frlg-gen",
-      "type": "bool",
-      "value": true
     }
   ]
 }

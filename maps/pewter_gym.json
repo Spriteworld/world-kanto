@@ -1407,16 +1407,17 @@
           "height": 32,
           "id": 5,
           "name": "PewterGymSign",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "PEWTER POK{e}MON GYM\nLEADER: BROCK\n\nWINNING TRAINERS:\n{rival}"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "PEWTER POK{e}MON GYM\nLEADER: BROCK\n\nWINNING TRAINERS:\n{rival}"
             }
           ],
           "rotation": 0,
@@ -1430,16 +1431,17 @@
           "height": 32,
           "id": 6,
           "name": "PewterGymSign2",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "PEWTER POK{e}MON GYM\nLEADER: BROCK\n\nWINNING TRAINERS:\n{rival}"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "PEWTER POK{e}MON GYM\nLEADER: BROCK\n\nWINNING TRAINERS:\n{rival}"
             }
           ],
           "rotation": 0,

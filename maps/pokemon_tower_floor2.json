@@ -2514,141 +2514,6 @@
         {
           "height": 32,
           "id": 1,
-          "name": "PokemonTowerF2W0",
-          "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "down"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            }
-          ],
-          "rotation": 0,
-          "type": "warpLocation",
-          "visible": true,
-          "width": 32,
-          "x": 128,
-          "y": 352
-        },
-        {
-          "height": 32,
-          "id": 2,
-          "name": "PokemonTowerF2Warp0",
-          "properties": [
-            {
-              "name": "warp",
-              "type": "string",
-              "value": "KantoPokemonTowerF3"
-            },
-            {
-              "name": "warp-location",
-              "type": "string",
-              "value": "PokemonTowerF3W0"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            }
-          ],
-          "rotation": 0,
-          "type": "warp",
-          "visible": true,
-          "width": 32,
-          "x": 128,
-          "y": 320
-        },
-        {
-          "height": 32,
-          "id": 3,
-          "name": "PokemonTowerF2W1",
-          "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "down"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            }
-          ],
-          "rotation": 0,
-          "type": "warpLocation",
-          "visible": true,
-          "width": 32,
-          "x": 576,
-          "y": 352
-        },
-        {
-          "height": 32,
-          "id": 4,
-          "name": "PokemonTowerF2Warp1",
-          "properties": [
-            {
-              "name": "warp",
-              "type": "string",
-              "value": "KantoPokemonTowerF1"
-            },
-            {
-              "name": "warp-location",
-              "type": "string",
-              "value": "PokemonTowerF1W3"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            }
-          ],
-          "rotation": 0,
-          "type": "warp",
-          "visible": true,
-          "width": 32,
-          "x": 576,
-          "y": 320
-        },
-        {
-          "height": 32,
-          "id": 5,
-          "name": "PokemonTowerF2Channeler",
-          "properties": [
-            {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "psychic_f"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "Even we could not identify the\nwayward ghosts.\n\nA SILPH SCOPE might be able to\nunmask them."
-            },
-            {
-              "name": "facing-direction",
-              "type": "string",
-              "value": "right"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            }
-          ],
-          "rotation": 0,
-          "type": "npc",
-          "visible": true,
-          "width": 32,
-          "x": 96,
-          "y": 224
-        },
-        {
-          "height": 32,
-          "id": 6,
           "name": "PokemonTowerRival",
           "properties": [
             {
@@ -2687,7 +2552,7 @@
         },
         {
           "height": 32,
-          "id": 7,
+          "id": 2,
           "name": "PokemonTowerRivalExit",
           "properties": [
             {
@@ -2705,7 +2570,7 @@
         },
         {
           "height": 32,
-          "id": 8,
+          "id": 3,
           "name": "PokemonTowerRivalRight",
           "properties": [
             {
@@ -3003,7 +2868,7 @@
         },
         {
           "height": 32,
-          "id": 9,
+          "id": 4,
           "name": "PokemonTowerRivalBelow",
           "properties": [
             {
@@ -3298,6 +3163,146 @@
           "width": 32,
           "x": 512,
           "y": 192
+        },
+        {
+          "height": 32,
+          "id": 5,
+          "name": "PokemonTowerF2W0",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "down"
+            }
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 128,
+          "y": 352
+        },
+        {
+          "height": 32,
+          "id": 6,
+          "name": "PokemonTowerF2Warp0",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "warp",
+              "type": "string",
+              "value": "KantoPokemonTowerF3"
+            },
+            {
+              "name": "warp-location",
+              "type": "string",
+              "value": "PokemonTowerF3W0"
+            }
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 128,
+          "y": 320
+        },
+        {
+          "height": 32,
+          "id": 7,
+          "name": "PokemonTowerF2W1",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "down"
+            }
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 576,
+          "y": 352
+        },
+        {
+          "height": 32,
+          "id": 8,
+          "name": "PokemonTowerF2Warp1",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "warp",
+              "type": "string",
+              "value": "KantoPokemonTowerF1"
+            },
+            {
+              "name": "warp-location",
+              "type": "string",
+              "value": "PokemonTowerF1W3"
+            }
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 576,
+          "y": 320
+        },
+        {
+          "height": 32,
+          "id": 9,
+          "name": "PokemonTowerF2Channeler",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "right"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "psychic_f"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Even we could not identify the\nwayward ghosts.\n\nA SILPH SCOPE might be able to\nunmask them."
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 96,
+          "y": 224
         }
       ]
     },
@@ -3354,6 +3359,11 @@
   "nextobjectid": 10,
   "properties": [
     {
+      "name": "frlg-gen",
+      "type": "bool",
+      "value": true
+    },
+    {
       "name": "map-settings",
       "propertytype": "map-settings",
       "type": "class",
@@ -3363,11 +3373,6 @@
         "can_run": false,
         "can_see": true
       }
-    },
-    {
-      "name": "frlg-gen",
-      "type": "bool",
-      "value": true
     }
   ]
 }

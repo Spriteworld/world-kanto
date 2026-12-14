@@ -2365,16 +2365,17 @@
           "height": 32,
           "id": 1,
           "name": "IndigoPlateauPokemonCenterF1W0",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
             }
           ],
           "rotation": 0,
@@ -2388,7 +2389,13 @@
           "height": 32,
           "id": 2,
           "name": "IndigoPlateauPokemonCenterF1Warp0",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -2398,11 +2405,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "IndigoPlateauPokemonCenterF1W0Out"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -2416,16 +2418,17 @@
           "height": 32,
           "id": 3,
           "name": "IndigoPlateauPokemonCenterF1W1",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "down"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "down"
             }
           ],
           "rotation": 0,
@@ -2439,7 +2442,13 @@
           "height": 32,
           "id": 4,
           "name": "IndigoPlateauPokemonCenterF1Warp1",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -2449,11 +2458,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "PokemonLeagueLoreleisRoomW0"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -2467,16 +2471,17 @@
           "height": 32,
           "id": 5,
           "name": "IndigoPlateauPokemonCenterF1W2",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "right"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "right"
             }
           ],
           "rotation": 0,
@@ -2490,6 +2495,7 @@
           "height": 32,
           "id": 6,
           "name": "IndigoPlateauPokemonCenterF1Warp2",
+          "opacity": 1,
           "properties": [
             {
               "name": "frlg-gen",
@@ -2508,17 +2514,8 @@
           "height": 32,
           "id": 7,
           "name": "IndigoPlateauPokemonCenterF1GymGuy",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "fat_man"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "Yo!\nChamp in the making!\n\nAt the POK{e}MON LEAGUE, you will\nface the ELITE FOUR all in a row.\n\nIf you lose, you have to start all\nover again!\n\nThis is it!\nGo for it!"
-            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -2528,6 +2525,16 @@
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "fat_man"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Yo!\nChamp in the making!\n\nAt the POK{e}MON LEAGUE, you will\nface the ELITE FOUR all in a row.\n\nIf you lose, you have to start all\nover again!\n\nThis is it!\nGo for it!"
             }
           ],
           "rotation": 0,
@@ -2592,6 +2599,11 @@
   "nextobjectid": 8,
   "properties": [
     {
+      "name": "frlg-gen",
+      "type": "bool",
+      "value": true
+    },
+    {
       "name": "map-settings",
       "propertytype": "map-settings",
       "type": "class",
@@ -2601,11 +2613,6 @@
         "can_run": false,
         "can_see": true
       }
-    },
-    {
-      "name": "frlg-gen",
-      "type": "bool",
-      "value": true
     }
   ]
 }

@@ -3485,17 +3485,8 @@
           "height": 32,
           "id": 12,
           "name": "ViridianGymGymGuy",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "fat_man"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "Yo!\nChamp in the making!\n\nEven I don't know the VIRIDIAN\nLEADER's identity.\n\nBut one thing's certain.\nThis will be the toughest of all\nthe GYM LEADERS.\n\nAlso, I heard that the TRAINERS\nhere like GROUND-type POK{e}MON."
-            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -3505,6 +3496,16 @@
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "fat_man"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Yo!\nChamp in the making!\n\nEven I don't know the VIRIDIAN\nLEADER's identity.\n\nBut one thing's certain.\nThis will be the toughest of all\nthe GYM LEADERS.\n\nAlso, I heard that the TRAINERS\nhere like GROUND-type POK{e}MON."
             }
           ],
           "rotation": 0,
@@ -3518,16 +3519,17 @@
           "height": 32,
           "id": 13,
           "name": "ViridianGymSign",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "VIRIDIAN POK{e}MON GYM\nLEADER: ?\n\nWINNING TRAINERS:\n{rival}"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "VIRIDIAN POK{e}MON GYM\nLEADER: ?\n\nWINNING TRAINERS:\n{rival}"
             }
           ],
           "rotation": 0,
@@ -3541,16 +3543,17 @@
           "height": 32,
           "id": 14,
           "name": "ViridianGymSign2",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "VIRIDIAN POK{e}MON GYM\nLEADER: ?\n\nWINNING TRAINERS:\n{rival}"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "VIRIDIAN POK{e}MON GYM\nLEADER: ?\n\nWINNING TRAINERS:\n{rival}"
             }
           ],
           "rotation": 0,
@@ -3564,7 +3567,13 @@
           "height": 32,
           "id": 15,
           "name": "ViridianGymHiddenMachoBrace",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "hidden",
               "type": "bool",
@@ -3574,11 +3583,6 @@
               "name": "item",
               "type": "string",
               "value": "macho_brace"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,

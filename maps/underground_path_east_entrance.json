@@ -765,16 +765,17 @@
           "height": 32,
           "id": 1,
           "name": "UndergroundPathEastEntranceW0",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
             }
           ],
           "rotation": 0,
@@ -788,7 +789,13 @@
           "height": 32,
           "id": 2,
           "name": "UndergroundPathEastEntranceWarp0",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -798,11 +805,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "UndergroundPathEastEntranceW0Out"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -816,16 +818,17 @@
           "height": 32,
           "id": 3,
           "name": "UndergroundPathEastEntranceW1",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
             }
           ],
           "rotation": 0,
@@ -839,7 +842,13 @@
           "height": 32,
           "id": 4,
           "name": "UndergroundPathEastEntranceWarp1",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -849,11 +858,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "UndergroundPathEastEntranceW1Out"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -867,16 +871,17 @@
           "height": 32,
           "id": 5,
           "name": "UndergroundPathEastEntranceW2",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
             }
           ],
           "rotation": 0,
@@ -890,7 +895,13 @@
           "height": 32,
           "id": 6,
           "name": "UndergroundPathEastEntranceWarp2",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -900,11 +911,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "UndergroundPathEastEntranceW2Out"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -918,16 +924,17 @@
           "height": 32,
           "id": 7,
           "name": "UndergroundPathEastEntranceW3",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "right"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "right"
             }
           ],
           "rotation": 0,
@@ -941,7 +948,13 @@
           "height": 32,
           "id": 8,
           "name": "UndergroundPathEastEntranceWarp3",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -951,11 +964,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "UndergroundPathEastWestTunnelW0"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -969,16 +977,12 @@
           "height": 32,
           "id": 9,
           "name": "UndergroundPathEastEntranceWoman2",
+          "opacity": 1,
           "properties": [
             {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "psychic_f"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "The DEPARTMENT STORE in CELADON\nhas a great selection.\n\nDo you go there very often?"
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
             },
             {
               "name": "movement-behavior",
@@ -986,14 +990,19 @@
               "value": "spinner"
             },
             {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "psychic_f"
+            },
+            {
               "name": "spin-rate",
               "type": "int",
               "value": 2000
             },
             {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
+              "name": "text",
+              "type": "string",
+              "value": "The DEPARTMENT STORE in CELADON\nhas a great selection.\n\nDo you go there very often?"
             }
           ],
           "rotation": 0,
@@ -1058,6 +1067,11 @@
   "nextobjectid": 10,
   "properties": [
     {
+      "name": "frlg-gen",
+      "type": "bool",
+      "value": true
+    },
+    {
       "name": "map-settings",
       "propertytype": "map-settings",
       "type": "class",
@@ -1067,11 +1081,6 @@
         "can_run": true,
         "can_see": true
       }
-    },
-    {
-      "name": "frlg-gen",
-      "type": "bool",
-      "value": true
     }
   ]
 }

@@ -565,16 +565,17 @@
           "height": 32,
           "id": 1,
           "name": "CeladonCityCondominiumsRoofRoomW0",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
             }
           ],
           "rotation": 0,
@@ -588,7 +589,13 @@
           "height": 32,
           "id": 2,
           "name": "CeladonCityCondominiumsRoofRoomWarp0",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -598,11 +605,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "CeladonCityCondominiumsRoofW2"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -616,16 +618,17 @@
           "height": 32,
           "id": 3,
           "name": "CeladonCityCondominiumsRoofRoomW1",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
             }
           ],
           "rotation": 0,
@@ -639,7 +642,13 @@
           "height": 32,
           "id": 4,
           "name": "CeladonCityCondominiumsRoofRoomWarp1",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -649,11 +658,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "CeladonCityCondominiumsRoofW2"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -667,16 +671,17 @@
           "height": 32,
           "id": 5,
           "name": "CeladonCityCondominiumsRoofRoomW2",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
             }
           ],
           "rotation": 0,
@@ -690,7 +695,13 @@
           "height": 32,
           "id": 6,
           "name": "CeladonCityCondominiumsRoofRoomWarp2",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -700,11 +711,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "CeladonCityCondominiumsRoofW2"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -718,17 +724,8 @@
           "height": 32,
           "id": 7,
           "name": "CeladonCityCondominiumsRoofRoomBlackBelt",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "black_belt"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "There is nothing that I don't know,\nlike I wrote on the blackboard.\n\nI know about the world of POK{e}MON\nin your GAME BOY ADVANCE!\n\nGet together with your friends and\nenjoy trading POK{e}MON!"
-            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -738,6 +735,16 @@
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "black_belt"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "There is nothing that I don't know,\nlike I wrote on the blackboard.\n\nI know about the world of POK{e}MON\nin your GAME BOY ADVANCE!\n\nGet together with your friends and\nenjoy trading POK{e}MON!"
             }
           ],
           "rotation": 0,
@@ -751,16 +758,17 @@
           "height": 32,
           "id": 8,
           "name": "CeladonCityCondominiumsRoofRoomSign",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "It's a pamphlet on TMs.\n\n\u2026 \u2026\n\nThere are fifty TMs in all.\n\nThere are also seven HMs that\ncan be used repeatedly.\n\nSILPH CO."
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "It's a pamphlet on TMs.\n\n\u2026 \u2026\n\nThere are fifty TMs in all.\n\nThere are also seven HMs that\ncan be used repeatedly.\n\nSILPH CO."
             }
           ],
           "rotation": 0,
@@ -825,6 +833,11 @@
   "nextobjectid": 9,
   "properties": [
     {
+      "name": "frlg-gen",
+      "type": "bool",
+      "value": true
+    },
+    {
       "name": "map-settings",
       "propertytype": "map-settings",
       "type": "class",
@@ -834,11 +847,6 @@
         "can_run": false,
         "can_see": true
       }
-    },
-    {
-      "name": "frlg-gen",
-      "type": "bool",
-      "value": true
     }
   ]
 }

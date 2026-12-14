@@ -290,16 +290,17 @@
           "height": 32,
           "id": 1,
           "name": "CeladonCityDepartmentStoreElevatorW0",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
             }
           ],
           "rotation": 0,
@@ -313,16 +314,17 @@
           "height": 32,
           "id": 2,
           "name": "CeladonCityDepartmentStoreElevatorWarp0",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp",
-              "type": "string",
-              "value": "_lastmap_"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp",
+              "type": "string",
+              "value": "_lastmap_"
             }
           ],
           "rotation": 0,
@@ -336,16 +338,17 @@
           "height": 32,
           "id": 3,
           "name": "CeladonCityDepartmentStoreElevatorW1",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "down"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "down"
             }
           ],
           "rotation": 0,
@@ -359,16 +362,17 @@
           "height": 32,
           "id": 4,
           "name": "CeladonCityDepartmentStoreElevatorWarp1",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp",
-              "type": "string",
-              "value": "_lastmap_"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp",
+              "type": "string",
+              "value": "_lastmap_"
             }
           ],
           "rotation": 0,
@@ -433,6 +437,11 @@
   "nextobjectid": 5,
   "properties": [
     {
+      "name": "frlg-gen",
+      "type": "bool",
+      "value": true
+    },
+    {
       "name": "map-settings",
       "propertytype": "map-settings",
       "type": "class",
@@ -442,11 +451,6 @@
         "can_run": false,
         "can_see": true
       }
-    },
-    {
-      "name": "frlg-gen",
-      "type": "bool",
-      "value": true
     }
   ]
 }

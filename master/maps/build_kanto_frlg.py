@@ -9,12 +9,14 @@ See docs/kanto-interiors-from-frlg.md.
 
 Every generated object, location and tile region is marked `frlg-gen`, so a
 rerun replaces only what this script made. Remove `frlg-gen` from a location
-to keep the script's hands off it.
+to keep the script's hands off it. A HOSTED map is generated inside a
+hand-made location instead: see HOSTED.
 """
 
 import argparse
 import collections
 import json
+import os
 import pathlib
 import re
 import shutil
@@ -25,12 +27,18 @@ from PIL import Image
 import frlg_decomp as F
 import frlg_events as E
 
-# The shared map pipeline lives in worlds/_mapbuild (see worlds/_mapbuild/update_maps.py).
-sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[3]))
-from _mapbuild import lib, tiled_json, zones  # noqa: E402
+# The shared map pipeline lives in worlds/_mapbuild (see worlds/_mapbuild/update_maps.py). Paths
+# keep their symlinks, as lib.py's do: a world checked out as a link into the character
+# repo's worlds/ finds _mapbuild there, not next to the world's real folder.
+HERE = pathlib.Path(os.path.abspath(__file__)).parent
+sys.path.insert(0, str(HERE.parents[2]))
+try:
+    from _mapbuild import lib, tiled_json, zones  # noqa: E402
+except ModuleNotFoundError:
+    sys.exit(f'no _mapbuild next to {HERE.parents[2]}: run this from the character repo, '
+             'as python3 worlds/kanto/master/maps/build_kanto_frlg.py')
 lib.configure('kanto')
 
-HERE = pathlib.Path(__file__).resolve().parent
 CHAR_ROOT = HERE.parents[3]
 DEFAULT_DECOMP = CHAR_ROOT.parent / 'data' / 'decomps' / 'pokefirered'
 EXTRA_NAME = 'frlg_extra'
@@ -38,6 +46,9 @@ EXTRA_JSON = lib.SHARED_TILESET_DIR / f'{EXTRA_NAME}.json'
 EXTRA_PNG = lib.SHARED_TILESET_DIR / f'{EXTRA_NAME}.png'
 TS = 32
 GEN = 'frlg-gen'
+# The stage that builds each master keeps its compiled tile numbers keyed by the master's gids.
+GID_MAPS = {'inside': HERE / 'inside_gid_map.json', 'dungeons': HERE / 'dungeon_gid_map.json'}
+GID_FLAGS = 0xF0000000   # Tiled's flip / rotate bits on a gid
 
 INSIDE_MASTER = HERE / 'kanto_inside.json'
 DUNGEON_MASTER = HERE / 'kanto_dungeons.json'
@@ -60,7 +71,7 @@ SKIP_GROUP_RE = re.compile(r'Island|Link|SpecialArea|TownsAndRoutes')
 SKIP_MAPS = {
     'PalletTown_PlayersHouse_1F', 'PalletTown_PlayersHouse_2F', 'PalletTown_RivalsHouse',
     'PalletTown_ProfessorOaksLab', 'ViridianCity_House', 'ViridianForest',
-    'MtMoon_1F', 'SSAnne_Exterior',
+    'SSAnne_Exterior',
 }
 SKIP_MAP_RE = re.compile(r'_PokemonCenter_[12]F$|_Mart$|_Gym$|^MtEmber|^ThreeIsland|^FourIsland|'
                          r'^FiveIsland|^SixIsland|^SevenIsland|^OneIsland|^TwoIsland')
@@ -76,6 +87,19 @@ EXISTING_DEST = {
     'MAP_VIRIDIAN_FOREST': ('KantoViridianForest', {'0': 'SouthEntry', '1': 'SouthEntry', '4': 'SouthEntry',
                                                     '2': 'ViridianForestNorthEntry', '3': 'ViridianForestNorthEntry',
                                                     '5': 'ViridianForestNorthEntry'}),
+}
+
+# FRLG maps generated inside a hand-made location, which keeps scenery of its
+# own around them: FRLG map → (master, location, offset of FRLG (0, 0) from the
+# location's top-left). The FRLG rectangle is cleared and regenerated (tiles,
+# warps, items, events) as for any generated map, and the generated
+# map-settings are merged into the location's; the location itself, and the
+# hand-made tiles and objects around the rectangle, are left alone. Hand-made
+# trainers inside it are kept, as on any generated map (they claim their FRLG
+# trainer by name). Mt. Moon 1F: the pool alcove with a Clefairy to the west
+# and the Zubat chamber (and its trigger) to the east.
+HOSTED = {
+    'MtMoon_1F': ('dungeons', 'MtMoonF1', (10, 9)),
 }
 
 # FRLG maps that have no master equivalent, replaced by an outdoor door:
@@ -269,6 +293,63 @@ class Catalogue:
             return gid
         self.stats['extra'] += 1
         return self.extra_firstgid + self.extra.get(k, want)
+
+
+def move_extra_last(master):
+    """Renumber `master` so frlg_extra is its last tileset, free to grow at its end.
+
+    Tiled gives a tileset the gids from its firstgid up to the next tileset's, so a tileset
+    after frlg_extra caps it. The ones after it move down into its place, it moves to the end,
+    and every gid in the master follows its tile. Returns the old → new gid function, or None
+    when frlg_extra is already last (or not used).
+    """
+    ts = sorted(master['tilesets'], key=lambda t: t['firstgid'])
+    stem = lambda t: pathlib.PurePosixPath(t['source']).stem
+    at = next((i for i, t in enumerate(ts) if stem(t) == EXTRA_NAME), None)
+    if at is None or at == len(ts) - 1:
+        return None
+
+    def span(i):
+        if i + 1 < len(ts):
+            return ts[i + 1]['firstgid'] - ts[i]['firstgid']
+        return json.loads(lib.resolve_tileset_json(stem(ts[i])).read_text())['tilecount']
+
+    old_first = [t['firstgid'] for t in ts]
+    new_first = [0] * len(ts)
+    gid = ts[0]['firstgid']
+    for i in [i for i in range(len(ts)) if i != at] + [at]:
+        new_first[i] = gid
+        gid += span(i)
+
+    def remap(g):
+        flags, g = g & GID_FLAGS, g & ~GID_FLAGS
+        if not g:
+            return flags | g
+        i = max(i for i, f in enumerate(old_first) if f <= g)
+        if i != at and g - old_first[i] >= span(i):
+            sys.exit(f'gid {g} is past the end of {stem(ts[i])}')
+        return flags | (g - old_first[i] + new_first[i])
+
+    for l in master['layers']:
+        if l['type'] == 'tilelayer':
+            l['data'] = [remap(g) for g in l['data']]
+        elif l['type'] == 'objectgroup':
+            for o in l['objects']:
+                if o.get('gid'):
+                    o['gid'] = remap(o['gid'])
+    for t, f in zip(ts, new_first):
+        t['firstgid'] = f
+    master['tilesets'].sort(key=lambda t: t['firstgid'])
+    return remap
+
+
+def remap_gid_map(path, remap):
+    """The stage's saved gid map, with its master gids renumbered (its compiled numbers kept)."""
+    if not path.exists():
+        return None
+    old = json.loads(path.read_text())
+    return {'src_to_map_gid': {str(remap(int(k))): v for k, v in old.get('src_to_map_gid', {}).items()},
+            'map_gid_to_src': {k: remap(int(v)) for k, v in old.get('map_gid_to_src', {}).items()}}
 
 
 def ok_floor(want):
@@ -610,6 +691,17 @@ def strip_generated(master):
             l['objects'] = [o for o in l['objects'] if not is_gen(o)]
 
 
+def tiled_layout(master):
+    """Lay out generated objects as Tiled saves them (properties sorted by name, an opacity),
+    so opening and saving the master in Tiled, or rerunning this script, changes nothing."""
+    for l in master['layers']:
+        if l['type'] == 'objectgroup':
+            for o in l['objects']:
+                if is_gen(o):
+                    o.setdefault('opacity', 1)
+                    o['properties'].sort(key=lambda p: p['name'])
+
+
 def pack(items, width, top):
     """Shelf-pack (name, w, h) rects below `top`. Returns {name: (x, y)}."""
     pos, x, y, shelf = {}, 0, top, 0
@@ -640,8 +732,8 @@ def next_id_fn(master):
 # Hand-built maps that hold FRLG content: FRLG map → (master, location, offset
 # of FRLG (0, 0) from the location's top-left). Found by tile matching; the
 # hand-built maps are polished, so the peak is fixed here rather than
-# re-searched each run. The Pokémon Centers / Marts are one generic map each,
-# and the hand-built Mt. Moon B1F is not FRLG's layout: those get nothing.
+# re-searched each run. The Pokémon Centers / Marts are one generic map each:
+# those get nothing.
 HAND_EVENTS = {
     'PalletTown_PlayersHouse_1F': ('inside', 'HeroHouseF1', (0, 1)),
     'PalletTown_PlayersHouse_2F': ('inside', 'HeroHouseF2', (0, 1)),
@@ -657,7 +749,6 @@ HAND_EVENTS = {
     'SaffronCity_Gym': ('inside', 'SaffronGym', (0, 0)),
     'CinnabarIsland_Gym': ('inside', 'CinnabarGym', (0, 0)),
     'ViridianForest': ('dungeons', 'ViridianForest', (19, 7)),
-    'MtMoon_1F': ('dungeons', 'MtMoonF1', (10, 9)),
 }
 # Events FRLG doesn't have where this Kanto needs them, in the coordinates of
 # the map's json as place() gets it (padded maps: padded, i.e. FRLG + pad). Moltres lives on Mt. Ember (Sevii, not built), so it goes back
@@ -699,8 +790,9 @@ class Events:
     """Adds the FRLG object/bg events a master is missing (see
     docs/kanto-interiors-from-frlg.md, "NPCs, trainers, signs")."""
 
-    def __init__(self, d):
+    def __init__(self, d, extra):
         self.d = d
+        self.extra = extra
         self.scripts = E.Scripts(d.root)
         self.trainers = E.Trainers(d.root)
         self.species = E.species_numbers(d.root)
@@ -760,7 +852,12 @@ class Events:
         if id(master) not in self._solid_cache:
             solid = set()
             for ts in master['tilesets']:
-                path = lib.resolve_tileset_json(pathlib.PurePosixPath(ts['source']).stem)
+                stem = pathlib.PurePosixPath(ts['source']).stem
+                if stem == EXTRA_NAME:   # in memory: this run's new tiles aren't saved yet
+                    solid.update(ts['firstgid'] + i for i, (k, p) in enumerate(self.extra.tiles)
+                                 if p.get('ge_collide'))
+                    continue
+                path = lib.resolve_tileset_json(stem)
                 for t in json.loads(path.read_text()).get('tiles', []):
                     if any(p['name'] == 'ge_collide' and p.get('value') for p in t.get('properties', [])):
                         solid.add(ts['firstgid'] + t['id'])
@@ -952,9 +1049,11 @@ def main():
     names, skipped = select_maps(d)
     print(f'{len(names)} FRLG maps to generate; skipped {len(skipped)}: {", ".join(skipped)}')
     fmaps = {n: d.load_map(n) for n in names}
-    which = {n: 'dungeons' if fm.layout['primary_tileset'] == 'gTileset_General' else 'inside'
+    which = {n: HOSTED[n][0] if n in HOSTED else
+             'dungeons' if fm.layout['primary_tileset'] == 'gTileset_General' else 'inside'
              for n, fm in fmaps.items()}
-    fmaps = {n: fm if d.border_is_black(fm) else d.padded(fm, *PAD[which[n]])
+    # A hosted map's surroundings are its location's hand-made scenery, not FRLG's border.
+    fmaps = {n: fm if n in HOSTED or d.border_is_black(fm) else d.padded(fm, *PAD[which[n]])
              for n, fm in fmaps.items()}
     padded = sorted(n for n, fm in fmaps.items() if fm.pad != (0, 0))
     print(f'padded {len(padded)} maps with a non-black border: {", ".join(padded)}')
@@ -962,21 +1061,50 @@ def main():
     outdoor_names = set(d.map_groups()['gMapGroup_TownsAndRoutes'])
     outdoor_const = {d.map_json(n)['id']: n for n in outdoor_names}
 
-    # Existing (hand-made) location names must not be reused.
+    # Where each generated location was (x, y, w, h in tiles), so a rerun keeps it there.
+    before = {key: {o['name']: tuple(int(o[k]) // TS for k in ('x', 'y', 'width', 'height'))
+                    for o in layer(m, 'maps')['objects'] if is_gen(o)}
+              for key, m in masters.items()}
+
+    # Existing (hand-made) location names must not be reused, except by the maps they host.
     for key, m in masters.items():
         strip_generated(m)
         existing = {o['name'] for o in layer(m, 'maps')['objects']}
-        clash = [loc_name(n) for n in names if which[n] == key and loc_name(n) in existing]
+        clash = [loc_name(n) for n in names if which[n] == key and n not in HOSTED and loc_name(n) in existing]
         if clash:
             sys.exit(f'generated names clash with hand-made locations in {key}: {clash}')
     strip_generated(outdoor_master)
+
+    # Each hosted map's location, and where its FRLG (0, 0) lands in the master. Warps into the
+    # map name its scene and warpLocations after the FRLG map, so the location must too.
+    hosts, places = {}, {}
+    for n, (key, lname, (dx, dy)) in HOSTED.items():
+        if n not in names:
+            continue
+        lo = next((o for o in layer(masters[key], 'maps')['objects'] if o['name'] == lname), None)
+        if lo is None or lname != loc_name(n):
+            sys.exit(f'HOSTED {n}: needs a location named {loc_name(n)} in {key}')
+        x, y = int(lo['x']) // TS + dx, int(lo['y']) // TS + dy
+        if not (dx >= 0 and dy >= 0 and dx + fmaps[n].w <= int(lo['width']) // TS
+                and dy + fmaps[n].h <= int(lo['height']) // TS):
+            sys.exit(f'HOSTED {n}: {fmaps[n].w}x{fmaps[n].h} at ({dx},{dy}) is not inside {lname}')
+        hosts[n], places[n] = lo, (x, y)
+
+    # frlg_extra grows at its end, so it must be each master's last tileset.
+    gid_maps = {}
+    for key, m in masters.items():
+        remap = move_extra_last(m)
+        if remap:
+            gid_maps[key] = remap_gid_map(GID_MAPS[key], remap)
+            print(f'{key}: moved {EXTRA_NAME} to the last tileset, renumbering the gids after it')
 
     cats = {k: Catalogue(m, extra) for k, m in masters.items()}
     ids = {k: next_id_fn(m) for k, m in masters.items()}
     out_id = next_id_fn(outdoor_master)
 
-    # Place each master's new locations below its existing content.
-    places = {}
+    # A location made by an earlier run stays where it is, if its size is unchanged: hand-made
+    # objects (trainers, NPCs, signs) are placed inside generated locations and don't move
+    # with them. New (or resized) ones are packed below everything else.
     for key, m in masters.items():
         bottom = 0
         for o in layer(m, 'maps')['objects']:
@@ -985,15 +1113,30 @@ def main():
             if l['type'] == 'tilelayer':
                 rows = [i // m['width'] for i, g in enumerate(l['data']) if g]
                 bottom = max([bottom] + [r + 1 for r in rows])
-        items = [(n, fmaps[n].w, fmaps[n].h) for n in names if which[n] == key]
-        pos = pack(items, max(PACK_WIDTH[key], m['width']), bottom + 2)
+        items = [(n, fmaps[n].w, fmaps[n].h) for n in names if which[n] == key and n not in HOSTED]
+        pos = {n: before[key][loc_name(n)][:2] for n, w, h in items
+               if before[key].get(loc_name(n), ())[2:] == (w, h)}
+        fresh = [it for it in items if it[0] not in pos]
+        top = max([bottom] + [y + fmaps[n].h for n, (x, y) in pos.items()])
+        pos.update(pack(fresh, max(PACK_WIDTH[key], m['width']), top + 2))
         w2 = max(m['width'], PACK_WIDTH[key])
         # Fit the canvas to the content, so it shrinks again if the generated
         # area does (bottom already covers every hand-made tile and object).
         h2 = max(bottom, max(y + fmaps[n].h for n, (x, y) in pos.items()) + 1)
         resize_master(m, w2, h2)
         places.update(pos)
-        print(f'{key}: {len(items)} locations below row {bottom}, canvas {w2}x{h2}')
+        print(f'{key}: {len(items) - len(fresh)} locations kept in place, {len(fresh)} placed below row {top}, '
+              f'canvas {w2}x{h2}')
+        # Hand-made objects left behind by a location that moved (resized, or no longer made).
+        for name, (x, y, w, h) in sorted(before[key].items()):
+            n = next((n for n, *_ in items if loc_name(n) == name), None)
+            if n is not None and pos[n] == (x, y):
+                continue
+            left = [o['name'] for l in m['layers'] if l['type'] == 'objectgroup' and l['name'] != 'maps'
+                    for o in l['objects'] if x * TS <= o['x'] < (x + w) * TS and y * TS <= o['y'] < (y + h) * TS]
+            if left:
+                print(f'  {name} moved: hand-made objects left at its old place, move them by hand: '
+                      f'{", ".join(left)}')
 
     unresolved = []
     kept = set()
@@ -1005,6 +1148,13 @@ def main():
         print(f'{loc}: {fm.w}x{fm.h} at ({ox},{oy}) [{key}]')
 
         tiles = convert_tiles(fm, cat)
+        if n in HOSTED:
+            # Nothing hand-made marks this rectangle as generated, so clear it here
+            # (strip_generated does it for a generated location).
+            for l in m['layers']:
+                if l['type'] == 'tilelayer':
+                    for y in range(oy, oy + fm.h):
+                        l['data'][y * m['width'] + ox:y * m['width'] + ox + fm.w] = [0] * fm.w
         for lname, data in tiles.items():
             L = layer(m, lname)['data']
             for y in range(fm.h):
@@ -1099,12 +1249,23 @@ def main():
                     z['x'] += ox * TS
                     z['y'] += oy * TS
                     inter.append(z)
+        if n in HOSTED:
+            # The location keeps its other settings; the ones made here are replaced.
+            lo = hosts[n]
+            ms = next((p for p in lo.setdefault('properties', []) if p['name'] == 'map-settings'), None)
+            if ms is None:
+                ms = {'name': 'map-settings', 'propertytype': 'map-settings', 'type': 'class', 'value': {}}
+                lo['properties'].insert(0, ms)
+            for k in ('encounter-table', 'isCave'):
+                ms['value'].pop(k, None)
+            ms['value'].update(settings)
+            continue
         lo = obj(nxt(), loc, 'location', ox, oy, {}, fm.w, fm.h)
         lo['properties'].insert(0, {'name': 'map-settings', 'propertytype': 'map-settings',
                                     'type': 'class', 'value': settings})
         layer(m, 'maps')['objects'].append(lo)
 
-    ev = Events(d)
+    ev = Events(d, extra)
     for n in names:
         fm = fmaps[n]
         ox, oy = places[n]
@@ -1140,6 +1301,12 @@ def main():
         print('\n--dry-run: nothing written')
         return
     extra.save()
+    # The FRLG water matches a still frame of the animated water tile; the map build swaps
+    # those for the animated tile in the master, so do it here too and a rerun changes nothing.
+    for path, data in ((INSIDE_MASTER, masters['inside']), (DUNGEON_MASTER, masters['dungeons'])):
+        lib.animate_water_layer(data, path)
+    for data in (masters['inside'], masters['dungeons'], outdoor_master):
+        tiled_layout(data)
     for path, data in ((INSIDE_MASTER, masters['inside']), (DUNGEON_MASTER, masters['dungeons']),
                        (OUTDOOR_MASTER, outdoor_master)):
         bak = path.with_name(path.name + '.bak-frlg')
@@ -1147,6 +1314,10 @@ def main():
             shutil.copy2(path, bak)
         tiled_json.write(path, data)  # Tiled's own layout, so the diff is only what changed
         print(f'wrote {path.name}')
+    for key, raw in gid_maps.items():
+        if raw is not None:
+            GID_MAPS[key].write_text(json.dumps(raw, indent=2))   # the stage's own layout
+            print(f'wrote {GID_MAPS[key].name}')
 
 
 if __name__ == '__main__':

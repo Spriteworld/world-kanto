@@ -1,16 +1,14 @@
 [
   {
+    "propertytype": "cmd-disable_input",
+    "type": "class",
+    "value": {}
+  },
+  {
     "propertytype": "cmd-parallel",
     "type": "class",
     "value": {
       "branches": [
-        {
-          "propertytype": "cmd-show_exclamation",
-          "type": "class",
-          "value": {
-            "target": "MtMoonF1Zubat1"
-          }
-        },
         {
           "propertytype": "cmd-show_exclamation",
           "type": "class",
@@ -26,30 +24,165 @@
           }
         },
         {
-          "propertytype": "cmd-look-npc",
+          "propertytype": "cmd-show_exclamation",
           "type": "class",
           "value": {
-            "direction": "left",
-            "target": "playerMtMoonF1Zubat1"
-          }
-        },
-        {
-          "propertytype": "cmd-look-npc",
-          "type": "class",
-          "value": {
-            "direction": "left",
-            "target": "playerMtMoonF1Zubat2"
-          }
-        },
-        {
-          "propertytype": "cmd-look-npc",
-          "type": "class",
-          "value": {
-            "direction": "left",
-            "target": "playerMtMoonF1Zubat3"
+            "target": "MtMoonF1Zubat1"
           }
         }
       ]
     }
+  },
+  {
+    "propertytype": "cmd-parallel",
+    "type": "class",
+    "value": {
+      "branches": [
+        {
+          "propertytype": "cmd-look-npc",
+          "type": "class",
+          "value": {
+            "direction": "left",
+            "target": "MtMoonF1Zubat2"
+          }
+        },
+        {
+          "propertytype": "cmd-look-npc",
+          "type": "class",
+          "value": {
+            "direction": "left",
+            "target": "MtMoonF1Zubat3"
+          }
+        },
+        {
+          "propertytype": "cmd-look-npc",
+          "type": "class",
+          "value": {
+            "direction": "left",
+            "target": "MtMoonF1Zubat1"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "propertytype": "cmd-wait",
+    "type": "class",
+    "value": {
+      "duration": 300
+    }
+  },
+  {
+    "propertytype": "cmd-parallel",
+    "type": "class",
+    "value": {
+      "branches": [
+        {
+          "propertytype": "branch",
+          "type": "class",
+          "value": {
+            "commands": [
+              {
+                "propertytype": "cmd-move_npc",
+                "type": "class",
+                "value": {
+                  "character": "MtMoonF1Zubat2",
+                  "noclip": true,
+                  "speed": 8,
+                  "x": 62,
+                  "y": 0
+                }
+              },
+              {
+                "propertytype": "cmd-remove_npc",
+                "type": "class",
+                "value": {
+                  "name": "MtMoonF1Zubat2"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "propertytype": "branch",
+          "type": "class",
+          "value": {
+            "commands": [
+              {
+                "propertytype": "cmd-wait",
+                "type": "class",
+                "value": {
+                  "duration": 150
+                }
+              },
+              {
+                "propertytype": "cmd-move_npc",
+                "type": "class",
+                "value": {
+                  "character": "MtMoonF1Zubat3",
+                  "noclip": true,
+                  "speed": 8,
+                  "x": 60,
+                  "y": 0
+                }
+              },
+              {
+                "propertytype": "cmd-remove_npc",
+                "type": "class",
+                "value": {
+                  "name": "MtMoonF1Zubat3"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "propertytype": "branch",
+          "type": "class",
+          "value": {
+            "commands": [
+              {
+                "propertytype": "cmd-wait",
+                "type": "class",
+                "value": {
+                  "duration": 300
+                }
+              },
+              {
+                "propertytype": "cmd-move_npc",
+                "type": "class",
+                "value": {
+                  "character": "MtMoonF1Zubat1",
+                  "noclip": true,
+                  "speed": 8,
+                  "x": 61,
+                  "y": 0
+                }
+              },
+              {
+                "propertytype": "cmd-remove_npc",
+                "type": "class",
+                "value": {
+                  "name": "MtMoonF1Zubat1"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  {
+    "propertytype": "cmd-set_var",
+    "type": "class",
+    "value": {
+      "key": "zubat_hidden",
+      "value": "true"
+    }
+  },
+  {
+    "propertytype": "cmd-enable_input",
+    "type": "class",
+    "value": {}
   }
 ]

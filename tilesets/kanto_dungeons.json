@@ -1,12 +1,12 @@
 {
  "columns": 8,
  "image": "kanto_dungeons.png",
- "imageheight": 5408,
+ "imageheight": 5440,
  "imagewidth": 256,
  "margin": 0,
  "name": "kanto_dungeons",
  "spacing": 0,
- "tilecount": 1352,
+ "tilecount": 1360,
  "tiledversion": "1.12.1",
  "tileheight": 32,
  "tilewidth": 32,
@@ -8498,6 +8498,76 @@
      "name": "ge_collide",
      "type": "bool",
      "value": false
+    }
+   ]
+  },
+  {
+   "id": 1348,
+   "properties": [
+    {
+     "name": "ge_collide",
+     "type": "bool",
+     "value": true
+    }
+   ]
+  },
+  {
+   "id": 1349,
+   "properties": [
+    {
+     "name": "ge_collide",
+     "type": "bool",
+     "value": true
+    }
+   ]
+  },
+  {
+   "id": 1350,
+   "properties": [
+    {
+     "name": "ge_collide",
+     "type": "bool",
+     "value": true
+    }
+   ]
+  },
+  {
+   "id": 1351,
+   "properties": [
+    {
+     "name": "ge_collide",
+     "type": "bool",
+     "value": true
+    }
+   ]
+  },
+  {
+   "id": 1352,
+   "properties": [
+    {
+     "name": "ge_collide",
+     "type": "bool",
+     "value": true
+    }
+   ]
+  },
+  {
+   "id": 1353,
+   "properties": [
+    {
+     "name": "ge_collide",
+     "type": "bool",
+     "value": true
+    }
+   ]
+  },
+  {
+   "id": 1354,
+   "properties": [
+    {
+     "name": "ge_collide",
+     "type": "bool",
+     "value": true
     }
    ]
   }

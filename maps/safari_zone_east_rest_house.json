@@ -830,16 +830,17 @@
           "height": 32,
           "id": 1,
           "name": "SafariZoneEastRestHouseW0",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
             }
           ],
           "rotation": 0,
@@ -853,7 +854,13 @@
           "height": 32,
           "id": 2,
           "name": "SafariZoneEastRestHouseWarp0",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -863,11 +870,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "SafariZoneEastW6"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -881,16 +883,17 @@
           "height": 32,
           "id": 3,
           "name": "SafariZoneEastRestHouseW1",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
             }
           ],
           "rotation": 0,
@@ -904,7 +907,13 @@
           "height": 32,
           "id": 4,
           "name": "SafariZoneEastRestHouseWarp1",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -914,11 +923,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "SafariZoneEastW6"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -932,16 +936,17 @@
           "height": 32,
           "id": 5,
           "name": "SafariZoneEastRestHouseW2",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
             }
           ],
           "rotation": 0,
@@ -955,7 +960,13 @@
           "height": 32,
           "id": 6,
           "name": "SafariZoneEastRestHouseWarp2",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -965,11 +976,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "SafariZoneEastW6"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -983,16 +989,12 @@
           "height": 32,
           "id": 7,
           "name": "SafariZoneEastRestHouseScientist",
+          "opacity": 1,
           "properties": [
             {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "scientist"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "How many did you catch?\nI'm bushed from the effort!"
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
             },
             {
               "name": "movement-behavior",
@@ -1000,14 +1002,19 @@
               "value": "spinner"
             },
             {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "scientist"
+            },
+            {
               "name": "spin-rate",
               "type": "int",
               "value": 2000
             },
             {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
+              "name": "text",
+              "type": "string",
+              "value": "How many did you catch?\nI'm bushed from the effort!"
             }
           ],
           "rotation": 0,
@@ -1021,17 +1028,8 @@
           "height": 32,
           "id": 8,
           "name": "SafariZoneEastRestHouseRocker",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "engineer"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "I caught a CHANSEY!\n\nThat makes this all worthwhile."
-            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -1041,6 +1039,16 @@
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "engineer"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "I caught a CHANSEY!\n\nThat makes this all worthwhile."
             }
           ],
           "rotation": 0,
@@ -1054,17 +1062,8 @@
           "height": 32,
           "id": 9,
           "name": "SafariZoneEastRestHouseBaldingMan",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "gentleman"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "Whew!\nI'm tired from all the fun!"
-            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -1074,6 +1073,16 @@
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "gentleman"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Whew!\nI'm tired from all the fun!"
             }
           ],
           "rotation": 0,
@@ -1138,6 +1147,11 @@
   "nextobjectid": 10,
   "properties": [
     {
+      "name": "frlg-gen",
+      "type": "bool",
+      "value": true
+    },
+    {
       "name": "map-settings",
       "propertytype": "map-settings",
       "type": "class",
@@ -1147,11 +1161,6 @@
         "can_run": false,
         "can_see": true
       }
-    },
-    {
-      "name": "frlg-gen",
-      "type": "bool",
-      "value": true
     }
   ]
 }

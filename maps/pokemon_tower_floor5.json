@@ -2777,16 +2777,17 @@
           "height": 32,
           "id": 5,
           "name": "PokemonTowerF5W0",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "down"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "down"
             }
           ],
           "rotation": 0,
@@ -2800,7 +2801,13 @@
           "height": 32,
           "id": 6,
           "name": "PokemonTowerF5Warp0",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -2810,11 +2817,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "PokemonTowerF4W0"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -2828,16 +2830,17 @@
           "height": 32,
           "id": 7,
           "name": "PokemonTowerF5W1",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "down"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "down"
             }
           ],
           "rotation": 0,
@@ -2851,7 +2854,13 @@
           "height": 32,
           "id": 8,
           "name": "PokemonTowerF5Warp1",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -2861,11 +2870,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "PokemonTowerF6W1"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -2879,16 +2883,17 @@
           "height": 32,
           "id": 9,
           "name": "PokemonTowerF5Nugget",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "item",
-              "type": "string",
-              "value": "nugget"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "item",
+              "type": "string",
+              "value": "nugget"
             }
           ],
           "rotation": 0,
@@ -2902,16 +2907,17 @@
           "height": 32,
           "id": 10,
           "name": "PokemonTowerF5CleanseTag",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "item",
-              "type": "string",
-              "value": "cleanse_tag"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "item",
+              "type": "string",
+              "value": "cleanse_tag"
             }
           ],
           "rotation": 0,
@@ -2925,7 +2931,13 @@
           "height": 32,
           "id": 11,
           "name": "PokemonTowerF5HiddenBigMushroom",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "hidden",
               "type": "bool",
@@ -2935,11 +2947,6 @@
               "name": "item",
               "type": "string",
               "value": "big_mushroom"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -2953,17 +2960,8 @@
           "height": 32,
           "id": 12,
           "name": "PokemonTowerF5Channeler",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "psychic_f"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "Come, child!\nI have purified this space.\nYou can rest here."
-            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -2973,6 +2971,16 @@
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "psychic_f"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Come, child!\nI have purified this space.\nYou can rest here."
             }
           ],
           "rotation": 0,
@@ -3037,6 +3045,11 @@
   "nextobjectid": 13,
   "properties": [
     {
+      "name": "frlg-gen",
+      "type": "bool",
+      "value": true
+    },
+    {
       "name": "map-settings",
       "propertytype": "map-settings",
       "type": "class",
@@ -3088,11 +3101,6 @@
         ],
         "isCave": true
       }
-    },
-    {
-      "name": "frlg-gen",
-      "type": "bool",
-      "value": true
     }
   ]
 }

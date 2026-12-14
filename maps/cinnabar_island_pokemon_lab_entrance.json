@@ -1655,16 +1655,17 @@
           "height": 32,
           "id": 1,
           "name": "CinnabarIslandPokemonLabEntranceW0",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
             }
           ],
           "rotation": 0,
@@ -1678,7 +1679,13 @@
           "height": 32,
           "id": 2,
           "name": "CinnabarIslandPokemonLabEntranceWarp0",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -1688,11 +1695,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "CinnabarIslandPokemonLabEntranceW0Out"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -1706,16 +1708,17 @@
           "height": 32,
           "id": 3,
           "name": "CinnabarIslandPokemonLabEntranceW1",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
             }
           ],
           "rotation": 0,
@@ -1729,7 +1732,13 @@
           "height": 32,
           "id": 4,
           "name": "CinnabarIslandPokemonLabEntranceWarp1",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -1739,11 +1748,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "CinnabarIslandPokemonLabEntranceW1Out"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -1757,16 +1761,17 @@
           "height": 32,
           "id": 5,
           "name": "CinnabarIslandPokemonLabEntranceW2",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
             }
           ],
           "rotation": 0,
@@ -1780,7 +1785,13 @@
           "height": 32,
           "id": 6,
           "name": "CinnabarIslandPokemonLabEntranceWarp2",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -1790,11 +1801,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "CinnabarIslandPokemonLabEntranceW2Out"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -1808,16 +1814,17 @@
           "height": 32,
           "id": 7,
           "name": "CinnabarIslandPokemonLabEntranceW3",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "down"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "down"
             }
           ],
           "rotation": 0,
@@ -1831,7 +1838,13 @@
           "height": 32,
           "id": 8,
           "name": "CinnabarIslandPokemonLabEntranceWarp3",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -1841,11 +1854,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "CinnabarIslandPokemonLabLoungeW0"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -1859,16 +1867,17 @@
           "height": 32,
           "id": 9,
           "name": "CinnabarIslandPokemonLabEntranceW4",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "down"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "down"
             }
           ],
           "rotation": 0,
@@ -1882,7 +1891,13 @@
           "height": 32,
           "id": 10,
           "name": "CinnabarIslandPokemonLabEntranceWarp4",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -1892,11 +1907,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "CinnabarIslandPokemonLabResearchRoomW0"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -1910,16 +1920,17 @@
           "height": 32,
           "id": 11,
           "name": "CinnabarIslandPokemonLabEntranceW5",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "down"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "down"
             }
           ],
           "rotation": 0,
@@ -1933,7 +1944,13 @@
           "height": 32,
           "id": 12,
           "name": "CinnabarIslandPokemonLabEntranceWarp5",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -1943,11 +1960,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "CinnabarIslandPokemonLabExperimentRoomW0"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -1961,16 +1973,12 @@
           "height": 32,
           "id": 13,
           "name": "CinnabarIslandPokemonLabEntranceScientist",
+          "opacity": 1,
           "properties": [
             {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "scientist"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "We study POK{e}MON extensively\nevery day.\n\nPeople often bring us rare POK{e}MON\nfor examination."
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
             },
             {
               "name": "move",
@@ -1988,9 +1996,14 @@
               "value": 1800
             },
             {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "scientist"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "We study POK{e}MON extensively\nevery day.\n\nPeople often bring us rare POK{e}MON\nfor examination."
             }
           ],
           "rotation": 0,
@@ -2004,16 +2017,17 @@
           "height": 32,
           "id": 14,
           "name": "CinnabarIslandPokemonLabEntranceSign",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "A photo of the LAB's founder\u2026\nDR. FUJI?!"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "A photo of the LAB's founder\u2026\nDR. FUJI?!"
             }
           ],
           "rotation": 0,
@@ -2027,16 +2041,17 @@
           "height": 32,
           "id": 15,
           "name": "CinnabarIslandPokemonLabEntranceSign2",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "POK{e}MON LAB\nMeeting Room"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "POK{e}MON LAB\nMeeting Room"
             }
           ],
           "rotation": 0,
@@ -2050,16 +2065,17 @@
           "height": 32,
           "id": 16,
           "name": "CinnabarIslandPokemonLabEntranceSign3",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "POK{e}MON LAB\nR & D Room"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "POK{e}MON LAB\nR & D Room"
             }
           ],
           "rotation": 0,
@@ -2073,16 +2089,17 @@
           "height": 32,
           "id": 17,
           "name": "CinnabarIslandPokemonLabEntranceSign4",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "POK{e}MON LAB\nTesting Room"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "POK{e}MON LAB\nTesting Room"
             }
           ],
           "rotation": 0,
@@ -2147,6 +2164,11 @@
   "nextobjectid": 18,
   "properties": [
     {
+      "name": "frlg-gen",
+      "type": "bool",
+      "value": true
+    },
+    {
       "name": "map-settings",
       "propertytype": "map-settings",
       "type": "class",
@@ -2156,11 +2178,6 @@
         "can_run": false,
         "can_see": true
       }
-    },
-    {
-      "name": "frlg-gen",
-      "type": "bool",
-      "value": true
     }
   ]
 }

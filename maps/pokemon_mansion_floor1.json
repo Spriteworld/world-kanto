@@ -6915,16 +6915,17 @@
           "height": 32,
           "id": 3,
           "name": "PokemonMansionF1W0",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
             }
           ],
           "rotation": 0,
@@ -6938,7 +6939,13 @@
           "height": 32,
           "id": 4,
           "name": "PokemonMansionF1Warp0",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -6948,11 +6955,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "PokemonMansionF1W0Out"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -6966,16 +6968,17 @@
           "height": 32,
           "id": 5,
           "name": "PokemonMansionF1W1",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
             }
           ],
           "rotation": 0,
@@ -6989,7 +6992,13 @@
           "height": 32,
           "id": 6,
           "name": "PokemonMansionF1Warp1",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -6999,11 +7008,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "PokemonMansionF1W1Out"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -7017,16 +7021,17 @@
           "height": 32,
           "id": 7,
           "name": "PokemonMansionF1W2",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
             }
           ],
           "rotation": 0,
@@ -7040,7 +7045,13 @@
           "height": 32,
           "id": 8,
           "name": "PokemonMansionF1Warp2",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -7050,11 +7061,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "PokemonMansionF1W2Out"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -7068,16 +7074,17 @@
           "height": 32,
           "id": 9,
           "name": "PokemonMansionF1W3",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "down"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "down"
             }
           ],
           "rotation": 0,
@@ -7091,7 +7098,13 @@
           "height": 32,
           "id": 10,
           "name": "PokemonMansionF1Warp3",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -7101,11 +7114,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "PokemonMansionF2W2"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -7119,16 +7127,17 @@
           "height": 32,
           "id": 11,
           "name": "PokemonMansionF1W4",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "down"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "down"
             }
           ],
           "rotation": 0,
@@ -7142,7 +7151,13 @@
           "height": 32,
           "id": 12,
           "name": "PokemonMansionF1Warp4",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -7152,11 +7167,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "PokemonMansionBF1W0"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -7170,16 +7180,17 @@
           "height": 32,
           "id": 13,
           "name": "PokemonMansionF1W5",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
             }
           ],
           "rotation": 0,
@@ -7193,7 +7204,13 @@
           "height": 32,
           "id": 14,
           "name": "PokemonMansionF1Warp5",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -7203,11 +7220,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "PokemonMansionF1W5Out"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -7221,16 +7233,17 @@
           "height": 32,
           "id": 15,
           "name": "PokemonMansionF1W6",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
             }
           ],
           "rotation": 0,
@@ -7244,7 +7257,13 @@
           "height": 32,
           "id": 16,
           "name": "PokemonMansionF1Warp6",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -7254,11 +7273,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "PokemonMansionF1W6Out"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -7272,16 +7286,17 @@
           "height": 32,
           "id": 17,
           "name": "PokemonMansionF1W7",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "down"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "down"
             }
           ],
           "rotation": 0,
@@ -7295,7 +7310,13 @@
           "height": 32,
           "id": 18,
           "name": "PokemonMansionF1Warp7",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -7305,11 +7326,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "PokemonMansionF3W3"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -7323,16 +7339,17 @@
           "height": 32,
           "id": 19,
           "name": "PokemonMansionF1W8",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "down"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "down"
             }
           ],
           "rotation": 0,
@@ -7346,7 +7363,13 @@
           "height": 32,
           "id": 20,
           "name": "PokemonMansionF1Warp8",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -7356,11 +7379,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "PokemonMansionF3W4"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -7374,16 +7392,17 @@
           "height": 32,
           "id": 21,
           "name": "PokemonMansionF1W9",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "down"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "down"
             }
           ],
           "rotation": 0,
@@ -7397,7 +7416,13 @@
           "height": 32,
           "id": 22,
           "name": "PokemonMansionF1Warp9",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -7407,11 +7432,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "PokemonMansionF2W2"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -7425,16 +7445,17 @@
           "height": 32,
           "id": 23,
           "name": "PokemonMansionF1Carbos",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "item",
-              "type": "string",
-              "value": "carbos"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "item",
+              "type": "string",
+              "value": "carbos"
             }
           ],
           "rotation": 0,
@@ -7448,16 +7469,17 @@
           "height": 32,
           "id": 24,
           "name": "PokemonMansionF1EscapeRope",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "item",
-              "type": "string",
-              "value": "escape_rope"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "item",
+              "type": "string",
+              "value": "escape_rope"
             }
           ],
           "rotation": 0,
@@ -7471,16 +7493,17 @@
           "height": 32,
           "id": 25,
           "name": "PokemonMansionF1Protein",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "item",
-              "type": "string",
-              "value": "protein"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "item",
+              "type": "string",
+              "value": "protein"
             }
           ],
           "rotation": 0,
@@ -7494,7 +7517,13 @@
           "height": 32,
           "id": 26,
           "name": "PokemonMansionF1HiddenMoonStone",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "hidden",
               "type": "bool",
@@ -7504,11 +7533,6 @@
               "name": "item",
               "type": "string",
               "value": "moon_stone"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -7572,6 +7596,11 @@
   "nextlayerid": 9,
   "nextobjectid": 27,
   "properties": [
+    {
+      "name": "frlg-gen",
+      "type": "bool",
+      "value": true
+    },
     {
       "name": "map-settings",
       "propertytype": "map-settings",
@@ -7654,11 +7683,6 @@
         ],
         "isCave": true
       }
-    },
-    {
-      "name": "frlg-gen",
-      "type": "bool",
-      "value": true
     }
   ]
 }

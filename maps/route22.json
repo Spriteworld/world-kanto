@@ -15351,218 +15351,6 @@
         {
           "height": 32,
           "id": 5,
-          "name": "Route22NorthEntranceW0Out",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            }
-          ],
-          "rotation": 0,
-          "type": "warpLocation",
-          "visible": true,
-          "width": 32,
-          "x": 896,
-          "y": 64
-        },
-        {
-          "height": 32,
-          "id": 6,
-          "name": "Route22NorthEntranceW0Door",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "warp",
-              "type": "string",
-              "value": "KantoRoute22NorthEntrance"
-            },
-            {
-              "name": "warp-location",
-              "type": "string",
-              "value": "Route22NorthEntranceW0"
-            }
-          ],
-          "rotation": 0,
-          "type": "warp",
-          "visible": true,
-          "width": 32,
-          "x": 896,
-          "y": 96
-        },
-        {
-          "height": 32,
-          "id": 7,
-          "name": "Route22NorthEntranceW0Door1",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "warp",
-              "type": "string",
-              "value": "KantoRoute22NorthEntrance"
-            },
-            {
-              "name": "warp-location",
-              "type": "string",
-              "value": "Route22NorthEntranceW0"
-            }
-          ],
-          "rotation": 0,
-          "type": "warp",
-          "visible": true,
-          "width": 32,
-          "x": 928,
-          "y": 128
-        },
-        {
-          "height": 32,
-          "id": 8,
-          "name": "Route22NorthEntranceW1Out",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "down"
-            }
-          ],
-          "rotation": 0,
-          "type": "warpLocation",
-          "visible": true,
-          "width": 32,
-          "x": 896,
-          "y": 512
-        },
-        {
-          "height": 32,
-          "id": 9,
-          "name": "Route22NorthEntranceW1Door",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "warp",
-              "type": "string",
-              "value": "KantoRoute22NorthEntrance"
-            },
-            {
-              "name": "warp-location",
-              "type": "string",
-              "value": "Route22NorthEntranceW1"
-            }
-          ],
-          "rotation": 0,
-          "type": "warp",
-          "visible": true,
-          "width": 32,
-          "x": 896,
-          "y": 480
-        },
-        {
-          "height": 32,
-          "id": 10,
-          "name": "Route22NorthEntranceW1Door1",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "warp",
-              "type": "string",
-              "value": "KantoRoute22NorthEntrance"
-            },
-            {
-              "name": "warp-location",
-              "type": "string",
-              "value": "Route22NorthEntranceW1"
-            }
-          ],
-          "rotation": 0,
-          "type": "warp",
-          "visible": true,
-          "width": 32,
-          "x": 928,
-          "y": 480
-        },
-        {
-          "height": 32,
-          "id": 11,
-          "name": "Route22NorthEntranceW2Out",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "down"
-            }
-          ],
-          "rotation": 0,
-          "type": "warpLocation",
-          "visible": true,
-          "width": 32,
-          "x": 896,
-          "y": 512
-        },
-        {
-          "height": 32,
-          "id": 12,
-          "name": "Route22NorthEntranceW3Out",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "down"
-            }
-          ],
-          "rotation": 0,
-          "type": "warpLocation",
-          "visible": true,
-          "width": 32,
-          "x": 896,
-          "y": 512
-        },
-        {
-          "height": 32,
-          "id": 13,
           "name": "Route22RivalSpawn",
           "properties": [
             {
@@ -15580,7 +15368,7 @@
         },
         {
           "height": 32,
-          "id": 14,
+          "id": 6,
           "name": "Route22RivalEarlyExit",
           "properties": [
             {
@@ -15598,7 +15386,7 @@
         },
         {
           "height": 96,
-          "id": 15,
+          "id": 7,
           "name": "Route22RivalEarly",
           "properties": [
             {
@@ -15875,7 +15663,7 @@
         },
         {
           "height": 96,
-          "id": 16,
+          "id": 8,
           "name": "Route22RivalLate",
           "properties": [
             {
@@ -16288,6 +16076,218 @@
           "width": 32,
           "x": 1696,
           "y": 448
+        },
+        {
+          "height": 32,
+          "id": 9,
+          "name": "Route22NorthEntranceW0Out",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
+            }
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 896,
+          "y": 64
+        },
+        {
+          "height": 32,
+          "id": 10,
+          "name": "Route22NorthEntranceW0Door",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "warp",
+              "type": "string",
+              "value": "KantoRoute22NorthEntrance"
+            },
+            {
+              "name": "warp-location",
+              "type": "string",
+              "value": "Route22NorthEntranceW0"
+            }
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 896,
+          "y": 96
+        },
+        {
+          "height": 32,
+          "id": 11,
+          "name": "Route22NorthEntranceW0Door1",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "warp",
+              "type": "string",
+              "value": "KantoRoute22NorthEntrance"
+            },
+            {
+              "name": "warp-location",
+              "type": "string",
+              "value": "Route22NorthEntranceW0"
+            }
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 928,
+          "y": 128
+        },
+        {
+          "height": 32,
+          "id": 12,
+          "name": "Route22NorthEntranceW1Out",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "down"
+            }
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 896,
+          "y": 512
+        },
+        {
+          "height": 32,
+          "id": 13,
+          "name": "Route22NorthEntranceW1Door",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "warp",
+              "type": "string",
+              "value": "KantoRoute22NorthEntrance"
+            },
+            {
+              "name": "warp-location",
+              "type": "string",
+              "value": "Route22NorthEntranceW1"
+            }
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 896,
+          "y": 480
+        },
+        {
+          "height": 32,
+          "id": 14,
+          "name": "Route22NorthEntranceW1Door1",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "warp",
+              "type": "string",
+              "value": "KantoRoute22NorthEntrance"
+            },
+            {
+              "name": "warp-location",
+              "type": "string",
+              "value": "Route22NorthEntranceW1"
+            }
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 928,
+          "y": 480
+        },
+        {
+          "height": 32,
+          "id": 15,
+          "name": "Route22NorthEntranceW2Out",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "down"
+            }
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 896,
+          "y": 512
+        },
+        {
+          "height": 32,
+          "id": 16,
+          "name": "Route22NorthEntranceW3Out",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "down"
+            }
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 896,
+          "y": 512
         }
       ],
       "opacity": 1,

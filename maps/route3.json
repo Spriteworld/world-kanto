@@ -18687,42 +18687,6 @@
         {
           "height": 32,
           "id": 2,
-          "name": "MtMoonF1West",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "warp",
-              "type": "string",
-              "value": "KantoMtMoonF1"
-            },
-            {
-              "name": "warp-location",
-              "type": "string",
-              "value": "MtMoonF1Entry"
-            }
-          ],
-          "rotation": 0,
-          "type": "warp",
-          "visible": true,
-          "width": 32,
-          "x": 2496,
-          "y": 416
-        },
-        {
-          "height": 32,
-          "id": 3,
-          "name": "MtMoonWestExit",
-          "opacity": 1,
-          "rotation": 0,
-          "type": "warpLocation",
-          "visible": true,
-          "width": 32,
-          "x": 2496,
-          "y": 448
-        },
-        {
-          "height": 32,
-          "id": 4,
           "name": "Route3Robin",
           "opacity": 1,
           "properties": [
@@ -18790,7 +18754,7 @@
         },
         {
           "height": 32,
-          "id": 5,
+          "id": 3,
           "name": "Route3James",
           "opacity": 1,
           "properties": [
@@ -18861,7 +18825,7 @@
         },
         {
           "height": 32,
-          "id": 6,
+          "id": 4,
           "name": "Route3Sally",
           "opacity": 1,
           "properties": [
@@ -18932,7 +18896,7 @@
         },
         {
           "height": 32,
-          "id": 7,
+          "id": 5,
           "name": "Route3Greg",
           "opacity": 1,
           "properties": [
@@ -19019,7 +18983,7 @@
         },
         {
           "height": 32,
-          "id": 8,
+          "id": 6,
           "name": "Route3Calvin",
           "opacity": 1,
           "properties": [
@@ -19082,7 +19046,7 @@
         },
         {
           "height": 32,
-          "id": 9,
+          "id": 7,
           "name": "Route3Janice",
           "opacity": 1,
           "properties": [
@@ -19153,7 +19117,7 @@
         },
         {
           "height": 32,
-          "id": 10,
+          "id": 8,
           "name": "Route3Colton",
           "opacity": 1,
           "properties": [
@@ -19232,7 +19196,7 @@
         },
         {
           "height": 32,
-          "id": 11,
+          "id": 9,
           "name": "Route3Ben",
           "opacity": 1,
           "properties": [
@@ -19303,7 +19267,7 @@
         },
         {
           "height": 0,
-          "id": 12,
+          "id": 10,
           "name": "Route3Grass1",
           "opacity": 1,
           "polygon": [
@@ -19377,7 +19341,7 @@
         },
         {
           "height": 0,
-          "id": 13,
+          "id": 11,
           "name": "Route3Grass2",
           "opacity": 1,
           "polygon": [
@@ -19443,7 +19407,7 @@
         },
         {
           "height": 32,
-          "id": 14,
+          "id": 12,
           "name": "Route3HiddenOranBerry",
           "opacity": 1,
           "properties": [
@@ -19467,7 +19431,7 @@
         },
         {
           "height": 32,
-          "id": 15,
+          "id": 13,
           "name": "Route4HiddenPersimBerry",
           "opacity": 1,
           "properties": [
@@ -19488,6 +19452,59 @@
           "width": 32,
           "x": 2048,
           "y": 384
+        },
+        {
+          "height": 32,
+          "id": 14,
+          "name": "MtMoonF1W3Out",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "down"
+            }
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 2496,
+          "y": 448
+        },
+        {
+          "height": 32,
+          "id": 15,
+          "name": "MtMoonF1W3Door",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "warp",
+              "type": "string",
+              "value": "KantoMtMoonF1"
+            },
+            {
+              "name": "warp-location",
+              "type": "string",
+              "value": "MtMoonF1W3"
+            }
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 2496,
+          "y": 416
         },
         {
           "height": 32,

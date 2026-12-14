@@ -2712,16 +2712,17 @@
           "height": 32,
           "id": 4,
           "name": "PokemonTowerF4W0",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "right"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "right"
             }
           ],
           "rotation": 0,
@@ -2735,7 +2736,13 @@
           "height": 32,
           "id": 5,
           "name": "PokemonTowerF4Warp0",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -2745,11 +2752,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "PokemonTowerF5W0"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -2763,16 +2765,17 @@
           "height": 32,
           "id": 6,
           "name": "PokemonTowerF4W1",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "left"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "left"
             }
           ],
           "rotation": 0,
@@ -2786,7 +2789,13 @@
           "height": 32,
           "id": 7,
           "name": "PokemonTowerF4Warp1",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -2796,11 +2805,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "PokemonTowerF3W1"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -2814,16 +2818,17 @@
           "height": 32,
           "id": 8,
           "name": "PokemonTowerF4Elixir",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "item",
-              "type": "string",
-              "value": "elixir"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "item",
+              "type": "string",
+              "value": "elixir"
             }
           ],
           "rotation": 0,
@@ -2837,16 +2842,17 @@
           "height": 32,
           "id": 9,
           "name": "PokemonTowerF4Awakening",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "item",
-              "type": "string",
-              "value": "awakening"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "item",
+              "type": "string",
+              "value": "awakening"
             }
           ],
           "rotation": 0,
@@ -2860,16 +2866,17 @@
           "height": 32,
           "id": 10,
           "name": "PokemonTowerF4GreatBall",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "item",
-              "type": "string",
-              "value": "great_ball"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "item",
+              "type": "string",
+              "value": "great_ball"
             }
           ],
           "rotation": 0,
@@ -2934,6 +2941,11 @@
   "nextobjectid": 11,
   "properties": [
     {
+      "name": "frlg-gen",
+      "type": "bool",
+      "value": true
+    },
+    {
       "name": "map-settings",
       "propertytype": "map-settings",
       "type": "class",
@@ -2985,11 +2997,6 @@
         ],
         "isCave": true
       }
-    },
-    {
-      "name": "frlg-gen",
-      "type": "bool",
-      "value": true
     }
   ]
 }

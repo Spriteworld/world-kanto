@@ -4971,17 +4971,8 @@
           "height": 32,
           "id": 11,
           "name": "CinnabarGymGymGuy",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "fat_man"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "Yo!\nChamp in the making!\n\nThe hotheaded BLAINE is a FIRE\nPOK{e}MON pro.\n\nDouse his spirits with water!\n\nYou'd better take some\nBURN HEALS, too."
-            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -4991,6 +4982,16 @@
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "fat_man"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Yo!\nChamp in the making!\n\nThe hotheaded BLAINE is a FIRE\nPOK{e}MON pro.\n\nDouse his spirits with water!\n\nYou'd better take some\nBURN HEALS, too."
             }
           ],
           "rotation": 0,
@@ -5004,16 +5005,17 @@
           "height": 32,
           "id": 12,
           "name": "CinnabarGymSign",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "CINNABAR POK{e}MON GYM\nLEADER: BLAINE\n\nWINNING TRAINERS:\n{rival}"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "CINNABAR POK{e}MON GYM\nLEADER: BLAINE\n\nWINNING TRAINERS:\n{rival}"
             }
           ],
           "rotation": 0,
@@ -5027,16 +5029,17 @@
           "height": 32,
           "id": 13,
           "name": "CinnabarGymSign2",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "CINNABAR POK{e}MON GYM\nLEADER: BLAINE\n\nWINNING TRAINERS:\n{rival}"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "CINNABAR POK{e}MON GYM\nLEADER: BLAINE\n\nWINNING TRAINERS:\n{rival}"
             }
           ],
           "rotation": 0,
@@ -5050,16 +5053,17 @@
           "height": 32,
           "id": 14,
           "name": "CinnabarGymSign3",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "It's a photo of BLAINE and\nMR. FUJI.\n\nThey're standing shoulder to\nshoulder with big grins."
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "It's a photo of BLAINE and\nMR. FUJI.\n\nThey're standing shoulder to\nshoulder with big grins."
             }
           ],
           "rotation": 0,

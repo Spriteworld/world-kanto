@@ -1090,16 +1090,17 @@
           "height": 32,
           "id": 1,
           "name": "CeladonCityDepartmentStoreF3W0",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "down"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "down"
             }
           ],
           "rotation": 0,
@@ -1113,7 +1114,13 @@
           "height": 32,
           "id": 2,
           "name": "CeladonCityDepartmentStoreF3Warp0",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -1123,11 +1130,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "CeladonCityDepartmentStoreElevatorW0"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -1141,16 +1143,17 @@
           "height": 32,
           "id": 3,
           "name": "CeladonCityDepartmentStoreF3W1",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "down"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "down"
             }
           ],
           "rotation": 0,
@@ -1164,7 +1167,13 @@
           "height": 32,
           "id": 4,
           "name": "CeladonCityDepartmentStoreF3Warp1",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -1174,11 +1183,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "CeladonCityDepartmentStoreF2W2"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -1192,16 +1196,17 @@
           "height": 32,
           "id": 5,
           "name": "CeladonCityDepartmentStoreF3W2",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "down"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "down"
             }
           ],
           "rotation": 0,
@@ -1215,7 +1220,13 @@
           "height": 32,
           "id": 6,
           "name": "CeladonCityDepartmentStoreF3Warp2",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -1225,11 +1236,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "CeladonCityDepartmentStoreF4W1"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -1243,17 +1249,8 @@
           "height": 32,
           "id": 7,
           "name": "CeladonCityDepartmentStoreF3GbaKid",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "poke_kid"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "Captured POK{e}MON are registered\nwith an ID No. and the OT.\n\nOT stands for \u201cOriginal TRAINER\u201d -\nthe TRAINER that caught it first."
-            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -1263,6 +1260,16 @@
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "poke_kid"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Captured POK{e}MON are registered\nwith an ID No. and the OT.\n\nOT stands for \u201cOriginal TRAINER\u201d -\nthe TRAINER that caught it first."
             }
           ],
           "rotation": 0,
@@ -1276,17 +1283,8 @@
           "height": 32,
           "id": 8,
           "name": "CeladonCityDepartmentStoreF3GbaKid2",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "poke_kid"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "Come on, HAUNTER!\n\nI love HAUNTER!\nI collect them!\n\nHuh?\n\nHAUNTER turned into a different\nPOK{e}MON while being traded!"
-            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -1296,6 +1294,16 @@
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "poke_kid"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Come on, HAUNTER!\n\nI love HAUNTER!\nI collect them!\n\nHuh?\n\nHAUNTER turned into a different\nPOK{e}MON while being traded!"
             }
           ],
           "rotation": 0,
@@ -1309,17 +1317,8 @@
           "height": 32,
           "id": 9,
           "name": "CeladonCityDepartmentStoreF3GbaKid3",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "poke_kid"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "All right!\n\nMy buddy's going to trade me his\nKANGASKHAN for my HAUNTER!"
-            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -1329,6 +1328,16 @@
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "poke_kid"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "All right!\n\nMy buddy's going to trade me his\nKANGASKHAN for my HAUNTER!"
             }
           ],
           "rotation": 0,
@@ -1342,21 +1351,17 @@
           "height": 32,
           "id": 10,
           "name": "CeladonCityDepartmentStoreF3LittleGirl",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "lass"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "You can identify POK{e}MON you get\nin trades by their ID Numbers."
-            },
             {
               "name": "facing-direction",
               "type": "string",
               "value": "left"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
             },
             {
               "name": "movement-behavior",
@@ -1364,9 +1369,9 @@
               "value": "spinner"
             },
             {
-              "name": "spin-rate",
-              "type": "int",
-              "value": 2000
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "lass"
             },
             {
               "name": "spin-directions",
@@ -1374,9 +1379,14 @@
               "value": "left,right"
             },
             {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
+              "name": "spin-rate",
+              "type": "int",
+              "value": 2000
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "You can identify POK{e}MON you get\nin trades by their ID Numbers."
             }
           ],
           "rotation": 0,
@@ -1390,16 +1400,17 @@
           "height": 32,
           "id": 11,
           "name": "CeladonCityDepartmentStoreF3Sign",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "3F: TV GAME SHOP"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "3F: TV GAME SHOP"
             }
           ],
           "rotation": 0,
@@ -1413,16 +1424,17 @@
           "height": 32,
           "id": 12,
           "name": "CeladonCityDepartmentStoreF3Sign2",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "An RPG!\nThere's no time for that!"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "An RPG!\nThere's no time for that!"
             }
           ],
           "rotation": 0,
@@ -1436,16 +1448,17 @@
           "height": 32,
           "id": 13,
           "name": "CeladonCityDepartmentStoreF3Sign3",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "A sports game!\nDad'll like that!"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "A sports game!\nDad'll like that!"
             }
           ],
           "rotation": 0,
@@ -1459,16 +1472,17 @@
           "height": 32,
           "id": 14,
           "name": "CeladonCityDepartmentStoreF3Sign4",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "A puzzle game!\nLooks addictive!"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "A puzzle game!\nLooks addictive!"
             }
           ],
           "rotation": 0,
@@ -1482,16 +1496,17 @@
           "height": 32,
           "id": 15,
           "name": "CeladonCityDepartmentStoreF3Sign5",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "A fighting game!\nLooks tough!"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "A fighting game!\nLooks tough!"
             }
           ],
           "rotation": 0,
@@ -1505,16 +1520,17 @@
           "height": 32,
           "id": 16,
           "name": "CeladonCityDepartmentStoreF3Sign6",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "It's a Super NES."
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "It's a Super NES."
             }
           ],
           "rotation": 0,
@@ -1528,16 +1544,17 @@
           "height": 32,
           "id": 17,
           "name": "CeladonCityDepartmentStoreF3Sign7",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "It's a Super NES."
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "It's a Super NES."
             }
           ],
           "rotation": 0,
@@ -1551,16 +1568,17 @@
           "height": 32,
           "id": 18,
           "name": "CeladonCityDepartmentStoreF3Sign8",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "It's a Super NES."
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "It's a Super NES."
             }
           ],
           "rotation": 0,
@@ -1574,16 +1592,17 @@
           "height": 32,
           "id": 19,
           "name": "CeladonCityDepartmentStoreF3Sign9",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "It's a Super NES."
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "It's a Super NES."
             }
           ],
           "rotation": 0,
@@ -1597,16 +1616,17 @@
           "height": 32,
           "id": 20,
           "name": "CeladonCityDepartmentStoreF3Sign10",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "Red and Green!\nBoth are POK{e}MON!"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Red and Green!\nBoth are POK{e}MON!"
             }
           ],
           "rotation": 0,
@@ -1620,16 +1640,17 @@
           "height": 32,
           "id": 21,
           "name": "CeladonCityDepartmentStoreF3Sign11",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "Red and Green!\nBoth are POK{e}MON!"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Red and Green!\nBoth are POK{e}MON!"
             }
           ],
           "rotation": 0,
@@ -1694,6 +1715,11 @@
   "nextobjectid": 22,
   "properties": [
     {
+      "name": "frlg-gen",
+      "type": "bool",
+      "value": true
+    },
+    {
       "name": "map-settings",
       "propertytype": "map-settings",
       "type": "class",
@@ -1703,11 +1729,6 @@
         "can_run": false,
         "can_see": true
       }
-    },
-    {
-      "name": "frlg-gen",
-      "type": "bool",
-      "value": true
     }
   ]
 }

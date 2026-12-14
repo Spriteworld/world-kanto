@@ -1015,16 +1015,17 @@
           "height": 32,
           "id": 1,
           "name": "Route2ViridianForestNorthEntranceW0",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
             }
           ],
           "rotation": 0,
@@ -1038,7 +1039,13 @@
           "height": 32,
           "id": 2,
           "name": "Route2ViridianForestNorthEntranceWarp0",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -1048,11 +1055,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "ViridianForestNorthEntry"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -1066,16 +1068,17 @@
           "height": 32,
           "id": 3,
           "name": "Route2ViridianForestNorthEntranceW1",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
             }
           ],
           "rotation": 0,
@@ -1089,7 +1092,13 @@
           "height": 32,
           "id": 4,
           "name": "Route2ViridianForestNorthEntranceWarp1",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -1099,11 +1108,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "ViridianForestNorthEntry"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -1117,16 +1121,17 @@
           "height": 32,
           "id": 5,
           "name": "Route2ViridianForestNorthEntranceW2",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
             }
           ],
           "rotation": 0,
@@ -1140,7 +1145,13 @@
           "height": 32,
           "id": 6,
           "name": "Route2ViridianForestNorthEntranceWarp2",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -1150,11 +1161,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "ViridianForestNorthEntry"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -1168,16 +1174,17 @@
           "height": 32,
           "id": 7,
           "name": "Route2ViridianForestNorthEntranceW3",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "down"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "down"
             }
           ],
           "rotation": 0,
@@ -1191,7 +1198,13 @@
           "height": 32,
           "id": 8,
           "name": "Route2ViridianForestNorthEntranceWarp3",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -1201,11 +1214,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "Route2ViridianForestNorthEntranceW3Out"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -1219,16 +1227,12 @@
           "height": 32,
           "id": 9,
           "name": "Route2ViridianForestNorthEntranceYoungster",
+          "opacity": 1,
           "properties": [
             {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "youngster"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "Many POK{e}MON live only in forests \nand caves.\n\nYou need to be persistent and look\neverywhere to get different kinds."
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
             },
             {
               "name": "movement-behavior",
@@ -1236,14 +1240,19 @@
               "value": "spinner"
             },
             {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "youngster"
+            },
+            {
               "name": "spin-rate",
               "type": "int",
               "value": 2000
             },
             {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
+              "name": "text",
+              "type": "string",
+              "value": "Many POK{e}MON live only in forests \nand caves.\n\nYou need to be persistent and look\neverywhere to get different kinds."
             }
           ],
           "rotation": 0,
@@ -1257,16 +1266,12 @@
           "height": 32,
           "id": 10,
           "name": "Route2ViridianForestNorthEntranceOldMan1",
+          "opacity": 1,
           "properties": [
             {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "old_man"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "Have you noticed the skinny trees\non the roadside?\n\nThey can be cut down by a special\nPOK{e}MON move, I hear."
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
             },
             {
               "name": "movement-behavior",
@@ -1274,14 +1279,19 @@
               "value": "spinner"
             },
             {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "old_man"
+            },
+            {
               "name": "spin-rate",
               "type": "int",
               "value": 2000
             },
             {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
+              "name": "text",
+              "type": "string",
+              "value": "Have you noticed the skinny trees\non the roadside?\n\nThey can be cut down by a special\nPOK{e}MON move, I hear."
             }
           ],
           "rotation": 0,
@@ -1295,17 +1305,8 @@
           "height": 32,
           "id": 11,
           "name": "Route2ViridianForestNorthEntranceCooltrainerF",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "ace_trainer"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "Do you know the evolution-cancel\ntechnique?\n\nWhen a POK{e}MON is evolving, you\ncan stop the process.\n\nIt's a technique for raising\nPOK{e}MON the way they are."
-            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -1315,6 +1316,16 @@
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "ace_trainer"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Do you know the evolution-cancel\ntechnique?\n\nWhen a POK{e}MON is evolving, you\ncan stop the process.\n\nIt's a technique for raising\nPOK{e}MON the way they are."
             }
           ],
           "rotation": 0,
@@ -1379,6 +1390,11 @@
   "nextobjectid": 12,
   "properties": [
     {
+      "name": "frlg-gen",
+      "type": "bool",
+      "value": true
+    },
+    {
       "name": "map-settings",
       "propertytype": "map-settings",
       "type": "class",
@@ -1388,11 +1404,6 @@
         "can_run": true,
         "can_see": true
       }
-    },
-    {
-      "name": "frlg-gen",
-      "type": "bool",
-      "value": true
     }
   ]
 }

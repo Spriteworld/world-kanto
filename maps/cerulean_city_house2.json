@@ -565,16 +565,17 @@
           "height": 32,
           "id": 1,
           "name": "CeruleanCityHouse2W0",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
             }
           ],
           "rotation": 0,
@@ -588,7 +589,13 @@
           "height": 32,
           "id": 2,
           "name": "CeruleanCityHouse2Warp0",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -598,11 +605,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "CeruleanCityHouse2W0Out"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -616,16 +618,17 @@
           "height": 32,
           "id": 3,
           "name": "CeruleanCityHouse2W1",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
             }
           ],
           "rotation": 0,
@@ -639,7 +642,13 @@
           "height": 32,
           "id": 4,
           "name": "CeruleanCityHouse2Warp1",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -649,11 +658,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "CeruleanCityHouse2W1Out"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -667,16 +671,17 @@
           "height": 32,
           "id": 5,
           "name": "CeruleanCityHouse2W2",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
             }
           ],
           "rotation": 0,
@@ -690,7 +695,13 @@
           "height": 32,
           "id": 6,
           "name": "CeruleanCityHouse2Warp2",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -700,11 +711,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "CeruleanCityHouse2W2Out"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -718,16 +724,17 @@
           "height": 32,
           "id": 7,
           "name": "CeruleanCityHouse2W3",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "down"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "down"
             }
           ],
           "rotation": 0,
@@ -741,7 +748,13 @@
           "height": 32,
           "id": 8,
           "name": "CeruleanCityHouse2Warp3",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -751,11 +764,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "CeruleanCityHouse2W3Out"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -769,17 +777,8 @@
           "height": 32,
           "id": 9,
           "name": "CeruleanCityHouse2Hiker",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "hiker"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "Those miserable ROCKETS!\n\nLook what they've done to my\nhouse!\n\nThey stole a TM for teaching\nPOK{e}MON how to DIG holes!\n\nI was going to use it on a\nMANKEY or a SANDSHREW\u2026\n\nThat cost me a bundle, it did!"
-            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -789,6 +788,16 @@
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "hiker"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Those miserable ROCKETS!\n\nLook what they've done to my\nhouse!\n\nThey stole a TM for teaching\nPOK{e}MON how to DIG holes!\n\nI was going to use it on a\nMANKEY or a SANDSHREW\u2026\n\nThat cost me a bundle, it did!"
             }
           ],
           "rotation": 0,
@@ -802,16 +811,12 @@
           "height": 32,
           "id": 10,
           "name": "CeruleanCityHouse2Lass",
+          "opacity": 1,
           "properties": [
             {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "lass"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "TEAM ROCKET must be trying to DIG\ntheir way into no good!"
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
             },
             {
               "name": "move",
@@ -829,9 +834,14 @@
               "value": 1800
             },
             {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "lass"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "TEAM ROCKET must be trying to DIG\ntheir way into no good!"
             }
           ],
           "rotation": 0,
@@ -896,6 +906,11 @@
   "nextobjectid": 11,
   "properties": [
     {
+      "name": "frlg-gen",
+      "type": "bool",
+      "value": true
+    },
+    {
       "name": "map-settings",
       "propertytype": "map-settings",
       "type": "class",
@@ -905,11 +920,6 @@
         "can_run": false,
         "can_see": true
       }
-    },
-    {
-      "name": "frlg-gen",
-      "type": "bool",
-      "value": true
     }
   ]
 }

@@ -9915,16 +9915,17 @@
           "height": 32,
           "id": 1,
           "name": "PowerPlantW0",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
             }
           ],
           "rotation": 0,
@@ -9938,7 +9939,13 @@
           "height": 32,
           "id": 2,
           "name": "PowerPlantWarp0",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -9948,11 +9955,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "PowerPlantW0Out"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -9966,16 +9968,17 @@
           "height": 32,
           "id": 3,
           "name": "PowerPlantW1",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
             }
           ],
           "rotation": 0,
@@ -9989,7 +9992,13 @@
           "height": 32,
           "id": 4,
           "name": "PowerPlantWarp1",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -9999,11 +10008,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "PowerPlantW1Out"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -10017,16 +10021,17 @@
           "height": 32,
           "id": 5,
           "name": "PowerPlantW2",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
             }
           ],
           "rotation": 0,
@@ -10040,7 +10045,13 @@
           "height": 32,
           "id": 6,
           "name": "PowerPlantWarp2",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -10050,11 +10061,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "PowerPlantW2Out"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -10068,16 +10074,17 @@
           "height": 32,
           "id": 7,
           "name": "PowerPlantW3",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "right"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "right"
             }
           ],
           "rotation": 0,
@@ -10091,7 +10098,13 @@
           "height": 32,
           "id": 8,
           "name": "PowerPlantWarp3",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -10101,11 +10114,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "PowerPlantW3Out"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -10119,16 +10127,17 @@
           "height": 32,
           "id": 9,
           "name": "PowerPlantW4",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "right"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "right"
             }
           ],
           "rotation": 0,
@@ -10142,7 +10151,13 @@
           "height": 32,
           "id": 10,
           "name": "PowerPlantWarp4",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -10152,11 +10167,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "PowerPlantW4Out"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -10170,16 +10180,17 @@
           "height": 32,
           "id": 11,
           "name": "PowerPlantMaxPotion",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "item",
-              "type": "string",
-              "value": "max_potion"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "item",
+              "type": "string",
+              "value": "max_potion"
             }
           ],
           "rotation": 0,
@@ -10193,16 +10204,17 @@
           "height": 32,
           "id": 12,
           "name": "PowerPlantTm17",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "item",
-              "type": "string",
-              "value": "TM17"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "item",
+              "type": "string",
+              "value": "TM17"
             }
           ],
           "rotation": 0,
@@ -10216,16 +10228,17 @@
           "height": 32,
           "id": 13,
           "name": "PowerPlantTm25",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "item",
-              "type": "string",
-              "value": "TM25"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "item",
+              "type": "string",
+              "value": "TM25"
             }
           ],
           "rotation": 0,
@@ -10239,16 +10252,17 @@
           "height": 32,
           "id": 14,
           "name": "PowerPlantThunderStone",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "item",
-              "type": "string",
-              "value": "thunder_stone"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "item",
+              "type": "string",
+              "value": "thunder_stone"
             }
           ],
           "rotation": 0,
@@ -10262,16 +10276,17 @@
           "height": 32,
           "id": 15,
           "name": "PowerPlantElixir",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "item",
-              "type": "string",
-              "value": "elixir"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "item",
+              "type": "string",
+              "value": "elixir"
             }
           ],
           "rotation": 0,
@@ -10285,7 +10300,13 @@
           "height": 32,
           "id": 16,
           "name": "PowerPlantHiddenMaxElixir",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "hidden",
               "type": "bool",
@@ -10295,11 +10316,6 @@
               "name": "item",
               "type": "string",
               "value": "max_elixir"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -10313,7 +10329,13 @@
           "height": 32,
           "id": 17,
           "name": "PowerPlantHiddenThunderStone",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "hidden",
               "type": "bool",
@@ -10323,11 +10345,6 @@
               "name": "item",
               "type": "string",
               "value": "thunder_stone"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -10341,7 +10358,18 @@
           "height": 32,
           "id": 18,
           "name": "PowerPlantZapdos",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "down"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "only_if",
               "propertytype": "only-if",
@@ -10421,16 +10449,6 @@
               "name": "texture",
               "type": "string",
               "value": "145"
-            },
-            {
-              "name": "facing-direction",
-              "type": "string",
-              "value": "down"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -10444,7 +10462,18 @@
           "height": 32,
           "id": 19,
           "name": "PowerPlantElectrode",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "down"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "only_if",
               "propertytype": "only-if",
@@ -10458,6 +10487,11 @@
                   }
                 ]
               }
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "pokeball"
             },
             {
               "name": "script",
@@ -10511,21 +10545,6 @@
                   }
                 }
               ]
-            },
-            {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "pokeball"
-            },
-            {
-              "name": "facing-direction",
-              "type": "string",
-              "value": "down"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -10539,7 +10558,18 @@
           "height": 32,
           "id": 20,
           "name": "PowerPlantElectrode2",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "down"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "only_if",
               "propertytype": "only-if",
@@ -10553,6 +10583,11 @@
                   }
                 ]
               }
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "pokeball"
             },
             {
               "name": "script",
@@ -10606,21 +10641,6 @@
                   }
                 }
               ]
-            },
-            {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "pokeball"
-            },
-            {
-              "name": "facing-direction",
-              "type": "string",
-              "value": "down"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -10684,6 +10704,11 @@
   "nextlayerid": 9,
   "nextobjectid": 21,
   "properties": [
+    {
+      "name": "frlg-gen",
+      "type": "bool",
+      "value": true
+    },
     {
       "name": "map-settings",
       "propertytype": "map-settings",
@@ -10756,11 +10781,6 @@
         ],
         "isCave": true
       }
-    },
-    {
-      "name": "frlg-gen",
-      "type": "bool",
-      "value": true
     }
   ]
 }

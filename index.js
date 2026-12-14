@@ -224,6 +224,7 @@ import KantoSeafoamIslandsBF1Map from './maps/seafoam_islands_bfloor1.json';
 import KantoSeafoamIslandsBF2Map from './maps/seafoam_islands_bfloor2.json';
 import KantoSeafoamIslandsBF3Map from './maps/seafoam_islands_bfloor3.json';
 import KantoSeafoamIslandsBF4Map from './maps/seafoam_islands_bfloor4.json';
+import KantoMtMoonBF1Map from './maps/mt_moon_bfloor1.json';
 import kantoWorldRaw from './maps/kanto.world?raw';
 
 // Tilesets
@@ -465,6 +466,7 @@ import KantoSeafoamIslandsBF1 from './scenes/KantoSeafoamIslandsBF1.js';
 import KantoSeafoamIslandsBF2 from './scenes/KantoSeafoamIslandsBF2.js';
 import KantoSeafoamIslandsBF3 from './scenes/KantoSeafoamIslandsBF3.js';
 import KantoSeafoamIslandsBF4 from './scenes/KantoSeafoamIslandsBF4.js';
+import KantoMtMoonBF1 from './scenes/KantoMtMoonBF1.js';
 
 // World-specific character sprites
 import kantoSprites from './characters/sprites/index.js';
@@ -482,6 +484,8 @@ import kantoTownMapImage from './townmap/kanto.png';
 
 // GameDef
 import gameDef from './gameDef.js';
+import flags from './flags.js';
+import quests from './quests.js';
 
 registerWorld({
   maps: {
@@ -708,6 +712,7 @@ registerWorld({
     'KantoSeafoamIslandsBF2': KantoSeafoamIslandsBF2Map,
     'KantoSeafoamIslandsBF3': KantoSeafoamIslandsBF3Map,
     'KantoSeafoamIslandsBF4': KantoSeafoamIslandsBF4Map,
+    'KantoMtMoonBF1': KantoMtMoonBF1Map,
   },
   interactables: {
     name: 'kanto_interactables', url: kanto_interactables,
@@ -946,6 +951,7 @@ registerWorld({
     'KantoSeafoamIslandsBF2',
     'KantoSeafoamIslandsBF3',
     'KantoSeafoamIslandsBF4',
+    'KantoMtMoonBF1',
   ],
   scenes: {
     KantoCeladonCity,
@@ -1172,6 +1178,7 @@ registerWorld({
     KantoSeafoamIslandsBF2,
     KantoSeafoamIslandsBF3,
     KantoSeafoamIslandsBF4,
+    KantoMtMoonBF1,
   },
   sprites: kantoSprites,
   trainerSprites: kantoTrainerSprites,
@@ -1179,4 +1186,6 @@ registerWorld({
   items: kantoItems,
   townMap: { data: kantoTownMap, image: kantoTownMapImage },
   gameDef,
+  flags,
+  quests,
 });

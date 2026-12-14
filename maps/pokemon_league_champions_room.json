@@ -1414,108 +1414,6 @@
         {
           "height": 32,
           "id": 1,
-          "name": "PokemonLeagueChampionsRoomW0",
-          "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            }
-          ],
-          "rotation": 0,
-          "type": "warpLocation",
-          "visible": true,
-          "width": 32,
-          "x": 192,
-          "y": 576
-        },
-        {
-          "height": 32,
-          "id": 2,
-          "name": "PokemonLeagueChampionsRoomWarp0",
-          "properties": [
-            {
-              "name": "warp",
-              "type": "string",
-              "value": "KantoPokemonLeagueLancesRoom"
-            },
-            {
-              "name": "warp-location",
-              "type": "string",
-              "value": "PokemonLeagueLancesRoomW1"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            }
-          ],
-          "rotation": 0,
-          "type": "warp",
-          "visible": true,
-          "width": 32,
-          "x": 192,
-          "y": 608
-        },
-        {
-          "height": 32,
-          "id": 3,
-          "name": "PokemonLeagueChampionsRoomW1",
-          "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "down"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            }
-          ],
-          "rotation": 0,
-          "type": "warpLocation",
-          "visible": true,
-          "width": 32,
-          "x": 192,
-          "y": 96
-        },
-        {
-          "height": 32,
-          "id": 4,
-          "name": "PokemonLeagueChampionsRoomWarp1",
-          "properties": [
-            {
-              "name": "warp",
-              "type": "string",
-              "value": "KantoPokemonLeagueHallOfFame"
-            },
-            {
-              "name": "warp-location",
-              "type": "string",
-              "value": "PokemonLeagueHallOfFameW0"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            }
-          ],
-          "rotation": 0,
-          "type": "warp",
-          "visible": true,
-          "width": 32,
-          "x": 192,
-          "y": 64
-        },
-        {
-          "height": 32,
-          "id": 5,
           "name": "ChampionRival",
           "properties": [
             {
@@ -1554,7 +1452,7 @@
         },
         {
           "height": 32,
-          "id": 6,
+          "id": 2,
           "name": "ChampionsRoomPlayerStop",
           "properties": [
             {
@@ -1572,7 +1470,7 @@
         },
         {
           "height": 32,
-          "id": 7,
+          "id": 3,
           "name": "ChampionsRoomOakSpawn",
           "properties": [
             {
@@ -1590,7 +1488,7 @@
         },
         {
           "height": 32,
-          "id": 8,
+          "id": 4,
           "name": "ChampionsRoomOakStop",
           "properties": [
             {
@@ -1608,7 +1506,7 @@
         },
         {
           "height": 32,
-          "id": 9,
+          "id": 5,
           "name": "ChampionsRoomRivalBattle",
           "properties": [
             {
@@ -2171,6 +2069,112 @@
           "width": 32,
           "x": 192,
           "y": 256
+        },
+        {
+          "height": 32,
+          "id": 6,
+          "name": "PokemonLeagueChampionsRoomW0",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
+            }
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 192,
+          "y": 576
+        },
+        {
+          "height": 32,
+          "id": 7,
+          "name": "PokemonLeagueChampionsRoomWarp0",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "warp",
+              "type": "string",
+              "value": "KantoPokemonLeagueLancesRoom"
+            },
+            {
+              "name": "warp-location",
+              "type": "string",
+              "value": "PokemonLeagueLancesRoomW1"
+            }
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 192,
+          "y": 608
+        },
+        {
+          "height": 32,
+          "id": 8,
+          "name": "PokemonLeagueChampionsRoomW1",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "down"
+            }
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 192,
+          "y": 96
+        },
+        {
+          "height": 32,
+          "id": 9,
+          "name": "PokemonLeagueChampionsRoomWarp1",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "warp",
+              "type": "string",
+              "value": "KantoPokemonLeagueHallOfFame"
+            },
+            {
+              "name": "warp-location",
+              "type": "string",
+              "value": "PokemonLeagueHallOfFameW0"
+            }
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 192,
+          "y": 64
         }
       ]
     },
@@ -2227,6 +2231,11 @@
   "nextobjectid": 10,
   "properties": [
     {
+      "name": "frlg-gen",
+      "type": "bool",
+      "value": true
+    },
+    {
       "name": "map-settings",
       "propertytype": "map-settings",
       "type": "class",
@@ -2236,11 +2245,6 @@
         "can_run": false,
         "can_see": true
       }
-    },
-    {
-      "name": "frlg-gen",
-      "type": "bool",
-      "value": true
     }
   ]
 }

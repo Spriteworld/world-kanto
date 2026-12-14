@@ -1615,16 +1615,17 @@
           "height": 32,
           "id": 1,
           "name": "CeladonCityCondominiumsF2W0",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "down"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "down"
             }
           ],
           "rotation": 0,
@@ -1638,7 +1639,13 @@
           "height": 32,
           "id": 2,
           "name": "CeladonCityCondominiumsF2Warp0",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -1648,11 +1655,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "CeladonCityCondominiumsF1W3"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -1666,16 +1668,17 @@
           "height": 32,
           "id": 3,
           "name": "CeladonCityCondominiumsF2W1",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "down"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "down"
             }
           ],
           "rotation": 0,
@@ -1689,7 +1692,13 @@
           "height": 32,
           "id": 4,
           "name": "CeladonCityCondominiumsF2Warp1",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -1699,11 +1708,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "CeladonCityCondominiumsF3W0"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -1717,16 +1721,17 @@
           "height": 32,
           "id": 5,
           "name": "CeladonCityCondominiumsF2W2",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "down"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "down"
             }
           ],
           "rotation": 0,
@@ -1740,7 +1745,13 @@
           "height": 32,
           "id": 6,
           "name": "CeladonCityCondominiumsF2Warp2",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -1750,11 +1761,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "CeladonCityCondominiumsF3W3"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -1768,16 +1774,17 @@
           "height": 32,
           "id": 7,
           "name": "CeladonCityCondominiumsF2W3",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "down"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "down"
             }
           ],
           "rotation": 0,
@@ -1791,7 +1798,13 @@
           "height": 32,
           "id": 8,
           "name": "CeladonCityCondominiumsF2Warp3",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -1801,11 +1814,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "CeladonCityCondominiumsF1W4"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -1819,16 +1827,17 @@
           "height": 32,
           "id": 9,
           "name": "CeladonCityCondominiumsF2Sign",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "GAME FREAK Meeting Room"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "GAME FREAK Meeting Room"
             }
           ],
           "rotation": 0,
@@ -1842,16 +1851,17 @@
           "height": 32,
           "id": 10,
           "name": "CeladonCityCondominiumsF2Sign2",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "GAME FREAK Meeting Room"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "GAME FREAK Meeting Room"
             }
           ],
           "rotation": 0,
@@ -1916,6 +1926,11 @@
   "nextobjectid": 11,
   "properties": [
     {
+      "name": "frlg-gen",
+      "type": "bool",
+      "value": true
+    },
+    {
       "name": "map-settings",
       "propertytype": "map-settings",
       "type": "class",
@@ -1925,11 +1940,6 @@
         "can_run": false,
         "can_see": true
       }
-    },
-    {
-      "name": "frlg-gen",
-      "type": "bool",
-      "value": true
     }
   ]
 }

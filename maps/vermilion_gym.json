@@ -2673,17 +2673,8 @@
           "height": 32,
           "id": 25,
           "name": "VermilionGymGymGuy",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "fat_man"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "Yo!\nChamp in the making!\n\nLT. SURGE has a nickname.\n\nPeople refer to him as the\nLightning American!\n\nHe's an expert on electric\nPOK{e}MON.\n\nBIRD/WATER-type POK{e}MON match\npoorly against the ELECTRIC type.\n\nBeware of paralysis, too.\n\nLT. SURGE is very cautious.\n\nHe's locked himself in, so it won't\nbe easy getting to him."
-            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -2693,6 +2684,16 @@
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "fat_man"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Yo!\nChamp in the making!\n\nLT. SURGE has a nickname.\n\nPeople refer to him as the\nLightning American!\n\nHe's an expert on electric\nPOK{e}MON.\n\nBIRD/WATER-type POK{e}MON match\npoorly against the ELECTRIC type.\n\nBeware of paralysis, too.\n\nLT. SURGE is very cautious.\n\nHe's locked himself in, so it won't\nbe easy getting to him."
             }
           ],
           "rotation": 0,
@@ -2706,16 +2707,17 @@
           "height": 32,
           "id": 26,
           "name": "VermilionGymSign",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "VERMILION POK{e}MON GYM\nLEADER: LT. SURGE\n\nWINNING TRAINERS:\n{rival}"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "VERMILION POK{e}MON GYM\nLEADER: LT. SURGE\n\nWINNING TRAINERS:\n{rival}"
             }
           ],
           "rotation": 0,
@@ -2729,16 +2731,17 @@
           "height": 32,
           "id": 27,
           "name": "VermilionGymSign2",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "VERMILION POK{e}MON GYM\nLEADER: LT. SURGE\n\nWINNING TRAINERS:\n{rival}"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "VERMILION POK{e}MON GYM\nLEADER: LT. SURGE\n\nWINNING TRAINERS:\n{rival}"
             }
           ],
           "rotation": 0,

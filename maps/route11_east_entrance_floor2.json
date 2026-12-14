@@ -830,16 +830,17 @@
           "height": 32,
           "id": 1,
           "name": "Route11EastEntranceF2W0",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "right"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "right"
             }
           ],
           "rotation": 0,
@@ -853,7 +854,13 @@
           "height": 32,
           "id": 2,
           "name": "Route11EastEntranceF2Warp0",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -863,11 +870,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "Route11EastEntranceF1W4"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -881,16 +883,17 @@
           "height": 32,
           "id": 3,
           "name": "Route11EastEntranceF2Sign",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "Let's see what the binoculars have\nto show\u2026\n\nA big POK{e}MON is asleep on a road!"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Let's see what the binoculars have\nto show\u2026\n\nA big POK{e}MON is asleep on a road!"
             }
           ],
           "rotation": 0,
@@ -904,16 +907,17 @@
           "height": 32,
           "id": 4,
           "name": "Route11EastEntranceF2Sign2",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "Let's see what the binoculars have\nto show\u2026\n\nTo get to LAVENDER TOWN from\nCERULEAN CITY\u2026\n\nROCK TUNNEL appears to be a good\nroute to take."
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Let's see what the binoculars have\nto show\u2026\n\nTo get to LAVENDER TOWN from\nCERULEAN CITY\u2026\n\nROCK TUNNEL appears to be a good\nroute to take."
             }
           ],
           "rotation": 0,
@@ -978,6 +982,11 @@
   "nextobjectid": 5,
   "properties": [
     {
+      "name": "frlg-gen",
+      "type": "bool",
+      "value": true
+    },
+    {
       "name": "map-settings",
       "propertytype": "map-settings",
       "type": "class",
@@ -987,11 +996,6 @@
         "can_run": false,
         "can_see": true
       }
-    },
-    {
-      "name": "frlg-gen",
-      "type": "bool",
-      "value": true
     }
   ]
 }

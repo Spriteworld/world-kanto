@@ -5282,16 +5282,17 @@
           "height": 32,
           "id": 6,
           "name": "RocketHideoutBF1W0",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "down"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "down"
             }
           ],
           "rotation": 0,
@@ -5305,7 +5306,13 @@
           "height": 32,
           "id": 7,
           "name": "RocketHideoutBF1Warp0",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -5315,11 +5322,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "CeladonCityGameCornerW3"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -5333,16 +5335,17 @@
           "height": 32,
           "id": 8,
           "name": "RocketHideoutBF1W1",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "down"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "down"
             }
           ],
           "rotation": 0,
@@ -5356,7 +5359,13 @@
           "height": 32,
           "id": 9,
           "name": "RocketHideoutBF1Warp1",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -5366,11 +5375,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "RocketHideoutBF2W1"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -5384,16 +5388,17 @@
           "height": 32,
           "id": 10,
           "name": "RocketHideoutBF1W2",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "down"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "down"
             }
           ],
           "rotation": 0,
@@ -5407,7 +5412,13 @@
           "height": 32,
           "id": 11,
           "name": "RocketHideoutBF1Warp2",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -5417,11 +5428,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "RocketHideoutBF2W2"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -5435,16 +5441,17 @@
           "height": 32,
           "id": 12,
           "name": "RocketHideoutBF1W3",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "down"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "down"
             }
           ],
           "rotation": 0,
@@ -5458,7 +5465,13 @@
           "height": 32,
           "id": 13,
           "name": "RocketHideoutBF1Warp3",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -5468,11 +5481,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "RocketHideoutElevatorW1"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -5486,16 +5494,17 @@
           "height": 32,
           "id": 14,
           "name": "RocketHideoutBF1W4",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "down"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "down"
             }
           ],
           "rotation": 0,
@@ -5509,7 +5518,13 @@
           "height": 32,
           "id": 15,
           "name": "RocketHideoutBF1Warp4",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -5519,11 +5534,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "RocketHideoutElevatorW1"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -5537,16 +5547,17 @@
           "height": 32,
           "id": 16,
           "name": "RocketHideoutBF1W5",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "down"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "down"
             }
           ],
           "rotation": 0,
@@ -5560,7 +5571,13 @@
           "height": 32,
           "id": 17,
           "name": "RocketHideoutBF1Warp5",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -5570,11 +5587,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "RocketHideoutElevatorW1"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -5588,16 +5600,17 @@
           "height": 32,
           "id": 18,
           "name": "RocketHideoutBF1EscapeRope",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "item",
-              "type": "string",
-              "value": "escape_rope"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "item",
+              "type": "string",
+              "value": "escape_rope"
             }
           ],
           "rotation": 0,
@@ -5611,16 +5624,17 @@
           "height": 32,
           "id": 19,
           "name": "RocketHideoutBF1HyperPotion",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "item",
-              "type": "string",
-              "value": "hyper_potion"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "item",
+              "type": "string",
+              "value": "hyper_potion"
             }
           ],
           "rotation": 0,
@@ -5634,7 +5648,13 @@
           "height": 32,
           "id": 20,
           "name": "RocketHideoutBF1HiddenPpUp",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "hidden",
               "type": "bool",
@@ -5644,11 +5664,6 @@
               "name": "item",
               "type": "string",
               "value": "pp_up"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -5713,6 +5728,11 @@
   "nextobjectid": 21,
   "properties": [
     {
+      "name": "frlg-gen",
+      "type": "bool",
+      "value": true
+    },
+    {
       "name": "map-settings",
       "propertytype": "map-settings",
       "type": "class",
@@ -5722,11 +5742,6 @@
         "can_run": true,
         "can_see": true
       }
-    },
-    {
-      "name": "frlg-gen",
-      "type": "bool",
-      "value": true
     }
   ]
 }

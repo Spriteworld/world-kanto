@@ -4471,17 +4471,8 @@
           "height": 32,
           "id": 11,
           "name": "SaffronGymGymGuy",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "fat_man"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "Yo!\nChamp in the making!\n\nSABRINA's POK{e}MON use psychic\npower instead of force.\n\nFIGHTING POK{e}MON are especially\nweak against PSYCHIC POK{e}MON.\n\nThey'll get destroyed before they\ncan even aim a punch!"
-            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -4491,6 +4482,16 @@
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "fat_man"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Yo!\nChamp in the making!\n\nSABRINA's POK{e}MON use psychic\npower instead of force.\n\nFIGHTING POK{e}MON are especially\nweak against PSYCHIC POK{e}MON.\n\nThey'll get destroyed before they\ncan even aim a punch!"
             }
           ],
           "rotation": 0,
@@ -4504,16 +4505,17 @@
           "height": 32,
           "id": 12,
           "name": "SaffronGymSign",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "SAFFRON POK{e}MON GYM\nLEADER: SABRINA\n\nWINNING TRAINERS:\n{rival}"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "SAFFRON POK{e}MON GYM\nLEADER: SABRINA\n\nWINNING TRAINERS:\n{rival}"
             }
           ],
           "rotation": 0,
@@ -4527,16 +4529,17 @@
           "height": 32,
           "id": 13,
           "name": "SaffronGymSign2",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "SAFFRON POK{e}MON GYM\nLEADER: SABRINA\n\nWINNING TRAINERS:\n{rival}"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "SAFFRON POK{e}MON GYM\nLEADER: SABRINA\n\nWINNING TRAINERS:\n{rival}"
             }
           ],
           "rotation": 0,

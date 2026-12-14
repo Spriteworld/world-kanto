@@ -2140,17 +2140,8 @@
           "height": 32,
           "id": 6,
           "name": "CeruleanGymGymGuy",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "fat_man"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "Yo!\nChamp in the making!\n\nLet me give you some advice!\n\nThe LEADER, MISTY, is a pro who\nuses WATER-type POK{e}MON.\n\nYou can drain all their water with\nGRASS-type POK{e}MON.\n\nOr, you might use ELECTRIC-type\nPOK{e}MON and zap them!"
-            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -2160,6 +2151,16 @@
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "fat_man"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Yo!\nChamp in the making!\n\nLet me give you some advice!\n\nThe LEADER, MISTY, is a pro who\nuses WATER-type POK{e}MON.\n\nYou can drain all their water with\nGRASS-type POK{e}MON.\n\nOr, you might use ELECTRIC-type\nPOK{e}MON and zap them!"
             }
           ],
           "rotation": 0,
@@ -2173,16 +2174,17 @@
           "height": 32,
           "id": 7,
           "name": "CeruleanGymSign",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "CERULEAN POK{e}MON GYM\nLEADER: MISTY\n\nWINNING TRAINERS:\n{rival}"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "CERULEAN POK{e}MON GYM\nLEADER: MISTY\n\nWINNING TRAINERS:\n{rival}"
             }
           ],
           "rotation": 0,
@@ -2196,16 +2198,17 @@
           "height": 32,
           "id": 8,
           "name": "CeruleanGymSign2",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "CERULEAN POK{e}MON GYM\nLEADER: MISTY\n\nWINNING TRAINERS:\n{rival}"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "CERULEAN POK{e}MON GYM\nLEADER: MISTY\n\nWINNING TRAINERS:\n{rival}"
             }
           ],
           "rotation": 0,

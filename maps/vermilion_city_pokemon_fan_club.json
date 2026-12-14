@@ -835,16 +835,17 @@
           "height": 32,
           "id": 1,
           "name": "VermilionCityPokemonFanClubW0",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
             }
           ],
           "rotation": 0,
@@ -858,7 +859,13 @@
           "height": 32,
           "id": 2,
           "name": "VermilionCityPokemonFanClubWarp0",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -868,11 +875,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "VermilionCityPokemonFanClubW0Out"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -886,16 +888,17 @@
           "height": 32,
           "id": 3,
           "name": "VermilionCityPokemonFanClubW1",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
             }
           ],
           "rotation": 0,
@@ -909,7 +912,13 @@
           "height": 32,
           "id": 4,
           "name": "VermilionCityPokemonFanClubWarp1",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -919,11 +928,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "VermilionCityPokemonFanClubW1Out"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -937,16 +941,17 @@
           "height": 32,
           "id": 5,
           "name": "VermilionCityPokemonFanClubW2",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
             }
           ],
           "rotation": 0,
@@ -960,7 +965,13 @@
           "height": 32,
           "id": 6,
           "name": "VermilionCityPokemonFanClubWarp2",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -970,11 +981,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "VermilionCityPokemonFanClubW2Out"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -988,17 +994,8 @@
           "height": 32,
           "id": 7,
           "name": "VermilionCityPokemonFanClubWorkerF",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "psychic_f"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "Our CHAIRMAN is very vocal about\nPOK{e}MON."
-            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -1008,6 +1005,16 @@
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "psychic_f"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Our CHAIRMAN is very vocal about\nPOK{e}MON."
             }
           ],
           "rotation": 0,
@@ -1021,16 +1028,12 @@
           "height": 32,
           "id": 8,
           "name": "VermilionCityPokemonFanClubPikachu",
+          "opacity": 1,
           "properties": [
             {
-              "name": "texture",
-              "type": "string",
-              "value": "25"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "PIKACHU: Chu! Pikachu!"
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
             },
             {
               "name": "movement-behavior",
@@ -1043,9 +1046,14 @@
               "value": 2000
             },
             {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
+              "name": "text",
+              "type": "string",
+              "value": "PIKACHU: Chu! Pikachu!"
+            },
+            {
+              "name": "texture",
+              "type": "string",
+              "value": "25"
             }
           ],
           "rotation": 0,
@@ -1059,16 +1067,12 @@
           "height": 32,
           "id": 9,
           "name": "VermilionCityPokemonFanClubSeel",
+          "opacity": 1,
           "properties": [
             {
-              "name": "texture",
-              "type": "string",
-              "value": "86"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "SEEL: Kyuoo!"
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
             },
             {
               "name": "movement-behavior",
@@ -1081,9 +1085,14 @@
               "value": 2000
             },
             {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
+              "name": "text",
+              "type": "string",
+              "value": "SEEL: Kyuoo!"
+            },
+            {
+              "name": "texture",
+              "type": "string",
+              "value": "86"
             }
           ],
           "rotation": 0,
@@ -1097,17 +1106,8 @@
           "height": 32,
           "id": 10,
           "name": "VermilionCityPokemonFanClubWoman1",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "psychic_f"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "I just adore my SEEL!\nIt's so lovable!\n\nIt squeals, \u201cKyuuuh,\u201d when I\nhug it!"
-            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -1117,6 +1117,16 @@
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "psychic_f"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "I just adore my SEEL!\nIt's so lovable!\n\nIt squeals, \u201cKyuuuh,\u201d when I\nhug it!"
             }
           ],
           "rotation": 0,
@@ -1130,17 +1140,8 @@
           "height": 32,
           "id": 11,
           "name": "VermilionCityPokemonFanClubFatMan",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "fat_man"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "Won't you admire my PIKACHU's\nadorable tail?"
-            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -1150,6 +1151,16 @@
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "fat_man"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Won't you admire my PIKACHU's\nadorable tail?"
             }
           ],
           "rotation": 0,
@@ -1163,16 +1174,17 @@
           "height": 32,
           "id": 12,
           "name": "VermilionCityPokemonFanClubSign",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "Let's all listen politely to other\nTRAINERS!"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Let's all listen politely to other\nTRAINERS!"
             }
           ],
           "rotation": 0,
@@ -1186,16 +1198,17 @@
           "height": 32,
           "id": 13,
           "name": "VermilionCityPokemonFanClubSign2",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "If someone brags, brag right back!"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "If someone brags, brag right back!"
             }
           ],
           "rotation": 0,
@@ -1260,6 +1273,11 @@
   "nextobjectid": 14,
   "properties": [
     {
+      "name": "frlg-gen",
+      "type": "bool",
+      "value": true
+    },
+    {
       "name": "map-settings",
       "propertytype": "map-settings",
       "type": "class",
@@ -1269,11 +1287,6 @@
         "can_run": false,
         "can_see": true
       }
-    },
-    {
-      "name": "frlg-gen",
-      "type": "bool",
-      "value": true
     }
   ]
 }

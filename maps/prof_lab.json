@@ -1709,17 +1709,30 @@
         {
           "height": 32,
           "id": 14,
+          "name": "oakEntryAnchor",
+          "opacity": 1,
+          "rotation": 0,
+          "type": "location-anchor",
+          "visible": true,
+          "width": 32,
+          "x": 224,
+          "y": 384
+        },
+        {
+          "height": 32,
+          "id": 15,
           "name": "ProfLabSign",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "It's like an encyclopedia, but the\npages are blank."
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "It's like an encyclopedia, but the\npages are blank."
             }
           ],
           "rotation": 0,
@@ -1731,18 +1744,19 @@
         },
         {
           "height": 32,
-          "id": 15,
+          "id": 16,
           "name": "ProfLabSign2",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "It's like an encyclopedia, but the\npages are blank."
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "It's like an encyclopedia, but the\npages are blank."
             }
           ],
           "rotation": 0,
@@ -1754,18 +1768,19 @@
         },
         {
           "height": 32,
-          "id": 16,
+          "id": 17,
           "name": "ProfLabSign3",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "There's an e-mail message here.\n\n\u2026\n\nFinally!\nThe ultimate TRAINERS of the\nPOK{e}MON LEAGUE are ready to\ntake on all comers!\n\nBring your best POK{e}MON and see\nhow you rate as a TRAINER!\n\nPOK{e}MON LEAGUE HQ\nINDIGO PLATEAU\n\nPROF. OAK, please visit us!\n\u2026"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "There's an e-mail message here.\n\n\u2026\n\nFinally!\nThe ultimate TRAINERS of the\nPOK{e}MON LEAGUE are ready to\ntake on all comers!\n\nBring your best POK{e}MON and see\nhow you rate as a TRAINER!\n\nPOK{e}MON LEAGUE HQ\nINDIGO PLATEAU\n\nPROF. OAK, please visit us!\n\u2026"
             }
           ],
           "rotation": 0,
@@ -1777,18 +1792,19 @@
         },
         {
           "height": 32,
-          "id": 17,
+          "id": 18,
           "name": "ProfLabSign4",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "There's an e-mail message here.\n\n\u2026\n\nFinally!\nThe ultimate TRAINERS of the\nPOK{e}MON LEAGUE are ready to\ntake on all comers!\n\nBring your best POK{e}MON and see\nhow you rate as a TRAINER!\n\nPOK{e}MON LEAGUE HQ\nINDIGO PLATEAU\n\nPROF. OAK, please visit us!\n\u2026"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "There's an e-mail message here.\n\n\u2026\n\nFinally!\nThe ultimate TRAINERS of the\nPOK{e}MON LEAGUE are ready to\ntake on all comers!\n\nBring your best POK{e}MON and see\nhow you rate as a TRAINER!\n\nPOK{e}MON LEAGUE HQ\nINDIGO PLATEAU\n\nPROF. OAK, please visit us!\n\u2026"
             }
           ],
           "rotation": 0,
@@ -1800,18 +1816,19 @@
         },
         {
           "height": 32,
-          "id": 18,
+          "id": 19,
           "name": "ProfLabSign5",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "Press START to open the MENU!"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Press START to open the MENU!"
             }
           ],
           "rotation": 0,
@@ -1823,18 +1840,19 @@
         },
         {
           "height": 32,
-          "id": 19,
+          "id": 20,
           "name": "ProfLabSign6",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "The SAVE option is on the MENU.\nUse it regularly."
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "The SAVE option is on the MENU.\nUse it regularly."
             }
           ],
           "rotation": 0,
@@ -1843,18 +1861,6 @@
           "width": 32,
           "x": 256,
           "y": 64
-        },
-        {
-          "height": 32,
-          "id": 20,
-          "name": "oakEntryAnchor",
-          "opacity": 1,
-          "rotation": 0,
-          "type": "location-anchor",
-          "visible": true,
-          "width": 32,
-          "x": 224,
-          "y": 384
         }
       ],
       "opacity": 1,
@@ -2994,6 +3000,13 @@
                       "item": {
                         "item": "oaks_parcel"
                       }
+                    }
+                  },
+                  {
+                    "propertytype": "cmd-quest_complete",
+                    "type": "class",
+                    "value": {
+                      "quest": "oaks_parcel"
                     }
                   },
                   {

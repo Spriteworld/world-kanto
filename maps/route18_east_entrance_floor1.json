@@ -895,16 +895,17 @@
           "height": 32,
           "id": 1,
           "name": "Route18EastEntranceF1W0",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "right"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "right"
             }
           ],
           "rotation": 0,
@@ -918,7 +919,13 @@
           "height": 32,
           "id": 2,
           "name": "Route18EastEntranceF1Warp0",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -928,11 +935,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "Route18EastEntranceF1W0Out"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -946,16 +948,17 @@
           "height": 32,
           "id": 3,
           "name": "Route18EastEntranceF1W1",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "left"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "left"
             }
           ],
           "rotation": 0,
@@ -969,7 +972,13 @@
           "height": 32,
           "id": 4,
           "name": "Route18EastEntranceF1Warp1",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -979,11 +988,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "Route18EastEntranceF1W1Out"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -997,16 +1001,17 @@
           "height": 32,
           "id": 5,
           "name": "Route18EastEntranceF1W2",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "left"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "left"
             }
           ],
           "rotation": 0,
@@ -1020,7 +1025,13 @@
           "height": 32,
           "id": 6,
           "name": "Route18EastEntranceF1Warp2",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -1030,11 +1041,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "Route18EastEntranceF2W0"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -1048,17 +1054,8 @@
           "height": 32,
           "id": 7,
           "name": "Route18EastEntranceF1Policeman",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "police_man"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "CYCLING ROAD is all uphill from\nhere."
-            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -1068,6 +1065,16 @@
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "police_man"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "CYCLING ROAD is all uphill from\nhere."
             }
           ],
           "rotation": 0,
@@ -1132,6 +1139,11 @@
   "nextobjectid": 8,
   "properties": [
     {
+      "name": "frlg-gen",
+      "type": "bool",
+      "value": true
+    },
+    {
       "name": "map-settings",
       "propertytype": "map-settings",
       "type": "class",
@@ -1141,11 +1153,6 @@
         "can_run": true,
         "can_see": true
       }
-    },
-    {
-      "name": "frlg-gen",
-      "type": "bool",
-      "value": true
     }
   ]
 }

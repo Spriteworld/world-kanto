@@ -830,16 +830,17 @@
           "height": 32,
           "id": 1,
           "name": "Route16NorthEntranceF2W0",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "right"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "right"
             }
           ],
           "rotation": 0,
@@ -853,7 +854,13 @@
           "height": 32,
           "id": 2,
           "name": "Route16NorthEntranceF2Warp0",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -863,11 +870,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "Route16NorthEntranceF1W4"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -881,16 +883,12 @@
           "height": 32,
           "id": 3,
           "name": "Route16NorthEntranceF2LittleBoy",
+          "opacity": 1,
           "properties": [
             {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "youngster"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "I'm on a relaxing ride on my new\nbike with my girlfriend."
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
             },
             {
               "name": "move",
@@ -908,9 +906,14 @@
               "value": 1800
             },
             {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "youngster"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "I'm on a relaxing ride on my new\nbike with my girlfriend."
             }
           ],
           "rotation": 0,
@@ -924,16 +927,12 @@
           "height": 32,
           "id": 4,
           "name": "Route16NorthEntranceF2LittleGirl",
+          "opacity": 1,
           "properties": [
             {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "lass"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "We're going riding together on our\nnew bikes."
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
             },
             {
               "name": "move",
@@ -951,9 +950,14 @@
               "value": 1800
             },
             {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "lass"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "We're going riding together on our\nnew bikes."
             }
           ],
           "rotation": 0,
@@ -967,16 +971,17 @@
           "height": 32,
           "id": 5,
           "name": "Route16NorthEntranceF2Sign",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "Let's see what the binoculars have\nto show\u2026\n\nIt's the CELADON DEPT. STORE!"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Let's see what the binoculars have\nto show\u2026\n\nIt's the CELADON DEPT. STORE!"
             }
           ],
           "rotation": 0,
@@ -990,16 +995,17 @@
           "height": 32,
           "id": 6,
           "name": "Route16NorthEntranceF2Sign2",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "Let's see what the binoculars have\nto show\u2026\n\nThere's a long path over water far\naway."
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Let's see what the binoculars have\nto show\u2026\n\nThere's a long path over water far\naway."
             }
           ],
           "rotation": 0,
@@ -1064,6 +1070,11 @@
   "nextobjectid": 7,
   "properties": [
     {
+      "name": "frlg-gen",
+      "type": "bool",
+      "value": true
+    },
+    {
       "name": "map-settings",
       "propertytype": "map-settings",
       "type": "class",
@@ -1073,11 +1084,6 @@
         "can_run": false,
         "can_see": true
       }
-    },
-    {
-      "name": "frlg-gen",
-      "type": "bool",
-      "value": true
     }
   ]
 }

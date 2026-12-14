@@ -1615,16 +1615,17 @@
           "height": 32,
           "id": 1,
           "name": "CeladonCityCondominiumsF3W0",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "down"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "down"
             }
           ],
           "rotation": 0,
@@ -1638,7 +1639,13 @@
           "height": 32,
           "id": 2,
           "name": "CeladonCityCondominiumsF3Warp0",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -1648,11 +1655,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "CeladonCityCondominiumsF2W1"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -1666,16 +1668,17 @@
           "height": 32,
           "id": 3,
           "name": "CeladonCityCondominiumsF3W1",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "down"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "down"
             }
           ],
           "rotation": 0,
@@ -1689,7 +1692,13 @@
           "height": 32,
           "id": 4,
           "name": "CeladonCityCondominiumsF3Warp1",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -1699,11 +1708,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "CeladonCityCondominiumsRoofW0"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -1717,16 +1721,17 @@
           "height": 32,
           "id": 5,
           "name": "CeladonCityCondominiumsF3W2",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "down"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "down"
             }
           ],
           "rotation": 0,
@@ -1740,7 +1745,13 @@
           "height": 32,
           "id": 6,
           "name": "CeladonCityCondominiumsF3Warp2",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -1750,11 +1761,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "CeladonCityCondominiumsRoofW1"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -1768,16 +1774,17 @@
           "height": 32,
           "id": 7,
           "name": "CeladonCityCondominiumsF3W3",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "down"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "down"
             }
           ],
           "rotation": 0,
@@ -1791,7 +1798,13 @@
           "height": 32,
           "id": 8,
           "name": "CeladonCityCondominiumsF3Warp3",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -1801,11 +1814,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "CeladonCityCondominiumsF2W2"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -1819,17 +1827,8 @@
           "height": 32,
           "id": 9,
           "name": "CeladonCityCondominiumsF3Rocker",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "engineer"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "Me?\nI'm the programmer!"
-            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -1839,6 +1838,16 @@
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "engineer"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Me?\nI'm the programmer!"
             }
           ],
           "rotation": 0,
@@ -1852,17 +1861,8 @@
           "height": 32,
           "id": 10,
           "name": "CeladonCityCondominiumsF3PokeManiac",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "poke_maniac"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "I'm the graphic artist!\nI drew you!"
-            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -1872,6 +1872,16 @@
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "poke_maniac"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "I'm the graphic artist!\nI drew you!"
             }
           ],
           "rotation": 0,
@@ -1885,17 +1895,8 @@
           "height": 32,
           "id": 11,
           "name": "CeladonCityCondominiumsF3FatMan",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "fat_man"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "I wrote the story!\nIsn't ERIKA cute?\n\nI like MISTY a lot, too!\nOh, and SABRINA, I like her!"
-            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -1905,6 +1906,16 @@
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "fat_man"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "I wrote the story!\nIsn't ERIKA cute?\n\nI like MISTY a lot, too!\nOh, and SABRINA, I like her!"
             }
           ],
           "rotation": 0,
@@ -1918,16 +1929,17 @@
           "height": 32,
           "id": 12,
           "name": "CeladonCityCondominiumsF3Sign",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "GAME FREAK Development Room"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "GAME FREAK Development Room"
             }
           ],
           "rotation": 0,
@@ -1941,16 +1953,17 @@
           "height": 32,
           "id": 13,
           "name": "CeladonCityCondominiumsF3Sign2",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "It's the game program! Messing with\nit could bug out the game!"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "It's the game program! Messing with\nit could bug out the game!"
             }
           ],
           "rotation": 0,
@@ -1964,16 +1977,17 @@
           "height": 32,
           "id": 14,
           "name": "CeladonCityCondominiumsF3Sign3",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "Someone's playing a game instead of\nworking!"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Someone's playing a game instead of\nworking!"
             }
           ],
           "rotation": 0,
@@ -1987,16 +2001,17 @@
           "height": 32,
           "id": 15,
           "name": "CeladonCityCondominiumsF3Sign4",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "It's the script!\nBetter not look at the ending!"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "It's the script!\nBetter not look at the ending!"
             }
           ],
           "rotation": 0,
@@ -2010,16 +2025,17 @@
           "height": 32,
           "id": 16,
           "name": "CeladonCityCondominiumsF3Sign5",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "GAME FREAK Development Room"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "GAME FREAK Development Room"
             }
           ],
           "rotation": 0,
@@ -2033,16 +2049,17 @@
           "height": 32,
           "id": 17,
           "name": "CeladonCityCondominiumsF3Sign6",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "It's the script!\nBetter not look at the ending!"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "It's the script!\nBetter not look at the ending!"
             }
           ],
           "rotation": 0,
@@ -2056,16 +2073,17 @@
           "height": 32,
           "id": 18,
           "name": "CeladonCityCondominiumsF3Sign7",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "It's the game program! Messing with\nit could bug out the game!"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "It's the game program! Messing with\nit could bug out the game!"
             }
           ],
           "rotation": 0,
@@ -2079,16 +2097,17 @@
           "height": 32,
           "id": 19,
           "name": "CeladonCityCondominiumsF3Sign8",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "Someone's playing a game instead of\nworking!"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Someone's playing a game instead of\nworking!"
             }
           ],
           "rotation": 0,
@@ -2153,6 +2172,11 @@
   "nextobjectid": 20,
   "properties": [
     {
+      "name": "frlg-gen",
+      "type": "bool",
+      "value": true
+    },
+    {
       "name": "map-settings",
       "propertytype": "map-settings",
       "type": "class",
@@ -2162,11 +2186,6 @@
         "can_run": false,
         "can_see": true
       }
-    },
-    {
-      "name": "frlg-gen",
-      "type": "bool",
-      "value": true
     }
   ]
 }

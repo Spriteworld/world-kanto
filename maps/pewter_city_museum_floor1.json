@@ -1655,16 +1655,17 @@
           "height": 32,
           "id": 1,
           "name": "PewterCityMuseumF1W0",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
             }
           ],
           "rotation": 0,
@@ -1678,7 +1679,13 @@
           "height": 32,
           "id": 2,
           "name": "PewterCityMuseumF1Warp0",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -1688,11 +1695,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "PewterCityMuseumF1W0Out"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -1706,16 +1708,17 @@
           "height": 32,
           "id": 3,
           "name": "PewterCityMuseumF1W1",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
             }
           ],
           "rotation": 0,
@@ -1729,7 +1732,13 @@
           "height": 32,
           "id": 4,
           "name": "PewterCityMuseumF1Warp1",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -1739,11 +1748,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "PewterCityMuseumF1W1Out"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -1757,16 +1761,17 @@
           "height": 32,
           "id": 5,
           "name": "PewterCityMuseumF1W2",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
             }
           ],
           "rotation": 0,
@@ -1780,7 +1785,13 @@
           "height": 32,
           "id": 6,
           "name": "PewterCityMuseumF1Warp2",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -1790,11 +1801,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "PewterCityMuseumF1W2Out"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -1808,16 +1814,17 @@
           "height": 32,
           "id": 7,
           "name": "PewterCityMuseumF1W3",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
             }
           ],
           "rotation": 0,
@@ -1831,7 +1838,13 @@
           "height": 32,
           "id": 8,
           "name": "PewterCityMuseumF1Warp3",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -1841,11 +1854,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "PewterCityMuseumF1W3Out"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -1859,16 +1867,17 @@
           "height": 32,
           "id": 9,
           "name": "PewterCityMuseumF1W4",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
             }
           ],
           "rotation": 0,
@@ -1882,7 +1891,13 @@
           "height": 32,
           "id": 10,
           "name": "PewterCityMuseumF1Warp4",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -1892,11 +1907,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "PewterCityMuseumF1W4Out"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -1910,16 +1920,17 @@
           "height": 32,
           "id": 11,
           "name": "PewterCityMuseumF1W5",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "left"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "left"
             }
           ],
           "rotation": 0,
@@ -1933,7 +1944,13 @@
           "height": 32,
           "id": 12,
           "name": "PewterCityMuseumF1Warp5",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -1943,11 +1960,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "PewterCityMuseumF2W0"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -1961,17 +1973,8 @@
           "height": 32,
           "id": 13,
           "name": "PewterCityMuseumF1OldMan1",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "old_man"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "I should be grateful for my long\nlife.\n\nNever did I think I would get to\nsee the bones of a dragon!"
-            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -1981,6 +1984,16 @@
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "old_man"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "I should be grateful for my long\nlife.\n\nNever did I think I would get to\nsee the bones of a dragon!"
             }
           ],
           "rotation": 0,
@@ -1994,16 +2007,17 @@
           "height": 32,
           "id": 14,
           "name": "PewterCityMuseumF1Sign",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "There is a beautiful piece of\nAMBER in a clear gold color."
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "There is a beautiful piece of\nAMBER in a clear gold color."
             }
           ],
           "rotation": 0,
@@ -2017,17 +2031,8 @@
           "height": 32,
           "id": 15,
           "name": "PewterCityMuseumF1Scientist",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "scientist"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "We have two fossils of rare,\nprehistoric POK{e}MON on exhibit."
-            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -2037,6 +2042,16 @@
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "scientist"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "We have two fossils of rare,\nprehistoric POK{e}MON on exhibit."
             }
           ],
           "rotation": 0,
@@ -2050,16 +2065,17 @@
           "height": 32,
           "id": 16,
           "name": "PewterCityMuseumF1Sign2",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "POK{e}MON JOURNAL\n\nSpecial Feature: PEWTER GYM\nLEADER BROCK!\n\nBROCK rarely laughs, but is said to\nbe unable to stop if he starts."
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "POK{e}MON JOURNAL\n\nSpecial Feature: PEWTER GYM\nLEADER BROCK!\n\nBROCK rarely laughs, but is said to\nbe unable to stop if he starts."
             }
           ],
           "rotation": 0,
@@ -2073,16 +2089,17 @@
           "height": 32,
           "id": 17,
           "name": "PewterCityMuseumF1Sign3",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "POK{e}MON JOURNAL\n\nSpecial Feature: PEWTER GYM\nLEADER BROCK!\n\nBROCK rarely laughs, but is said to\nbe unable to stop if he starts."
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "POK{e}MON JOURNAL\n\nSpecial Feature: PEWTER GYM\nLEADER BROCK!\n\nBROCK rarely laughs, but is said to\nbe unable to stop if he starts."
             }
           ],
           "rotation": 0,
@@ -2147,6 +2164,11 @@
   "nextobjectid": 18,
   "properties": [
     {
+      "name": "frlg-gen",
+      "type": "bool",
+      "value": true
+    },
+    {
       "name": "map-settings",
       "propertytype": "map-settings",
       "type": "class",
@@ -2156,11 +2178,6 @@
         "can_run": false,
         "can_see": true
       }
-    },
-    {
-      "name": "frlg-gen",
-      "type": "bool",
-      "value": true
     }
   ]
 }

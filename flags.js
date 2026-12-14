@@ -84,5 +84,5 @@ export default {
   visited_indigo: false,
 
   // debug
-  debug_fill_pokedex: !false,
+  debug_fill_pokedex: false,
 };

@@ -12005,1119 +12005,6 @@
         {
           "height": 32,
           "id": 14,
-          "name": "CeruleanCaveF1W0Out",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "down"
-            }
-          ],
-          "rotation": 0,
-          "type": "warpLocation",
-          "visible": true,
-          "width": 32,
-          "x": 32,
-          "y": 416
-        },
-        {
-          "height": 32,
-          "id": 15,
-          "name": "CeruleanCaveF1W0Door",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "warp",
-              "type": "string",
-              "value": "KantoCeruleanCaveF1"
-            },
-            {
-              "name": "warp-location",
-              "type": "string",
-              "value": "CeruleanCaveF1W0"
-            }
-          ],
-          "rotation": 0,
-          "type": "warp",
-          "visible": true,
-          "width": 32,
-          "x": 32,
-          "y": 384
-        },
-        {
-          "height": 32,
-          "id": 16,
-          "name": "CeruleanCityHouse1W0Out",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "down"
-            }
-          ],
-          "rotation": 0,
-          "type": "warpLocation",
-          "visible": true,
-          "width": 32,
-          "x": 320,
-          "y": 384
-        },
-        {
-          "height": 32,
-          "id": 17,
-          "name": "CeruleanCityHouse1W0Door",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "warp",
-              "type": "string",
-              "value": "KantoCeruleanCityHouse1"
-            },
-            {
-              "name": "warp-location",
-              "type": "string",
-              "value": "CeruleanCityHouse1W0"
-            }
-          ],
-          "rotation": 0,
-          "type": "warp",
-          "visible": true,
-          "width": 32,
-          "x": 320,
-          "y": 352
-        },
-        {
-          "height": 32,
-          "id": 18,
-          "name": "CeruleanCityHouse1W1Out",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "down"
-            }
-          ],
-          "rotation": 0,
-          "type": "warpLocation",
-          "visible": true,
-          "width": 32,
-          "x": 320,
-          "y": 384
-        },
-        {
-          "height": 32,
-          "id": 19,
-          "name": "CeruleanCityHouse1W2Out",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "down"
-            }
-          ],
-          "rotation": 0,
-          "type": "warpLocation",
-          "visible": true,
-          "width": 32,
-          "x": 320,
-          "y": 384
-        },
-        {
-          "height": 32,
-          "id": 20,
-          "name": "CeruleanCityHouse1W3Out",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            }
-          ],
-          "rotation": 0,
-          "type": "warpLocation",
-          "visible": true,
-          "width": 32,
-          "x": 320,
-          "y": 224
-        },
-        {
-          "height": 32,
-          "id": 21,
-          "name": "CeruleanCityHouse1W3Door",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "warp",
-              "type": "string",
-              "value": "KantoCeruleanCityHouse1"
-            },
-            {
-              "name": "warp-location",
-              "type": "string",
-              "value": "CeruleanCityHouse1W3"
-            }
-          ],
-          "rotation": 0,
-          "type": "warp",
-          "visible": true,
-          "width": 32,
-          "x": 320,
-          "y": 256
-        },
-        {
-          "height": 32,
-          "id": 22,
-          "name": "CeruleanCityHouse2W0Out",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "down"
-            }
-          ],
-          "rotation": 0,
-          "type": "warpLocation",
-          "visible": true,
-          "width": 32,
-          "x": 960,
-          "y": 384
-        },
-        {
-          "height": 32,
-          "id": 23,
-          "name": "CeruleanCityHouse2W0Door",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "warp",
-              "type": "string",
-              "value": "KantoCeruleanCityHouse2"
-            },
-            {
-              "name": "warp-location",
-              "type": "string",
-              "value": "CeruleanCityHouse2W0"
-            }
-          ],
-          "rotation": 0,
-          "type": "warp",
-          "visible": true,
-          "width": 32,
-          "x": 960,
-          "y": 352
-        },
-        {
-          "height": 32,
-          "id": 24,
-          "name": "CeruleanCityHouse2W1Out",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "down"
-            }
-          ],
-          "rotation": 0,
-          "type": "warpLocation",
-          "visible": true,
-          "width": 32,
-          "x": 960,
-          "y": 384
-        },
-        {
-          "height": 32,
-          "id": 25,
-          "name": "CeruleanCityHouse2W2Out",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "down"
-            }
-          ],
-          "rotation": 0,
-          "type": "warpLocation",
-          "visible": true,
-          "width": 32,
-          "x": 960,
-          "y": 384
-        },
-        {
-          "height": 32,
-          "id": 26,
-          "name": "CeruleanCityHouse2W3Out",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            }
-          ],
-          "rotation": 0,
-          "type": "warpLocation",
-          "visible": true,
-          "width": 32,
-          "x": 992,
-          "y": 224
-        },
-        {
-          "height": 32,
-          "id": 27,
-          "name": "CeruleanCityHouse2W3Door",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "warp",
-              "type": "string",
-              "value": "KantoCeruleanCityHouse2"
-            },
-            {
-              "name": "warp-location",
-              "type": "string",
-              "value": "CeruleanCityHouse2W3"
-            }
-          ],
-          "rotation": 0,
-          "type": "warp",
-          "visible": true,
-          "width": 32,
-          "x": 992,
-          "y": 256
-        },
-        {
-          "height": 32,
-          "id": 28,
-          "name": "CeruleanCityHouse2W3Door1",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "warp",
-              "type": "string",
-              "value": "KantoCeruleanCityHouse2"
-            },
-            {
-              "name": "warp-location",
-              "type": "string",
-              "value": "CeruleanCityHouse2W3"
-            }
-          ],
-          "rotation": 0,
-          "type": "warp",
-          "visible": true,
-          "width": 32,
-          "x": 992,
-          "y": 288
-        },
-        {
-          "height": 32,
-          "id": 29,
-          "name": "CeruleanCityHouse3W0Out",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "down"
-            }
-          ],
-          "rotation": 0,
-          "type": "warpLocation",
-          "visible": true,
-          "width": 32,
-          "x": 480,
-          "y": 576
-        },
-        {
-          "height": 32,
-          "id": 30,
-          "name": "CeruleanCityHouse3W0Door",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "warp",
-              "type": "string",
-              "value": "KantoCeruleanCityHouse3"
-            },
-            {
-              "name": "warp-location",
-              "type": "string",
-              "value": "CeruleanCityHouse3W0"
-            }
-          ],
-          "rotation": 0,
-          "type": "warp",
-          "visible": true,
-          "width": 32,
-          "x": 480,
-          "y": 544
-        },
-        {
-          "height": 32,
-          "id": 31,
-          "name": "CeruleanCityHouse3W1Out",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "down"
-            }
-          ],
-          "rotation": 0,
-          "type": "warpLocation",
-          "visible": true,
-          "width": 32,
-          "x": 480,
-          "y": 576
-        },
-        {
-          "height": 32,
-          "id": 32,
-          "name": "CeruleanCityHouse3W2Out",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "down"
-            }
-          ],
-          "rotation": 0,
-          "type": "warpLocation",
-          "visible": true,
-          "width": 32,
-          "x": 480,
-          "y": 576
-        },
-        {
-          "height": 32,
-          "id": 33,
-          "name": "CeruleanCityBikeShopW0Out",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "down"
-            }
-          ],
-          "rotation": 0,
-          "type": "warpLocation",
-          "visible": true,
-          "width": 32,
-          "x": 416,
-          "y": 928
-        },
-        {
-          "height": 32,
-          "id": 34,
-          "name": "CeruleanCityBikeShopW0Door",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "warp",
-              "type": "string",
-              "value": "KantoCeruleanCityBikeShop"
-            },
-            {
-              "name": "warp-location",
-              "type": "string",
-              "value": "CeruleanCityBikeShopW0"
-            }
-          ],
-          "rotation": 0,
-          "type": "warp",
-          "visible": true,
-          "width": 32,
-          "x": 416,
-          "y": 896
-        },
-        {
-          "height": 32,
-          "id": 35,
-          "name": "CeruleanCityBikeShopW0Door1",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "warp",
-              "type": "string",
-              "value": "KantoCeruleanCityBikeShop"
-            },
-            {
-              "name": "warp-location",
-              "type": "string",
-              "value": "CeruleanCityBikeShopW0"
-            }
-          ],
-          "rotation": 0,
-          "type": "warp",
-          "visible": true,
-          "width": 32,
-          "x": 448,
-          "y": 896
-        },
-        {
-          "height": 32,
-          "id": 36,
-          "name": "CeruleanCityBikeShopW1Out",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "down"
-            }
-          ],
-          "rotation": 0,
-          "type": "warpLocation",
-          "visible": true,
-          "width": 32,
-          "x": 416,
-          "y": 928
-        },
-        {
-          "height": 32,
-          "id": 37,
-          "name": "CeruleanCityBikeShopW2Out",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "down"
-            }
-          ],
-          "rotation": 0,
-          "type": "warpLocation",
-          "visible": true,
-          "width": 32,
-          "x": 416,
-          "y": 928
-        },
-        {
-          "height": 32,
-          "id": 38,
-          "name": "CeruleanCityHouse4W0Out",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "down"
-            }
-          ],
-          "rotation": 0,
-          "type": "warpLocation",
-          "visible": true,
-          "width": 32,
-          "x": 736,
-          "y": 928
-        },
-        {
-          "height": 32,
-          "id": 39,
-          "name": "CeruleanCityHouse4W0Door",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "warp",
-              "type": "string",
-              "value": "KantoCeruleanCityHouse4"
-            },
-            {
-              "name": "warp-location",
-              "type": "string",
-              "value": "CeruleanCityHouse4W0"
-            }
-          ],
-          "rotation": 0,
-          "type": "warp",
-          "visible": true,
-          "width": 32,
-          "x": 736,
-          "y": 896
-        },
-        {
-          "height": 32,
-          "id": 40,
-          "name": "CeruleanCityHouse5W0Out",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "down"
-            }
-          ],
-          "rotation": 0,
-          "type": "warpLocation",
-          "visible": true,
-          "width": 32,
-          "x": 544,
-          "y": 384
-        },
-        {
-          "height": 32,
-          "id": 41,
-          "name": "CeruleanCityHouse5W0Door",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "warp",
-              "type": "string",
-              "value": "KantoCeruleanCityHouse5"
-            },
-            {
-              "name": "warp-location",
-              "type": "string",
-              "value": "CeruleanCityHouse5W0"
-            }
-          ],
-          "rotation": 0,
-          "type": "warp",
-          "visible": true,
-          "width": 32,
-          "x": 544,
-          "y": 352
-        },
-        {
-          "height": 32,
-          "id": 42,
-          "name": "CeruleanCityGrunt",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "movement-behavior",
-              "type": "string",
-              "value": "spinner"
-            },
-            {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "gentleman"
-            },
-            {
-              "name": "seen-radius",
-              "type": "int",
-              "value": 0
-            },
-            {
-              "name": "spin-rate",
-              "type": "int",
-              "value": 2000
-            },
-            {
-              "name": "text-defeated",
-              "type": "string",
-              "value": "GRUNT: Stop! I give up!\nI'll leave quietly!"
-            },
-            {
-              "name": "text-post-defeat",
-              "type": "string",
-              "value": "\u2026Okay.\nI'll return the TM I stole."
-            },
-            {
-              "name": "trainer-name",
-              "type": "string",
-              "value": "Grunt"
-            },
-            {
-              "name": "trainer-pokemon",
-              "type": "list",
-              "value": [
-                {
-                  "propertytype": "trainer-pokemon",
-                  "type": "class",
-                  "value": {
-                    "level": 17,
-                    "species": "machop"
-                  }
-                },
-                {
-                  "propertytype": "trainer-pokemon",
-                  "type": "class",
-                  "value": {
-                    "level": 17,
-                    "species": "drowzee"
-                  }
-                }
-              ]
-            }
-          ],
-          "rotation": 0,
-          "type": "trainer",
-          "visible": true,
-          "width": 32,
-          "x": 1056,
-          "y": 192
-        },
-        {
-          "height": 32,
-          "id": 43,
-          "name": "CeruleanCityPoliceman",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "facing-direction",
-              "type": "string",
-              "value": "down"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "police_man"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "The people here were robbed.\n\nIt's obvious that TEAM ROCKET is\nbehind this most heinous crime!\n\nEven our POLICE FORCE has\ntrouble with the ROCKETS!"
-            }
-          ],
-          "rotation": 0,
-          "type": "npc",
-          "visible": true,
-          "width": 32,
-          "x": 992,
-          "y": 384
-        },
-        {
-          "height": 32,
-          "id": 44,
-          "name": "CeruleanCityLittleBoy",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "move",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "move-radius",
-              "type": "int",
-              "value": 3
-            },
-            {
-              "name": "move-rate",
-              "type": "int",
-              "value": 1800
-            },
-            {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "youngster"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "If that SLOWBRO wasn't there, you\ncould CUT down the small tree.\n\nThat way, you could get to the\nother side.\n\nI think there's a way around it,\nthough."
-            }
-          ],
-          "rotation": 0,
-          "type": "npc",
-          "visible": true,
-          "width": 32,
-          "x": 512,
-          "y": 672
-        },
-        {
-          "height": 32,
-          "id": 45,
-          "name": "CeruleanCityBaldingMan",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "move",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "move-radius",
-              "type": "int",
-              "value": 1
-            },
-            {
-              "name": "move-rate",
-              "type": "int",
-              "value": 1800
-            },
-            {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "gentleman"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "You're making an encyclopedia on\nPOK{e}MON? That sounds amusing."
-            }
-          ],
-          "rotation": 0,
-          "type": "npc",
-          "visible": true,
-          "width": 32,
-          "x": 288,
-          "y": 736
-        },
-        {
-          "height": 32,
-          "id": 46,
-          "name": "CeruleanCityYoungster",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "facing-direction",
-              "type": "string",
-              "value": "down"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "youngster"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "You're a TRAINER, too?\n\nCollecting, battling\u2026\nIt's a tough life, isn't it?"
-            }
-          ],
-          "rotation": 0,
-          "type": "npc",
-          "visible": true,
-          "width": 32,
-          "x": 1088,
-          "y": 704
-        },
-        {
-          "height": 32,
-          "id": 47,
-          "name": "CeruleanCityWoman1",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "facing-direction",
-              "type": "string",
-              "value": "up"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "psychic_f"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "I want a bright red bicycle.\n\nI'll keep it at home, so it won't\nget dirty."
-            }
-          ],
-          "rotation": 0,
-          "type": "npc",
-          "visible": true,
-          "width": 32,
-          "x": 384,
-          "y": 960
-        },
-        {
-          "height": 32,
-          "id": 48,
-          "name": "CeruleanCityCooltrainerM",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "facing-direction",
-              "type": "string",
-              "value": "down"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "only_if",
-              "propertytype": "only-if",
-              "type": "class",
-              "value": {
-                "key": "hide_cerulean_cave_guard",
-                "value": [
-                  {
-                    "type": "string",
-                    "value": "false"
-                  }
-                ]
-              }
-            },
-            {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "ace_trainer"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "This is CERULEAN CAVE.\n\nHorribly strong POK{e}MON live inside\nthere.\n\nIt takes a very special TRAINER to\nbe allowed inside there.\n\nYou'd have to be strong enough to\nbecome the POK{e}MON LEAGUE\nCHAMPION for starters.\n\nAnd, you would have to have\nmade a great achievement."
-            }
-          ],
-          "rotation": 0,
-          "type": "npc",
-          "visible": true,
-          "width": 32,
-          "x": 32,
-          "y": 416
-        },
-        {
-          "height": 32,
-          "id": 49,
-          "name": "CeruleanCitySign2",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "A shiny new BICYCLE!"
-            }
-          ],
-          "rotation": 0,
-          "type": "sign",
-          "visible": true,
-          "width": 32,
-          "x": 352,
-          "y": 800
-        },
-        {
-          "height": 32,
-          "id": 50,
-          "name": "CeruleanCitySign3",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "A shiny new BICYCLE!"
-            }
-          ],
-          "rotation": 0,
-          "type": "sign",
-          "visible": true,
-          "width": 32,
-          "x": 352,
-          "y": 864
-        },
-        {
-          "height": 32,
-          "id": 51,
-          "name": "CeruleanCitySign4",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "A shiny new BICYCLE!"
-            }
-          ],
-          "rotation": 0,
-          "type": "sign",
-          "visible": true,
-          "width": 32,
-          "x": 352,
-          "y": 832
-        },
-        {
-          "height": 32,
-          "id": 52,
           "name": "CeruleanRivalSpawn",
           "properties": [
             {
@@ -13135,7 +12022,7 @@
         },
         {
           "height": 32,
-          "id": 53,
+          "id": 15,
           "name": "CeruleanRivalExit",
           "properties": [
             {
@@ -13153,7 +12040,7 @@
         },
         {
           "height": 32,
-          "id": 54,
+          "id": 16,
           "name": "CeruleanRival",
           "properties": [
             {
@@ -13472,6 +12359,1119 @@
           "width": 96,
           "x": 704,
           "y": 192
+        },
+        {
+          "height": 32,
+          "id": 17,
+          "name": "CeruleanCaveF1W0Out",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "down"
+            }
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 32,
+          "y": 416
+        },
+        {
+          "height": 32,
+          "id": 18,
+          "name": "CeruleanCaveF1W0Door",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "warp",
+              "type": "string",
+              "value": "KantoCeruleanCaveF1"
+            },
+            {
+              "name": "warp-location",
+              "type": "string",
+              "value": "CeruleanCaveF1W0"
+            }
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 32,
+          "y": 384
+        },
+        {
+          "height": 32,
+          "id": 19,
+          "name": "CeruleanCityHouse1W0Out",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "down"
+            }
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 320,
+          "y": 384
+        },
+        {
+          "height": 32,
+          "id": 20,
+          "name": "CeruleanCityHouse1W0Door",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "warp",
+              "type": "string",
+              "value": "KantoCeruleanCityHouse1"
+            },
+            {
+              "name": "warp-location",
+              "type": "string",
+              "value": "CeruleanCityHouse1W0"
+            }
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 320,
+          "y": 352
+        },
+        {
+          "height": 32,
+          "id": 21,
+          "name": "CeruleanCityHouse1W1Out",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "down"
+            }
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 320,
+          "y": 384
+        },
+        {
+          "height": 32,
+          "id": 22,
+          "name": "CeruleanCityHouse1W2Out",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "down"
+            }
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 320,
+          "y": 384
+        },
+        {
+          "height": 32,
+          "id": 23,
+          "name": "CeruleanCityHouse1W3Out",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
+            }
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 320,
+          "y": 224
+        },
+        {
+          "height": 32,
+          "id": 24,
+          "name": "CeruleanCityHouse1W3Door",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "warp",
+              "type": "string",
+              "value": "KantoCeruleanCityHouse1"
+            },
+            {
+              "name": "warp-location",
+              "type": "string",
+              "value": "CeruleanCityHouse1W3"
+            }
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 320,
+          "y": 256
+        },
+        {
+          "height": 32,
+          "id": 25,
+          "name": "CeruleanCityHouse2W0Out",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "down"
+            }
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 960,
+          "y": 384
+        },
+        {
+          "height": 32,
+          "id": 26,
+          "name": "CeruleanCityHouse2W0Door",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "warp",
+              "type": "string",
+              "value": "KantoCeruleanCityHouse2"
+            },
+            {
+              "name": "warp-location",
+              "type": "string",
+              "value": "CeruleanCityHouse2W0"
+            }
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 960,
+          "y": 352
+        },
+        {
+          "height": 32,
+          "id": 27,
+          "name": "CeruleanCityHouse2W1Out",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "down"
+            }
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 960,
+          "y": 384
+        },
+        {
+          "height": 32,
+          "id": 28,
+          "name": "CeruleanCityHouse2W2Out",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "down"
+            }
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 960,
+          "y": 384
+        },
+        {
+          "height": 32,
+          "id": 29,
+          "name": "CeruleanCityHouse2W3Out",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
+            }
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 992,
+          "y": 224
+        },
+        {
+          "height": 32,
+          "id": 30,
+          "name": "CeruleanCityHouse2W3Door",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "warp",
+              "type": "string",
+              "value": "KantoCeruleanCityHouse2"
+            },
+            {
+              "name": "warp-location",
+              "type": "string",
+              "value": "CeruleanCityHouse2W3"
+            }
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 992,
+          "y": 256
+        },
+        {
+          "height": 32,
+          "id": 31,
+          "name": "CeruleanCityHouse2W3Door1",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "warp",
+              "type": "string",
+              "value": "KantoCeruleanCityHouse2"
+            },
+            {
+              "name": "warp-location",
+              "type": "string",
+              "value": "CeruleanCityHouse2W3"
+            }
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 992,
+          "y": 288
+        },
+        {
+          "height": 32,
+          "id": 32,
+          "name": "CeruleanCityHouse3W0Out",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "down"
+            }
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 480,
+          "y": 576
+        },
+        {
+          "height": 32,
+          "id": 33,
+          "name": "CeruleanCityHouse3W0Door",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "warp",
+              "type": "string",
+              "value": "KantoCeruleanCityHouse3"
+            },
+            {
+              "name": "warp-location",
+              "type": "string",
+              "value": "CeruleanCityHouse3W0"
+            }
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 480,
+          "y": 544
+        },
+        {
+          "height": 32,
+          "id": 34,
+          "name": "CeruleanCityHouse3W1Out",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "down"
+            }
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 480,
+          "y": 576
+        },
+        {
+          "height": 32,
+          "id": 35,
+          "name": "CeruleanCityHouse3W2Out",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "down"
+            }
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 480,
+          "y": 576
+        },
+        {
+          "height": 32,
+          "id": 36,
+          "name": "CeruleanCityBikeShopW0Out",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "down"
+            }
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 416,
+          "y": 928
+        },
+        {
+          "height": 32,
+          "id": 37,
+          "name": "CeruleanCityBikeShopW0Door",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "warp",
+              "type": "string",
+              "value": "KantoCeruleanCityBikeShop"
+            },
+            {
+              "name": "warp-location",
+              "type": "string",
+              "value": "CeruleanCityBikeShopW0"
+            }
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 416,
+          "y": 896
+        },
+        {
+          "height": 32,
+          "id": 38,
+          "name": "CeruleanCityBikeShopW0Door1",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "warp",
+              "type": "string",
+              "value": "KantoCeruleanCityBikeShop"
+            },
+            {
+              "name": "warp-location",
+              "type": "string",
+              "value": "CeruleanCityBikeShopW0"
+            }
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 448,
+          "y": 896
+        },
+        {
+          "height": 32,
+          "id": 39,
+          "name": "CeruleanCityBikeShopW1Out",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "down"
+            }
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 416,
+          "y": 928
+        },
+        {
+          "height": 32,
+          "id": 40,
+          "name": "CeruleanCityBikeShopW2Out",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "down"
+            }
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 416,
+          "y": 928
+        },
+        {
+          "height": 32,
+          "id": 41,
+          "name": "CeruleanCityHouse4W0Out",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "down"
+            }
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 736,
+          "y": 928
+        },
+        {
+          "height": 32,
+          "id": 42,
+          "name": "CeruleanCityHouse4W0Door",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "warp",
+              "type": "string",
+              "value": "KantoCeruleanCityHouse4"
+            },
+            {
+              "name": "warp-location",
+              "type": "string",
+              "value": "CeruleanCityHouse4W0"
+            }
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 736,
+          "y": 896
+        },
+        {
+          "height": 32,
+          "id": 43,
+          "name": "CeruleanCityHouse5W0Out",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "down"
+            }
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 544,
+          "y": 384
+        },
+        {
+          "height": 32,
+          "id": 44,
+          "name": "CeruleanCityHouse5W0Door",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "warp",
+              "type": "string",
+              "value": "KantoCeruleanCityHouse5"
+            },
+            {
+              "name": "warp-location",
+              "type": "string",
+              "value": "CeruleanCityHouse5W0"
+            }
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 544,
+          "y": 352
+        },
+        {
+          "height": 32,
+          "id": 45,
+          "name": "CeruleanCityGrunt",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "movement-behavior",
+              "type": "string",
+              "value": "spinner"
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "gentleman"
+            },
+            {
+              "name": "seen-radius",
+              "type": "int",
+              "value": 0
+            },
+            {
+              "name": "spin-rate",
+              "type": "int",
+              "value": 2000
+            },
+            {
+              "name": "text-defeated",
+              "type": "string",
+              "value": "GRUNT: Stop! I give up!\nI'll leave quietly!"
+            },
+            {
+              "name": "text-post-defeat",
+              "type": "string",
+              "value": "\u2026Okay.\nI'll return the TM I stole."
+            },
+            {
+              "name": "trainer-name",
+              "type": "string",
+              "value": "Grunt"
+            },
+            {
+              "name": "trainer-pokemon",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "trainer-pokemon",
+                  "type": "class",
+                  "value": {
+                    "level": 17,
+                    "species": "machop"
+                  }
+                },
+                {
+                  "propertytype": "trainer-pokemon",
+                  "type": "class",
+                  "value": {
+                    "level": 17,
+                    "species": "drowzee"
+                  }
+                }
+              ]
+            }
+          ],
+          "rotation": 0,
+          "type": "trainer",
+          "visible": true,
+          "width": 32,
+          "x": 1056,
+          "y": 192
+        },
+        {
+          "height": 32,
+          "id": 46,
+          "name": "CeruleanCityPoliceman",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "down"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "police_man"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "The people here were robbed.\n\nIt's obvious that TEAM ROCKET is\nbehind this most heinous crime!\n\nEven our POLICE FORCE has\ntrouble with the ROCKETS!"
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 992,
+          "y": 384
+        },
+        {
+          "height": 32,
+          "id": 47,
+          "name": "CeruleanCityLittleBoy",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "move",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "move-radius",
+              "type": "int",
+              "value": 3
+            },
+            {
+              "name": "move-rate",
+              "type": "int",
+              "value": 1800
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "youngster"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "If that SLOWBRO wasn't there, you\ncould CUT down the small tree.\n\nThat way, you could get to the\nother side.\n\nI think there's a way around it,\nthough."
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 512,
+          "y": 672
+        },
+        {
+          "height": 32,
+          "id": 48,
+          "name": "CeruleanCityBaldingMan",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "move",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "move-radius",
+              "type": "int",
+              "value": 1
+            },
+            {
+              "name": "move-rate",
+              "type": "int",
+              "value": 1800
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "gentleman"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "You're making an encyclopedia on\nPOK{e}MON? That sounds amusing."
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 288,
+          "y": 736
+        },
+        {
+          "height": 32,
+          "id": 49,
+          "name": "CeruleanCityYoungster",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "down"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "youngster"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "You're a TRAINER, too?\n\nCollecting, battling\u2026\nIt's a tough life, isn't it?"
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 1088,
+          "y": 704
+        },
+        {
+          "height": 32,
+          "id": 50,
+          "name": "CeruleanCityWoman1",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "up"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "psychic_f"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "I want a bright red bicycle.\n\nI'll keep it at home, so it won't\nget dirty."
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 384,
+          "y": 960
+        },
+        {
+          "height": 32,
+          "id": 51,
+          "name": "CeruleanCityCooltrainerM",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "down"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "key": "hide_cerulean_cave_guard",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "false"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "ace_trainer"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "This is CERULEAN CAVE.\n\nHorribly strong POK{e}MON live inside\nthere.\n\nIt takes a very special TRAINER to\nbe allowed inside there.\n\nYou'd have to be strong enough to\nbecome the POK{e}MON LEAGUE\nCHAMPION for starters.\n\nAnd, you would have to have\nmade a great achievement."
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 32,
+          "y": 416
+        },
+        {
+          "height": 32,
+          "id": 52,
+          "name": "CeruleanCitySign2",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "A shiny new BICYCLE!"
+            }
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 352,
+          "y": 800
+        },
+        {
+          "height": 32,
+          "id": 53,
+          "name": "CeruleanCitySign3",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "A shiny new BICYCLE!"
+            }
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 352,
+          "y": 864
+        },
+        {
+          "height": 32,
+          "id": 54,
+          "name": "CeruleanCitySign4",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "A shiny new BICYCLE!"
+            }
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 352,
+          "y": 832
         }
       ],
       "opacity": 1,

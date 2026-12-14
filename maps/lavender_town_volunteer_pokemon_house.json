@@ -655,16 +655,17 @@
           "height": 32,
           "id": 1,
           "name": "LavenderTownVolunteerPokemonHouseW0",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
             }
           ],
           "rotation": 0,
@@ -678,7 +679,13 @@
           "height": 32,
           "id": 2,
           "name": "LavenderTownVolunteerPokemonHouseWarp0",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -688,11 +695,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "LavenderTownVolunteerPokemonHouseW0Out"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -706,16 +708,17 @@
           "height": 32,
           "id": 3,
           "name": "LavenderTownVolunteerPokemonHouseW1",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
             }
           ],
           "rotation": 0,
@@ -729,7 +732,13 @@
           "height": 32,
           "id": 4,
           "name": "LavenderTownVolunteerPokemonHouseWarp1",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -739,11 +748,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "LavenderTownVolunteerPokemonHouseW1Out"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -757,16 +761,17 @@
           "height": 32,
           "id": 5,
           "name": "LavenderTownVolunteerPokemonHouseW2",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
             }
           ],
           "rotation": 0,
@@ -780,7 +785,13 @@
           "height": 32,
           "id": 6,
           "name": "LavenderTownVolunteerPokemonHouseWarp2",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -790,11 +801,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "LavenderTownVolunteerPokemonHouseW2Out"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -808,16 +814,12 @@
           "height": 32,
           "id": 7,
           "name": "LavenderTownVolunteerPokemonHouseNidorino",
+          "opacity": 1,
           "properties": [
             {
-              "name": "texture",
-              "type": "string",
-              "value": "33"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "NIDORINO: Gaoo!"
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
             },
             {
               "name": "movement-behavior",
@@ -830,9 +832,14 @@
               "value": 2000
             },
             {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
+              "name": "text",
+              "type": "string",
+              "value": "NIDORINO: Gaoo!"
+            },
+            {
+              "name": "texture",
+              "type": "string",
+              "value": "33"
             }
           ],
           "rotation": 0,
@@ -846,17 +853,8 @@
           "height": 32,
           "id": 8,
           "name": "LavenderTownVolunteerPokemonHousePsyduck",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "texture",
-              "type": "string",
-              "value": "54"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "PSYDUCK: Gwappa!"
-            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -866,6 +864,16 @@
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "PSYDUCK: Gwappa!"
+            },
+            {
+              "name": "texture",
+              "type": "string",
+              "value": "54"
             }
           ],
           "rotation": 0,
@@ -879,17 +887,8 @@
           "height": 32,
           "id": 9,
           "name": "LavenderTownVolunteerPokemonHouseLittleBoy",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "youngster"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "It's so warm!\nPOK{e}MON are so nice to hug."
-            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -899,6 +898,16 @@
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "youngster"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "It's so warm!\nPOK{e}MON are so nice to hug."
             }
           ],
           "rotation": 0,
@@ -912,16 +921,12 @@
           "height": 32,
           "id": 10,
           "name": "LavenderTownVolunteerPokemonHouseYoungster",
+          "opacity": 1,
           "properties": [
             {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "youngster"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "That's odd, MR. FUJI isn't here.\nWhere'd he go?"
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
             },
             {
               "name": "movement-behavior",
@@ -929,14 +934,19 @@
               "value": "spinner"
             },
             {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "youngster"
+            },
+            {
               "name": "spin-rate",
               "type": "int",
               "value": 2000
             },
             {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
+              "name": "text",
+              "type": "string",
+              "value": "That's odd, MR. FUJI isn't here.\nWhere'd he go?"
             }
           ],
           "rotation": 0,
@@ -950,16 +960,12 @@
           "height": 32,
           "id": 11,
           "name": "LavenderTownVolunteerPokemonHouseLittleGirl",
+          "opacity": 1,
           "properties": [
             {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "lass"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "This is really MR. FUJI's house.\n\nHe's really kind.\n\nHe looks after abandoned and\norphaned POK{e}MON."
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
             },
             {
               "name": "movement-behavior",
@@ -967,14 +973,19 @@
               "value": "spinner"
             },
             {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "lass"
+            },
+            {
               "name": "spin-rate",
               "type": "int",
               "value": 2000
             },
             {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
+              "name": "text",
+              "type": "string",
+              "value": "This is really MR. FUJI's house.\n\nHe's really kind.\n\nHe looks after abandoned and\norphaned POK{e}MON."
             }
           ],
           "rotation": 0,
@@ -988,16 +999,17 @@
           "height": 32,
           "id": 12,
           "name": "LavenderTownVolunteerPokemonHouseSign",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "POK{e}MON FAN MAGAZINE\nMonthly Grand Prize Drawing!\n\nThe application form is\u2026\n\nGone! It's been clipped out.\nSomeone must have applied already."
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "POK{e}MON FAN MAGAZINE\nMonthly Grand Prize Drawing!\n\nThe application form is\u2026\n\nGone! It's been clipped out.\nSomeone must have applied already."
             }
           ],
           "rotation": 0,
@@ -1011,16 +1023,17 @@
           "height": 32,
           "id": 13,
           "name": "LavenderTownVolunteerPokemonHouseSign2",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "POK{e}MON magazines line the shelf.\n\nPOK{e}MON INSIDER\u2026\n\nPOK{e}MON FAN\u2026"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "POK{e}MON magazines line the shelf.\n\nPOK{e}MON INSIDER\u2026\n\nPOK{e}MON FAN\u2026"
             }
           ],
           "rotation": 0,
@@ -1034,16 +1047,17 @@
           "height": 32,
           "id": 14,
           "name": "LavenderTownVolunteerPokemonHouseSign3",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "POK{e}MON magazines line the shelf.\n\nPOK{e}MON INSIDER\u2026\n\nPOK{e}MON FAN\u2026"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "POK{e}MON magazines line the shelf.\n\nPOK{e}MON INSIDER\u2026\n\nPOK{e}MON FAN\u2026"
             }
           ],
           "rotation": 0,
@@ -1108,6 +1122,11 @@
   "nextobjectid": 15,
   "properties": [
     {
+      "name": "frlg-gen",
+      "type": "bool",
+      "value": true
+    },
+    {
       "name": "map-settings",
       "propertytype": "map-settings",
       "type": "class",
@@ -1117,11 +1136,6 @@
         "can_run": false,
         "can_see": true
       }
-    },
-    {
-      "name": "frlg-gen",
-      "type": "bool",
-      "value": true
     }
   ]
 }

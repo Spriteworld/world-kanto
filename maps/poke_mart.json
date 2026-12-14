@@ -1016,6 +1016,13 @@
                           }
                         },
                         {
+                          "propertytype": "cmd-quest_start",
+                          "type": "class",
+                          "value": {
+                            "quest": "oaks_parcel"
+                          }
+                        },
+                        {
                           "propertytype": "cmd-enable_input",
                           "type": "class",
                           "value": {}

@@ -10125,6 +10125,16 @@
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp",
+              "type": "string",
+              "value": "KantoMtMoonBF1"
+            },
+            {
+              "name": "warp-location",
+              "type": "string",
+              "value": "MtMoonBF1W3"
             }
           ],
           "rotation": 0,
@@ -10168,6 +10178,16 @@
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp",
+              "type": "string",
+              "value": "KantoMtMoonBF1"
+            },
+            {
+              "name": "warp-location",
+              "type": "string",
+              "value": "MtMoonBF1W4"
             }
           ],
           "rotation": 0,
@@ -10211,6 +10231,16 @@
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp",
+              "type": "string",
+              "value": "KantoMtMoonBF1"
+            },
+            {
+              "name": "warp-location",
+              "type": "string",
+              "value": "MtMoonBF1W5"
             }
           ],
           "rotation": 0,
@@ -10254,6 +10284,16 @@
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp",
+              "type": "string",
+              "value": "KantoMtMoonBF1"
+            },
+            {
+              "name": "warp-location",
+              "type": "string",
+              "value": "MtMoonBF1W6"
             }
           ],
           "rotation": 0,

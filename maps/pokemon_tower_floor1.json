@@ -2515,16 +2515,17 @@
           "height": 32,
           "id": 1,
           "name": "PokemonTowerF1W0",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
             }
           ],
           "rotation": 0,
@@ -2538,7 +2539,13 @@
           "height": 32,
           "id": 2,
           "name": "PokemonTowerF1Warp0",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -2548,11 +2555,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "PokemonTowerF1W0Out"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -2566,16 +2568,17 @@
           "height": 32,
           "id": 3,
           "name": "PokemonTowerF1W1",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
             }
           ],
           "rotation": 0,
@@ -2589,7 +2592,13 @@
           "height": 32,
           "id": 4,
           "name": "PokemonTowerF1Warp1",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -2599,11 +2608,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "PokemonTowerF1W1Out"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -2617,16 +2621,17 @@
           "height": 32,
           "id": 5,
           "name": "PokemonTowerF1W2",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
             }
           ],
           "rotation": 0,
@@ -2640,7 +2645,13 @@
           "height": 32,
           "id": 6,
           "name": "PokemonTowerF1Warp2",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -2650,11 +2661,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "PokemonTowerF1W2Out"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -2668,16 +2674,17 @@
           "height": 32,
           "id": 7,
           "name": "PokemonTowerF1W3",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "left"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "left"
             }
           ],
           "rotation": 0,
@@ -2691,7 +2698,13 @@
           "height": 32,
           "id": 8,
           "name": "PokemonTowerF1Warp3",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -2701,11 +2714,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "PokemonTowerF2W1"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -2719,17 +2727,8 @@
           "height": 32,
           "id": 9,
           "name": "PokemonTowerF1WorkerF",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "psychic_f"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "POK{e}MON TOWER was erected in the\nmemory of POK{e}MON that died."
-            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -2739,6 +2738,16 @@
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "psychic_f"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "POK{e}MON TOWER was erected in the\nmemory of POK{e}MON that died."
             }
           ],
           "rotation": 0,
@@ -2752,17 +2761,8 @@
           "height": 32,
           "id": 10,
           "name": "PokemonTowerF1Channeler",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "psychic_f"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "I am a CHANNELER.\n\nThere are spirits up to mischief.\nI sense them high in the TOWER."
-            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -2772,6 +2772,16 @@
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "psychic_f"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "I am a CHANNELER.\n\nThere are spirits up to mischief.\nI sense them high in the TOWER."
             }
           ],
           "rotation": 0,
@@ -2785,17 +2795,8 @@
           "height": 32,
           "id": 11,
           "name": "PokemonTowerF1Woman2",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "psychic_f"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "My GROWLITHE\u2026\nWhy did you die?"
-            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -2805,6 +2806,16 @@
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "psychic_f"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "My GROWLITHE\u2026\nWhy did you die?"
             }
           ],
           "rotation": 0,
@@ -2818,16 +2829,12 @@
           "height": 32,
           "id": 12,
           "name": "PokemonTowerF1Woman3",
+          "opacity": 1,
           "properties": [
             {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "lass"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "Did you come to pay respects?\n\nBless your POK{e}MON-loving heart,\ngirl."
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
             },
             {
               "name": "move",
@@ -2845,9 +2852,14 @@
               "value": 1800
             },
             {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "lass"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Did you come to pay respects?\n\nBless your POK{e}MON-loving heart,\ngirl."
             }
           ],
           "rotation": 0,
@@ -2861,16 +2873,12 @@
           "height": 32,
           "id": 13,
           "name": "PokemonTowerF1BaldingMan",
+          "opacity": 1,
           "properties": [
             {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "gentleman"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "I came to pray for my dearly\ndeparted CLEFAIRY.\n\nSniff!\nI'm awash in tears\u2026"
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
             },
             {
               "name": "move",
@@ -2888,9 +2896,14 @@
               "value": 1800
             },
             {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "gentleman"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "I came to pray for my dearly\ndeparted CLEFAIRY.\n\nSniff!\nI'm awash in tears\u2026"
             }
           ],
           "rotation": 0,
@@ -2955,6 +2968,11 @@
   "nextobjectid": 14,
   "properties": [
     {
+      "name": "frlg-gen",
+      "type": "bool",
+      "value": true
+    },
+    {
       "name": "map-settings",
       "propertytype": "map-settings",
       "type": "class",
@@ -2964,11 +2982,6 @@
         "can_run": false,
         "can_see": true
       }
-    },
-    {
-      "name": "frlg-gen",
-      "type": "bool",
-      "value": true
     }
   ]
 }

@@ -1864,16 +1864,17 @@
           "height": 32,
           "id": 3,
           "name": "SilphCoF10W0",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "down"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "down"
             }
           ],
           "rotation": 0,
@@ -1887,7 +1888,13 @@
           "height": 32,
           "id": 4,
           "name": "SilphCoF10Warp0",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -1897,11 +1904,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "SilphCoF11W0"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -1915,16 +1917,17 @@
           "height": 32,
           "id": 5,
           "name": "SilphCoF10W1",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "down"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "down"
             }
           ],
           "rotation": 0,
@@ -1938,7 +1941,13 @@
           "height": 32,
           "id": 6,
           "name": "SilphCoF10Warp1",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -1948,11 +1957,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "SilphCoF4W3"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -1966,16 +1970,17 @@
           "height": 32,
           "id": 7,
           "name": "SilphCoF10W2",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "down"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "down"
             }
           ],
           "rotation": 0,
@@ -1989,7 +1994,13 @@
           "height": 32,
           "id": 8,
           "name": "SilphCoF10Warp2",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -1999,11 +2010,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "SilphCoF4W5"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -2017,16 +2023,17 @@
           "height": 32,
           "id": 9,
           "name": "SilphCoF10W3",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "down"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "down"
             }
           ],
           "rotation": 0,
@@ -2040,7 +2047,13 @@
           "height": 32,
           "id": 10,
           "name": "SilphCoF10Warp3",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -2050,11 +2063,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "SilphCoF9W3"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -2068,16 +2076,17 @@
           "height": 32,
           "id": 11,
           "name": "SilphCoF10W4",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "down"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "down"
             }
           ],
           "rotation": 0,
@@ -2091,7 +2100,13 @@
           "height": 32,
           "id": 12,
           "name": "SilphCoF10Warp4",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -2101,11 +2116,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "SilphCoF4W4"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -2119,16 +2129,17 @@
           "height": 32,
           "id": 13,
           "name": "SilphCoF10W5",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "down"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "down"
             }
           ],
           "rotation": 0,
@@ -2142,7 +2153,13 @@
           "height": 32,
           "id": 14,
           "name": "SilphCoF10Warp5",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -2152,11 +2169,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "SilphCoElevatorW0"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -2170,16 +2182,17 @@
           "height": 32,
           "id": 15,
           "name": "SilphCoF10Carbos",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "item",
-              "type": "string",
-              "value": "carbos"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "item",
+              "type": "string",
+              "value": "carbos"
             }
           ],
           "rotation": 0,
@@ -2193,16 +2206,17 @@
           "height": 32,
           "id": 16,
           "name": "SilphCoF10UltraBall",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "item",
-              "type": "string",
-              "value": "ultra_ball"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "item",
+              "type": "string",
+              "value": "ultra_ball"
             }
           ],
           "rotation": 0,
@@ -2216,16 +2230,17 @@
           "height": 32,
           "id": 17,
           "name": "SilphCoF10RareCandy",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "item",
-              "type": "string",
-              "value": "rare_candy"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "item",
+              "type": "string",
+              "value": "rare_candy"
             }
           ],
           "rotation": 0,
@@ -2239,7 +2254,13 @@
           "height": 32,
           "id": 18,
           "name": "SilphCoF10HiddenHpUp",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "hidden",
               "type": "bool",
@@ -2249,11 +2270,6 @@
               "name": "item",
               "type": "string",
               "value": "hp_up"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -2267,17 +2283,8 @@
           "height": 32,
           "id": 19,
           "name": "SilphCoF10WorkerF",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "psychic_f"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "Waaaaa!\nI'm scared!"
-            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -2287,6 +2294,16 @@
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "psychic_f"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Waaaaa!\nI'm scared!"
             }
           ],
           "rotation": 0,
@@ -2300,16 +2317,17 @@
           "height": 32,
           "id": 20,
           "name": "SilphCoF10Sign",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "SILPH CO. HEAD OFFICE\n10F"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "SILPH CO. HEAD OFFICE\n10F"
             }
           ],
           "rotation": 0,
@@ -2374,6 +2392,11 @@
   "nextobjectid": 21,
   "properties": [
     {
+      "name": "frlg-gen",
+      "type": "bool",
+      "value": true
+    },
+    {
       "name": "map-settings",
       "propertytype": "map-settings",
       "type": "class",
@@ -2383,11 +2406,6 @@
         "can_run": true,
         "can_see": true
       }
-    },
-    {
-      "name": "frlg-gen",
-      "type": "bool",
-      "value": true
     }
   ]
 }

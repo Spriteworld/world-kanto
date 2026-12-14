@@ -2595,17 +2595,8 @@
           "height": 32,
           "id": 10,
           "name": "FushsiaGymGymGuy",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "fat_man"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "Yo!\nChamp in the making!\n\nFUCHSIA GYM is a tricked-up place.\nIt's riddled with invisible walls!\n\nKOGA might appear close, but he's\nblocked off.\n\nYou have to find gaps in the walls\nto reach him."
-            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -2615,6 +2606,16 @@
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "fat_man"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Yo!\nChamp in the making!\n\nFUCHSIA GYM is a tricked-up place.\nIt's riddled with invisible walls!\n\nKOGA might appear close, but he's\nblocked off.\n\nYou have to find gaps in the walls\nto reach him."
             }
           ],
           "rotation": 0,
@@ -2628,16 +2629,17 @@
           "height": 32,
           "id": 11,
           "name": "FushsiaGymSign",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "FUCHSIA POK{e}MON GYM\nLEADER: KOGA\n\nWINNING TRAINERS:\n{rival}"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "FUCHSIA POK{e}MON GYM\nLEADER: KOGA\n\nWINNING TRAINERS:\n{rival}"
             }
           ],
           "rotation": 0,
@@ -2651,16 +2653,17 @@
           "height": 32,
           "id": 12,
           "name": "FushsiaGymSign2",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "FUCHSIA POK{e}MON GYM\nLEADER: KOGA\n\nWINNING TRAINERS:\n{rival}"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "FUCHSIA POK{e}MON GYM\nLEADER: KOGA\n\nWINNING TRAINERS:\n{rival}"
             }
           ],
           "rotation": 0,

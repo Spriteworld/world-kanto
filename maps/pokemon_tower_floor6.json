@@ -2720,16 +2720,17 @@
           "height": 32,
           "id": 4,
           "name": "PokemonTowerF6W0",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "right"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "right"
             }
           ],
           "rotation": 0,
@@ -2743,7 +2744,13 @@
           "height": 32,
           "id": 5,
           "name": "PokemonTowerF6Warp0",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -2753,11 +2760,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "PokemonTowerF7W0"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -2771,16 +2773,17 @@
           "height": 32,
           "id": 6,
           "name": "PokemonTowerF6W1",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "left"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "left"
             }
           ],
           "rotation": 0,
@@ -2794,7 +2797,13 @@
           "height": 32,
           "id": 7,
           "name": "PokemonTowerF6Warp1",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -2804,11 +2813,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "PokemonTowerF5W1"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -2822,16 +2826,17 @@
           "height": 32,
           "id": 8,
           "name": "PokemonTowerF6RareCandy",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "item",
-              "type": "string",
-              "value": "rare_candy"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "item",
+              "type": "string",
+              "value": "rare_candy"
             }
           ],
           "rotation": 0,
@@ -2845,16 +2850,17 @@
           "height": 32,
           "id": 9,
           "name": "PokemonTowerF6XAccuracy",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "item",
-              "type": "string",
-              "value": "x_accuracy"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "item",
+              "type": "string",
+              "value": "x_accuracy"
             }
           ],
           "rotation": 0,
@@ -2919,6 +2925,11 @@
   "nextobjectid": 10,
   "properties": [
     {
+      "name": "frlg-gen",
+      "type": "bool",
+      "value": true
+    },
+    {
       "name": "map-settings",
       "propertytype": "map-settings",
       "type": "class",
@@ -2970,11 +2981,6 @@
         ],
         "isCave": true
       }
-    },
-    {
-      "name": "frlg-gen",
-      "type": "bool",
-      "value": true
     }
   ]
 }

@@ -188,6 +188,12 @@ export default {
     'has_soulbadge', 'has_marshbadge', 'has_volcanobadge', 'has_earthbadge',
   ],
 
+  /**
+   * The quest system (docs/Quests.md): the QUEST LOG, the pause-screen quest tracker, quest banners and every
+   * quest in worlds/kanto/quests.js. false keeps only the story quests, running silently behind the story scripts.
+   */
+  quests: true,
+
   /** Maximum money the player can hold. Gains are clamped to this ceiling. */
   maxMoney: 999_999,
 

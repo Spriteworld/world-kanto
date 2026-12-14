@@ -565,16 +565,17 @@
           "height": 32,
           "id": 1,
           "name": "ViridianCitySchoolW0",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
             }
           ],
           "rotation": 0,
@@ -588,7 +589,13 @@
           "height": 32,
           "id": 2,
           "name": "ViridianCitySchoolWarp0",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -598,11 +605,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "ViridianCitySchoolW0Out"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -616,16 +618,17 @@
           "height": 32,
           "id": 3,
           "name": "ViridianCitySchoolW1",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
             }
           ],
           "rotation": 0,
@@ -639,7 +642,13 @@
           "height": 32,
           "id": 4,
           "name": "ViridianCitySchoolWarp1",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -649,11 +658,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "ViridianCitySchoolW1Out"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -667,16 +671,17 @@
           "height": 32,
           "id": 5,
           "name": "ViridianCitySchoolW2",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "up"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
             }
           ],
           "rotation": 0,
@@ -690,7 +695,13 @@
           "height": 32,
           "id": 6,
           "name": "ViridianCitySchoolWarp2",
+          "opacity": 1,
           "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "warp",
               "type": "string",
@@ -700,11 +711,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "ViridianCitySchoolW2Out"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
             }
           ],
           "rotation": 0,
@@ -718,17 +724,8 @@
           "height": 32,
           "id": 7,
           "name": "ViridianCitySchoolWoman2",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "psychic_f"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "Okay!\n\nBe sure to read what's on the\nblackboard carefully!"
-            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -738,6 +735,16 @@
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "psychic_f"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Okay!\n\nBe sure to read what's on the\nblackboard carefully!"
             }
           ],
           "rotation": 0,
@@ -751,17 +758,8 @@
           "height": 32,
           "id": 8,
           "name": "ViridianCitySchoolLass",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "lass"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "Whew! I'm trying to memorize all my\nnotes."
-            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -771,6 +769,16 @@
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "lass"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Whew! I'm trying to memorize all my\nnotes."
             }
           ],
           "rotation": 0,
@@ -784,16 +792,17 @@
           "height": 32,
           "id": 9,
           "name": "ViridianCitySchoolSign",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "POK{e}MON JOURNAL\n\nSpecial Feature: PROF. OAK,\nthe POK{e}MON Researcher!\n\nPROF. OAK reportedly lives with his\ngrandchildren DAISY and {rival}."
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "POK{e}MON JOURNAL\n\nSpecial Feature: PROF. OAK,\nthe POK{e}MON Researcher!\n\nPROF. OAK reportedly lives with his\ngrandchildren DAISY and {rival}."
             }
           ],
           "rotation": 0,
@@ -807,16 +816,17 @@
           "height": 32,
           "id": 10,
           "name": "ViridianCitySchoolSign2",
+          "opacity": 1,
           "properties": [
-            {
-              "name": "text",
-              "type": "string",
-              "value": "POK{e}MON JOURNAL\n\nSpecial Feature: PROF. OAK,\nthe POK{e}MON Researcher!\n\nPROF. OAK reportedly lives with his\ngrandchildren DAISY and {rival}."
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "POK{e}MON JOURNAL\n\nSpecial Feature: PROF. OAK,\nthe POK{e}MON Researcher!\n\nPROF. OAK reportedly lives with his\ngrandchildren DAISY and {rival}."
             }
           ],
           "rotation": 0,
@@ -881,6 +891,11 @@
   "nextobjectid": 11,
   "properties": [
     {
+      "name": "frlg-gen",
+      "type": "bool",
+      "value": true
+    },
+    {
       "name": "map-settings",
       "propertytype": "map-settings",
       "type": "class",
@@ -890,11 +905,6 @@
         "can_run": false,
         "can_see": true
       }
-    },
-    {
-      "name": "frlg-gen",
-      "type": "bool",
-      "value": true
     }
   ]
 }
