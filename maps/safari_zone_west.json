@@ -32430,7 +32430,7 @@
             {
               "name": "item",
               "type": "string",
-              "value": "TM32"
+              "value": "tm32_double_team"
             }
           ],
           "rotation": 0,

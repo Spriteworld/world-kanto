@@ -38142,7 +38142,7 @@
             {
               "name": "item",
               "type": "string",
-              "value": "pokeball"
+              "value": "poke_ball"
             }
           ],
           "rotation": 0,

@@ -1,0 +1,28 @@
+[
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "else": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "text": "You can pass here only if you have\nthe RAINBOWBADGE.\n\nYou don't have the RAINBOWBADGE\nyet.\n\nYou have to have it to get to\nthe POK{e}MON LEAGUE."
+          }
+        }
+      ],
+      "key": "has_rainbowbadge",
+      "then": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "text": "You can pass here only if you have\nthe RAINBOWBADGE.\n\nOh! That is the RAINBOWBADGE!\n\nOkay, then.\nPlease, go right ahead."
+          }
+        }
+      ],
+      "value": "true"
+    }
+  }
+]

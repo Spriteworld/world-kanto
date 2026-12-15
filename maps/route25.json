@@ -16001,7 +16001,7 @@
             {
               "name": "item",
               "type": "string",
-              "value": "TM43"
+              "value": "tm43_secret_power"
             }
           ],
           "rotation": 0,

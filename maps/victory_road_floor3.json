@@ -20618,7 +20618,7 @@
             {
               "name": "item",
               "type": "string",
-              "value": "TM50"
+              "value": "tm50_overheat"
             }
           ],
           "rotation": 0,
@@ -20650,6 +20650,7 @@
         "can_escape": true,
         "can_run": true,
         "can_see": true,
+        "encounter-rate": 7,
         "encounter-table": [
           {
             "propertytype": "encounterTable",

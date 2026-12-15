@@ -4800,7 +4800,7 @@
             {
               "name": "item",
               "type": "string",
-              "value": "TM01"
+              "value": "tm01_focus_punch"
             }
           ],
           "rotation": 0,

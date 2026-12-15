@@ -1,0 +1,41 @@
+[
+  {
+    "propertytype": "cmd-look-npc",
+    "type": "class",
+    "value": {
+      "direction": "left",
+      "target": "Route22NorthEntranceBoulderBadgeGuard"
+    }
+  },
+  {
+    "propertytype": "cmd-text",
+    "type": "class",
+    "value": {
+      "text": "Only truly skilled TRAINERS are\nallowed through.\n\nYou don't have the BOULDERBADGE\nyet!"
+    }
+  },
+  {
+    "propertytype": "cmd-text",
+    "type": "class",
+    "value": {
+      "text": "Rules are rules.\nI can't let you pass."
+    }
+  },
+  {
+    "propertytype": "cmd-knockback",
+    "type": "class",
+    "value": {
+      "direction": "down",
+      "target": "player",
+      "tiles": 1
+    }
+  },
+  {
+    "propertytype": "cmd-look-npc",
+    "type": "class",
+    "value": {
+      "direction": "down",
+      "target": "Route22NorthEntranceBoulderBadgeGuard"
+    }
+  }
+]

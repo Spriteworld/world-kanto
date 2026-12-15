@@ -1,0 +1,18 @@
+[
+  {
+    "propertytype": "cmd-text",
+    "type": "class",
+    "value": {
+      "text": "VIRIDIAN GYM's doors are locked..."
+    }
+  },
+  {
+    "propertytype": "cmd-knockback",
+    "type": "class",
+    "value": {
+      "direction": "away_from_player",
+      "target": "player",
+      "tiles": 1
+    }
+  }
+]

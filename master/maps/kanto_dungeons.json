@@ -4492,7 +4492,7 @@
                         {
                          "name":"item",
                          "type":"string",
-                         "value":"pokeball"
+                         "value":"poke_ball"
                         }],
                  "rotation":0,
                  "type":"item",
@@ -5648,9 +5648,22 @@
                          "value":"scientist"
                         }, 
                         {
+                         "name":"post-defeat-script",
+                         "type":"list",
+                         "value":[
+                                {
+                                 "propertytype":"cmd-text",
+                                 "type":"class",
+                                 "value":
+                                    {
+                                     "text":"We'll each take a fossil!\nNo being greedy!"
+                                    }
+                                }]
+                        }, 
+                        {
                          "name":"seen-radius",
                          "type":"int",
-                         "value":0
+                         "value":1
                         }, 
                         {
                          "name":"text-defeated",
@@ -5710,6 +5723,240 @@
                  "width":32,
                  "x":5248,
                  "y":15072
+                }, 
+                {
+                 "height":32,
+                 "id":2098,
+                 "name":"MtMoonBF2DomeFossil",
+                 "opacity":1,
+                 "properties":[
+                        {
+                         "name":"facing-direction",
+                         "type":"string",
+                         "value":"down"
+                        }, 
+                        {
+                         "name":"only_if",
+                         "propertytype":"only-if",
+                         "type":"class",
+                         "value":
+                            {
+                             "key":"got_fossil_from_mt_moon",
+                             "value":[
+                                    {
+                                     "type":"string",
+                                     "value":"false"
+                                    }]
+                            }
+                        }, 
+                        {
+                         "name":"overworld-texture",
+                         "type":"string",
+                         "value":"pokeball"
+                        }, 
+                        {
+                         "name":"script",
+                         "type":"list",
+                         "value":[
+                                {
+                                 "propertytype":"cmd-yes_no",
+                                 "type":"class",
+                                 "value":
+                                    {
+                                     "no":[],
+                                     "text":"Do you want the DOME FOSSIL?",
+                                     "yes":[
+                                            {
+                                             "propertytype":"cmd-remove_npc",
+                                             "type":"class",
+                                             "value":
+                                                {
+                                                 "name":"MtMoonBF2DomeFossil"
+                                                }
+                                            }, 
+                                            {
+                                             "propertytype":"cmd-give_item",
+                                             "type":"class",
+                                             "value":
+                                                {
+                                                 "item":"dome_fossil"
+                                                }
+                                            }, 
+                                            {
+                                             "propertytype":"cmd-move_npc",
+                                             "type":"class",
+                                             "value":
+                                                {
+                                                 "character":"trainer_MtMoonBF2Miguel",
+                                                 "x":14,
+                                                 "y":8
+                                                }
+                                            }, 
+                                            {
+                                             "propertytype":"cmd-text",
+                                             "type":"class",
+                                             "value":
+                                                {
+                                                 "text":"All right.\nThen this fossil is mine!"
+                                                }
+                                            }, 
+                                            {
+                                             "propertytype":"cmd-remove_npc",
+                                             "type":"class",
+                                             "value":
+                                                {
+                                                 "name":"MtMoonBF2HelixFossil"
+                                                }
+                                            }, 
+                                            {
+                                             "propertytype":"cmd-set_flag",
+                                             "type":"class",
+                                             "value":
+                                                {
+                                                 "key":"got_fossil_from_mt_moon",
+                                                 "value":true
+                                                }
+                                            }, 
+                                            {
+                                             "propertytype":"cmd-set_flag",
+                                             "type":"class",
+                                             "value":
+                                                {
+                                                 "key":"got_dome_fossil",
+                                                 "value":true
+                                                }
+                                            }]
+                                    }
+                                }]
+                        }, 
+                        {
+                         "name":"script-repeatable",
+                         "type":"bool",
+                         "value":true
+                        }],
+                 "rotation":0,
+                 "type":"npc",
+                 "visible":true,
+                 "width":32,
+                 "x":5248,
+                 "y":14944
+                }, 
+                {
+                 "height":32,
+                 "id":2099,
+                 "name":"MtMoonBF2HelixFossil",
+                 "opacity":1,
+                 "properties":[
+                        {
+                         "name":"facing-direction",
+                         "type":"string",
+                         "value":"down"
+                        }, 
+                        {
+                         "name":"only_if",
+                         "propertytype":"only-if",
+                         "type":"class",
+                         "value":
+                            {
+                             "key":"got_fossil_from_mt_moon",
+                             "value":[
+                                    {
+                                     "type":"string",
+                                     "value":"false"
+                                    }]
+                            }
+                        }, 
+                        {
+                         "name":"overworld-texture",
+                         "type":"string",
+                         "value":"pokeball"
+                        }, 
+                        {
+                         "name":"script",
+                         "type":"list",
+                         "value":[
+                                {
+                                 "propertytype":"cmd-yes_no",
+                                 "type":"class",
+                                 "value":
+                                    {
+                                     "no":[],
+                                     "text":"Do you want the HELIX FOSSIL?",
+                                     "yes":[
+                                            {
+                                             "propertytype":"cmd-remove_npc",
+                                             "type":"class",
+                                             "value":
+                                                {
+                                                 "name":"MtMoonBF2HelixFossil"
+                                                }
+                                            }, 
+                                            {
+                                             "propertytype":"cmd-give_item",
+                                             "type":"class",
+                                             "value":
+                                                {
+                                                 "item":"helix_fossil"
+                                                }
+                                            }, 
+                                            {
+                                             "propertytype":"cmd-move_npc",
+                                             "type":"class",
+                                             "value":
+                                                {
+                                                 "character":"trainer_MtMoonBF2Miguel",
+                                                 "x":13,
+                                                 "y":8
+                                                }
+                                            }, 
+                                            {
+                                             "propertytype":"cmd-text",
+                                             "type":"class",
+                                             "value":
+                                                {
+                                                 "text":"All right.\nThen this fossil is mine!"
+                                                }
+                                            }, 
+                                            {
+                                             "propertytype":"cmd-remove_npc",
+                                             "type":"class",
+                                             "value":
+                                                {
+                                                 "name":"MtMoonBF2DomeFossil"
+                                                }
+                                            }, 
+                                            {
+                                             "propertytype":"cmd-set_flag",
+                                             "type":"class",
+                                             "value":
+                                                {
+                                                 "key":"got_fossil_from_mt_moon",
+                                                 "value":true
+                                                }
+                                            }, 
+                                            {
+                                             "propertytype":"cmd-set_flag",
+                                             "type":"class",
+                                             "value":
+                                                {
+                                                 "key":"got_helix_fossil",
+                                                 "value":true
+                                                }
+                                            }]
+                                    }
+                                }]
+                        }, 
+                        {
+                         "name":"script-repeatable",
+                         "type":"bool",
+                         "value":true
+                        }],
+                 "rotation":0,
+                 "type":"npc",
+                 "visible":true,
+                 "width":32,
+                 "x":5280,
+                 "y":14944
                 }, 
                 {
                  "height":32,
@@ -10227,7 +10474,7 @@
                         {
                          "name":"item",
                          "type":"string",
-                         "value":"TM09"
+                         "value":"tm09_bullet_seed"
                         }],
                  "rotation":0,
                  "type":"item",
@@ -11145,7 +11392,7 @@
                         {
                          "name":"item",
                          "type":"string",
-                         "value":"TM46"
+                         "value":"tm46_thief"
                         }],
                  "rotation":0,
                  "type":"item",
@@ -13292,7 +13539,7 @@
                         {
                          "name":"item",
                          "type":"string",
-                         "value":"TM31"
+                         "value":"tm31_brick_break"
                         }],
                  "rotation":0,
                  "type":"item",
@@ -13973,7 +14220,7 @@
                         {
                          "name":"item",
                          "type":"string",
-                         "value":"TM44"
+                         "value":"tm44_rest"
                         }],
                  "rotation":0,
                  "type":"item",
@@ -14677,7 +14924,7 @@
                         {
                          "name":"item",
                          "type":"string",
-                         "value":"TM02"
+                         "value":"tm02_dragon_claw"
                         }],
                  "rotation":0,
                  "type":"item",
@@ -15149,7 +15396,8 @@
                  "width":32,
                  "x":4672,
                  "y":13984
-                }, 
+                },
+            
                 {
                  "height":32,
                  "id":1729,
@@ -15200,8 +15448,7 @@
                  "width":32,
                  "x":4256,
                  "y":14176
-                },
-            
+                }, 
                 {
                  "height":32,
                  "id":1731,
@@ -15239,7 +15486,7 @@
                         {
                          "name":"item",
                          "type":"string",
-                         "value":"TM07"
+                         "value":"tm07_hail"
                         }],
                  "rotation":0,
                  "type":"item",
@@ -15285,7 +15532,7 @@
                         {
                          "name":"item",
                          "type":"string",
-                         "value":"TM37"
+                         "value":"tm37_sandstorm"
                         }],
                  "rotation":0,
                  "type":"item",
@@ -15586,7 +15833,7 @@
                         {
                          "name":"item",
                          "type":"string",
-                         "value":"TM50"
+                         "value":"tm50_overheat"
                         }],
                  "rotation":0,
                  "type":"item",
@@ -17010,7 +17257,7 @@
                         {
                          "name":"warp-dir",
                          "type":"string",
-                         "value":"down"
+                         "value":"right"
                         }],
                  "rotation":0,
                  "type":"warpLocation",
@@ -17311,7 +17558,7 @@
                         {
                          "name":"item",
                          "type":"string",
-                         "value":"TM11"
+                         "value":"tm11_sunny_day"
                         }],
                  "rotation":0,
                  "type":"item",
@@ -18731,7 +18978,7 @@
                         {
                          "name":"item",
                          "type":"string",
-                         "value":"TM47"
+                         "value":"tm47_steel_wing"
                         }],
                  "rotation":0,
                  "type":"item",
@@ -19938,7 +20185,7 @@
                         {
                          "name":"item",
                          "type":"string",
-                         "value":"TM32"
+                         "value":"tm32_double_team"
                         }],
                  "rotation":0,
                  "type":"item",
@@ -24189,7 +24436,8 @@
                  "width":32,
                  "x":2016,
                  "y":16512
-                }, 
+                },
+            
                 {
                  "height":32,
                  "id":2045,
@@ -24275,8 +24523,7 @@
                  "width":32,
                  "x":320,
                  "y":17408
-                },
-            
+                }, 
                 {
                  "height":32,
                  "id":2047,
@@ -26232,6 +26479,7 @@
                              "can_escape":true,
                              "can_run":true,
                              "can_see":true,
+                             "encounter-rate":7,
                              "encounter-table":[
                                     {
                                      "propertytype":"encounterTable",
@@ -26317,6 +26565,7 @@
                              "can_escape":true,
                              "can_run":true,
                              "can_see":true,
+                             "encounter-rate":5,
                              "encounter-table":[
                                     {
                                      "propertytype":"encounterTable",
@@ -26369,6 +26618,7 @@
                              "can_escape":true,
                              "can_run":true,
                              "can_see":true,
+                             "encounter-rate":7,
                              "encounter-table":[
                                     {
                                      "propertytype":"encounterTable",
@@ -27234,6 +27484,7 @@
                              "can_escape":true,
                              "can_run":true,
                              "can_see":true,
+                             "encounter-rate":5,
                              "encounter-table":[
                                     {
                                      "propertytype":"encounterTable",
@@ -27327,6 +27578,7 @@
                              "can_escape":true,
                              "can_run":true,
                              "can_see":true,
+                             "encounter-rate":7,
                              "encounter-table":[
                                     {
                                      "propertytype":"encounterTable",
@@ -27456,6 +27708,7 @@
                              "can_escape":true,
                              "can_run":true,
                              "can_see":true,
+                             "encounter-rate":7,
                              "encounter-table":[
                                     {
                                      "propertytype":"encounterTable",
@@ -27596,6 +27849,7 @@
                              "can_escape":true,
                              "can_run":true,
                              "can_see":true,
+                             "encounter-rate":7,
                              "encounter-table":[
                                     {
                                      "propertytype":"encounterTable",
@@ -28737,6 +28991,7 @@
                              "can_escape":true,
                              "can_run":true,
                              "can_see":true,
+                             "encounter-rate":7,
                              "encounter-table":[
                                     {
                                      "propertytype":"encounterTable",
@@ -29003,6 +29258,7 @@
                              "can_escape":true,
                              "can_run":true,
                              "can_see":true,
+                             "encounter-rate":7,
                              "encounter-table":[
                                     {
                                      "propertytype":"encounterTable",
@@ -29155,6 +29411,7 @@
                              "can_escape":true,
                              "can_run":true,
                              "can_see":true,
+                             "encounter-rate":7,
                              "encounter-table":[
                                     {
                                      "propertytype":"encounterTable",
@@ -29421,6 +29678,7 @@
                              "can_escape":true,
                              "can_run":true,
                              "can_see":false,
+                             "encounter-rate":7,
                              "encounter-table":[
                                     {
                                      "propertytype":"encounterTable",
@@ -29517,6 +29775,7 @@
                              "can_escape":true,
                              "can_run":true,
                              "can_see":false,
+                             "encounter-rate":7,
                              "encounter-table":[
                                     {
                                      "propertytype":"encounterTable",
@@ -29636,6 +29895,7 @@
                              "can_escape":true,
                              "can_run":true,
                              "can_see":true,
+                             "encounter-rate":7,
                              "encounter-table":[
                                     {
                                      "propertytype":"encounterTable",
@@ -29710,6 +29970,7 @@
                              "can_escape":true,
                              "can_run":true,
                              "can_see":true,
+                             "encounter-rate":7,
                              "encounter-table":[
                                     {
                                      "propertytype":"encounterTable",
@@ -29806,6 +30067,7 @@
                              "can_escape":true,
                              "can_run":true,
                              "can_see":true,
+                             "encounter-rate":7,
                              "encounter-table":[
                                     {
                                      "propertytype":"encounterTable",
@@ -29902,6 +30164,7 @@
                              "can_escape":true,
                              "can_run":true,
                              "can_see":true,
+                             "encounter-rate":7,
                              "encounter-table":[
                                     {
                                      "propertytype":"encounterTable",
@@ -30145,6 +30408,7 @@
                              "can_escape":true,
                              "can_run":true,
                              "can_see":true,
+                             "encounter-rate":7,
                              "encounter-table":[
                                     {
                                      "propertytype":"encounterTable",
@@ -30363,7 +30627,7 @@
          "y":0
         }],
  "nextlayerid":10,
- "nextobjectid":2098,
+ "nextobjectid":2100,
  "orientation":"orthogonal",
  "renderorder":"right-down",
  "tiledversion":"1.12.1",

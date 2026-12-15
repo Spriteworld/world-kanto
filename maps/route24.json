@@ -7824,7 +7824,7 @@
             {
               "name": "item",
               "type": "string",
-              "value": "TM24"
+              "value": "tm24_thunderbolt"
             }
           ],
           "rotation": 0,
@@ -8483,7 +8483,7 @@
             {
               "name": "item",
               "type": "string",
-              "value": "TM45"
+              "value": "tm45_attract"
             }
           ],
           "rotation": 0,

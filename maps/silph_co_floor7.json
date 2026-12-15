@@ -4075,7 +4075,7 @@
             {
               "name": "item",
               "type": "string",
-              "value": "TM08"
+              "value": "tm08_bulk_up"
             }
           ],
           "rotation": 0,

@@ -878,22 +878,117 @@
         {
           "height": 32,
           "id": 6,
-          "name": "HeroHouseF1Sign",
+          "name": "PalletMomWhiteOut",
           "opacity": 1,
           "properties": [
             {
-              "name": "frlg-gen",
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-text",
+                  "type": "class",
+                  "value": {
+                    "text": "MOM: {player}!\nYou should take a quick rest."
+                  }
+                },
+                {
+                  "propertytype": "cmd-heal_party",
+                  "type": "class",
+                  "value": {}
+                },
+                {
+                  "propertytype": "cmd-text",
+                  "type": "class",
+                  "value": {
+                    "text": "MOM: Oh, good! You and your\nPOK{e}MON are looking great.\nTake care now!"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
               "type": "bool",
               "value": true
             },
             {
-              "name": "text",
+              "name": "trigger",
+              "propertytype": "trigger-list",
               "type": "string",
-              "value": "Oops, wrong side\u2026"
+              "value": "white_out"
             }
           ],
           "rotation": 0,
-          "type": "sign",
+          "type": "trigger",
+          "visible": true,
+          "width": 32,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "height": 32,
+          "id": 7,
+          "name": "HeroHouseF1TV",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_facing",
+                  "type": "class",
+                  "value": {
+                    "direction": "up",
+                    "else": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "text": "Oops, wrong side\u2026"
+                        }
+                      }
+                    ],
+                    "then": [
+                      {
+                        "propertytype": "cmd-if_flag",
+                        "type": "class",
+                        "value": {
+                          "else": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "text": "There's a movie on TV.\nFour boys are walking on railroad\ntracks.\n\n\u2026I better go, too."
+                              }
+                            }
+                          ],
+                          "key": "player_gender",
+                          "then": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "text": "There's a movie on TV.\nA girl with her hair in pigtails is\nwalking up a brick road.\n\n\u2026I better go, too."
+                              }
+                            }
+                          ],
+                          "value": "female"
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
           "visible": true,
           "width": 32,
           "x": 192,
@@ -908,7 +1003,7 @@
     }
   ],
   "nextlayerid": 8,
-  "nextobjectid": 7,
+  "nextobjectid": 8,
   "orientation": "orthogonal",
   "renderorder": "right-down",
   "tiledversion": "1.11.2",

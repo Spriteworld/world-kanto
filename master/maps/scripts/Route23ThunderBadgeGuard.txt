@@ -1,0 +1,28 @@
+[
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "else": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "text": "You can pass here only if you have\nthe THUNDERBADGE.\n\nYou don't have the THUNDERBADGE\nyet.\n\nYou have to have it to get to\nthe POK{e}MON LEAGUE."
+          }
+        }
+      ],
+      "key": "has_thunderbadge",
+      "then": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "text": "You can pass here only if you have\nthe THUNDERBADGE.\n\nOh! That is the THUNDERBADGE!\n\nOkay, then.\nPlease, go right ahead."
+          }
+        }
+      ],
+      "value": "true"
+    }
+  }
+]

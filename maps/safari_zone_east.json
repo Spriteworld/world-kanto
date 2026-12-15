@@ -33525,7 +33525,7 @@
             {
               "name": "warp-dir",
               "type": "string",
-              "value": "down"
+              "value": "right"
             }
           ],
           "rotation": 0,
@@ -33838,7 +33838,7 @@
             {
               "name": "item",
               "type": "string",
-              "value": "TM11"
+              "value": "tm11_sunny_day"
             }
           ],
           "rotation": 0,

@@ -1,4 +1,4 @@
-import { Items, ITEM_IDS } from '@spriteworld/data';
+import { Items, ITEM_IDS, catalogItems, getHeldItem } from '@spriteworld/data';
 
 // Kanto story items — defined in this world, not in @spriteworld/data.
 import SSTicket    from './items/SSTicket.js';
@@ -47,6 +47,8 @@ const entries = [
   { cls: Items.Calcium },
   { cls: Items.Zinc },
   { cls: Items.Carbos },
+  { cls: Items.PPUp },
+  { cls: Items.PPMax },
 
   // Balls
   { cls: Items.Pokeball },
@@ -126,7 +128,20 @@ const entries = [
 
 // Each entry is keyed at registration by its string id (instance.getId()),
 // e.g. 'potion' — see ITEM_IDS in @spriteworld/data.
-const items = entries.map(({ cls, ...overrides }) => ({ instance: new cls(), ...overrides }));
+const classItems = entries.map(({ cls, ...overrides }) => ({ instance: new cls(), ...overrides }));
+const classIds = new Set(classItems.map(e => e.instance.getId()));
+
+// Valuables found on the maps, sold for money.
+const VALUABLES = ['tiny_mushroom', 'big_mushroom', 'pearl', 'big_pearl', 'stardust', 'star_piece', 'nugget'];
+
+// The items with no class of their own come from data's Gen 3 item catalogue (data docs/items.md "Catalogue items"):
+// the TMs, the berries, the held items and the valuables.
+const catalog = catalogItems((id, entry) => !classIds.has(id) && (
+  /^tm\d\d_/.test(id) || entry.pocket === 'berries' || VALUABLES.includes(id)
+  || (entry.pocket === 'items' && getHeldItem(id, 3) !== null)
+)).map(instance => ({ instance }));
+
+const items = [...classItems, ...catalog];
 
 export default {
   items,

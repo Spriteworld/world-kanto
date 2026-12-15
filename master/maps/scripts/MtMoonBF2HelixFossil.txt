@@ -1,0 +1,65 @@
+[
+  {
+    "propertytype": "cmd-yes_no",
+    "type": "class",
+    "value": {
+      "no": [],
+      "text": "Do you want the HELIX FOSSIL?",
+      "yes": [
+        {
+          "propertytype": "cmd-remove_npc",
+          "type": "class",
+          "value": {
+            "name": "MtMoonBF2HelixFossil"
+          }
+        },
+        {
+          "propertytype": "cmd-give_item",
+          "type": "class",
+          "value": {
+            "item": "helix_fossil"
+          }
+        },
+        {
+          "propertytype": "cmd-move_npc",
+          "type": "class",
+          "value": {
+            "character": "trainer_MtMoonBF2Miguel",
+            "x": 13,
+            "y": 8
+          }
+        },
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "text": "All right.\nThen this fossil is mine!"
+          }
+        },
+        {
+          "propertytype": "cmd-remove_npc",
+          "type": "class",
+          "value": {
+            "name": "MtMoonBF2DomeFossil"
+          }
+        },
+        {
+          "propertytype": "cmd-set_flag",
+          "type": "class",
+          "value": {
+            "key": "got_fossil_from_mt_moon",
+            "value": true
+          }
+        },
+        {
+          "propertytype": "cmd-set_flag",
+          "type": "class",
+          "value": {
+            "key": "got_helix_fossil",
+            "value": true
+          }
+        }
+      ]
+    }
+  }
+]

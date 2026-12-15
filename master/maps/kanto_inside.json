@@ -3699,19 +3699,63 @@
                          "type":"list",
                          "value":[
                                 {
-                                 "propertytype":"cmd-text",
+                                 "propertytype":"cmd-yes_no",
                                  "type":"class",
                                  "value":
                                     {
-                                     "text":"Healing!"
-                                    }
-                                }, 
-                                {
-                                 "propertytype":"cmd-heal_party",
-                                 "type":"class",
-                                 "value":
-                                    {
+                                     "no":[
+                                            {
+                                             "propertytype":"cmd-text",
+                                             "type":"class",
+                                             "value":
+                                                {
+                                                 "text":"We hope to see you again!"
+                                                }
+                                            }],
+                                     "text":"Hello, and welcome to\nthe POK{e}MON CENTER.\n\nWe restore your tired POK{e}MON\nto full health.\n\nWould you like to rest your\nPOK{e}MON?",
+                                     "yes":[
+                                            {
+                                             "propertytype":"cmd-text",
+                                             "type":"class",
+                                             "value":
+                                                {
+                                                 "text":"Okay, I'll take your POK{e}MON\nfor a few seconds."
+                                                }
+                                            }, 
+                                            {
+                                             "propertytype":"cmd-heal_party",
+                                             "type":"class",
+                                             "value":
+                                                {
 
+                                                }
+                                            }, 
+                                            {
+                                             "propertytype":"cmd-set_heal_location",
+                                             "type":"class",
+                                             "value":
+                                                {
+                                                 "facing":"up",
+                                                 "x":8,
+                                                 "y":5
+                                                }
+                                            }, 
+                                            {
+                                             "propertytype":"cmd-text",
+                                             "type":"class",
+                                             "value":
+                                                {
+                                                 "text":"Thank you for waiting.\n\nWe've restored your POK{e}MON\nto full health."
+                                                }
+                                            }, 
+                                            {
+                                             "propertytype":"cmd-text",
+                                             "type":"class",
+                                             "value":
+                                                {
+                                                 "text":"We hope to see you again!"
+                                                }
+                                            }]
                                     }
                                 }]
                         }, 
@@ -3726,6 +3770,132 @@
                  "width":32,
                  "x":1600,
                  "y":128
+                }, 
+                {
+                 "height":32,
+                 "id":12861,
+                 "name":"PokemonCenterWhiteOut",
+                 "opacity":1,
+                 "properties":[
+                        {
+                         "name":"script",
+                         "type":"list",
+                         "value":[
+                                {
+                                 "propertytype":"cmd-text",
+                                 "type":"class",
+                                 "value":
+                                    {
+                                     "text":"First, you should restore your\nPOK{e}MON to full health."
+                                    }
+                                }, 
+                                {
+                                 "propertytype":"cmd-heal_party",
+                                 "type":"class",
+                                 "value":
+                                    {
+
+                                    }
+                                }, 
+                                {
+                                 "propertytype":"cmd-text",
+                                 "type":"class",
+                                 "value":
+                                    {
+                                     "text":"Your POK{e}MON have been healed\nto perfect health."
+                                    }
+                                }, 
+                                {
+                                 "propertytype":"cmd-text",
+                                 "type":"class",
+                                 "value":
+                                    {
+                                     "text":"We hope to see you again!"
+                                    }
+                                }]
+                        }, 
+                        {
+                         "name":"script-repeatable",
+                         "type":"bool",
+                         "value":true
+                        }, 
+                        {
+                         "name":"trigger",
+                         "propertytype":"trigger-list",
+                         "type":"string",
+                         "value":"white_out"
+                        }],
+                 "rotation":0,
+                 "type":"trigger",
+                 "visible":true,
+                 "width":32,
+                 "x":1344,
+                 "y":0
+                }, 
+                {
+                 "height":32,
+                 "id":12862,
+                 "name":"PokemonCenterPC",
+                 "opacity":1,
+                 "rotation":0,
+                 "type":"pokecenterComputer",
+                 "visible":true,
+                 "width":32,
+                 "x":1664,
+                 "y":128
+                }, 
+                {
+                 "height":32,
+                 "id":12863,
+                 "name":"PalletMomWhiteOut",
+                 "opacity":1,
+                 "properties":[
+                        {
+                         "name":"script",
+                         "type":"list",
+                         "value":[
+                                {
+                                 "propertytype":"cmd-text",
+                                 "type":"class",
+                                 "value":
+                                    {
+                                     "text":"MOM: {player}!\nYou should take a quick rest."
+                                    }
+                                }, 
+                                {
+                                 "propertytype":"cmd-heal_party",
+                                 "type":"class",
+                                 "value":
+                                    {
+
+                                    }
+                                }, 
+                                {
+                                 "propertytype":"cmd-text",
+                                 "type":"class",
+                                 "value":
+                                    {
+                                     "text":"MOM: Oh, good! You and your\nPOK{e}MON are looking great.\nTake care now!"
+                                    }
+                                }]
+                        }, 
+                        {
+                         "name":"script-repeatable",
+                         "type":"bool",
+                         "value":true
+                        }, 
+                        {
+                         "name":"trigger",
+                         "propertytype":"trigger-list",
+                         "type":"string",
+                         "value":"white_out"
+                        }],
+                 "rotation":0,
+                 "type":"trigger",
+                 "visible":true,
+                 "width":32,
+                 "x":0,
+                 "y":0
                 }, 
                 {
                  "height":32,
@@ -4869,7 +5039,7 @@
                         {
                          "name":"seen-radius",
                          "type":"int",
-                         "value":3
+                         "value":0
                         }, 
                         {
                          "name":"text-defeated",
@@ -5084,7 +5254,7 @@
                         {
                          "name":"seen-radius",
                          "type":"int",
-                         "value":3
+                         "value":0
                         }, 
                         {
                          "name":"text-defeated",
@@ -5378,7 +5548,7 @@
                         {
                          "name":"seen-radius",
                          "type":"int",
-                         "value":2
+                         "value":0
                         }, 
                         {
                          "name":"text-defeated",
@@ -5770,7 +5940,7 @@
                         {
                          "name":"seen-radius",
                          "type":"int",
-                         "value":2
+                         "value":0
                         }, 
                         {
                          "name":"text-defeated",
@@ -6443,7 +6613,7 @@
                         {
                          "name":"seen-radius",
                          "type":"int",
-                         "value":2
+                         "value":0
                         }, 
                         {
                          "name":"text-defeated",
@@ -7022,7 +7192,7 @@
                         {
                          "name":"seen-radius",
                          "type":"int",
-                         "value":2
+                         "value":0
                         }, 
                         {
                          "name":"text-defeated",
@@ -7648,7 +7818,7 @@
                         {
                          "name":"seen-radius",
                          "type":"int",
-                         "value":2
+                         "value":0
                         }, 
                         {
                          "name":"text-defeated",
@@ -8292,7 +8462,7 @@
                         {
                          "name":"seen-radius",
                          "type":"int",
-                         "value":2
+                         "value":0
                         }, 
                         {
                          "name":"text-defeated",
@@ -12576,7 +12746,8 @@
                  "width":32,
                  "x":480,
                  "y":11168
-                }, 
+                },
+            
                 {
                  "height":32,
                  "id":10102,
@@ -12789,8 +12960,7 @@
                  "width":32,
                  "x":1024,
                  "y":11008
-                },
-            
+                }, 
                 {
                  "height":32,
                  "id":10105,
@@ -19464,7 +19634,7 @@
                         {
                          "name":"item",
                          "type":"string",
-                         "value":"TM12"
+                         "value":"tm12_taunt"
                         }],
                  "rotation":0,
                  "type":"item",
@@ -19635,7 +19805,7 @@
                         {
                          "name":"item",
                          "type":"string",
-                         "value":"TM21"
+                         "value":"tm21_frustration"
                         }],
                  "rotation":0,
                  "type":"item",
@@ -19862,7 +20032,7 @@
                         {
                          "name":"item",
                          "type":"string",
-                         "value":"TM49"
+                         "value":"tm49_snatch"
                         }],
                  "rotation":0,
                  "type":"item",
@@ -20138,7 +20308,8 @@
                  "width":32,
                  "x":1184,
                  "y":8320
-                }, 
+                },
+            
                 {
                  "height":32,
                  "id":11628,
@@ -20217,8 +20388,7 @@
                  "width":32,
                  "x":1216,
                  "y":8352
-                },
-            
+                }, 
                 {
                  "height":32,
                  "id":11631,
@@ -21707,7 +21877,7 @@
                         {
                          "name":"item",
                          "type":"string",
-                         "value":"TM41"
+                         "value":"tm41_torment"
                         }],
                  "rotation":0,
                  "type":"item",
@@ -22138,7 +22308,7 @@
                         {
                          "name":"item",
                          "type":"string",
-                         "value":"TM01"
+                         "value":"tm01_focus_punch"
                         }],
                  "rotation":0,
                  "type":"item",
@@ -22898,7 +23068,7 @@
                         {
                          "name":"item",
                          "type":"string",
-                         "value":"TM08"
+                         "value":"tm08_bulk_up"
                         }],
                  "rotation":0,
                  "type":"item",
@@ -24209,7 +24379,8 @@
                  "width":32,
                  "x":4416,
                  "y":9344
-                }, 
+                },
+            
                 {
                  "height":32,
                  "id":11798,
@@ -24283,8 +24454,7 @@
                  "width":32,
                  "x":3360,
                  "y":14048
-                },
-            
+                }, 
                 {
                  "height":32,
                  "id":11802,
@@ -25786,7 +25956,7 @@
                         {
                          "name":"item",
                          "type":"string",
-                         "value":"TM22"
+                         "value":"tm22_solar_beam"
                         }],
                  "rotation":0,
                  "type":"item",
@@ -25809,7 +25979,7 @@
                         {
                          "name":"item",
                          "type":"string",
-                         "value":"TM14"
+                         "value":"tm14_blizzard"
                         }],
                  "rotation":0,
                  "type":"item",
@@ -26671,7 +26841,7 @@
                         {
                          "name":"warp-dir",
                          "type":"string",
-                         "value":"down"
+                         "value":"up"
                         }],
                  "rotation":0,
                  "type":"warpLocation",
@@ -26773,7 +26943,7 @@
                         {
                          "name":"warp-dir",
                          "type":"string",
-                         "value":"down"
+                         "value":"up"
                         }],
                  "rotation":0,
                  "type":"warpLocation",
@@ -26875,7 +27045,7 @@
                         {
                          "name":"warp-dir",
                          "type":"string",
-                         "value":"down"
+                         "value":"up"
                         }],
                  "rotation":0,
                  "type":"warpLocation",
@@ -28245,7 +28415,8 @@
                  "width":32,
                  "x":2176,
                  "y":4480
-                }, 
+                },
+            
                 {
                  "height":32,
                  "id":11982,
@@ -28324,8 +28495,7 @@
                  "width":32,
                  "x":2208,
                  "y":4480
-                },
-            
+                }, 
                 {
                  "height":32,
                  "id":11985,
@@ -28516,7 +28686,7 @@
                         {
                          "name":"item",
                          "type":"string",
-                         "value":"TM17"
+                         "value":"tm17_protect"
                         }],
                  "rotation":0,
                  "type":"item",
@@ -28539,7 +28709,7 @@
                         {
                          "name":"item",
                          "type":"string",
-                         "value":"TM25"
+                         "value":"tm25_thunder"
                         }],
                  "rotation":0,
                  "type":"item",
@@ -32321,7 +32491,8 @@
                  "width":32,
                  "x":1632,
                  "y":11296
-                }, 
+                },
+            
                 {
                  "height":32,
                  "id":12165,
@@ -32395,8 +32566,7 @@
                  "width":32,
                  "x":1088,
                  "y":5888
-                },
-            
+                }, 
                 {
                  "height":32,
                  "id":12169,
@@ -36407,7 +36577,8 @@
                  "width":32,
                  "x":320,
                  "y":13024
-                }, 
+                },
+            
                 {
                  "height":32,
                  "id":12349,
@@ -36486,8 +36657,7 @@
                  "width":32,
                  "x":736,
                  "y":13344
-                },
-            
+                }, 
                 {
                  "height":32,
                  "id":12353,
@@ -40493,7 +40663,8 @@
                  "width":32,
                  "x":1216,
                  "y":12832
-                }, 
+                },
+            
                 {
                  "height":32,
                  "id":12538,
@@ -40512,6 +40683,150 @@
                         }],
                  "rotation":0,
                  "type":"warpLocation",
+                 "visible":true,
+                 "width":32,
+                 "x":4128,
+                 "y":11296
+                }, 
+                {
+                 "height":32,
+                 "id":12864,
+                 "name":"Route22NorthEntranceBoulderBadgeGuard",
+                 "opacity":1,
+                 "properties":[
+                        {
+                         "name":"facing-direction",
+                         "type":"string",
+                         "value":"down"
+                        }, 
+                        {
+                         "name":"overworld-texture",
+                         "type":"string",
+                         "value":"police_man"
+                        }, 
+                        {
+                         "name":"script",
+                         "type":"list",
+                         "value":[
+                                {
+                                 "propertytype":"cmd-if_flag",
+                                 "type":"class",
+                                 "value":
+                                    {
+                                     "else":[
+                                            {
+                                             "propertytype":"cmd-text",
+                                             "type":"class",
+                                             "value":
+                                                {
+                                                 "text":"Only truly skilled TRAINERS are\nallowed through.\n\nYou don't have the BOULDERBADGE\nyet!"
+                                                }
+                                            }, 
+                                            {
+                                             "propertytype":"cmd-text",
+                                             "type":"class",
+                                             "value":
+                                                {
+                                                 "text":"Rules are rules.\nI can't let you pass."
+                                                }
+                                            }],
+                                     "key":"has_boulderbadge",
+                                     "then":[
+                                            {
+                                             "propertytype":"cmd-text",
+                                             "type":"class",
+                                             "value":
+                                                {
+                                                 "text":"Oh! That is the BOULDERBADGE!\nGo right ahead."
+                                                }
+                                            }],
+                                     "value":"true"
+                                    }
+                                }]
+                        }],
+                 "rotation":0,
+                 "type":"npc",
+                 "visible":true,
+                 "width":32,
+                 "x":4160,
+                 "y":11296
+                }, 
+                {
+                 "height":32,
+                 "id":12865,
+                 "name":"Route22NorthEntranceBoulderBadgeGuardTrigger0",
+                 "opacity":1,
+                 "properties":[
+                        {
+                         "name":"only_if",
+                         "propertytype":"only-if",
+                         "type":"class",
+                         "value":
+                            {
+                             "key":"has_boulderbadge",
+                             "value":[
+                                    {
+                                     "type":"string",
+                                     "value":"false"
+                                    }]
+                            }
+                        }, 
+                        {
+                         "name":"script",
+                         "type":"list",
+                         "value":[
+                                {
+                                 "propertytype":"cmd-look-npc",
+                                 "type":"class",
+                                 "value":
+                                    {
+                                     "direction":"left",
+                                     "target":"Route22NorthEntranceBoulderBadgeGuard"
+                                    }
+                                }, 
+                                {
+                                 "propertytype":"cmd-text",
+                                 "type":"class",
+                                 "value":
+                                    {
+                                     "text":"Only truly skilled TRAINERS are\nallowed through.\n\nYou don't have the BOULDERBADGE\nyet!"
+                                    }
+                                }, 
+                                {
+                                 "propertytype":"cmd-text",
+                                 "type":"class",
+                                 "value":
+                                    {
+                                     "text":"Rules are rules.\nI can't let you pass."
+                                    }
+                                }, 
+                                {
+                                 "propertytype":"cmd-knockback",
+                                 "type":"class",
+                                 "value":
+                                    {
+                                     "direction":"down",
+                                     "target":"player",
+                                     "tiles":1
+                                    }
+                                }, 
+                                {
+                                 "propertytype":"cmd-look-npc",
+                                 "type":"class",
+                                 "value":
+                                    {
+                                     "direction":"down",
+                                     "target":"Route22NorthEntranceBoulderBadgeGuard"
+                                    }
+                                }]
+                        }, 
+                        {
+                         "name":"trigger",
+                         "type":"string",
+                         "value":"enter"
+                        }],
+                 "rotation":0,
+                 "type":"trigger",
                  "visible":true,
                  "width":32,
                  "x":4128,
@@ -40567,8 +40882,7 @@
                  "width":32,
                  "x":4096,
                  "y":11520
-                },
-            
+                }, 
                 {
                  "height":32,
                  "id":12541,
@@ -45484,7 +45798,8 @@
                  "width":32,
                  "x":1024,
                  "y":11264
-                }, 
+                },
+            
                 {
                  "height":32,
                  "id":12700,
@@ -45649,8 +45964,7 @@
                  "width":32,
                  "x":1088,
                  "y":5792
-                },
-            
+                }, 
                 {
                  "height":32,
                  "id":12705,
@@ -49239,21 +49553,66 @@
                 {
                  "height":32,
                  "id":12820,
-                 "name":"HeroHouseF1Sign",
+                 "name":"HeroHouseF1TV",
                  "opacity":1,
                  "properties":[
                         {
-                         "name":"frlg-gen",
-                         "type":"bool",
-                         "value":true
+                         "name":"script",
+                         "type":"list",
+                         "value":[
+                                {
+                                 "propertytype":"cmd-if_facing",
+                                 "type":"class",
+                                 "value":
+                                    {
+                                     "direction":"up",
+                                     "else":[
+                                            {
+                                             "propertytype":"cmd-text",
+                                             "type":"class",
+                                             "value":
+                                                {
+                                                 "text":"Oops, wrong side\u2026"
+                                                }
+                                            }],
+                                     "then":[
+                                            {
+                                             "propertytype":"cmd-if_flag",
+                                             "type":"class",
+                                             "value":
+                                                {
+                                                 "else":[
+                                                        {
+                                                         "propertytype":"cmd-text",
+                                                         "type":"class",
+                                                         "value":
+                                                            {
+                                                             "text":"There's a movie on TV.\nFour boys are walking on railroad\ntracks.\n\n\u2026I better go, too."
+                                                            }
+                                                        }],
+                                                 "key":"player_gender",
+                                                 "then":[
+                                                        {
+                                                         "propertytype":"cmd-text",
+                                                         "type":"class",
+                                                         "value":
+                                                            {
+                                                             "text":"There's a movie on TV.\nA girl with her hair in pigtails is\nwalking up a brick road.\n\n\u2026I better go, too."
+                                                            }
+                                                        }],
+                                                 "value":"female"
+                                                }
+                                            }]
+                                    }
+                                }]
                         }, 
                         {
-                         "name":"text",
-                         "type":"string",
-                         "value":"Oops, wrong side\u2026"
+                         "name":"script-repeatable",
+                         "type":"bool",
+                         "value":true
                         }],
                  "rotation":0,
-                 "type":"sign",
+                 "type":"trigger",
                  "visible":true,
                  "width":32,
                  "x":192,
@@ -50270,7 +50629,8 @@
                  "width":32,
                  "x":2752,
                  "y":992
-                }, 
+                },
+            
                 {
                  "height":32,
                  "id":12860,
@@ -53207,6 +53567,7 @@
                              "can_escape":true,
                              "can_run":true,
                              "can_see":true,
+                             "encounter-rate":7,
                              "encounter-table":[
                                     {
                                      "propertytype":"encounterTable",
@@ -53314,6 +53675,7 @@
                              "can_escape":true,
                              "can_run":true,
                              "can_see":true,
+                             "encounter-rate":7,
                              "encounter-table":[
                                     {
                                      "propertytype":"encounterTable",
@@ -53421,6 +53783,7 @@
                              "can_escape":true,
                              "can_run":true,
                              "can_see":true,
+                             "encounter-rate":7,
                              "encounter-table":[
                                     {
                                      "propertytype":"encounterTable",
@@ -53528,6 +53891,7 @@
                              "can_escape":true,
                              "can_run":true,
                              "can_see":true,
+                             "encounter-rate":5,
                              "encounter-table":[
                                     {
                                      "propertytype":"encounterTable",
@@ -54036,6 +54400,7 @@
                              "can_escape":true,
                              "can_run":false,
                              "can_see":true,
+                             "encounter-rate":2,
                              "encounter-table":[
                                     {
                                      "propertytype":"encounterTable",
@@ -54110,6 +54475,7 @@
                              "can_escape":true,
                              "can_run":false,
                              "can_see":true,
+                             "encounter-rate":4,
                              "encounter-table":[
                                     {
                                      "propertytype":"encounterTable",
@@ -54184,6 +54550,7 @@
                              "can_escape":true,
                              "can_run":false,
                              "can_see":true,
+                             "encounter-rate":6,
                              "encounter-table":[
                                     {
                                      "propertytype":"encounterTable",
@@ -54258,6 +54625,7 @@
                              "can_escape":true,
                              "can_run":false,
                              "can_see":true,
+                             "encounter-rate":8,
                              "encounter-table":[
                                     {
                                      "propertytype":"encounterTable",
@@ -54332,6 +54700,7 @@
                              "can_escape":true,
                              "can_run":false,
                              "can_see":true,
+                             "encounter-rate":10,
                              "encounter-table":[
                                     {
                                      "propertytype":"encounterTable",
@@ -54406,6 +54775,7 @@
                              "can_escape":true,
                              "can_run":true,
                              "can_see":true,
+                             "encounter-rate":7,
                              "encounter-table":[
                                     {
                                      "propertytype":"encounterTable",
@@ -57069,7 +57439,7 @@
          "y":0
         }],
  "nextlayerid":11,
- "nextobjectid":12861,
+ "nextobjectid":12866,
  "orientation":"orthogonal",
  "renderorder":"right-down",
  "tiledversion":"1.12.1",

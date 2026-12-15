@@ -61,16 +61,16 @@
     }
   },
   {
-    "propertytype": "cmd-enable_input",
-    "type": "class",
-    "value": {}
-  },
-  {
-    "propertytype": "cmd-move_npc",
+    "propertytype": "cmd-warp_npc",
     "type": "class",
     "value": {
       "anchor": "AideBlocker",
       "character": "PewterAide"
     }
+  },
+  {
+    "propertytype": "cmd-enable_input",
+    "type": "class",
+    "value": {}
   }
 ]

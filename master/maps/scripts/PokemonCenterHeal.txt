@@ -1,14 +1,55 @@
 [
   {
-    "propertytype": "cmd-text",
+    "propertytype": "cmd-yes_no",
     "type": "class",
     "value": {
-      "text": "Healing!"
+      "no": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "text": "We hope to see you again!"
+          }
+        }
+      ],
+      "text": "Hello, and welcome to\nthe POK{e}MON CENTER.\n\nWe restore your tired POK{e}MON\nto full health.\n\nWould you like to rest your\nPOK{e}MON?",
+      "yes": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "text": "Okay, I'll take your POK{e}MON\nfor a few seconds."
+          }
+        },
+        {
+          "propertytype": "cmd-heal_party",
+          "type": "class",
+          "value": {}
+        },
+        {
+          "propertytype": "cmd-set_heal_location",
+          "type": "class",
+          "value": {
+            "facing": "up",
+            "x": 8,
+            "y": 5
+          }
+        },
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "text": "Thank you for waiting.\n\nWe've restored your POK{e}MON\nto full health."
+          }
+        },
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "text": "We hope to see you again!"
+          }
+        }
+      ]
     }
-  },
-  {
-    "propertytype": "cmd-heal_party",
-    "type": "class",
-    "value": {}
   }
 ]

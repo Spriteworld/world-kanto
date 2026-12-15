@@ -1,0 +1,46 @@
+[
+  {
+    "propertytype": "cmd-if_facing",
+    "type": "class",
+    "value": {
+      "direction": "up",
+      "else": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "text": "Oops, wrong side…"
+          }
+        }
+      ],
+      "then": [
+        {
+          "propertytype": "cmd-if_flag",
+          "type": "class",
+          "value": {
+            "else": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "text": "There's a movie on TV.\nFour boys are walking on railroad\ntracks.\n\n…I better go, too."
+                }
+              }
+            ],
+            "key": "player_gender",
+            "then": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "text": "There's a movie on TV.\nA girl with her hair in pigtails is\nwalking up a brick road.\n\n…I better go, too."
+                }
+              }
+            ],
+            "value": "female"
+          }
+        }
+      ]
+    }
+  }
+]

@@ -6272,12 +6272,12 @@
         0,
         0,
         0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
+        296,
+        297,
+        297,
+        297,
+        297,
+        341,
         0,
         0,
         0,
@@ -6359,11 +6359,11 @@
         0,
         0,
         0,
-        0,
-        0,
-        0,
-        0,
-        0,
+        516,
+        517,
+        517,
+        517,
+        518,
         0,
         0,
         0,
@@ -6753,10 +6753,10 @@
         0,
         0,
         0,
-        0,
-        0,
-        0,
-        0,
+        300,
+        301,
+        302,
+        303,
         0,
         0,
         0,
@@ -7031,11 +7031,11 @@
         0,
         0,
         0,
-        0,
-        0,
-        0,
-        0,
-        0,
+        334,
+        335,
+        336,
+        337,
+        338,
         0,
         0,
         0,
@@ -8260,12 +8260,6 @@
         0,
         0,
         0,
-        296,
-        297,
-        297,
-        297,
-        297,
-        341,
         0,
         0,
         0,
@@ -8347,11 +8341,17 @@
         0,
         0,
         0,
-        516,
-        517,
-        517,
-        517,
-        518,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
         0,
         0,
         0,
@@ -8741,10 +8741,10 @@
         0,
         0,
         0,
-        300,
-        301,
-        302,
-        303,
+        0,
+        0,
+        0,
+        0,
         0,
         0,
         0,
@@ -9019,11 +9019,11 @@
         0,
         0,
         0,
-        334,
-        335,
-        336,
-        337,
-        338,
+        0,
+        0,
+        0,
+        0,
+        0,
         0,
         0,
         0,
@@ -10279,13 +10279,13 @@
         {
           "height": 32,
           "id": 11,
-          "name": "ViridianHouse1Warp",
+          "name": "ViridianSchoolWarp",
           "opacity": 1,
           "properties": [
             {
               "name": "warp",
               "type": "string",
-              "value": "KantoViridianCityHouse"
+              "value": "KantoViridianCitySchool"
             },
             {
               "name": "warp-dir",
@@ -10295,12 +10295,7 @@
             {
               "name": "warp-location",
               "type": "string",
-              "value": "ViridianCityEntry"
-            },
-            {
-              "name": "warp-variant",
-              "type": "string",
-              "value": "house1"
+              "value": "ViridianCitySchoolW1"
             }
           ],
           "rotation": 0,
@@ -10313,7 +10308,7 @@
         {
           "height": 32,
           "id": 12,
-          "name": "ViridianHouse2Warp",
+          "name": "ViridianHouseWarp",
           "opacity": 1,
           "properties": [
             {
@@ -10330,11 +10325,6 @@
               "name": "warp-location",
               "type": "string",
               "value": "ViridianCityEntry"
-            },
-            {
-              "name": "warp-variant",
-              "type": "string",
-              "value": "house2"
             }
           ],
           "rotation": 0,
@@ -10443,6 +10433,21 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "gte",
+                "key": "badge_count",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "7"
+                  }
+                ]
+              }
+            },
+            {
               "name": "warp",
               "type": "string",
               "value": "KantoViridianGym"
@@ -10471,8 +10476,64 @@
           "y": 320
         },
         {
-          "height": 160,
+          "height": 32,
           "id": 16,
+          "name": "ViridianGymDoorLocked",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "lt",
+                "key": "badge_count",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "7"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-text",
+                  "type": "class",
+                  "value": {
+                    "text": "VIRIDIAN GYM's doors are locked..."
+                  }
+                },
+                {
+                  "propertytype": "cmd-knockback",
+                  "type": "class",
+                  "value": {
+                    "direction": "away_from_player",
+                    "target": "player",
+                    "tiles": 1
+                  }
+                }
+              ]
+            },
+            {
+              "name": "trigger",
+              "type": "string",
+              "value": "enter"
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
+          "visible": true,
+          "width": 32,
+          "x": 960,
+          "y": 320
+        },
+        {
+          "height": 160,
+          "id": 17,
           "name": "ViridianCityWater1",
           "opacity": 1,
           "properties": [
@@ -10496,7 +10557,7 @@
         },
         {
           "height": 32,
-          "id": 17,
+          "id": 18,
           "name": "ViridianCitySchoolW0Out",
           "opacity": 1,
           "properties": [
@@ -10520,7 +10581,7 @@
         },
         {
           "height": 32,
-          "id": 18,
+          "id": 19,
           "name": "ViridianCitySchoolW1Out",
           "opacity": 1,
           "properties": [
@@ -10544,7 +10605,7 @@
         },
         {
           "height": 32,
-          "id": 19,
+          "id": 20,
           "name": "ViridianCitySchoolW2Out",
           "opacity": 1,
           "properties": [
@@ -10568,7 +10629,7 @@
         },
         {
           "height": 32,
-          "id": 20,
+          "id": 21,
           "name": "ViridianCityOldMan1",
           "opacity": 1,
           "properties": [
@@ -10602,7 +10663,7 @@
         },
         {
           "height": 32,
-          "id": 21,
+          "id": 22,
           "name": "ViridianCityWoman3",
           "opacity": 1,
           "properties": [
@@ -10636,7 +10697,7 @@
         },
         {
           "height": 32,
-          "id": 22,
+          "id": 23,
           "name": "ViridianCityBoy",
           "opacity": 1,
           "properties": [
@@ -10680,7 +10741,7 @@
         },
         {
           "height": 32,
-          "id": 23,
+          "id": 24,
           "name": "ViridianCitySign2",
           "opacity": 1,
           "properties": [
@@ -10711,7 +10772,7 @@
     }
   ],
   "nextlayerid": 8,
-  "nextobjectid": 24,
+  "nextobjectid": 25,
   "orientation": "orthogonal",
   "renderorder": "right-down",
   "tiledversion": "1.12.1",

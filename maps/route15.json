@@ -11987,7 +11987,7 @@
             {
               "name": "item",
               "type": "string",
-              "value": "TM18"
+              "value": "tm18_rain_dance"
             }
           ],
           "rotation": 0,

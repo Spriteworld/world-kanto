@@ -21310,7 +21310,7 @@
             {
               "name": "item",
               "type": "string",
-              "value": "TM09"
+              "value": "tm09_bullet_seed"
             }
           ],
           "rotation": 0,
@@ -21506,6 +21506,7 @@
         "can_escape": true,
         "can_run": true,
         "can_see": true,
+        "encounter-rate": 7,
         "encounter-table": [
           {
             "propertytype": "encounterTable",

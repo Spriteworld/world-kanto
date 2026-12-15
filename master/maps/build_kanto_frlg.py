@@ -121,9 +121,6 @@ LEDGE_PROPS = {
 }
 WATER_PROPS = {'ge_collide': True, 'sw_water': True}
 
-ITEM_RENAME = {'ITEM_PARALYZE_HEAL': 'parlyz_heal', 'ITEM_POKE_BALL': 'pokeball'}
-
-
 # ── Names ──────────────────────────────────────────────────────────────────
 
 def loc_name(frlg_name):
@@ -133,15 +130,6 @@ def loc_name(frlg_name):
         m = re.fullmatch(r'(B?)(\d+)F', p)
         parts.append(f'{m.group(1)}F{m.group(2)}' if m else p[:1].upper() + p[1:])
     return ''.join(parts)
-
-
-def item_id(const):
-    if const in ITEM_RENAME:
-        return ITEM_RENAME[const]
-    s = const[len('ITEM_'):]
-    if re.fullmatch(r'(TM|HM)\d+', s):
-        return s
-    return s.lower()
 
 
 def camel(const):
@@ -906,7 +894,7 @@ class Events:
             dist = abs(int(o['x']) // TS - tx) + abs(int(o['y']) // TS - ty)
             p = props_of(o)
             if e.kind in ('item', 'hidden'):
-                if str(p.get('item', '')).lower() != item_id(e.data['item']).lower():
+                if str(p.get('item', '')).lower() != E.item_id(e.data['item']).lower():
                     continue
                 lim = 8
             elif e.kind == 'trainer':
@@ -931,7 +919,7 @@ class Events:
         if e.kind in ('item', 'hidden'):
             it = dd['item']
             stem = base + ('Hidden' if e.kind == 'hidden' else '') + camel(it[5:])
-            p = {'item': item_id(it)}
+            p = {'item': E.item_id(it)}
             if e.kind == 'hidden':
                 p = {'hidden': True, **p}
             return obj(nxt(), uniq(stem), 'item', x, y, p)
@@ -953,6 +941,8 @@ class Events:
             const, intro, defeat, post, op = dd['trainer']
             info = self.trainers.info.get(const, {})
             sight = int(dd['sight']) if dd['sight'].isdigit() else 0
+            if const.startswith('TRAINER_LEADER_'):
+                sight = 0  # gym leaders battle when spoken to; they don't spot the player
             p = {'trainer-name': E.display_name(info.get('name', '')),
                  'overworld-texture': E.GFX_TEXTURE.get(dd['gfx'], E.DEFAULT_TEXTURE),
                  'seen-radius': sight if dd['trainer_type'] not in ('TRAINER_TYPE_NONE', '0', '') else 0, **mv}
@@ -1225,11 +1215,11 @@ def main():
                 it = d.item_ball_item(o.get('script', ''))
                 if it:
                     inter.append(obj(nxt(), uniq(loc + camel(it[5:])), 'item', ox + o['x'], oy + o['y'],
-                                     {'item': item_id(it)}))
+                                     {'item': E.item_id(it)}))
         for b in fm.json.get('bg_events', []):
             if b.get('type') == 'hidden_item':
                 inter.append(obj(nxt(), uniq(loc + 'Hidden' + camel(b['item'][5:])), 'item',
-                                 ox + b['x'], oy + b['y'], {'hidden': True, 'item': item_id(b['item'])}))
+                                 ox + b['x'], oy + b['y'], {'hidden': True, 'item': E.item_id(b['item'])}))
 
         settings = {
             'can_bike': bool(fm.json.get('allow_cycling')),

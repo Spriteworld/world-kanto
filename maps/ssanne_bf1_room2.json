@@ -528,7 +528,7 @@
             {
               "name": "item",
               "type": "string",
-              "value": "TM44"
+              "value": "tm44_rest"
             }
           ],
           "rotation": 0,

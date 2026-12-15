@@ -8837,7 +8837,7 @@
             {
               "name": "item",
               "type": "string",
-              "value": "TM40"
+              "value": "tm40_aerial_ace"
             }
           ],
           "rotation": 0,

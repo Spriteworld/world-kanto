@@ -1,0 +1,35 @@
+[
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "else": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "text": "Only truly skilled TRAINERS are\nallowed through.\n\nYou don't have the BOULDERBADGE\nyet!"
+          }
+        },
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "text": "Rules are rules.\nI can't let you pass."
+          }
+        }
+      ],
+      "key": "has_boulderbadge",
+      "then": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "text": "Oh! That is the BOULDERBADGE!\nGo right ahead."
+          }
+        }
+      ],
+      "value": "true"
+    }
+  }
+]

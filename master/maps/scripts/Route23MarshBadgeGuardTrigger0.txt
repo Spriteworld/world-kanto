@@ -1,0 +1,34 @@
+[
+  {
+    "propertytype": "cmd-look-npc",
+    "type": "class",
+    "value": {
+      "direction": "left",
+      "target": "Route23MarshBadgeGuard"
+    }
+  },
+  {
+    "propertytype": "cmd-text",
+    "type": "class",
+    "value": {
+      "text": "You can pass here only if you have\nthe MARSHBADGE.\n\nYou don't have the MARSHBADGE\nyet.\n\nYou have to have it to get to\nthe POK{e}MON LEAGUE."
+    }
+  },
+  {
+    "propertytype": "cmd-knockback",
+    "type": "class",
+    "value": {
+      "direction": "down",
+      "target": "player",
+      "tiles": 1
+    }
+  },
+  {
+    "propertytype": "cmd-look-npc",
+    "type": "class",
+    "value": {
+      "direction": "down",
+      "target": "Route23MarshBadgeGuard"
+    }
+  }
+]

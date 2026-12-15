@@ -120,9 +120,9 @@ export default {
 
 
   /**
-   * battle-pr battle features: single battle rules changed without changing the
+   * Battle features: single battle rules changed without changing the
    * generation. Every key is listed with the generation's default; a key
-   * left out (or null) follows the generation. See battle-pr docs/BattleFeatures.md.
+   * left out (or null) follows the generation. See battle docs/BattleFeatures.md.
    */
   battleFeatures: {
     // Values below are the Gen 3 defaults (this world's game is FireRed); (Gen N+) = mainline default from that gen.
@@ -187,6 +187,18 @@ export default {
     'has_boulderbadge', 'has_cascadebadge', 'has_thunderbadge', 'has_rainbowbadge',
     'has_soulbadge', 'has_marshbadge', 'has_volcanobadge', 'has_earthbadge',
   ],
+
+  /** How the trainer card draws each badge (keyed by its badgeFlags flag): a shape (src/objects/menus/badgeShapes.js) and colour. */
+  badges: {
+    has_boulderbadge: { name: 'BOULDERBADGE', shape: 'octagon', color: 0x9ca3ab },
+    has_cascadebadge: { name: 'CASCADEBADGE', shape: 'drop',    color: 0x4a9ff0 },
+    has_thunderbadge: { name: 'THUNDERBADGE', shape: 'star',    color: 0xf0a030 },
+    has_rainbowbadge: { name: 'RAINBOWBADGE', shape: 'flower',  color: 0x58c070 },
+    has_soulbadge:    { name: 'SOULBADGE',    shape: 'heart',   color: 0xe060a8 },
+    has_marshbadge:   { name: 'MARSHBADGE',   shape: 'circle',  color: 0xe8c040 },
+    has_volcanobadge: { name: 'VOLCANOBADGE', shape: 'flame',   color: 0xe04830 },
+    has_earthbadge:   { name: 'EARTHBADGE',   shape: 'leaf',    color: 0x40a848 },
+  },
 
   /**
    * The quest system (docs/Quests.md): the QUEST LOG, the pause-screen quest tracker, quest banners and every

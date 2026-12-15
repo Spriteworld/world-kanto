@@ -4342,7 +4342,7 @@
             {
               "name": "seen-radius",
               "type": "int",
-              "value": 2
+              "value": 0
             },
             {
               "name": "text-defeated",

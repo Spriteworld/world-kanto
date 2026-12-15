@@ -1110,7 +1110,7 @@
             {
               "name": "warp-dir",
               "type": "string",
-              "value": "down"
+              "value": "up"
             }
           ],
           "rotation": 0,

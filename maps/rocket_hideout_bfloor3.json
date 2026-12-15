@@ -3375,7 +3375,7 @@
             {
               "name": "item",
               "type": "string",
-              "value": "TM21"
+              "value": "tm21_frustration"
             }
           ],
           "rotation": 0,

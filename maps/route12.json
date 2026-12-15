@@ -23532,7 +23532,7 @@
             {
               "name": "item",
               "type": "string",
-              "value": "TM48"
+              "value": "tm48_skill_swap"
             }
           ],
           "rotation": 0,
@@ -23921,7 +23921,7 @@
             {
               "name": "warp-location",
               "type": "string",
-              "value": "Route12NorthEntranceF1W0"
+              "value": "Route12NorthEntranceF1W1"
             }
           ],
           "rotation": 0,

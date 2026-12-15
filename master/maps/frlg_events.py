@@ -97,13 +97,36 @@ def move_name(const):
     return ' '.join(w.capitalize() for w in words)
 
 
+# TM/HM number → data's item id, number and move (pokefirered include/constants/items.h ITEM_TM01_FOCUS_PUNCH …),
+# the ids of data's item catalogue and HM classes ('tm01_focus_punch', 'hm01_cut').
+MACHINE_IDS = {
+    'TM01': 'tm01_focus_punch', 'TM02': 'tm02_dragon_claw', 'TM03': 'tm03_water_pulse', 'TM04': 'tm04_calm_mind',
+    'TM05': 'tm05_roar', 'TM06': 'tm06_toxic', 'TM07': 'tm07_hail', 'TM08': 'tm08_bulk_up',
+    'TM09': 'tm09_bullet_seed', 'TM10': 'tm10_hidden_power', 'TM11': 'tm11_sunny_day', 'TM12': 'tm12_taunt',
+    'TM13': 'tm13_ice_beam', 'TM14': 'tm14_blizzard', 'TM15': 'tm15_hyper_beam', 'TM16': 'tm16_light_screen',
+    'TM17': 'tm17_protect', 'TM18': 'tm18_rain_dance', 'TM19': 'tm19_giga_drain', 'TM20': 'tm20_safeguard',
+    'TM21': 'tm21_frustration', 'TM22': 'tm22_solar_beam', 'TM23': 'tm23_iron_tail', 'TM24': 'tm24_thunderbolt',
+    'TM25': 'tm25_thunder', 'TM26': 'tm26_earthquake', 'TM27': 'tm27_return', 'TM28': 'tm28_dig',
+    'TM29': 'tm29_psychic', 'TM30': 'tm30_shadow_ball', 'TM31': 'tm31_brick_break', 'TM32': 'tm32_double_team',
+    'TM33': 'tm33_reflect', 'TM34': 'tm34_shock_wave', 'TM35': 'tm35_flamethrower', 'TM36': 'tm36_sludge_bomb',
+    'TM37': 'tm37_sandstorm', 'TM38': 'tm38_fire_blast', 'TM39': 'tm39_rock_tomb', 'TM40': 'tm40_aerial_ace',
+    'TM41': 'tm41_torment', 'TM42': 'tm42_facade', 'TM43': 'tm43_secret_power', 'TM44': 'tm44_rest',
+    'TM45': 'tm45_attract', 'TM46': 'tm46_thief', 'TM47': 'tm47_steel_wing', 'TM48': 'tm48_skill_swap',
+    'TM49': 'tm49_snatch', 'TM50': 'tm50_overheat', 'HM01': 'hm01_cut', 'HM02': 'hm02_fly',
+    'HM03': 'hm03_surf', 'HM04': 'hm04_strength', 'HM05': 'hm05_flash', 'HM06': 'hm06_rock_smash',
+    'HM07': 'hm07_waterfall', 'HM08': 'hm08_dive',
+}
+# Item constants whose data id is not the constant lower-cased.
+ITEM_RENAME = {'paralyze_heal': 'parlyz_heal'}
+
+
 def item_id(const):
-    s = const[len('ITEM_'):].lower()
-    if s.startswith('tm') and s[2:].isdigit():
-        return 'TM' + s[2:]
-    if s.startswith('hm') and s[2:].isdigit():
-        return 'HM' + s[2:]
-    return {'paralyze_heal': 'parlyz_heal', 'poke_ball': 'pokeball'}.get(s, s)
+    """ITEM_* → data's item id: ITEM_STAR_PIECE → 'star_piece', ITEM_TM01 → 'tm01_focus_punch'."""
+    s = const[len('ITEM_'):]
+    if s in MACHINE_IDS:
+        return MACHINE_IDS[s]
+    s = s.lower()
+    return ITEM_RENAME.get(s, s)
 
 
 class Scripts:

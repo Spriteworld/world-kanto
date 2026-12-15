@@ -566,7 +566,7 @@
             {
               "name": "item",
               "type": "string",
-              "value": "TM31"
+              "value": "tm31_brick_break"
             }
           ],
           "rotation": 0,

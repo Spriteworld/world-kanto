@@ -26,7 +26,9 @@ export default {
   defeated_rival_champion: false, // champion's room, indigo plateau
   
   // mt moon
-  // obtained_fossil: false,
+  got_fossil_from_mt_moon: false, // took a fossil on B2F (Miguel took the other); hides both
+  got_dome_fossil: false,
+  got_helix_fossil: false,
   
   // cerulean
   has_bike: true, // have we got the bike?

@@ -20757,7 +20757,7 @@
             {
               "name": "item",
               "type": "string",
-              "value": "TM02"
+              "value": "tm02_dragon_claw"
             }
           ],
           "rotation": 0,
@@ -20847,6 +20847,7 @@
         "can_escape": true,
         "can_run": true,
         "can_see": true,
+        "encounter-rate": 7,
         "encounter-table": [
           {
             "propertytype": "encounterTable",

@@ -9732,9 +9732,22 @@
               "value": "scientist"
             },
             {
+              "name": "post-defeat-script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-text",
+                  "type": "class",
+                  "value": {
+                    "text": "We'll each take a fossil!\nNo being greedy!"
+                  }
+                }
+              ]
+            },
+            {
               "name": "seen-radius",
               "type": "int",
-              "value": 0
+              "value": 1
             },
             {
               "name": "text-defeated",
@@ -9797,6 +9810,230 @@
         {
           "height": 32,
           "id": 2,
+          "name": "MtMoonBF2DomeFossil",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "down"
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "key": "got_fossil_from_mt_moon",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "false"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "pokeball"
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-yes_no",
+                  "type": "class",
+                  "value": {
+                    "no": [],
+                    "text": "Do you want the DOME FOSSIL?",
+                    "yes": [
+                      {
+                        "propertytype": "cmd-remove_npc",
+                        "type": "class",
+                        "value": {
+                          "name": "MtMoonBF2DomeFossil"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-give_item",
+                        "type": "class",
+                        "value": {
+                          "item": "dome_fossil"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-move_npc",
+                        "type": "class",
+                        "value": {
+                          "character": "trainer_MtMoonBF2Miguel",
+                          "x": 14,
+                          "y": 8
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "text": "All right.\nThen this fossil is mine!"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-remove_npc",
+                        "type": "class",
+                        "value": {
+                          "name": "MtMoonBF2HelixFossil"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-set_flag",
+                        "type": "class",
+                        "value": {
+                          "key": "got_fossil_from_mt_moon",
+                          "value": true
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-set_flag",
+                        "type": "class",
+                        "value": {
+                          "key": "got_dome_fossil",
+                          "value": true
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 416,
+          "y": 224
+        },
+        {
+          "height": 32,
+          "id": 3,
+          "name": "MtMoonBF2HelixFossil",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "down"
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "key": "got_fossil_from_mt_moon",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "false"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "pokeball"
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-yes_no",
+                  "type": "class",
+                  "value": {
+                    "no": [],
+                    "text": "Do you want the HELIX FOSSIL?",
+                    "yes": [
+                      {
+                        "propertytype": "cmd-remove_npc",
+                        "type": "class",
+                        "value": {
+                          "name": "MtMoonBF2HelixFossil"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-give_item",
+                        "type": "class",
+                        "value": {
+                          "item": "helix_fossil"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-move_npc",
+                        "type": "class",
+                        "value": {
+                          "character": "trainer_MtMoonBF2Miguel",
+                          "x": 13,
+                          "y": 8
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "text": "All right.\nThen this fossil is mine!"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-remove_npc",
+                        "type": "class",
+                        "value": {
+                          "name": "MtMoonBF2DomeFossil"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-set_flag",
+                        "type": "class",
+                        "value": {
+                          "key": "got_fossil_from_mt_moon",
+                          "value": true
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-set_flag",
+                        "type": "class",
+                        "value": {
+                          "key": "got_helix_fossil",
+                          "value": true
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 448,
+          "y": 224
+        },
+        {
+          "height": 32,
+          "id": 4,
           "name": "MtMoonBF2Grunt1",
           "opacity": 1,
           "properties": [
@@ -9872,7 +10109,7 @@
         },
         {
           "height": 32,
-          "id": 3,
+          "id": 5,
           "name": "MtMoonBF2Grunt",
           "opacity": 1,
           "properties": [
@@ -9943,7 +10180,7 @@
         },
         {
           "height": 32,
-          "id": 4,
+          "id": 6,
           "name": "MtMoonBF2Grunt2",
           "opacity": 1,
           "properties": [
@@ -10014,7 +10251,7 @@
         },
         {
           "height": 32,
-          "id": 5,
+          "id": 7,
           "name": "MtMoonBF2Grunt3",
           "opacity": 1,
           "properties": [
@@ -10093,7 +10330,7 @@
         },
         {
           "height": 32,
-          "id": 6,
+          "id": 8,
           "name": "MtMoonBF2W0",
           "opacity": 1,
           "properties": [
@@ -10117,7 +10354,7 @@
         },
         {
           "height": 32,
-          "id": 7,
+          "id": 9,
           "name": "MtMoonBF2Warp0",
           "opacity": 1,
           "properties": [
@@ -10146,7 +10383,7 @@
         },
         {
           "height": 32,
-          "id": 8,
+          "id": 10,
           "name": "MtMoonBF2W1",
           "opacity": 1,
           "properties": [
@@ -10170,7 +10407,7 @@
         },
         {
           "height": 32,
-          "id": 9,
+          "id": 11,
           "name": "MtMoonBF2Warp1",
           "opacity": 1,
           "properties": [
@@ -10199,7 +10436,7 @@
         },
         {
           "height": 32,
-          "id": 10,
+          "id": 12,
           "name": "MtMoonBF2W2",
           "opacity": 1,
           "properties": [
@@ -10223,7 +10460,7 @@
         },
         {
           "height": 32,
-          "id": 11,
+          "id": 13,
           "name": "MtMoonBF2Warp2",
           "opacity": 1,
           "properties": [
@@ -10252,7 +10489,7 @@
         },
         {
           "height": 32,
-          "id": 12,
+          "id": 14,
           "name": "MtMoonBF2W3",
           "opacity": 1,
           "properties": [
@@ -10276,7 +10513,7 @@
         },
         {
           "height": 32,
-          "id": 13,
+          "id": 15,
           "name": "MtMoonBF2Warp3",
           "opacity": 1,
           "properties": [
@@ -10305,7 +10542,7 @@
         },
         {
           "height": 32,
-          "id": 14,
+          "id": 16,
           "name": "MtMoonBF2StarPiece",
           "opacity": 1,
           "properties": [
@@ -10329,7 +10566,7 @@
         },
         {
           "height": 32,
-          "id": 15,
+          "id": 17,
           "name": "MtMoonBF2Tm46",
           "opacity": 1,
           "properties": [
@@ -10341,7 +10578,7 @@
             {
               "name": "item",
               "type": "string",
-              "value": "TM46"
+              "value": "tm46_thief"
             }
           ],
           "rotation": 0,
@@ -10353,7 +10590,7 @@
         },
         {
           "height": 32,
-          "id": 16,
+          "id": 18,
           "name": "MtMoonBF2Revive",
           "opacity": 1,
           "properties": [
@@ -10377,7 +10614,7 @@
         },
         {
           "height": 32,
-          "id": 17,
+          "id": 19,
           "name": "MtMoonBF2Antidote",
           "opacity": 1,
           "properties": [
@@ -10401,7 +10638,7 @@
         },
         {
           "height": 32,
-          "id": 18,
+          "id": 20,
           "name": "MtMoonBF2HiddenMoonStone",
           "opacity": 1,
           "properties": [
@@ -10430,7 +10667,7 @@
         },
         {
           "height": 32,
-          "id": 19,
+          "id": 21,
           "name": "MtMoonBF2HiddenEther",
           "opacity": 1,
           "properties": [
@@ -10463,7 +10700,7 @@
   "infinite": false,
   "compressionlevel": -1,
   "nextlayerid": 7,
-  "nextobjectid": 20,
+  "nextobjectid": 22,
   "properties": [
     {
       "name": "frlg-gen",
@@ -10479,6 +10716,7 @@
         "can_escape": true,
         "can_run": true,
         "can_see": true,
+        "encounter-rate": 7,
         "encounter-table": [
           {
             "propertytype": "encounterTable",

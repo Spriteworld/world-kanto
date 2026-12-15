@@ -1,0 +1,21 @@
+[
+  {
+    "propertytype": "cmd-text",
+    "type": "class",
+    "value": {
+      "text": "MOM: {player}!\nYou should take a quick rest."
+    }
+  },
+  {
+    "propertytype": "cmd-heal_party",
+    "type": "class",
+    "value": {}
+  },
+  {
+    "propertytype": "cmd-text",
+    "type": "class",
+    "value": {
+      "text": "MOM: Oh, good! You and your\nPOK{e}MON are looking great.\nTake care now!"
+    }
+  }
+]

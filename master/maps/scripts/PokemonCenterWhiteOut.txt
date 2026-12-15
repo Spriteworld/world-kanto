@@ -1,0 +1,28 @@
+[
+  {
+    "propertytype": "cmd-text",
+    "type": "class",
+    "value": {
+      "text": "First, you should restore your\nPOK{e}MON to full health."
+    }
+  },
+  {
+    "propertytype": "cmd-heal_party",
+    "type": "class",
+    "value": {}
+  },
+  {
+    "propertytype": "cmd-text",
+    "type": "class",
+    "value": {
+      "text": "Your POK{e}MON have been healed\nto perfect health."
+    }
+  },
+  {
+    "propertytype": "cmd-text",
+    "type": "class",
+    "value": {
+      "text": "We hope to see you again!"
+    }
+  }
+]

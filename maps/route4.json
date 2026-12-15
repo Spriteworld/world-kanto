@@ -22135,7 +22135,7 @@
             {
               "name": "item",
               "type": "string",
-              "value": "TM05"
+              "value": "tm05_roar"
             }
           ],
           "rotation": 0,

@@ -3755,7 +3755,7 @@
             {
               "name": "item",
               "type": "string",
-              "value": "TM49"
+              "value": "tm49_snatch"
             }
           ],
           "rotation": 0,

@@ -2908,6 +2908,7 @@
         "can_escape": true,
         "can_run": false,
         "can_see": true,
+        "encounter-rate": 2,
         "encounter-table": [
           {
             "propertytype": "encounterTable",

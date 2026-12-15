@@ -1038,6 +1038,147 @@
         {
           "height": 32,
           "id": 2,
+          "name": "Route22NorthEntranceBoulderBadgeGuard",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "down"
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "police_man"
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_flag",
+                  "type": "class",
+                  "value": {
+                    "else": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "text": "Only truly skilled TRAINERS are\nallowed through.\n\nYou don't have the BOULDERBADGE\nyet!"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "text": "Rules are rules.\nI can't let you pass."
+                        }
+                      }
+                    ],
+                    "key": "has_boulderbadge",
+                    "then": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "text": "Oh! That is the BOULDERBADGE!\nGo right ahead."
+                        }
+                      }
+                    ],
+                    "value": "true"
+                  }
+                }
+              ]
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 256,
+          "y": 64
+        },
+        {
+          "height": 32,
+          "id": 3,
+          "name": "Route22NorthEntranceBoulderBadgeGuardTrigger0",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "key": "has_boulderbadge",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "false"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-look-npc",
+                  "type": "class",
+                  "value": {
+                    "direction": "left",
+                    "target": "Route22NorthEntranceBoulderBadgeGuard"
+                  }
+                },
+                {
+                  "propertytype": "cmd-text",
+                  "type": "class",
+                  "value": {
+                    "text": "Only truly skilled TRAINERS are\nallowed through.\n\nYou don't have the BOULDERBADGE\nyet!"
+                  }
+                },
+                {
+                  "propertytype": "cmd-text",
+                  "type": "class",
+                  "value": {
+                    "text": "Rules are rules.\nI can't let you pass."
+                  }
+                },
+                {
+                  "propertytype": "cmd-knockback",
+                  "type": "class",
+                  "value": {
+                    "direction": "down",
+                    "target": "player",
+                    "tiles": 1
+                  }
+                },
+                {
+                  "propertytype": "cmd-look-npc",
+                  "type": "class",
+                  "value": {
+                    "direction": "down",
+                    "target": "Route22NorthEntranceBoulderBadgeGuard"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "trigger",
+              "type": "string",
+              "value": "enter"
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
+          "visible": true,
+          "width": 32,
+          "x": 224,
+          "y": 64
+        },
+        {
+          "height": 32,
+          "id": 4,
           "name": "Route22NorthEntranceWarp0",
           "opacity": 1,
           "properties": [
@@ -1066,7 +1207,7 @@
         },
         {
           "height": 32,
-          "id": 3,
+          "id": 5,
           "name": "Route22NorthEntranceW1",
           "opacity": 1,
           "properties": [
@@ -1090,7 +1231,7 @@
         },
         {
           "height": 32,
-          "id": 4,
+          "id": 6,
           "name": "Route22NorthEntranceWarp1",
           "opacity": 1,
           "properties": [
@@ -1119,7 +1260,7 @@
         },
         {
           "height": 32,
-          "id": 5,
+          "id": 7,
           "name": "Route22NorthEntranceW2",
           "opacity": 1,
           "properties": [
@@ -1143,7 +1284,7 @@
         },
         {
           "height": 32,
-          "id": 6,
+          "id": 8,
           "name": "Route22NorthEntranceWarp2",
           "opacity": 1,
           "properties": [
@@ -1172,7 +1313,7 @@
         },
         {
           "height": 32,
-          "id": 7,
+          "id": 9,
           "name": "Route22NorthEntranceW3",
           "opacity": 1,
           "properties": [
@@ -1196,7 +1337,7 @@
         },
         {
           "height": 32,
-          "id": 8,
+          "id": 10,
           "name": "Route22NorthEntranceWarp3",
           "opacity": 1,
           "properties": [
@@ -1275,7 +1416,7 @@
   "infinite": false,
   "compressionlevel": -1,
   "nextlayerid": 9,
-  "nextobjectid": 9,
+  "nextobjectid": 11,
   "properties": [
     {
       "name": "frlg-gen",
