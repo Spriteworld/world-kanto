@@ -17,7 +17,7 @@
           "propertytype": "cmd-give_item",
           "type": "class",
           "value": {
-            "item": "dome_fossil"
+            "item": {}
           }
         },
         {

@@ -721,7 +721,7 @@ def next_id_fn(master):
 # of FRLG (0, 0) from the location's top-left). Found by tile matching; the
 # hand-built maps are polished, so the peak is fixed here rather than
 # re-searched each run. The Pokémon Centers / Marts are one generic map each:
-# those get nothing.
+# a center's people are in VARIANT_EVENTS.
 HAND_EVENTS = {
     'PalletTown_PlayersHouse_1F': ('inside', 'HeroHouseF1', (0, 1)),
     'PalletTown_PlayersHouse_2F': ('inside', 'HeroHouseF2', (0, 1)),
@@ -737,6 +737,19 @@ HAND_EVENTS = {
     'SaffronCity_Gym': ('inside', 'SaffronGym', (0, 0)),
     'CinnabarIsland_Gym': ('inside', 'CinnabarGym', (0, 0)),
     'ViridianForest': ('dungeons', 'ViridianForest', (19, 7)),
+}
+# One shared location standing for several FRLG maps: FRLG map → (master,
+# location, offset as in HAND_EVENTS, variant). Its events are placed with an
+# only_if on that variant, the warp-variant of the town's door into the shared
+# map, so each town's center has its own people. The nurse is the location's own.
+CENTER_OFFSET = (1, 1)   # LAYOUT_POKEMON_CENTER_1F in the PokemonCenter location (tile matched)
+VARIANT_EVENTS = {
+    f'{town}_PokemonCenter_1F': ('inside', 'PokemonCenter', CENTER_OFFSET, variant)
+    for town, variant in (
+        ('ViridianCity', 'viridian'), ('PewterCity', 'pewter'), ('Route4', 'mtmoon'),
+        ('CeruleanCity', 'cerulean'), ('Route10', 'route10'), ('VermilionCity', 'vermilion'),
+        ('LavenderTown', 'lavender'), ('CeladonCity', 'celadon'), ('FuchsiaCity', 'fuchsia'),
+        ('SaffronCity', 'saffron'), ('CinnabarIsland', 'cinnabar'))
 }
 # Events FRLG doesn't have where this Kanto needs them, in the coordinates of
 # the map's json as place() gets it (padded maps: padded, i.e. FRLG + pad). Moltres lives on Mt. Ember (Sevii, not built), so it goes back
@@ -770,6 +783,19 @@ def only_if_false(key):
             'value': {'key': key, 'value': [{'type': 'string', 'value': 'false'}]}}
 
 
+def only_if_variant(variant):
+    return {'name': 'only_if', 'propertytype': 'only-if', 'type': 'class',
+            'value': {'type': 'variant', 'value': [{'type': 'string', 'value': variant}]}}
+
+
+def variant_of(o):
+    """The variants an object is limited to by its only_if, or None (all of them)."""
+    oi = props_of(o).get('only_if')
+    if not isinstance(oi, dict) or oi.get('type') != 'variant' or oi.get('comparison', 'eq') not in ('eq', 'in'):
+        return None
+    return {v.get('value') if isinstance(v, dict) else v for v in oi.get('value', [])}
+
+
 def cmd(_cmd, **value):
     return {'propertytype': 'cmd-' + _cmd, 'type': 'class', 'value': dict(cmd=_cmd, **value)}
 
@@ -791,16 +817,21 @@ class Events:
         self._solid_cache = {}
         self.verbose = False
 
-    def place(self, fn, master, nxt, ox, oy, mj, w, h, base, generated):
+    def place(self, fn, master, nxt, ox, oy, mj, w, h, base, generated, variant=None):
         """Add the missing events of FRLG map `fn`, whose (0, 0) is master
         tile (ox, oy). `mj` is its map.json (padded coords for padded maps);
-        `generated`: its items were made by the map stage already."""
+        `generated`: its items were made by the map stage already. `variant`:
+        the events are only there in that map variant (VARIANT_EVENTS), and
+        objects of the location's other variants don't count."""
         inter = layer(master, 'interactions')['objects']
         names = {o['name'] for l in master['layers'] if l['type'] == 'objectgroup' for o in l['objects']}
-        pool = [o for o in inter if o.get('type') in CONTENT_TYPES and not is_gen(o)
+        here = [o for o in inter if variant is None or variant_of(o) is None or variant in variant_of(o)]
+        pool = [o for o in here if o.get('type') in CONTENT_TYPES and not is_gen(o)
                 and ox - 1 <= o['x'] / TS < ox + w + 1 and oy - 1 <= o['y'] / TS < oy + h + 1]
         used = set()
-        taken = {(int(o['x']) // TS, int(o['y']) // TS) for o in inter if o.get('type') in CONTENT_TYPES | {'warp'}}
+        taken = {(int(o['x']) // TS, int(o['y']) // TS) for o in here if o.get('type') in CONTENT_TYPES | {'warp'}}
+        # The tile the PC is used from (facing up) stays free.
+        taken |= {(int(o['x']) // TS, int(o['y']) // TS + 1) for o in here if o.get('type') == 'pokecenterComputer'}
         warps = {(int(o['x']) // TS + i, int(o['y']) // TS) for o in inter if o.get('type') == 'warp'
                  for i in range(max(1, int(o.get('width', 0)) // TS))}
         self._warps = warps
@@ -825,12 +856,21 @@ class Events:
             if self._covered(e, pool, used, ox, oy):
                 continue
             o = self._make(fn, e, ox + e.x, oy + e.y, base, uniq, nxt)
+            if o and variant:
+                if o['type'] == 'sign':   # signs have no only_if: it would be there in every variant
+                    self.skipped['sign in a shared map (signs have no only_if)'].append(f'{fn} {o["name"]}')
+                    o = None
+                elif any(p['name'] == 'only_if' for p in o['properties']):
+                    self.skipped['hidden by a flag in a shared map (one only_if)'].append(f'{fn} {o["name"]}')
+                    o = None
+                else:
+                    o['properties'].insert(0, only_if_variant(variant))
             if o and not self._snap(fn, master, o, taken):
                 o = None
             if o:
                 taken.add((int(o['x']) // TS, int(o['y']) // TS))
                 for p in o['properties']:
-                    if p['name'] == 'only_if':
+                    if p['name'] == 'only_if' and p['value'].get('key'):
                         self.flags[p['value']['key']].add(o['name'])
                 inter.append(o)
                 self.added[(KIND_TYPE[e.kind] if e.kind not in ('static', 'hidden') else e.kind)] += 1
@@ -1274,6 +1314,14 @@ def main():
         fm = d.load_map(n)
         ev.place(n, masters[key], ids[key], int(lo['x']) // TS + dx, int(lo['y']) // TS + dy,
                  fm.json, fm.w, fm.h, lname, False)
+    for n, (key, lname, (dx, dy), variant) in VARIANT_EVENTS.items():
+        lo = next((o for o in layer(masters[key], 'maps')['objects'] if o['name'] == lname), None)
+        if lo is None:
+            print(f'  {n}: no location {lname} in {key}, events skipped')
+            continue
+        fm = d.load_map(n)
+        ev.place(n, masters[key], ids[key], int(lo['x']) // TS + dx, int(lo['y']) // TS + dy,
+                 fm.json, fm.w, fm.h, lname + variant.capitalize(), False, variant)
     ev.report()
 
     print('\nTiles:', {k: dict(c.stats) for k, c in cats.items()}, f'— {extra.added} new {EXTRA_NAME} tiles '

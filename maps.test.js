@@ -63,3 +63,39 @@ test('every warp arrival (warpLocation) is on a walkable tile', () => {
   }
   expect(blocked).toEqual([]);
 });
+
+// A tile only ever placed above the ground layer (middle, top) never collides: grid-engine ignores it for a walker
+// on the ground char layer, but the game's all-layer checks (surfing, trainer sight) would not. The map build drops
+// ge_collide from such tiles (_mapbuild lib.top_only_tiles); a tile also used lower down, a floor or wall tile reused
+// overhead, keeps it.
+test('no tile used only above the ground layer collides', () => {
+  const ABOVE = new Set(['middle', 'top', 'sky']);
+  const above = new Map(), below = new Set();
+  const tilesets = new Map();
+  for (const file of readdirSync(dir).filter(f => f.endsWith('.json'))) {
+    const map = JSON.parse(readFileSync(resolve(dir, file), 'utf8'));
+    const refs = (map.tilesets ?? []).filter(t => t.source)
+      .map(t => ({ firstgid: t.firstgid, path: resolve(dir, t.source) }))
+      .sort((a, b) => b.firstgid - a.firstgid);
+    for (const layer of map.layers.filter(l => l.type === 'tilelayer' && l.data)) {
+      layer.data.forEach((raw, i) => {
+        const gid = raw & 0x1fffffff;
+        const ts = gid && refs.find(t => t.firstgid <= gid);
+        if (!ts) return;
+        const key = `${ts.path}#${gid - ts.firstgid}`;
+        tilesets.set(ts.path, null);
+        if (!ABOVE.has(layer.name)) below.add(key);
+        else if (!above.has(key)) above.set(key, `${file} ${layer.name} (${i % map.width}, ${Math.floor(i / map.width)})`);
+      });
+    }
+  }
+  for (const path of tilesets.keys()) {
+    const ts = JSON.parse(readFileSync(path, 'utf8'));
+    tilesets.set(path, new Set((ts.tiles ?? [])
+      .filter(t => t.properties?.some(p => p.name.startsWith('ge_collide') && p.value)).map(t => t.id)));
+  }
+  const colliding = [...above].filter(([key]) => !below.has(key))
+    .filter(([key]) => { const [path, id] = key.split('#'); return tilesets.get(path).has(Number(id)); })
+    .map(([key, where]) => `${key.split('/').pop()} first at ${where}`);
+  expect(colliding).toEqual([]);
+});

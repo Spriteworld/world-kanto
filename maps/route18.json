@@ -16633,6 +16633,7 @@
       "propertytype": "map-settings",
       "type": "class",
       "value": {
+        "encounter-rate": 21,
         "encounter-table": [
           {
             "propertytype": "encounterTable",

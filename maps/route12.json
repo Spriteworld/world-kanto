@@ -11395,11 +11395,11 @@
         0,
         0,
         0,
-        264,
+        0,
         265,
         265,
         265,
-        266,
+        0,
         0,
         0,
         0,
@@ -18631,11 +18631,11 @@
         0,
         0,
         0,
+        264,
         0,
         0,
         0,
-        0,
-        0,
+        266,
         0,
         0,
         0,
@@ -24172,6 +24172,7 @@
       "type": "class",
       "value": {
         "can_escape": false,
+        "encounter-rate": 21,
         "encounter-table": [
           {
             "propertytype": "encounterTable",
@@ -24420,7 +24421,8 @@
               ]
             }
           }
-        ]
+        ],
+        "surf-encounter-rate": 2
       }
     }
   ]

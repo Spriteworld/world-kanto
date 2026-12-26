@@ -36445,6 +36445,7 @@
         "can_escape": false,
         "can_run": true,
         "can_see": true,
+        "encounter-rate": 14,
         "encounter-table": [
           {
             "propertytype": "encounterTable",
@@ -36981,7 +36982,8 @@
             }
           }
         ],
-        "ow-encounter-rate": 2
+        "ow-encounter-rate": 2,
+        "surf-encounter-rate": 2
       }
     }
   ]

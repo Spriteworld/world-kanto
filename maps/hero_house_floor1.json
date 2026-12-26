@@ -847,7 +847,9 @@
                       {
                         "propertytype": "cmd-heal_party",
                         "type": "class",
-                        "value": {}
+                        "value": {
+                          "style": "rest"
+                        }
                       },
                       {
                         "propertytype": "cmd-text",
@@ -895,7 +897,9 @@
                 {
                   "propertytype": "cmd-heal_party",
                   "type": "class",
-                  "value": {}
+                  "value": {
+                    "style": "rest"
+                  }
                 },
                 {
                   "propertytype": "cmd-text",

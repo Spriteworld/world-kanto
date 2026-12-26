@@ -9,7 +9,10 @@
   {
     "propertytype": "cmd-heal_party",
     "type": "class",
-    "value": {}
+    "value": {
+      "npc": "NurseJoySpawn",
+      "style": "nurse"
+    }
   },
   {
     "propertytype": "cmd-text",

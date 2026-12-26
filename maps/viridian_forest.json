@@ -38173,7 +38173,7 @@
           "type": "item",
           "visible": true,
           "width": 32,
-          "x": 704,
+          "x": 768,
           "y": 928
         },
         {
@@ -38358,6 +38358,7 @@
         "can_escape": true,
         "can_run": true,
         "can_see": true,
+        "encounter-rate": 14,
         "encounter-table": [
           {
             "propertytype": "encounterTable",

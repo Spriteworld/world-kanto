@@ -1,5 +1,6 @@
 import { GameMap, Tile } from '@Objects';
 import { lazyLoadBgm } from '@Utilities/AudioManager.js';
+import { placeName } from '@Utilities/placeName.js';
 import { MAP_REGISTRY, WORLD_MAP_KEYS, TILESET_JSON_REGISTRY } from '@/worlds/registry.js';
 import { gameState } from '@Data/gameState.js';
 import KantoMap from '../master/maps/kanto.json';
@@ -135,10 +136,7 @@ export default class KantoWorld extends GameMap {
     this._currentLocation = name;
     if (!name) return;
 
-    const display = name
-      .replace(/([a-z])([A-Z])/g, '$1 $2')
-      .replace(/([A-Za-z])(\d)/g, '$1 $2');
-    this.game.events.emit('toast', display);
+    this.game.events.emit('toast', placeName(name));
   }
 
   /**

@@ -54,12 +54,16 @@ export default {
   deferEvolution:   true,
 
   /**
-   * Game mode.
-   *   'vanilla'        — standard rules
-   *   'nuzlocke'       — only the first Pokémon caught per zone may be kept;
-   *                      Pokéball throws in already-caught zones are blocked
+   * Nuzlocke rule: only the first wild Pokémon met in each encounter zone can be caught (the zone is used up when
+   * that first battle ends, caught or not). Options → Game Controls switches it during play.
    */
-  gameMode:         'vanilla',
+  catchFirstEncounter: false,
+
+  /**
+   * Nuzlocke rule: a Pokémon that faints is dead (no healing, no revives) and losing the whole party is game over.
+   * Options → Game Controls switches it during play.
+   */
+  permadeath:       false,
 
   /**
    * Move learnset source for wild Pokémon and trainer Pokémon with no explicit moves.
@@ -84,6 +88,12 @@ export default {
    * Individual maps can still opt out via map-settings['ow-encounters'] = false.
    */
   owEncounters:     true,
+
+  /**
+   * Blind trainers: when true, trainers never spot the player by line of sight; they battle only when talked to.
+   * Options → Game Controls switches it during play.
+   */
+  blindTrainers:    false,
 
   /**
    * Starter Pokémon offered to the player (e.g. in Oak's lab).
@@ -126,7 +136,7 @@ export default {
    */
   battleFeatures: {
     // Values below are the Gen 3 defaults (this world's game is FireRed); (Gen N+) = mainline default from that gen.
-    physicalSpecialSplit:      false,       // moves are physical or special by the move itself, not by its type (Gen 4+)
+    physicalSpecialSplit:      true,        // moves are physical or special by the move itself, not by its type (Gen 4+; FireRed: false)
     critStages:                'gen3',      // crit chance: 'gen1' by base Speed | 'gen2' | 'gen3' | 'gen6' | 'gen7' stage tables
     typeChart:                 'gen2',      // 'gen1' (no Steel/Dark) | 'gen2' (Gen 2–5) | 'modern' (Gen 6+, adds Fairy and Fairy typings)
     abilities:                 true,        // Pokémon have abilities (Gen 3+)

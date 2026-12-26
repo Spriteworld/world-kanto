@@ -6334,10 +6334,10 @@
         0,
         0,
         0,
-        663,
-        664,
-        665,
-        666,
+        0,
+        0,
+        0,
+        0,
         24,
         25,
         24,
@@ -8283,10 +8283,10 @@
         0,
         0,
         0,
-        0,
-        0,
-        0,
-        0,
+        663,
+        664,
+        665,
+        666,
         0,
         0,
         0,
@@ -10590,6 +10590,7 @@
       "propertytype": "map-settings",
       "type": "class",
       "value": {
+        "encounter-rate": 21,
         "encounter-table": [
           {
             "propertytype": "encounterTable",
@@ -10838,7 +10839,8 @@
               ]
             }
           }
-        ]
+        ],
+        "surf-encounter-rate": 2
       }
     }
   ]

@@ -28088,7 +28088,8 @@
               ]
             }
           }
-        ]
+        ],
+        "surf-encounter-rate": 2
       }
     }
   ]

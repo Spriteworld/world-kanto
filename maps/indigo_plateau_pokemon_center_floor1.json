@@ -2364,6 +2364,18 @@
         {
           "height": 32,
           "id": 1,
+          "name": "IndigoPlateauPokemonCenterF1PC",
+          "opacity": 1,
+          "rotation": 0,
+          "type": "pokecenterComputer",
+          "visible": true,
+          "width": 32,
+          "x": 544,
+          "y": 288
+        },
+        {
+          "height": 32,
+          "id": 2,
           "name": "IndigoPlateauPokemonCenterF1W0",
           "opacity": 1,
           "properties": [
@@ -2387,7 +2399,7 @@
         },
         {
           "height": 32,
-          "id": 2,
+          "id": 3,
           "name": "IndigoPlateauPokemonCenterF1Warp0",
           "opacity": 1,
           "properties": [
@@ -2416,7 +2428,7 @@
         },
         {
           "height": 32,
-          "id": 3,
+          "id": 4,
           "name": "IndigoPlateauPokemonCenterF1W1",
           "opacity": 1,
           "properties": [
@@ -2440,7 +2452,7 @@
         },
         {
           "height": 32,
-          "id": 4,
+          "id": 5,
           "name": "IndigoPlateauPokemonCenterF1Warp1",
           "opacity": 1,
           "properties": [
@@ -2469,7 +2481,7 @@
         },
         {
           "height": 32,
-          "id": 5,
+          "id": 6,
           "name": "IndigoPlateauPokemonCenterF1W2",
           "opacity": 1,
           "properties": [
@@ -2493,7 +2505,7 @@
         },
         {
           "height": 32,
-          "id": 6,
+          "id": 7,
           "name": "IndigoPlateauPokemonCenterF1Warp2",
           "opacity": 1,
           "properties": [
@@ -2512,7 +2524,7 @@
         },
         {
           "height": 32,
-          "id": 7,
+          "id": 8,
           "name": "IndigoPlateauPokemonCenterF1GymGuy",
           "opacity": 1,
           "properties": [
@@ -2596,7 +2608,7 @@
   "infinite": false,
   "compressionlevel": -1,
   "nextlayerid": 9,
-  "nextobjectid": 8,
+  "nextobjectid": 9,
   "properties": [
     {
       "name": "frlg-gen",

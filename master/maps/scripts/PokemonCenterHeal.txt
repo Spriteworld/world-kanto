@@ -24,7 +24,10 @@
         {
           "propertytype": "cmd-heal_party",
           "type": "class",
-          "value": {}
+          "value": {
+            "npc": "NurseJoySpawn",
+            "style": "nurse"
+          }
         },
         {
           "propertytype": "cmd-set_heal_location",
@@ -36,10 +39,25 @@
           }
         },
         {
-          "propertytype": "cmd-text",
+          "propertytype": "cmd-parallel",
           "type": "class",
           "value": {
-            "text": "Thank you for waiting.\n\nWe've restored your POK{e}MON\nto full health."
+            "branches": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "text": "Thank you for waiting.\n\nWe've restored your POK{e}MON\nto full health."
+                }
+              },
+              {
+                "propertytype": "cmd-bow",
+                "type": "class",
+                "value": {
+                  "target": "NurseJoySpawn"
+                }
+              }
+            ]
           }
         },
         {
