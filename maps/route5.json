@@ -5468,7 +5468,7 @@
         0,
         0,
         0,
-        1308,
+        1307,
         208,
         24,
         25,
@@ -7063,7 +7063,7 @@
         0,
         0,
         0,
-        1251,
+        0,
         0,
         0,
         0,
@@ -7359,7 +7359,6 @@
         0,
         0,
         0,
-        1251,
         0,
         0,
         0,
@@ -7400,8 +7399,9 @@
         0,
         0,
         0,
-        1251,
-        1251,
+        0,
+        0,
+        0,
         0,
         0,
         0,
@@ -7688,8 +7688,8 @@
         0,
         0,
         0,
-        1251,
-        1251,
+        0,
+        0,
         0,
         0,
         0,
@@ -7877,6 +7877,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "door",
+              "type": "string",
+              "value": "general"
+            },
+            {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
@@ -7889,7 +7894,12 @@
             {
               "name": "warp-location",
               "type": "string",
-              "value": "UndergroundPathNorthEntranceW0"
+              "value": "UndergroundPathNorthEntranceW1"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "door"
             }
           ],
           "rotation": 0,
@@ -7978,6 +7988,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "door",
+              "type": "string",
+              "value": "cerulean"
+            },
+            {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
@@ -7990,7 +8005,12 @@
             {
               "name": "warp-location",
               "type": "string",
-              "value": "Route5PokemonDayCareW0"
+              "value": "Route5PokemonDayCareW1"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "door"
             }
           ],
           "rotation": 0,
@@ -8091,7 +8111,7 @@
             {
               "name": "warp-location",
               "type": "string",
-              "value": "Route5SouthEntranceW0"
+              "value": "Route5SouthEntranceW2"
             }
           ],
           "rotation": 0,
@@ -8120,7 +8140,7 @@
             {
               "name": "warp-location",
               "type": "string",
-              "value": "Route5SouthEntranceW0"
+              "value": "Route5SouthEntranceW2"
             }
           ],
           "rotation": 0,
@@ -8275,6 +8295,11 @@
               "name": "text",
               "type": "string",
               "value": "UNDERGROUND PATH\nCERULEAN CITY - VERMILION CITY"
+            },
+            {
+              "name": "walk-into",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -8298,6 +8323,7 @@
       "propertytype": "map-settings",
       "type": "class",
       "value": {
+        "bgm": "route3",
         "can_escape": false,
         "encounter-rate": 21,
         "encounter-table": [

@@ -1147,6 +1147,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "Route11EastEntranceF2W0"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "stairs_up_right"
             }
           ],
           "rotation": 0,
@@ -1223,6 +1228,63 @@
           "width": 32,
           "x": 128,
           "y": 320
+        },
+        {
+          "height": 32,
+          "id": 13,
+          "name": "Route11EastEntranceF1Counter1",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "counter",
+          "visible": true,
+          "width": 224,
+          "x": 96,
+          "y": 96
+        },
+        {
+          "height": 32,
+          "id": 14,
+          "name": "Route11EastEntranceF1Counter2",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "counter",
+          "visible": true,
+          "width": 160,
+          "x": 64,
+          "y": 288
+        },
+        {
+          "height": 64,
+          "id": 15,
+          "name": "Route11EastEntranceF1Counter3",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "counter",
+          "visible": true,
+          "width": 32,
+          "x": 224,
+          "y": 320
         }
       ]
     },
@@ -1276,7 +1338,7 @@
   "infinite": false,
   "compressionlevel": -1,
   "nextlayerid": 9,
-  "nextobjectid": 13,
+  "nextobjectid": 16,
   "properties": [
     {
       "name": "frlg-gen",
@@ -1288,6 +1350,7 @@
       "propertytype": "map-settings",
       "type": "class",
       "value": {
+        "bgm": "vermilion",
         "can_bike": true,
         "can_escape": false,
         "can_run": true,

@@ -11423,6 +11423,11 @@
               "name": "text",
               "type": "string",
               "value": "ROOFTOP SQUARE:\nVENDING MACHINES"
+            },
+            {
+              "name": "walk-into",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -11496,6 +11501,7 @@
       "propertytype": "map-settings",
       "type": "class",
       "value": {
+        "bgm": "poke_center",
         "can_bike": false,
         "can_escape": false,
         "can_run": false,

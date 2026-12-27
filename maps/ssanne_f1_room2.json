@@ -18,7 +18,7 @@
       "source": "../tilesets/kanto_outside.json"
     },
     {
-      "firstgid": 1637,
+      "firstgid": 1636,
       "source": "../tilesets/kanto_dungeons.json"
     }
   ],
@@ -362,6 +362,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "girl"
+            },
+            {
               "name": "facing-direction",
               "type": "string",
               "value": "down"
@@ -442,6 +447,11 @@
           "name": "SSAnneF1Room2Tyler",
           "opacity": 1,
           "properties": [
+            {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "boy"
+            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -530,6 +540,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "door",
+              "type": "string",
+              "value": "ss_anne"
+            },
+            {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
@@ -543,6 +558,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "SSAnneF1CorridorW7"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "door"
             }
           ],
           "rotation": 0,
@@ -628,6 +648,7 @@
       "propertytype": "map-settings",
       "type": "class",
       "value": {
+        "bgm": "ss_anne",
         "can_bike": false,
         "can_escape": false,
         "can_run": true,

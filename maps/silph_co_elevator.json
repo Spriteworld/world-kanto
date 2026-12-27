@@ -324,7 +324,7 @@
             {
               "name": "warp",
               "type": "string",
-              "value": "_lastmap_"
+              "value": "_elevator_"
             }
           ],
           "rotation": 0,
@@ -333,6 +333,130 @@
           "width": 32,
           "x": 64,
           "y": 160
+        },
+        {
+          "height": 32,
+          "id": 3,
+          "name": "SilphCoElevatorPanel",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "floors",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "elevator-floor",
+                  "type": "class",
+                  "value": {
+                    "label": "11F",
+                    "warp": "KantoSilphCoF11",
+                    "warp-location": "SilphCoF11W2"
+                  }
+                },
+                {
+                  "propertytype": "elevator-floor",
+                  "type": "class",
+                  "value": {
+                    "label": "10F",
+                    "warp": "KantoSilphCoF10",
+                    "warp-location": "SilphCoF10W5"
+                  }
+                },
+                {
+                  "propertytype": "elevator-floor",
+                  "type": "class",
+                  "value": {
+                    "label": "9F",
+                    "warp": "KantoSilphCoF9",
+                    "warp-location": "SilphCoF9W4"
+                  }
+                },
+                {
+                  "propertytype": "elevator-floor",
+                  "type": "class",
+                  "value": {
+                    "label": "8F",
+                    "warp": "KantoSilphCoF8",
+                    "warp-location": "SilphCoF8W6"
+                  }
+                },
+                {
+                  "propertytype": "elevator-floor",
+                  "type": "class",
+                  "value": {
+                    "label": "7F",
+                    "warp": "KantoSilphCoF7",
+                    "warp-location": "SilphCoF7W5"
+                  }
+                },
+                {
+                  "propertytype": "elevator-floor",
+                  "type": "class",
+                  "value": {
+                    "label": "6F",
+                    "warp": "KantoSilphCoF6",
+                    "warp-location": "SilphCoF6W4"
+                  }
+                },
+                {
+                  "propertytype": "elevator-floor",
+                  "type": "class",
+                  "value": {
+                    "label": "5F",
+                    "warp": "KantoSilphCoF5",
+                    "warp-location": "SilphCoF5W6"
+                  }
+                },
+                {
+                  "propertytype": "elevator-floor",
+                  "type": "class",
+                  "value": {
+                    "label": "4F",
+                    "warp": "KantoSilphCoF4",
+                    "warp-location": "SilphCoF4W6"
+                  }
+                },
+                {
+                  "propertytype": "elevator-floor",
+                  "type": "class",
+                  "value": {
+                    "label": "3F",
+                    "warp": "KantoSilphCoF3",
+                    "warp-location": "SilphCoF3W9"
+                  }
+                },
+                {
+                  "propertytype": "elevator-floor",
+                  "type": "class",
+                  "value": {
+                    "label": "2F",
+                    "warp": "KantoSilphCoF2",
+                    "warp-location": "SilphCoF2W6"
+                  }
+                },
+                {
+                  "propertytype": "elevator-floor",
+                  "type": "class",
+                  "value": {
+                    "label": "1F",
+                    "warp": "KantoSilphCoF1",
+                    "warp-location": "SilphCoF1W4"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "elevator",
+          "visible": true,
+          "width": 32,
+          "x": 0,
+          "y": 64
         }
       ]
     },
@@ -386,7 +510,7 @@
   "infinite": false,
   "compressionlevel": -1,
   "nextlayerid": 9,
-  "nextobjectid": 3,
+  "nextobjectid": 4,
   "properties": [
     {
       "name": "frlg-gen",
@@ -398,6 +522,7 @@
       "propertytype": "map-settings",
       "type": "class",
       "value": {
+        "bgm": "silph",
         "can_bike": false,
         "can_escape": false,
         "can_run": true,

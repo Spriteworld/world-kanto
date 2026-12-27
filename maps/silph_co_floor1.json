@@ -4274,6 +4274,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "SilphCoF2W3"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "stairs_up_right"
             }
           ],
           "rotation": 0,
@@ -4314,6 +4319,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "door",
+              "type": "string",
+              "value": "silph_co_elevator"
+            },
+            {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
@@ -4327,6 +4337,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "SilphCoElevatorW0"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "door"
             }
           ],
           "rotation": 0,
@@ -4359,6 +4374,63 @@
           "width": 32,
           "x": 960,
           "y": 32
+        },
+        {
+          "height": 64,
+          "id": 12,
+          "name": "SilphCoF1Counter1",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "counter",
+          "visible": true,
+          "width": 32,
+          "x": 192,
+          "y": 128
+        },
+        {
+          "height": 64,
+          "id": 13,
+          "name": "SilphCoF1Counter2",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "counter",
+          "visible": true,
+          "width": 32,
+          "x": 192,
+          "y": 224
+        },
+        {
+          "height": 32,
+          "id": 14,
+          "name": "SilphCoF1Counter3",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "counter",
+          "visible": true,
+          "width": 192,
+          "x": 0,
+          "y": 256
         }
       ]
     },
@@ -4412,7 +4484,7 @@
   "infinite": false,
   "compressionlevel": -1,
   "nextlayerid": 9,
-  "nextobjectid": 12,
+  "nextobjectid": 15,
   "properties": [
     {
       "name": "frlg-gen",
@@ -4424,6 +4496,7 @@
       "propertytype": "map-settings",
       "type": "class",
       "value": {
+        "bgm": "silph",
         "can_bike": false,
         "can_escape": true,
         "can_run": true,

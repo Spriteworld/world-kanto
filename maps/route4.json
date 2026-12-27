@@ -10010,7 +10010,7 @@
         94,
         99,
         101,
-        1308,
+        1307,
         101,
         101,
         101,
@@ -21964,6 +21964,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "girl"
+            },
+            {
               "name": "facing-direction",
               "type": "string",
               "value": "right"
@@ -21992,6 +21997,11 @@
               "name": "text-post-defeat",
               "type": "string",
               "value": "There might not be any more\nmushrooms here.\n\nI think I got them all."
+            },
+            {
+              "name": "text-rematch-intro",
+              "type": "string",
+              "value": "I always catch mushroom POK{e}MON\non MT. MOON."
             },
             {
               "name": "trainer-name",
@@ -22027,6 +22037,11 @@
                   }
                 }
               ]
+            },
+            {
+              "name": "vs-seeker",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -22261,6 +22276,11 @@
               "name": "text",
               "type": "string",
               "value": "ROUTE 4\nMT. MOON - CERULEAN CITY"
+            },
+            {
+              "name": "walk-into",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -22304,6 +22324,7 @@
       "propertytype": "map-settings",
       "type": "class",
       "value": {
+        "bgm": "route3",
         "can_escape": false,
         "encounter-rate": 21,
         "encounter-table": [

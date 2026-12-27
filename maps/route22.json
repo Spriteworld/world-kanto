@@ -10810,7 +10810,7 @@
         0,
         0,
         0,
-        1308,
+        1307,
         199,
         199,
         199,
@@ -12458,9 +12458,9 @@
         0,
         0,
         0,
-        1251,
-        1251,
-        1251,
+        0,
+        0,
+        0,
         0,
         0,
         0,
@@ -13347,7 +13347,7 @@
         1107,
         1107,
         0,
-        1251,
+        0,
         0,
         1107,
         1107,
@@ -15429,6 +15429,14 @@
                           "key": "has_earthbadge",
                           "then": [
                             {
+                              "propertytype": "cmd-bgm_start",
+                              "type": "class",
+                              "value": {
+                                "cmd": "bgm_start",
+                                "key": "encounter_rival"
+                              }
+                            },
+                            {
                               "propertytype": "cmd-spawn_npc",
                               "type": "class",
                               "value": {
@@ -15608,6 +15616,14 @@
                               }
                             },
                             {
+                              "propertytype": "cmd-bgm_start",
+                              "type": "class",
+                              "value": {
+                                "cmd": "bgm_start",
+                                "key": "rival_exit"
+                              }
+                            },
+                            {
                               "propertytype": "cmd-text",
                               "type": "class",
                               "value": {
@@ -15635,6 +15651,14 @@
                               "value": {
                                 "key": "defeated_rival_route22_early",
                                 "value": true
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-bgm_start",
+                              "type": "class",
+                              "value": {
+                                "cmd": "bgm_start",
+                                "key": "map"
                               }
                             }
                           ],
@@ -15698,6 +15722,14 @@
                     "comparison": "eq",
                     "key": "has_earthbadge",
                     "then": [
+                      {
+                        "propertytype": "cmd-bgm_start",
+                        "type": "class",
+                        "value": {
+                          "cmd": "bgm_start",
+                          "key": "encounter_rival"
+                        }
+                      },
                       {
                         "propertytype": "cmd-spawn_npc",
                         "type": "class",
@@ -16028,6 +16060,14 @@
                         }
                       },
                       {
+                        "propertytype": "cmd-bgm_start",
+                        "type": "class",
+                        "value": {
+                          "cmd": "bgm_start",
+                          "key": "rival_exit"
+                        }
+                      },
+                      {
                         "propertytype": "cmd-set_flag",
                         "type": "class",
                         "value": {
@@ -16055,6 +16095,14 @@
                         "type": "class",
                         "value": {
                           "name": "Route22Rival"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-bgm_start",
+                        "type": "class",
+                        "value": {
+                          "cmd": "bgm_start",
+                          "key": "map"
                         }
                       }
                     ],
@@ -16202,7 +16250,7 @@
             {
               "name": "warp-location",
               "type": "string",
-              "value": "Route22NorthEntranceW1"
+              "value": "Route22NorthEntranceW2"
             }
           ],
           "rotation": 0,
@@ -16231,7 +16279,7 @@
             {
               "name": "warp-location",
               "type": "string",
-              "value": "Route22NorthEntranceW1"
+              "value": "Route22NorthEntranceW2"
             }
           ],
           "rotation": 0,
@@ -16323,6 +16371,7 @@
       "propertytype": "map-settings",
       "type": "class",
       "value": {
+        "bgm": "route3",
         "can_bike": true,
         "can_escape": false,
         "can_run": true,

@@ -1960,6 +1960,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "PewterCityMuseumF2W0"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "stairs_up_right"
             }
           ],
           "rotation": 0,
@@ -2073,6 +2078,11 @@
               "value": true
             },
             {
+              "name": "player-facing",
+              "type": "string",
+              "value": "up"
+            },
+            {
               "name": "text",
               "type": "string",
               "value": "POK{e}MON JOURNAL\n\nSpecial Feature: PEWTER GYM\nLEADER BROCK!\n\nBROCK rarely laughs, but is said to\nbe unable to stop if he starts."
@@ -2097,6 +2107,11 @@
               "value": true
             },
             {
+              "name": "player-facing",
+              "type": "string",
+              "value": "up"
+            },
+            {
               "name": "text",
               "type": "string",
               "value": "POK{e}MON JOURNAL\n\nSpecial Feature: PEWTER GYM\nLEADER BROCK!\n\nBROCK rarely laughs, but is said to\nbe unable to stop if he starts."
@@ -2108,6 +2123,82 @@
           "width": 32,
           "x": 832,
           "y": 32
+        },
+        {
+          "height": 160,
+          "id": 18,
+          "name": "PewterCityMuseumF1Counter1",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "counter",
+          "visible": true,
+          "width": 32,
+          "x": 480,
+          "y": 64
+        },
+        {
+          "height": 96,
+          "id": 19,
+          "name": "PewterCityMuseumF1Counter2",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "counter",
+          "visible": true,
+          "width": 32,
+          "x": 352,
+          "y": 160
+        },
+        {
+          "height": 32,
+          "id": 20,
+          "name": "PewterCityMuseumF1Counter3",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "counter",
+          "visible": true,
+          "width": 64,
+          "x": 512,
+          "y": 224
+        },
+        {
+          "height": 64,
+          "id": 21,
+          "name": "PewterCityMuseumF1Counter4",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "counter",
+          "visible": true,
+          "width": 32,
+          "x": 544,
+          "y": 256
         }
       ]
     },
@@ -2161,7 +2252,7 @@
   "infinite": false,
   "compressionlevel": -1,
   "nextlayerid": 9,
-  "nextobjectid": 18,
+  "nextobjectid": 22,
   "properties": [
     {
       "name": "frlg-gen",
@@ -2173,6 +2264,7 @@
       "propertytype": "map-settings",
       "type": "class",
       "value": {
+        "bgm": "pewter",
         "can_bike": false,
         "can_escape": false,
         "can_run": false,

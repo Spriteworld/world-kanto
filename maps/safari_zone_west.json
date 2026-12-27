@@ -18,7 +18,7 @@
       "source": "../tilesets/kanto_outside.json"
     },
     {
-      "firstgid": 1637,
+      "firstgid": 1636,
       "source": "../tilesets/kanto_dungeons.json"
     }
   ],
@@ -32317,6 +32317,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "door",
+              "type": "string",
+              "value": "safari_zone"
+            },
+            {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
@@ -32330,6 +32335,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "SafariZoneSecretHouseW1"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "door"
             }
           ],
           "rotation": 0,
@@ -32370,6 +32380,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "door",
+              "type": "string",
+              "value": "fuchsia"
+            },
+            {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
@@ -32383,6 +32398,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "SafariZoneWestRestHouseW1"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "door"
             }
           ],
           "rotation": 0,
@@ -32651,6 +32671,11 @@
               "name": "text",
               "type": "string",
               "value": "REQUEST NOTICE\n\nPlease find the SAFARI WARDEN's\nlost GOLD TEETH.\nThey're around here somewhere.\n\nReward offered!\nContact: WARDEN"
+            },
+            {
+              "name": "walk-into",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -32675,6 +32700,11 @@
               "name": "text",
               "type": "string",
               "value": "TRAINER TIPS\n\nZone Exploration Campaign!\nThe Search for the SECRET HOUSE!"
+            },
+            {
+              "name": "walk-into",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -32699,6 +32729,11 @@
               "name": "text",
               "type": "string",
               "value": "AREA 3\nEAST: CENTER AREA"
+            },
+            {
+              "name": "walk-into",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -32723,6 +32758,11 @@
               "name": "text",
               "type": "string",
               "value": "REST HOUSE"
+            },
+            {
+              "name": "walk-into",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -32750,6 +32790,7 @@
       "propertytype": "map-settings",
       "type": "class",
       "value": {
+        "bgm": "safari_zone",
         "can_bike": true,
         "can_escape": false,
         "can_run": true,

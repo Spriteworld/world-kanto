@@ -1,0 +1,78 @@
+[
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "else": [
+        {
+          "propertytype": "cmd-if_flag",
+          "type": "class",
+          "value": {
+            "else": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "text": "I study POK{e}MON as PROF. OAK's\nAIDE."
+                }
+              }
+            ],
+            "key": "has_pokedex",
+            "then": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "text": "Oh, you're helping PROF. OAK with\nthe POK{e}DEX, too?\n\nThen you should have this!"
+                }
+              },
+              {
+                "propertytype": "cmd-give_item",
+                "type": "class",
+                "value": {
+                  "item": {
+                    "item": "dexnav"
+                  }
+                }
+              },
+              {
+                "propertytype": "cmd-set_flag",
+                "type": "class",
+                "value": {
+                  "key": "got_dexnav",
+                  "value": true
+                }
+              },
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "text": "{player} received a DEXNAV\nfrom the AIDE."
+                }
+              },
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "text": "It picks up the wild POK{e}MON that\nlive around you.\n\nKeep it in your BAG, and it can\nlist them on your MENU."
+                }
+              }
+            ],
+            "value": "true"
+          }
+        }
+      ],
+      "key": "got_dexnav",
+      "then": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "text": "How's the DEXNAV working out?\n\nWhile you have it with you, it can\nlist the wild POK{e}MON nearby on\nyour MENU."
+          }
+        }
+      ],
+      "value": "true"
+    }
+  }
+]

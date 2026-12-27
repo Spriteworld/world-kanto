@@ -798,6 +798,154 @@
           "width": 32,
           "x": 224,
           "y": 160
+        },
+        {
+          "height": 32,
+          "id": 8,
+          "name": "CeruleanCityHouse3OldMan1",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "up"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "old_man"
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_flag",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_flag",
+                    "else": [
+                      {
+                        "propertytype": "cmd-yes_no",
+                        "type": "class",
+                        "value": {
+                          "cmd": "yes_no",
+                          "no": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "Well, if you don't want to\u2026"
+                              }
+                            }
+                          ],
+                          "text": "Hello, there! Do you happen to\nhave a {species:61}?\n\nWould you agree to a trade for\nmy {species:124}?",
+                          "yes": [
+                            {
+                              "propertytype": "cmd-choose_pokemon",
+                              "type": "class",
+                              "value": {
+                                "cmd": "choose_pokemon",
+                                "else": [
+                                  {
+                                    "propertytype": "cmd-text",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "text",
+                                      "text": "Well, if you don't want to\u2026"
+                                    }
+                                  }
+                                ],
+                                "text": "Which POK\u00e9MON will you trade?",
+                                "then": [
+                                  {
+                                    "propertytype": "cmd-trade_pokemon",
+                                    "type": "class",
+                                    "value": {
+                                      "ability": 0,
+                                      "cmd": "trade_pokemon",
+                                      "else": [
+                                        {
+                                          "propertytype": "cmd-text",
+                                          "type": "class",
+                                          "value": {
+                                            "cmd": "text",
+                                            "text": "Hmmm?\nThis isn't a {species:61}.\n\nThink of me if you get one."
+                                          }
+                                        }
+                                      ],
+                                      "from": "DONTAE",
+                                      "ivs": "18,17,18,22,25,21",
+                                      "nickname": "ZYNX",
+                                      "personality": 1233792541,
+                                      "sid": 0,
+                                      "slot_var": "trade_slot",
+                                      "species": "124",
+                                      "then": [
+                                        {
+                                          "propertytype": "cmd-set_flag",
+                                          "type": "class",
+                                          "value": {
+                                            "cmd": "set_flag",
+                                            "key": "did_zynx_trade",
+                                            "value": true
+                                          }
+                                        },
+                                        {
+                                          "propertytype": "cmd-text",
+                                          "type": "class",
+                                          "value": {
+                                            "cmd": "text",
+                                            "text": "Thanks!"
+                                          }
+                                        }
+                                      ],
+                                      "tid": 36728,
+                                      "wants": "61"
+                                    }
+                                  }
+                                ],
+                                "var": "trade_slot"
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ],
+                    "key": "did_zynx_trade",
+                    "then": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "The {species:124} that I traded you,\nhas it grown stronger?"
+                        }
+                      }
+                    ],
+                    "value": "true"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 64,
+          "y": 64
         }
       ]
     },
@@ -851,7 +999,7 @@
   "infinite": false,
   "compressionlevel": -1,
   "nextlayerid": 9,
-  "nextobjectid": 8,
+  "nextobjectid": 9,
   "properties": [
     {
       "name": "frlg-gen",
@@ -863,6 +1011,7 @@
       "propertytype": "map-settings",
       "type": "class",
       "value": {
+        "bgm": "fuchsia",
         "can_bike": false,
         "can_escape": false,
         "can_run": false,

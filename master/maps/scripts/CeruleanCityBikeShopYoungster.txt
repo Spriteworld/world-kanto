@@ -1,0 +1,30 @@
+[
+  {
+    "propertytype": "cmd-if_has_item",
+    "type": "class",
+    "value": {
+      "cmd": "if_has_item",
+      "else": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "These bikes are cool, but they're\nway expensive!"
+          }
+        }
+      ],
+      "item": "bicycle",
+      "then": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "Wow.\nYour BIKE is really cool!"
+          }
+        }
+      ]
+    }
+  }
+]

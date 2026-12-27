@@ -8,7 +8,6 @@ export default class extends GameMap {
       map: KantoRoute3Map,
       active: false,
       visible: false,
-      inside: true
     });
   }
 

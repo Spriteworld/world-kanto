@@ -1,0 +1,56 @@
+[
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "else": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "The urge to battle with someone\nyou've tangled with before…\n\nHave you ever had that urge?\nI'm sure you have.\n\nI wanted to battle certain people\nagain over and over, too.\n\nSo, I've been giving these away.\nPlease, take one!"
+          }
+        },
+        {
+          "propertytype": "cmd-give_item",
+          "type": "class",
+          "value": {
+            "cmd": "give_item",
+            "item": "vs_seeker"
+          }
+        },
+        {
+          "propertytype": "cmd-set_flag",
+          "type": "class",
+          "value": {
+            "cmd": "set_flag",
+            "key": "got_vs_seeker",
+            "value": true
+          }
+        },
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "Use that device and you'll find\nTRAINERS looking for a rematch.\n\nYou have to charge its battery to\nuse it, though."
+          }
+        }
+      ],
+      "key": "got_vs_seeker",
+      "then": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "How do you use the VS SEEKER?\nThere's nothing to it.\n\nUse it like beep-beep-beep, and\nTRAINERS around you will notice.\n\nIf any TRAINER wants a rematch,\nit will let you know immediately.\n\nCharge its battery and use it\nwhile you're on a road."
+          }
+        }
+      ],
+      "value": "true"
+    }
+  }
+]

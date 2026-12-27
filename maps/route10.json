@@ -8770,7 +8770,7 @@
         0,
         0,
         0,
-        1303,
+        1302,
         0,
         0,
         0,
@@ -12653,7 +12653,7 @@
         0,
         0,
         199,
-        1303,
+        1302,
         630,
         0,
         632,
@@ -13026,11 +13026,11 @@
         233,
         0,
         0,
-        1300,
-        1300,
-        1300,
-        1308,
-        1300,
+        1299,
+        1299,
+        1299,
+        1307,
+        1299,
         2,
         0,
         0,
@@ -13670,7 +13670,8 @@
         233,
         0,
         0,
-        1493,
+        1492,
+        1509,
         1510,
         1511,
         1512,
@@ -13678,7 +13679,6 @@
         1514,
         1515,
         1516,
-        1517,
         0,
         231,
         228,
@@ -13713,7 +13713,8 @@
         233,
         0,
         0,
-        1494,
+        1493,
+        1517,
         1518,
         1519,
         1520,
@@ -13721,7 +13722,6 @@
         1522,
         1523,
         1524,
-        1525,
         0,
         231,
         234,
@@ -13756,7 +13756,8 @@
         233,
         0,
         0,
-        1495,
+        1494,
+        1525,
         1526,
         1527,
         1528,
@@ -13764,7 +13765,6 @@
         1530,
         1531,
         1532,
-        1533,
         0,
         231,
         229,
@@ -13799,7 +13799,8 @@
         233,
         0,
         0,
-        1496,
+        1495,
+        1533,
         1534,
         1535,
         1536,
@@ -13807,7 +13808,6 @@
         1538,
         1539,
         1540,
-        1541,
         0,
         231,
         229,
@@ -13842,7 +13842,8 @@
         233,
         179,
         173,
-        1497,
+        1496,
+        1541,
         1542,
         1543,
         1544,
@@ -13850,7 +13851,6 @@
         1546,
         1547,
         1548,
-        1549,
         0,
         231,
         229,
@@ -13887,11 +13887,11 @@
         0,
         0,
         0,
+        1549,
         1550,
         1551,
         1552,
         1553,
-        1554,
         0,
         0,
         0,
@@ -13931,7 +13931,7 @@
         0,
         0,
         0,
-        1308,
+        1307,
         0,
         0,
         0,
@@ -14671,7 +14671,7 @@
         0,
         0,
         0,
-        1308,
+        1307,
         0,
         0,
         0,
@@ -20717,7 +20717,6 @@
         0,
         0,
         0,
-        1251,
         0,
         0,
         0,
@@ -21357,6 +21356,9 @@
         0,
         0,
         0,
+        0,
+        0,
+        1497,
         0,
         1498,
         0,
@@ -21364,43 +21366,42 @@
         0,
         1500,
         0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1554,
+        1491,
         1501,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1555,
-        1492,
         1502,
         1503,
         1504,
@@ -21408,8 +21409,7 @@
         1506,
         1507,
         1508,
-        1509,
-        1556,
+        1555,
         0,
         0,
         0,
@@ -21433,102 +21433,6 @@
         0,
         0,
         0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1559,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1560,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1563,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1564,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1557,
         0,
         0,
         0,
@@ -21548,6 +21452,7 @@
         0,
         0,
         0,
+        1559,
         0,
         0,
         0,
@@ -21571,7 +21476,6 @@
         0,
         0,
         0,
-        1561,
         0,
         0,
         0,
@@ -21591,6 +21495,7 @@
         0,
         0,
         0,
+        1563,
         0,
         0,
         0,
@@ -21619,11 +21524,11 @@
         0,
         0,
         0,
-        1251,
         0,
         0,
         0,
         0,
+        1556,
         0,
         0,
         0,
@@ -21633,6 +21538,7 @@
         0,
         0,
         0,
+        1557,
         0,
         0,
         0,
@@ -21665,6 +21571,7 @@
         0,
         0,
         0,
+        1560,
         0,
         0,
         0,
@@ -21674,6 +21581,7 @@
         0,
         0,
         0,
+        1561,
         0,
         0,
         0,
@@ -22351,7 +22259,6 @@
         0,
         0,
         0,
-        1251,
         0,
         0,
         0,
@@ -23091,226 +22998,319 @@
         0,
         0,
         0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1404,
         1405,
         1406,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
         1407,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
         1408,
         1409,
         1410,
         1411,
         1412,
         1413,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
         1414,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
         1415,
         1416,
         1417,
         1418,
         1419,
         1420,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
         1421,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
         1422,
         1423,
         1424,
         1425,
         1426,
         1427,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
         1428,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
         1429,
         1430,
         1431,
         1432,
         1433,
         1434,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
         1435,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
         1436,
         1437,
         1438,
         1439,
         1440,
         1441,
-        1442,
         0,
         0,
         0,
@@ -23396,6 +23396,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "door",
+              "type": "string",
+              "value": "sliding_single"
+            },
+            {
               "name": "warp",
               "type": "string",
               "value": "KantoPokemonCenter"
@@ -23409,6 +23414,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "PokemonCenterEntry"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "door"
             },
             {
               "name": "warp-variant",
@@ -23429,6 +23439,11 @@
           "name": "Route10Carol",
           "opacity": 1,
           "properties": [
+            {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "girl"
+            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -23465,6 +23480,11 @@
               "value": "The POK{e}MON here in the mountains\nare so chunky\u2026\n\nI wish there were pink POK{e}MON\nwith a floral pattern!"
             },
             {
+              "name": "text-rematch-intro",
+              "type": "string",
+              "value": "My head is starting to spin.\nI've been hiking for too long\u2026"
+            },
+            {
               "name": "trainer-name",
               "type": "string",
               "value": "Carol"
@@ -23490,6 +23510,11 @@
                   }
                 }
               ]
+            },
+            {
+              "name": "vs-seeker",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -23505,6 +23530,11 @@
           "name": "Route10Clark",
           "opacity": 1,
           "properties": [
+            {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "boy"
+            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -23541,6 +23571,11 @@
               "value": "Haha-ha-choo!\nHa-choo!\nSnort! Snivel!"
             },
             {
+              "name": "text-rematch-intro",
+              "type": "string",
+              "value": "Ha-hahah-ah-ha!\nI can't stop sneezing!"
+            },
+            {
               "name": "trainer-name",
               "type": "string",
               "value": "Clark"
@@ -23574,6 +23609,11 @@
                   }
                 }
               ]
+            },
+            {
+              "name": "vs-seeker",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -23590,6 +23630,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "rocket"
+            },
+            {
               "name": "facing-direction",
               "type": "string",
               "value": "down"
@@ -23603,6 +23648,78 @@
               "name": "overworld-texture",
               "type": "string",
               "value": "poke_maniac"
+            },
+            {
+              "name": "rematch-teams",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "rematch-team",
+                  "type": "class",
+                  "value": {
+                    "only_if": {
+                      "key": "visited_fuchsia",
+                      "value": [
+                        {
+                          "type": "string",
+                          "value": "true"
+                        }
+                      ]
+                    },
+                    "pokemon": [
+                      {
+                        "propertytype": "trainer-pokemon",
+                        "type": "class",
+                        "value": {
+                          "level": 29,
+                          "species": "marowak"
+                        }
+                      },
+                      {
+                        "propertytype": "trainer-pokemon",
+                        "type": "class",
+                        "value": {
+                          "level": 29,
+                          "species": "slowbro"
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "propertytype": "rematch-team",
+                  "type": "class",
+                  "value": {
+                    "only_if": {
+                      "key": "defeated_rival_champion",
+                      "value": [
+                        {
+                          "type": "string",
+                          "value": "true"
+                        }
+                      ]
+                    },
+                    "pokemon": [
+                      {
+                        "propertytype": "trainer-pokemon",
+                        "type": "class",
+                        "value": {
+                          "level": 54,
+                          "species": "marowak"
+                        }
+                      },
+                      {
+                        "propertytype": "trainer-pokemon",
+                        "type": "class",
+                        "value": {
+                          "level": 54,
+                          "species": "slowbro"
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
             },
             {
               "name": "seen-radius",
@@ -23623,6 +23740,11 @@
               "name": "text-post-defeat",
               "type": "string",
               "value": "I don't like you.\nI don't like anyone better than me!"
+            },
+            {
+              "name": "text-rematch-intro",
+              "type": "string",
+              "value": "Hi, kid!\nDid I show you my POK{e}MON?"
             },
             {
               "name": "trainer-name",
@@ -23650,6 +23772,11 @@
                   }
                 }
               ]
+            },
+            {
+              "name": "vs-seeker",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -23666,6 +23793,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "boy"
+            },
+            {
               "name": "facing-direction",
               "type": "string",
               "value": "left"
@@ -23674,6 +23806,45 @@
               "name": "overworld-texture",
               "type": "string",
               "value": "hiker"
+            },
+            {
+              "name": "rematch-teams",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "rematch-team",
+                  "type": "class",
+                  "value": {
+                    "only_if": {
+                      "key": "visited_fuchsia",
+                      "value": [
+                        {
+                          "type": "string",
+                          "value": "true"
+                        }
+                      ]
+                    },
+                    "pokemon": [
+                      {
+                        "propertytype": "trainer-pokemon",
+                        "type": "class",
+                        "value": {
+                          "level": 31,
+                          "species": "onix"
+                        }
+                      },
+                      {
+                        "propertytype": "trainer-pokemon",
+                        "type": "class",
+                        "value": {
+                          "level": 31,
+                          "species": "graveler"
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
             },
             {
               "name": "seen-radius",
@@ -23694,6 +23865,11 @@
               "name": "text-post-defeat",
               "type": "string",
               "value": "I feel bloated on mountain air!"
+            },
+            {
+              "name": "text-rematch-intro",
+              "type": "string",
+              "value": "Ah!\nThis mountain air is delicious!\nIt's so good, I can't leave!"
             },
             {
               "name": "trainer-name",
@@ -23721,6 +23897,11 @@
                   }
                 }
               ]
+            },
+            {
+              "name": "vs-seeker",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -23737,6 +23918,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "rocket"
+            },
+            {
               "name": "facing-direction",
               "type": "string",
               "value": "left"
@@ -23745,6 +23931,78 @@
               "name": "overworld-texture",
               "type": "string",
               "value": "poke_maniac"
+            },
+            {
+              "name": "rematch-teams",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "rematch-team",
+                  "type": "class",
+                  "value": {
+                    "only_if": {
+                      "key": "visited_fuchsia",
+                      "value": [
+                        {
+                          "type": "string",
+                          "value": "true"
+                        }
+                      ]
+                    },
+                    "pokemon": [
+                      {
+                        "propertytype": "trainer-pokemon",
+                        "type": "class",
+                        "value": {
+                          "level": 33,
+                          "species": "rhyhorn"
+                        }
+                      },
+                      {
+                        "propertytype": "trainer-pokemon",
+                        "type": "class",
+                        "value": {
+                          "level": 33,
+                          "species": "lickitung"
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "propertytype": "rematch-team",
+                  "type": "class",
+                  "value": {
+                    "only_if": {
+                      "key": "defeated_rival_champion",
+                      "value": [
+                        {
+                          "type": "string",
+                          "value": "true"
+                        }
+                      ]
+                    },
+                    "pokemon": [
+                      {
+                        "propertytype": "trainer-pokemon",
+                        "type": "class",
+                        "value": {
+                          "level": 54,
+                          "species": "rhydon"
+                        }
+                      },
+                      {
+                        "propertytype": "trainer-pokemon",
+                        "type": "class",
+                        "value": {
+                          "level": 54,
+                          "species": "lickitung"
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
             },
             {
               "name": "seen-radius",
@@ -23765,6 +24023,11 @@
               "name": "text-post-defeat",
               "type": "string",
               "value": "I have more rare POK{e}MON at home!"
+            },
+            {
+              "name": "text-rematch-intro",
+              "type": "string",
+              "value": "Wow, you came here again?\nMaybe you're a POK{e}MANIAC, too?\nWant to see my collection?"
             },
             {
               "name": "trainer-name",
@@ -23792,6 +24055,11 @@
                   }
                 }
               ]
+            },
+            {
+              "name": "vs-seeker",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -23807,6 +24075,11 @@
           "name": "Route10Heidi",
           "opacity": 1,
           "properties": [
+            {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "girl"
+            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -23838,6 +24111,11 @@
               "value": "I noticed some POK{e}MANIACS\nprowling around.\n\nCan you imagine? Them?\nUp here in the mountains?"
             },
             {
+              "name": "text-rematch-intro",
+              "type": "string",
+              "value": "I went out to a POK{e}MON GYM again.\n\n\u2026But I lost as usual."
+            },
+            {
               "name": "trainer-name",
               "type": "string",
               "value": "Heidi"
@@ -23863,6 +24141,11 @@
                   }
                 }
               ]
+            },
+            {
+              "name": "vs-seeker",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -24239,7 +24522,7 @@
             {
               "name": "warp-location",
               "type": "string",
-              "value": "PowerPlantW0"
+              "value": "PowerPlantW1"
             }
           ],
           "rotation": 0,
@@ -24389,6 +24672,11 @@
               "name": "text",
               "type": "string",
               "value": "ROCK TUNNEL"
+            },
+            {
+              "name": "walk-into",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -24413,6 +24701,11 @@
               "name": "text",
               "type": "string",
               "value": "POWER PLANT"
+            },
+            {
+              "name": "walk-into",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -24437,6 +24730,11 @@
               "name": "text",
               "type": "string",
               "value": "ROCK TUNNEL\nDetour to LAVENDER TOWN"
+            },
+            {
+              "name": "walk-into",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -24456,6 +24754,7 @@
       "propertytype": "map-settings",
       "type": "class",
       "value": {
+        "bgm": "route3",
         "encounter-rate": 21,
         "encounter-table": [
           {

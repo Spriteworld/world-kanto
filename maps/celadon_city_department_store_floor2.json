@@ -1117,6 +1117,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "door",
+              "type": "string",
+              "value": "dept_store_elevator"
+            },
+            {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
@@ -1130,6 +1135,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "CeladonCityDepartmentStoreElevatorW0"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "door"
             }
           ],
           "rotation": 0,
@@ -1183,6 +1193,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "CeladonCityDepartmentStoreF1W7"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "stairs_down_left"
             }
           ],
           "rotation": 0,
@@ -1236,6 +1251,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "CeladonCityDepartmentStoreF3W1"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "stairs_up_right"
             }
           ],
           "rotation": 0,
@@ -1304,6 +1324,11 @@
               "name": "text",
               "type": "string",
               "value": "Top-Grade Items for TRAINERS!\n\n2F: TRAINER'S MARKET"
+            },
+            {
+              "name": "walk-into",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -1312,6 +1337,44 @@
           "width": 32,
           "x": 128,
           "y": 32
+        },
+        {
+          "height": 160,
+          "id": 9,
+          "name": "CeladonCityDepartmentStoreF2Counter1",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "counter",
+          "visible": true,
+          "width": 32,
+          "x": 64,
+          "y": 160
+        },
+        {
+          "height": 32,
+          "id": 10,
+          "name": "CeladonCityDepartmentStoreF2Counter2",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "counter",
+          "visible": true,
+          "width": 64,
+          "x": 0,
+          "y": 288
         }
       ]
     },
@@ -1365,7 +1428,7 @@
   "infinite": false,
   "compressionlevel": -1,
   "nextlayerid": 9,
-  "nextobjectid": 9,
+  "nextobjectid": 11,
   "properties": [
     {
       "name": "frlg-gen",
@@ -1377,6 +1440,7 @@
       "propertytype": "map-settings",
       "type": "class",
       "value": {
+        "bgm": "poke_center",
         "can_bike": false,
         "can_escape": false,
         "can_run": false,

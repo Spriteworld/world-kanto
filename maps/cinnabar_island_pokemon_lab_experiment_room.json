@@ -988,6 +988,154 @@
           "width": 32,
           "x": 224,
           "y": 288
+        },
+        {
+          "height": 32,
+          "id": 3,
+          "name": "CinnabarIslandPokemonLabExperimentRoomBoy",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "up"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "camper"
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_flag",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_flag",
+                    "else": [
+                      {
+                        "propertytype": "cmd-yes_no",
+                        "type": "class",
+                        "value": {
+                          "cmd": "yes_no",
+                          "no": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "Awww!\nOh, well\u2026"
+                              }
+                            }
+                          ],
+                          "text": "I'm looking for the POK{e}MON\n{species:77}!\n\nWanna trade one for my\n{species:86}?",
+                          "yes": [
+                            {
+                              "propertytype": "cmd-choose_pokemon",
+                              "type": "class",
+                              "value": {
+                                "cmd": "choose_pokemon",
+                                "else": [
+                                  {
+                                    "propertytype": "cmd-text",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "text",
+                                      "text": "Awww!\nOh, well\u2026"
+                                    }
+                                  }
+                                ],
+                                "text": "Which POK\u00e9MON will you trade?",
+                                "then": [
+                                  {
+                                    "propertytype": "cmd-trade_pokemon",
+                                    "type": "class",
+                                    "value": {
+                                      "ability": 0,
+                                      "cmd": "trade_pokemon",
+                                      "else": [
+                                        {
+                                          "propertytype": "cmd-text",
+                                          "type": "class",
+                                          "value": {
+                                            "cmd": "text",
+                                            "text": "What?\nThat's no {species:77}!"
+                                          }
+                                        }
+                                      ],
+                                      "from": "GARETT",
+                                      "ivs": "24,15,22,16,23,22",
+                                      "nickname": "SEELOR",
+                                      "personality": 1210887305,
+                                      "sid": 0,
+                                      "slot_var": "trade_slot",
+                                      "species": "86",
+                                      "then": [
+                                        {
+                                          "propertytype": "cmd-set_flag",
+                                          "type": "class",
+                                          "value": {
+                                            "cmd": "set_flag",
+                                            "key": "did_seelor_trade",
+                                            "value": true
+                                          }
+                                        },
+                                        {
+                                          "propertytype": "cmd-text",
+                                          "type": "class",
+                                          "value": {
+                                            "cmd": "text",
+                                            "text": "Hey, thanks!"
+                                          }
+                                        }
+                                      ],
+                                      "tid": 9853,
+                                      "wants": "77"
+                                    }
+                                  }
+                                ],
+                                "var": "trade_slot"
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ],
+                    "key": "did_seelor_trade",
+                    "then": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "Isn't my old {species:86} great?"
+                        }
+                      }
+                    ],
+                    "value": "true"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 352,
+          "y": 256
         }
       ]
     },
@@ -1041,7 +1189,7 @@
   "infinite": false,
   "compressionlevel": -1,
   "nextlayerid": 9,
-  "nextobjectid": 3,
+  "nextobjectid": 4,
   "properties": [
     {
       "name": "frlg-gen",
@@ -1053,6 +1201,7 @@
       "propertytype": "map-settings",
       "type": "class",
       "value": {
+        "bgm": "cinnabar",
         "can_bike": false,
         "can_escape": false,
         "can_run": false,

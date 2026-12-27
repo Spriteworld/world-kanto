@@ -484,8 +484,11 @@ import kantoTownMapImage from './townmap/kanto.png';
 
 // GameDef
 import gameDef from './gameDef.js';
+import flyPoints from './flyPoints.js';
 import flags from './flags.js';
 import quests from './quests.js';
+import roamers from './roamers.js';
+import followerPlaces from './followerPlaces.js';
 
 registerWorld({
   maps: {
@@ -1184,8 +1187,10 @@ registerWorld({
   trainerSprites: kantoTrainerSprites,
   sounds: kantoSounds,
   items: kantoItems,
-  townMap: { data: kantoTownMap, image: kantoTownMapImage },
+  townMap: { data: kantoTownMap, image: kantoTownMapImage, flyPoints },
   gameDef,
   flags,
   quests,
+  roamers,
+  followerPlaces,
 });

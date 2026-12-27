@@ -1,0 +1,110 @@
+[
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "else": [
+        {
+          "propertytype": "cmd-yes_no",
+          "type": "class",
+          "value": {
+            "cmd": "yes_no",
+            "no": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "Well, if you don't want to…"
+                }
+              }
+            ],
+            "text": "Hello, there! Do you happen to\nhave a {species:61}?\n\nWould you agree to a trade for\nmy {species:124}?",
+            "yes": [
+              {
+                "propertytype": "cmd-choose_pokemon",
+                "type": "class",
+                "value": {
+                  "cmd": "choose_pokemon",
+                  "else": [
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "Well, if you don't want to…"
+                      }
+                    }
+                  ],
+                  "text": "Which POKéMON will you trade?",
+                  "then": [
+                    {
+                      "propertytype": "cmd-trade_pokemon",
+                      "type": "class",
+                      "value": {
+                        "ability": 0,
+                        "cmd": "trade_pokemon",
+                        "else": [
+                          {
+                            "propertytype": "cmd-text",
+                            "type": "class",
+                            "value": {
+                              "cmd": "text",
+                              "text": "Hmmm?\nThis isn't a {species:61}.\n\nThink of me if you get one."
+                            }
+                          }
+                        ],
+                        "from": "DONTAE",
+                        "ivs": "18,17,18,22,25,21",
+                        "nickname": "ZYNX",
+                        "personality": 1233792541,
+                        "sid": 0,
+                        "slot_var": "trade_slot",
+                        "species": "124",
+                        "then": [
+                          {
+                            "propertytype": "cmd-set_flag",
+                            "type": "class",
+                            "value": {
+                              "cmd": "set_flag",
+                              "key": "did_zynx_trade",
+                              "value": true
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-text",
+                            "type": "class",
+                            "value": {
+                              "cmd": "text",
+                              "text": "Thanks!"
+                            }
+                          }
+                        ],
+                        "tid": 36728,
+                        "wants": "61"
+                      }
+                    }
+                  ],
+                  "var": "trade_slot"
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "key": "did_zynx_trade",
+      "then": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "The {species:124} that I traded you,\nhas it grown stronger?"
+          }
+        }
+      ],
+      "value": "true"
+    }
+  }
+]

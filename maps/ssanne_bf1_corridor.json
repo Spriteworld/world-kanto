@@ -18,7 +18,7 @@
       "source": "../tilesets/kanto_outside.json"
     },
     {
-      "firstgid": 1637,
+      "firstgid": 1636,
       "source": "../tilesets/kanto_dungeons.json"
     }
   ],
@@ -34,29 +34,29 @@
       "x": 0,
       "y": 0,
       "data": [
-        1278,
-        1278,
-        1278,
-        1278,
-        1278,
-        1278,
-        1278,
-        1278,
-        1278,
-        1278,
-        1278,
-        1278,
-        1278,
-        1278,
-        1278,
-        1278,
-        1278,
-        1278,
-        1278,
-        1278,
-        1278,
-        1278,
-        1278,
+        1277,
+        1277,
+        1277,
+        1277,
+        1277,
+        1277,
+        1277,
+        1277,
+        1277,
+        1277,
+        1277,
+        1277,
+        1277,
+        1277,
+        1277,
+        1277,
+        1277,
+        1277,
+        1277,
+        1277,
+        1277,
+        1277,
+        1277,
         1835,
         2631,
         2632,
@@ -964,6 +964,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "SSAnneF1CorridorW5"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "stairs_up_right"
             }
           ],
           "rotation": 0,
@@ -1004,6 +1009,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "door",
+              "type": "string",
+              "value": "ss_anne"
+            },
+            {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
@@ -1017,6 +1027,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "SSAnneBF1Room1W0"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "door"
             }
           ],
           "rotation": 0,
@@ -1057,6 +1072,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "door",
+              "type": "string",
+              "value": "ss_anne"
+            },
+            {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
@@ -1070,6 +1090,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "SSAnneBF1Room2W0"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "door"
             }
           ],
           "rotation": 0,
@@ -1110,6 +1135,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "door",
+              "type": "string",
+              "value": "ss_anne"
+            },
+            {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
@@ -1123,6 +1153,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "SSAnneBF1Room3W0"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "door"
             }
           ],
           "rotation": 0,
@@ -1163,6 +1198,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "door",
+              "type": "string",
+              "value": "ss_anne"
+            },
+            {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
@@ -1176,6 +1216,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "SSAnneBF1Room4W0"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "door"
             }
           ],
           "rotation": 0,
@@ -1216,6 +1261,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "door",
+              "type": "string",
+              "value": "ss_anne"
+            },
+            {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
@@ -1229,6 +1279,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "SSAnneBF1Room5W0"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "door"
             }
           ],
           "rotation": 0,
@@ -1285,6 +1340,7 @@
       "propertytype": "map-settings",
       "type": "class",
       "value": {
+        "bgm": "ss_anne",
         "can_bike": false,
         "can_escape": false,
         "can_run": true,

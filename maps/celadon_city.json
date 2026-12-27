@@ -11570,7 +11570,7 @@
         1220,
         1221,
         0,
-        1308,
+        1307,
         1215,
         1216,
         1217,
@@ -11730,7 +11730,7 @@
         722,
         477,
         485,
-        1308,
+        1307,
         0,
         0,
         0,
@@ -11958,7 +11958,7 @@
         0,
         0,
         0,
-        1308,
+        1307,
         195,
         511,
         1231,
@@ -12249,12 +12249,12 @@
         198,
         199,
         199,
-        1308,
+        1307,
         199,
         199,
         199,
         199,
-        1308,
+        1307,
         199,
         199,
         0,
@@ -14570,9 +14570,9 @@
         21,
         20,
         21,
-        1251,
-        1251,
-        1251,
+        0,
+        0,
+        0,
         20,
         21,
         20,
@@ -15019,7 +15019,6 @@
         0,
         0,
         0,
-        1251,
         0,
         0,
         0,
@@ -15168,11 +15167,12 @@
         0,
         0,
         0,
-        1251,
         0,
         0,
         0,
-        1251,
+        0,
+        0,
+        0,
         0,
         0,
         0,
@@ -15532,7 +15532,6 @@
         0,
         0,
         0,
-        1251,
         0,
         0,
         0,
@@ -15583,7 +15582,8 @@
         0,
         0,
         0,
-        1251,
+        0,
+        0,
         0,
         0,
         0,
@@ -16034,11 +16034,6 @@
         0,
         0,
         0,
-        1251,
-        0,
-        0,
-        0,
-        1251,
         0,
         0,
         0,
@@ -16046,7 +16041,12 @@
         0,
         0,
         0,
-        1251,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
         0,
         0,
         0,
@@ -17194,6 +17194,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "door",
+              "type": "string",
+              "value": "sliding_single"
+            },
+            {
               "name": "warp",
               "type": "string",
               "value": "KantoPokemonCenter"
@@ -17207,6 +17212,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "PokemonCenterEntry"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "door"
             },
             {
               "name": "warp-variant",
@@ -17228,6 +17238,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "door",
+              "type": "string",
+              "value": "sliding_double"
+            },
+            {
               "name": "warp",
               "type": "string",
               "value": "KantoCeladonGym"
@@ -17241,6 +17256,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "CeladonCityEntry"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "door"
             },
             {
               "name": "warp-variant",
@@ -17426,6 +17446,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "door",
+              "type": "string",
+              "value": "dept_store"
+            },
+            {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
@@ -17438,7 +17463,12 @@
             {
               "name": "warp-location",
               "type": "string",
-              "value": "CeladonCityDepartmentStoreF1W0"
+              "value": "CeladonCityDepartmentStoreF1W1"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "door"
             }
           ],
           "rotation": 0,
@@ -17527,6 +17557,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "door",
+              "type": "string",
+              "value": "dept_store"
+            },
+            {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
@@ -17539,7 +17574,12 @@
             {
               "name": "warp-location",
               "type": "string",
-              "value": "CeladonCityDepartmentStoreF1W3"
+              "value": "CeladonCityDepartmentStoreF1W4"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "door"
             }
           ],
           "rotation": 0,
@@ -17628,6 +17668,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "door",
+              "type": "string",
+              "value": "general"
+            },
+            {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
@@ -17640,7 +17685,12 @@
             {
               "name": "warp-location",
               "type": "string",
-              "value": "CeladonCityCondominiumsF1W0"
+              "value": "CeladonCityCondominiumsF1W1"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "door"
             }
           ],
           "rotation": 0,
@@ -17840,6 +17890,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "door",
+              "type": "string",
+              "value": "sliding_double"
+            },
+            {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
@@ -17853,6 +17908,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "CeladonCityGameCornerW0"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "door"
             }
           ],
           "rotation": 0,
@@ -17941,6 +18001,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "door",
+              "type": "string",
+              "value": "sliding_double"
+            },
+            {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
@@ -17953,7 +18018,12 @@
             {
               "name": "warp-location",
               "type": "string",
-              "value": "CeladonCityGameCornerPrizeRoomW0"
+              "value": "CeladonCityGameCornerPrizeRoomW1"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "door"
             }
           ],
           "rotation": 0,
@@ -18042,6 +18112,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "door",
+              "type": "string",
+              "value": "general"
+            },
+            {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
@@ -18054,7 +18129,12 @@
             {
               "name": "warp-location",
               "type": "string",
-              "value": "CeladonCityRestaurantW0"
+              "value": "CeladonCityRestaurantW1"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "door"
             }
           ],
           "rotation": 0,
@@ -18143,6 +18223,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "door",
+              "type": "string",
+              "value": "general"
+            },
+            {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
@@ -18155,7 +18240,12 @@
             {
               "name": "warp-location",
               "type": "string",
-              "value": "CeladonCityHouse1W0"
+              "value": "CeladonCityHouse1W1"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "door"
             }
           ],
           "rotation": 0,
@@ -18244,6 +18334,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "door",
+              "type": "string",
+              "value": "general"
+            },
+            {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
@@ -18256,7 +18351,12 @@
             {
               "name": "warp-location",
               "type": "string",
-              "value": "CeladonCityHotelW0"
+              "value": "CeladonCityHotelW1"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "door"
             }
           ],
           "rotation": 0,
@@ -18688,6 +18788,11 @@
               "name": "text",
               "type": "string",
               "value": "TRAINER TIPS\n\nGUARD SPEC. protects POK{e}MON\nfrom status-reduction moves during\nbattle.\n\nGet your items at the\nCELADON DEPT. STORE!"
+            },
+            {
+              "name": "walk-into",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -18712,6 +18817,11 @@
               "name": "text",
               "type": "string",
               "value": "COINS exchanged for prizes!\nPRIZE EXCHANGE"
+            },
+            {
+              "name": "walk-into",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -18736,6 +18846,11 @@
               "name": "text",
               "type": "string",
               "value": "ROCKET GAME CORNER\nThe playground for grown-ups!"
+            },
+            {
+              "name": "walk-into",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -18760,6 +18875,11 @@
               "name": "text",
               "type": "string",
               "value": "CELADON CITY\nThe City of Rainbow Dreams"
+            },
+            {
+              "name": "walk-into",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -18784,6 +18904,11 @@
               "name": "text",
               "type": "string",
               "value": "CELADON MANSION"
+            },
+            {
+              "name": "walk-into",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -18808,6 +18933,11 @@
               "name": "text",
               "type": "string",
               "value": "TRAINER TIPS\n\nX ACCURACY boosts the accuracy of\ntechniques.\n\nDIRE HIT jacks up the likelihood\nof critical hits.\n\nGet your items at the CELADON\nDEPT. STORE!"
+            },
+            {
+              "name": "walk-into",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -18832,6 +18962,11 @@
               "name": "text",
               "type": "string",
               "value": "Find what you need at the\nCELADON DEPT. STORE!"
+            },
+            {
+              "name": "walk-into",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -18856,6 +18991,11 @@
               "name": "text",
               "type": "string",
               "value": "CELADON CITY POK{e}MON GYM\nLEADER: ERIKA\nThe Nature-Loving Princess!"
+            },
+            {
+              "name": "walk-into",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -18879,6 +19019,7 @@
       "propertytype": "map-settings",
       "type": "class",
       "value": {
+        "bgm": "celadon",
         "encounter-table": [
           {
             "propertytype": "encounterTable",

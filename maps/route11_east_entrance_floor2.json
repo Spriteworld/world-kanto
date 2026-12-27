@@ -870,6 +870,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "Route11EastEntranceF1W4"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "stairs_down_left"
             }
           ],
           "rotation": 0,
@@ -926,6 +931,313 @@
           "width": 32,
           "x": 256,
           "y": 32
+        },
+        {
+          "height": 32,
+          "id": 5,
+          "name": "Route11EastEntranceF2Scientist",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "movement-behavior",
+              "type": "string",
+              "value": "spinner"
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "scientist"
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_flag",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_flag",
+                    "else": [
+                      {
+                        "propertytype": "cmd-yes_no",
+                        "type": "class",
+                        "value": {
+                          "cmd": "yes_no",
+                          "no": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "\u2026Oh. I see.\n\nWhen you get 30 kinds of POK{e}MON,\ncome back for the ITEMFINDER."
+                              }
+                            }
+                          ],
+                          "text": "Hi! Remember me?\nI'm one of PROF. OAK's AIDES.\n\nIf your POK{e}DEX has complete data\non 30 species, I'm supposed to\ngive you a reward.\n\nPROF. OAK entrusted me with the\nITEMFINDER for you.\n\nSo, {player}, let me ask you.\n\nHave you gathered data on at least\n30 kinds of POK{e}MON?",
+                          "yes": [
+                            {
+                              "propertytype": "cmd-if_flag",
+                              "type": "class",
+                              "value": {
+                                "cmd": "if_flag",
+                                "comparison": "gte",
+                                "else": [
+                                  {
+                                    "propertytype": "cmd-text",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "text",
+                                      "text": "Let's see\u2026\nUh-oh! You have caught only\n{flag:dex_caught} kinds of POK{e}MON!\n\nYou need 30 kinds\nif you want the ITEMFINDER."
+                                    }
+                                  }
+                                ],
+                                "key": "dex_caught",
+                                "then": [
+                                  {
+                                    "propertytype": "cmd-text",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "text",
+                                      "text": "Great! You have caught or owned\n{flag:dex_caught} kinds of POK{e}MON!\n\nCongratulations!\nHere you go!"
+                                    }
+                                  },
+                                  {
+                                    "propertytype": "cmd-give_item",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "give_item",
+                                      "item": "itemfinder"
+                                    }
+                                  },
+                                  {
+                                    "propertytype": "cmd-text",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "text",
+                                      "text": "{player} received the ITEMFINDER\nfrom the AIDE."
+                                    }
+                                  },
+                                  {
+                                    "propertytype": "cmd-set_flag",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "set_flag",
+                                      "key": "got_itemfinder",
+                                      "value": true
+                                    }
+                                  },
+                                  {
+                                    "propertytype": "cmd-text",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "text",
+                                      "text": "There are items on the ground that\nmay be hidden from view.\n\nUse the ITEMFINDER to detect any\nhidden items close to you.\n\nThe machine is a bit limited.\nIt can't pinpoint item locations.\n\nWhat it does is show the direction\nwhere the item is.\n\nUse it to get your bearings, then\nsearch the suspect area by hand."
+                                    }
+                                  }
+                                ],
+                                "value": "30"
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ],
+                    "key": "got_itemfinder",
+                    "then": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "There are items on the ground that\nmay be hidden from view.\n\nUse the ITEMFINDER to detect any\nhidden items close to you.\n\nThe machine is a bit limited.\nIt can't pinpoint item locations.\n\nWhat it does is show the direction\nwhere the item is.\n\nUse it to get your bearings, then\nsearch the suspect area by hand."
+                        }
+                      }
+                    ],
+                    "value": "true"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "spin-rate",
+              "type": "int",
+              "value": 2000
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 64,
+          "y": 192
+        },
+        {
+          "height": 32,
+          "id": 6,
+          "name": "Route11EastEntranceF2Youngster",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "move",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "move-radius",
+              "type": "int",
+              "value": 2
+            },
+            {
+              "name": "move-rate",
+              "type": "int",
+              "value": 1800
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "youngster"
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_flag",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_flag",
+                    "else": [
+                      {
+                        "propertytype": "cmd-yes_no",
+                        "type": "class",
+                        "value": {
+                          "cmd": "yes_no",
+                          "no": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "Awww!\nOh, well\u2026"
+                              }
+                            }
+                          ],
+                          "text": "I'm looking for the POK{e}MON\n{species:33}!\n\nWanna trade one for my\n{species:30}?",
+                          "yes": [
+                            {
+                              "propertytype": "cmd-choose_pokemon",
+                              "type": "class",
+                              "value": {
+                                "cmd": "choose_pokemon",
+                                "else": [
+                                  {
+                                    "propertytype": "cmd-text",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "text",
+                                      "text": "Awww!\nOh, well\u2026"
+                                    }
+                                  }
+                                ],
+                                "text": "Which POK\u00e9MON will you trade?",
+                                "then": [
+                                  {
+                                    "propertytype": "cmd-trade_pokemon",
+                                    "type": "class",
+                                    "value": {
+                                      "ability": 0,
+                                      "cmd": "trade_pokemon",
+                                      "else": [
+                                        {
+                                          "propertytype": "cmd-text",
+                                          "type": "class",
+                                          "value": {
+                                            "cmd": "text",
+                                            "text": "What?\nThat's no {species:33}!"
+                                          }
+                                        }
+                                      ],
+                                      "from": "TURNER",
+                                      "ivs": "22,25,18,19,22,15",
+                                      "nickname": "NINA",
+                                      "personality": 15649301,
+                                      "sid": 0,
+                                      "slot_var": "trade_slot",
+                                      "species": "30",
+                                      "then": [
+                                        {
+                                          "propertytype": "cmd-set_flag",
+                                          "type": "class",
+                                          "value": {
+                                            "cmd": "set_flag",
+                                            "key": "did_nina_trade",
+                                            "value": true
+                                          }
+                                        },
+                                        {
+                                          "propertytype": "cmd-text",
+                                          "type": "class",
+                                          "value": {
+                                            "cmd": "text",
+                                            "text": "Hey, thanks!"
+                                          }
+                                        }
+                                      ],
+                                      "tid": 13637,
+                                      "wants": "33"
+                                    }
+                                  }
+                                ],
+                                "var": "trade_slot"
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ],
+                    "key": "did_nina_trade",
+                    "then": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "Isn't my old {species:30} great?"
+                        }
+                      }
+                    ],
+                    "value": "true"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 224,
+          "y": 96
         }
       ]
     },
@@ -979,7 +1291,7 @@
   "infinite": false,
   "compressionlevel": -1,
   "nextlayerid": 9,
-  "nextobjectid": 5,
+  "nextobjectid": 7,
   "properties": [
     {
       "name": "frlg-gen",
@@ -991,6 +1303,7 @@
       "propertytype": "map-settings",
       "type": "class",
       "value": {
+        "bgm": "vermilion",
         "can_bike": false,
         "can_escape": false,
         "can_run": false,

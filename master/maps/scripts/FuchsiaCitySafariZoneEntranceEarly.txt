@@ -1,0 +1,55 @@
+[
+  {
+    "propertytype": "cmd-yes_no",
+    "type": "class",
+    "value": {
+      "cmd": "yes_no",
+      "no": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "Good luck!"
+          }
+        },
+        {
+          "propertytype": "cmd-move_player",
+          "type": "class",
+          "value": {
+            "cmd": "move_player",
+            "x": 4,
+            "y": 1
+          }
+        }
+      ],
+      "text": "Are you going to leave the\nSAFARI ZONE early?",
+      "yes": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "Please return any SAFARI BALLS\nyou may have left."
+          }
+        },
+        {
+          "propertytype": "cmd-move_player",
+          "type": "class",
+          "value": {
+            "cmd": "move_player",
+            "x": 4,
+            "y": 4
+          }
+        },
+        {
+          "propertytype": "cmd-safari_end",
+          "type": "class",
+          "value": {
+            "cmd": "safari_end"
+          }
+        }
+      ]
+    }
+  }
+]

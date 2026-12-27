@@ -750,6 +750,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "HeroHouseF1Entry"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "stairs_up_right"
             }
           ],
           "rotation": 0,
@@ -1025,5 +1030,15 @@
   "tilewidth": 32,
   "type": "map",
   "version": "1.11",
-  "width": 14
+  "width": 14,
+  "properties": [
+    {
+      "name": "map-settings",
+      "propertytype": "map-settings",
+      "type": "class",
+      "value": {
+        "bgm": "pallet"
+      }
+    }
+  ]
 }

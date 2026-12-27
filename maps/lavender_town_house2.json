@@ -764,6 +764,54 @@
           "width": 32,
           "x": 160,
           "y": 224
+        },
+        {
+          "height": 32,
+          "id": 7,
+          "name": "LavenderTownHouse2Gentleman",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "down"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "gentleman"
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-pokemon_service",
+                  "type": "class",
+                  "value": {
+                    "cmd": "pokemon_service",
+                    "service": "name_rater"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 128,
+          "y": 128
         }
       ]
     },
@@ -817,7 +865,7 @@
   "infinite": false,
   "compressionlevel": -1,
   "nextlayerid": 9,
-  "nextobjectid": 7,
+  "nextobjectid": 8,
   "properties": [
     {
       "name": "frlg-gen",
@@ -829,6 +877,7 @@
       "propertytype": "map-settings",
       "type": "class",
       "value": {
+        "bgm": "fuchsia",
         "can_bike": false,
         "can_escape": false,
         "can_run": false,

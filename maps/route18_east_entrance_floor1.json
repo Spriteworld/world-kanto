@@ -1041,6 +1041,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "Route18EastEntranceF2W0"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "stairs_up_right"
             }
           ],
           "rotation": 0,
@@ -1083,6 +1088,539 @@
           "width": 32,
           "x": 192,
           "y": 64
+        },
+        {
+          "height": 32,
+          "id": 8,
+          "name": "Route18EastEntranceF1NeedBike1",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "eq",
+                "key": "has_item:bicycle",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "false"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-text",
+                  "type": "class",
+                  "value": {
+                    "cmd": "text",
+                    "text": "Excuse me!"
+                  }
+                },
+                {
+                  "propertytype": "cmd-look-npc",
+                  "type": "class",
+                  "value": {
+                    "cmd": "look",
+                    "direction": "up",
+                    "target": "player"
+                  }
+                },
+                {
+                  "propertytype": "cmd-wait",
+                  "type": "class",
+                  "value": {
+                    "cmd": "wait",
+                    "duration": 333
+                  }
+                },
+                {
+                  "propertytype": "cmd-text",
+                  "type": "class",
+                  "value": {
+                    "cmd": "text",
+                    "text": "You need a BICYCLE to go out on\nCYCLING ROAD!"
+                  }
+                },
+                {
+                  "propertytype": "cmd-move_player",
+                  "type": "class",
+                  "value": {
+                    "cmd": "move_player",
+                    "x": 7,
+                    "y": 4
+                  }
+                }
+              ]
+            },
+            {
+              "name": "trigger",
+              "type": "string",
+              "value": "enter"
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
+          "visible": true,
+          "width": 32,
+          "x": 192,
+          "y": 128
+        },
+        {
+          "height": 32,
+          "id": 9,
+          "name": "Route18EastEntranceF1NeedBike2",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "eq",
+                "key": "has_item:bicycle",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "false"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-text",
+                  "type": "class",
+                  "value": {
+                    "cmd": "text",
+                    "text": "Excuse me!"
+                  }
+                },
+                {
+                  "propertytype": "cmd-look-npc",
+                  "type": "class",
+                  "value": {
+                    "cmd": "look",
+                    "direction": "up",
+                    "target": "player"
+                  }
+                },
+                {
+                  "propertytype": "cmd-wait",
+                  "type": "class",
+                  "value": {
+                    "cmd": "wait",
+                    "duration": 333
+                  }
+                },
+                {
+                  "propertytype": "cmd-move_player",
+                  "type": "class",
+                  "value": {
+                    "cmd": "move_player",
+                    "x": 6,
+                    "y": 4
+                  }
+                },
+                {
+                  "propertytype": "cmd-text",
+                  "type": "class",
+                  "value": {
+                    "cmd": "text",
+                    "text": "You need a BICYCLE to go out on\nCYCLING ROAD!"
+                  }
+                },
+                {
+                  "propertytype": "cmd-move_player",
+                  "type": "class",
+                  "value": {
+                    "cmd": "move_player",
+                    "x": 7,
+                    "y": 4
+                  }
+                }
+              ]
+            },
+            {
+              "name": "trigger",
+              "type": "string",
+              "value": "enter"
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
+          "visible": true,
+          "width": 32,
+          "x": 192,
+          "y": 160
+        },
+        {
+          "height": 32,
+          "id": 10,
+          "name": "Route18EastEntranceF1NeedBike3",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "eq",
+                "key": "has_item:bicycle",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "false"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-text",
+                  "type": "class",
+                  "value": {
+                    "cmd": "text",
+                    "text": "Excuse me!"
+                  }
+                },
+                {
+                  "propertytype": "cmd-look-npc",
+                  "type": "class",
+                  "value": {
+                    "cmd": "look",
+                    "direction": "up",
+                    "target": "player"
+                  }
+                },
+                {
+                  "propertytype": "cmd-wait",
+                  "type": "class",
+                  "value": {
+                    "cmd": "wait",
+                    "duration": 333
+                  }
+                },
+                {
+                  "propertytype": "cmd-move_player",
+                  "type": "class",
+                  "value": {
+                    "cmd": "move_player",
+                    "x": 6,
+                    "y": 4
+                  }
+                },
+                {
+                  "propertytype": "cmd-text",
+                  "type": "class",
+                  "value": {
+                    "cmd": "text",
+                    "text": "You need a BICYCLE to go out on\nCYCLING ROAD!"
+                  }
+                },
+                {
+                  "propertytype": "cmd-move_player",
+                  "type": "class",
+                  "value": {
+                    "cmd": "move_player",
+                    "x": 7,
+                    "y": 4
+                  }
+                }
+              ]
+            },
+            {
+              "name": "trigger",
+              "type": "string",
+              "value": "enter"
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
+          "visible": true,
+          "width": 32,
+          "x": 192,
+          "y": 192
+        },
+        {
+          "height": 32,
+          "id": 11,
+          "name": "Route18EastEntranceF1NeedBike4",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "eq",
+                "key": "has_item:bicycle",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "false"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-text",
+                  "type": "class",
+                  "value": {
+                    "cmd": "text",
+                    "text": "Excuse me!"
+                  }
+                },
+                {
+                  "propertytype": "cmd-look-npc",
+                  "type": "class",
+                  "value": {
+                    "cmd": "look",
+                    "direction": "up",
+                    "target": "player"
+                  }
+                },
+                {
+                  "propertytype": "cmd-wait",
+                  "type": "class",
+                  "value": {
+                    "cmd": "wait",
+                    "duration": 333
+                  }
+                },
+                {
+                  "propertytype": "cmd-move_player",
+                  "type": "class",
+                  "value": {
+                    "cmd": "move_player",
+                    "x": 6,
+                    "y": 4
+                  }
+                },
+                {
+                  "propertytype": "cmd-text",
+                  "type": "class",
+                  "value": {
+                    "cmd": "text",
+                    "text": "You need a BICYCLE to go out on\nCYCLING ROAD!"
+                  }
+                },
+                {
+                  "propertytype": "cmd-move_player",
+                  "type": "class",
+                  "value": {
+                    "cmd": "move_player",
+                    "x": 7,
+                    "y": 4
+                  }
+                }
+              ]
+            },
+            {
+              "name": "trigger",
+              "type": "string",
+              "value": "enter"
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
+          "visible": true,
+          "width": 32,
+          "x": 192,
+          "y": 224
+        },
+        {
+          "height": 32,
+          "id": 12,
+          "name": "Route18EastEntranceF1NeedBike5",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "eq",
+                "key": "has_item:bicycle",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "false"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-text",
+                  "type": "class",
+                  "value": {
+                    "cmd": "text",
+                    "text": "Excuse me!"
+                  }
+                },
+                {
+                  "propertytype": "cmd-look-npc",
+                  "type": "class",
+                  "value": {
+                    "cmd": "look",
+                    "direction": "up",
+                    "target": "player"
+                  }
+                },
+                {
+                  "propertytype": "cmd-wait",
+                  "type": "class",
+                  "value": {
+                    "cmd": "wait",
+                    "duration": 333
+                  }
+                },
+                {
+                  "propertytype": "cmd-move_player",
+                  "type": "class",
+                  "value": {
+                    "cmd": "move_player",
+                    "x": 6,
+                    "y": 4
+                  }
+                },
+                {
+                  "propertytype": "cmd-text",
+                  "type": "class",
+                  "value": {
+                    "cmd": "text",
+                    "text": "You need a BICYCLE to go out on\nCYCLING ROAD!"
+                  }
+                },
+                {
+                  "propertytype": "cmd-move_player",
+                  "type": "class",
+                  "value": {
+                    "cmd": "move_player",
+                    "x": 7,
+                    "y": 4
+                  }
+                }
+              ]
+            },
+            {
+              "name": "trigger",
+              "type": "string",
+              "value": "enter"
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
+          "visible": true,
+          "width": 32,
+          "x": 192,
+          "y": 256
+        },
+        {
+          "height": 32,
+          "id": 13,
+          "name": "Route18EastEntranceF1Counter1",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "counter",
+          "visible": true,
+          "width": 224,
+          "x": 96,
+          "y": 96
+        },
+        {
+          "height": 32,
+          "id": 14,
+          "name": "Route18EastEntranceF1Counter2",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "counter",
+          "visible": true,
+          "width": 160,
+          "x": 64,
+          "y": 288
+        },
+        {
+          "height": 64,
+          "id": 15,
+          "name": "Route18EastEntranceF1Counter3",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "counter",
+          "visible": true,
+          "width": 32,
+          "x": 224,
+          "y": 320
         }
       ]
     },
@@ -1136,7 +1674,7 @@
   "infinite": false,
   "compressionlevel": -1,
   "nextlayerid": 9,
-  "nextobjectid": 8,
+  "nextobjectid": 16,
   "properties": [
     {
       "name": "frlg-gen",
@@ -1148,6 +1686,7 @@
       "propertytype": "map-settings",
       "type": "class",
       "value": {
+        "bgm": "pewter",
         "can_bike": true,
         "can_escape": false,
         "can_run": true,

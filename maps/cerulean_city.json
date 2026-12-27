@@ -7033,7 +7033,7 @@
         0,
         0,
         0,
-        1308,
+        1307,
         0,
         0,
         0,
@@ -7168,7 +7168,7 @@
         0,
         0,
         0,
-        1308,
+        1307,
         675,
         676,
         677,
@@ -10053,7 +10053,7 @@
         0,
         0,
         0,
-        1251,
+        0,
         0,
         0,
         0,
@@ -10224,27 +10224,6 @@
         0,
         0,
         0,
-        1251,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1251,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        1251,
         0,
         0,
         0,
@@ -10263,7 +10242,28 @@
         0,
         0,
         0,
-        1251,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
         0,
         0,
         0,
@@ -10517,7 +10517,7 @@
         0,
         0,
         0,
-        1251,
+        0,
         0,
         0,
         0,
@@ -11043,8 +11043,6 @@
         0,
         0,
         0,
-        1251,
-        1251,
         0,
         0,
         0,
@@ -11053,7 +11051,9 @@
         0,
         0,
         0,
-        1251,
+        0,
+        0,
+        0,
         0,
         0,
         0,
@@ -11732,6 +11732,11 @@
               "name": "text",
               "type": "string",
               "value": "TRAINER TIPS\nA POK{e}MON can be made to hold\nan item.\nSome items can even be used by\nthe holding POK{e}MON in battle."
+            },
+            {
+              "name": "walk-into",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -11751,6 +11756,11 @@
               "name": "text",
               "type": "string",
               "value": "CERULEAN CITY\nA Mysterious,  Blue Aura Surrounds It"
+            },
+            {
+              "name": "walk-into",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -11770,6 +11780,11 @@
               "name": "text",
               "type": "string",
               "value": "Grass and caves handled Easily!\nBIKE SHOP"
+            },
+            {
+              "name": "walk-into",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -11789,6 +11804,11 @@
               "name": "text",
               "type": "string",
               "value": "CERULEAN CITY POK{e}MON GYM\nLEADER: MISTY\nThe Tomboyish Mermaid"
+            },
+            {
+              "name": "walk-into",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -11805,6 +11825,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "door",
+              "type": "string",
+              "value": "sliding_single"
+            },
+            {
               "name": "warp",
               "type": "string",
               "value": "KantoPokemonCenter"
@@ -11818,6 +11843,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "PokemonCenterEntry"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "door"
             },
             {
               "name": "warp-variant",
@@ -11851,6 +11881,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "door",
+              "type": "string",
+              "value": "sliding_double"
+            },
+            {
               "name": "warp",
               "type": "string",
               "value": "KantoCeruleanGym"
@@ -11864,6 +11899,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "CeruleanCityEntry"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "door"
             },
             {
               "name": "warp-variant",
@@ -11885,6 +11925,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "door",
+              "type": "string",
+              "value": "sliding_single"
+            },
+            {
               "name": "warp",
               "type": "string",
               "value": "KantoPokeMart"
@@ -11898,6 +11943,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "PokeMartEntry"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "door"
             },
             {
               "name": "warp-variant",
@@ -12068,6 +12118,14 @@
               "name": "script",
               "type": "list",
               "value": [
+                {
+                  "propertytype": "cmd-bgm_start",
+                  "type": "class",
+                  "value": {
+                    "cmd": "bgm_start",
+                    "key": "encounter_rival"
+                  }
+                },
                 {
                   "propertytype": "cmd-spawn_npc",
                   "type": "class",
@@ -12307,6 +12365,14 @@
                   }
                 },
                 {
+                  "propertytype": "cmd-bgm_start",
+                  "type": "class",
+                  "value": {
+                    "cmd": "bgm_start",
+                    "key": "rival_exit"
+                  }
+                },
+                {
                   "propertytype": "cmd-set_flag",
                   "type": "class",
                   "value": {
@@ -12342,6 +12408,14 @@
                   "type": "class",
                   "value": {
                     "name": "CeruleanRival"
+                  }
+                },
+                {
+                  "propertytype": "cmd-bgm_start",
+                  "type": "class",
+                  "value": {
+                    "cmd": "bgm_start",
+                    "key": "map"
                   }
                 }
               ]
@@ -12444,6 +12518,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "door",
+              "type": "string",
+              "value": "cerulean"
+            },
+            {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
@@ -12456,7 +12535,12 @@
             {
               "name": "warp-location",
               "type": "string",
-              "value": "CeruleanCityHouse1W0"
+              "value": "CeruleanCityHouse1W1"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "door"
             }
           ],
           "rotation": 0,
@@ -12598,6 +12682,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "door",
+              "type": "string",
+              "value": "cerulean"
+            },
+            {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
@@ -12610,7 +12699,12 @@
             {
               "name": "warp-location",
               "type": "string",
-              "value": "CeruleanCityHouse2W0"
+              "value": "CeruleanCityHouse2W1"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "door"
             }
           ],
           "rotation": 0,
@@ -12781,6 +12875,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "door",
+              "type": "string",
+              "value": "cerulean"
+            },
+            {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
@@ -12793,7 +12892,12 @@
             {
               "name": "warp-location",
               "type": "string",
-              "value": "CeruleanCityHouse3W0"
+              "value": "CeruleanCityHouse3W1"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "door"
             }
           ],
           "rotation": 0,
@@ -12894,7 +12998,7 @@
             {
               "name": "warp-location",
               "type": "string",
-              "value": "CeruleanCityBikeShopW0"
+              "value": "CeruleanCityBikeShopW1"
             }
           ],
           "rotation": 0,
@@ -12923,7 +13027,7 @@
             {
               "name": "warp-location",
               "type": "string",
-              "value": "CeruleanCityBikeShopW0"
+              "value": "CeruleanCityBikeShopW1"
             }
           ],
           "rotation": 0,
@@ -13012,6 +13116,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "door",
+              "type": "string",
+              "value": "cerulean"
+            },
+            {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
@@ -13025,6 +13134,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "CeruleanCityHouse4W0"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "door"
             }
           ],
           "rotation": 0,
@@ -13065,6 +13179,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "door",
+              "type": "string",
+              "value": "cerulean"
+            },
+            {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
@@ -13078,6 +13197,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "CeruleanCityHouse5W0"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "door"
             }
           ],
           "rotation": 0,
@@ -13093,6 +13217,11 @@
           "name": "CeruleanCityGrunt",
           "opacity": 1,
           "properties": [
+            {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "rocket"
+            },
             {
               "name": "frlg-gen",
               "type": "bool",
@@ -13507,6 +13636,7 @@
       "propertytype": "map-settings",
       "type": "class",
       "value": {
+        "bgm": "fuchsia",
         "can_escape": false,
         "encounter-table": [
           {

@@ -1105,6 +1105,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "PewterCityMuseumF1W5"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "stairs_down_left"
             }
           ],
           "rotation": 0,
@@ -1490,6 +1495,25 @@
           "width": 32,
           "x": 96,
           "y": 160
+        },
+        {
+          "height": 96,
+          "id": 16,
+          "name": "PewterCityMuseumF2Counter1",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "counter",
+          "visible": true,
+          "width": 32,
+          "x": 256,
+          "y": 160
         }
       ]
     },
@@ -1543,7 +1567,7 @@
   "infinite": false,
   "compressionlevel": -1,
   "nextlayerid": 9,
-  "nextobjectid": 16,
+  "nextobjectid": 17,
   "properties": [
     {
       "name": "frlg-gen",
@@ -1555,6 +1579,7 @@
       "propertytype": "map-settings",
       "type": "class",
       "value": {
+        "bgm": "pewter",
         "can_bike": false,
         "can_escape": false,
         "can_run": false,

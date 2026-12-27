@@ -1,0 +1,44 @@
+[
+  {
+    "propertytype": "cmd-text",
+    "type": "class",
+    "value": {
+      "cmd": "text",
+      "text": "Excuse me!\nWait up, please!"
+    }
+  },
+  {
+    "propertytype": "cmd-look-npc",
+    "type": "class",
+    "value": {
+      "cmd": "look",
+      "direction": "up",
+      "target": "player"
+    }
+  },
+  {
+    "propertytype": "cmd-wait",
+    "type": "class",
+    "value": {
+      "cmd": "wait",
+      "duration": 333
+    }
+  },
+  {
+    "propertytype": "cmd-text",
+    "type": "class",
+    "value": {
+      "cmd": "text",
+      "text": "No pedestrians are allowed on\nCYCLING ROAD!"
+    }
+  },
+  {
+    "propertytype": "cmd-move_player",
+    "type": "class",
+    "value": {
+      "cmd": "move_player",
+      "x": 7,
+      "y": 10
+    }
+  }
+]

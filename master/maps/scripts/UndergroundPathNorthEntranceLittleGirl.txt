@@ -1,0 +1,111 @@
+[
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "else": [
+        {
+          "propertytype": "cmd-yes_no",
+          "type": "class",
+          "value": {
+            "cmd": "yes_no",
+            "no": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "That's too bad."
+                }
+              }
+            ],
+            "text": "Hi!\nDo you have a {species:32}?\n\nWant to trade it for my\n{species:29}?",
+            "yes": [
+              {
+                "propertytype": "cmd-choose_pokemon",
+                "type": "class",
+                "value": {
+                  "cmd": "choose_pokemon",
+                  "else": [
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "That's too bad."
+                      }
+                    }
+                  ],
+                  "text": "Which POKéMON will you trade?",
+                  "then": [
+                    {
+                      "propertytype": "cmd-trade_pokemon",
+                      "type": "class",
+                      "value": {
+                        "ability": 0,
+                        "cmd": "trade_pokemon",
+                        "else": [
+                          {
+                            "propertytype": "cmd-text",
+                            "type": "class",
+                            "value": {
+                              "cmd": "text",
+                              "text": "…This is no {species:32}.\n\nIf you get one, trade it with me."
+                            }
+                          }
+                        ],
+                        "from": "SAIGE",
+                        "item": "tiny_mushroom",
+                        "ivs": "22,18,25,19,15,22",
+                        "nickname": "MS. NIDO",
+                        "personality": 1284967305,
+                        "sid": 0,
+                        "slot_var": "trade_slot",
+                        "species": "29",
+                        "then": [
+                          {
+                            "propertytype": "cmd-set_flag",
+                            "type": "class",
+                            "value": {
+                              "cmd": "set_flag",
+                              "key": "did_ms_nido_trade",
+                              "value": true
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-text",
+                            "type": "class",
+                            "value": {
+                              "cmd": "text",
+                              "text": "Thanks, you're a pal!"
+                            }
+                          }
+                        ],
+                        "tid": 63184,
+                        "wants": "32"
+                      }
+                    }
+                  ],
+                  "var": "trade_slot"
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "key": "did_ms_nido_trade",
+      "then": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "How is my old {species:29}?\nMy {species:32} is doing great!"
+          }
+        }
+      ],
+      "value": "true"
+    }
+  }
+]

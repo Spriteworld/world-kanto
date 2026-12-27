@@ -6692,7 +6692,7 @@
         0,
         0,
         0,
-        1308,
+        1307,
         0,
         0,
         0,
@@ -9395,14 +9395,12 @@
         0,
         0,
         0,
-        1251,
         0,
         0,
         0,
         0,
         0,
         0,
-        1251,
         0,
         0,
         0,
@@ -9461,14 +9459,16 @@
         0,
         0,
         0,
-        1251,
         0,
         0,
         0,
         0,
         0,
         0,
-        1251,
+        0,
+        0,
+        0,
+        0,
         0,
         0,
         0,
@@ -10925,6 +10925,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "girl"
+            },
+            {
               "name": "facing-direction",
               "type": "string",
               "value": "down"
@@ -10960,6 +10965,11 @@
               "value": "I'll go train with weaker people."
             },
             {
+              "name": "text-rematch-intro",
+              "type": "string",
+              "value": "Want to play with my POK{e}MON\nagain?"
+            },
+            {
               "name": "trainer-name",
               "type": "string",
               "value": "Yazmin"
@@ -10993,6 +11003,11 @@
                   }
                 }
               ]
+            },
+            {
+              "name": "vs-seeker",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -11008,6 +11023,11 @@
           "name": "Route15Edwin",
           "opacity": 1,
           "properties": [
+            {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "boy"
+            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -11037,6 +11057,11 @@
               "name": "text-post-defeat",
               "type": "string",
               "value": "Maybe I'm not cut out for battles.\nI'm not the right type, I guess."
+            },
+            {
+              "name": "text-rematch-intro",
+              "type": "string",
+              "value": "When I whistle, bird POK{e}MON\ngather around.\n\nThey're amazingly cute!"
             },
             {
               "name": "trainer-name",
@@ -11080,6 +11105,11 @@
                   }
                 }
               ]
+            },
+            {
+              "name": "vs-seeker",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -11096,6 +11126,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "boy"
+            },
+            {
               "name": "facing-direction",
               "type": "string",
               "value": "up"
@@ -11104,6 +11139,94 @@
               "name": "overworld-texture",
               "type": "string",
               "value": "bird_keeper"
+            },
+            {
+              "name": "rematch-teams",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "rematch-team",
+                  "type": "class",
+                  "value": {
+                    "only_if": {
+                      "key": "visited_fuchsia",
+                      "value": [
+                        {
+                          "type": "string",
+                          "value": "true"
+                        }
+                      ]
+                    },
+                    "pokemon": [
+                      {
+                        "propertytype": "trainer-pokemon",
+                        "type": "class",
+                        "value": {
+                          "level": 30,
+                          "species": "dodrio"
+                        }
+                      },
+                      {
+                        "propertytype": "trainer-pokemon",
+                        "type": "class",
+                        "value": {
+                          "level": 30,
+                          "species": "dodrio"
+                        }
+                      },
+                      {
+                        "propertytype": "trainer-pokemon",
+                        "type": "class",
+                        "value": {
+                          "level": 30,
+                          "species": "doduo"
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "propertytype": "rematch-team",
+                  "type": "class",
+                  "value": {
+                    "only_if": {
+                      "key": "defeated_rival_champion",
+                      "value": [
+                        {
+                          "type": "string",
+                          "value": "true"
+                        }
+                      ]
+                    },
+                    "pokemon": [
+                      {
+                        "propertytype": "trainer-pokemon",
+                        "type": "class",
+                        "value": {
+                          "level": 48,
+                          "species": "dodrio"
+                        }
+                      },
+                      {
+                        "propertytype": "trainer-pokemon",
+                        "type": "class",
+                        "value": {
+                          "level": 48,
+                          "species": "dodrio"
+                        }
+                      },
+                      {
+                        "propertytype": "trainer-pokemon",
+                        "type": "class",
+                        "value": {
+                          "level": 48,
+                          "species": "dodrio"
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
             },
             {
               "name": "seen-radius",
@@ -11124,6 +11247,11 @@
               "name": "text-post-defeat",
               "type": "string",
               "value": "This is so obvious, you should know\nthis, but\u2026\n\nMoves like EARTHQUAKE and FISSURE\nhave no effect on bird POK{e}MON."
+            },
+            {
+              "name": "text-rematch-intro",
+              "type": "string",
+              "value": "Hmm? My birds are shivering!\nWait, aren't you that TRAINER\u2026"
             },
             {
               "name": "trainer-name",
@@ -11159,6 +11287,11 @@
                   }
                 }
               ]
+            },
+            {
+              "name": "vs-seeker",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -11174,6 +11307,11 @@
           "name": "Route15Kindra",
           "opacity": 1,
           "properties": [
+            {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "girl"
+            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -11210,6 +11348,11 @@
               "value": "You can't change the nickname of\nany POK{e}MON you get in a trade.\n\nOnly the Original TRAINER can get\nthe nickname changed."
             },
             {
+              "name": "text-rematch-intro",
+              "type": "string",
+              "value": "I'm going to keep battling with the\nPOK{e}MON I got in trades."
+            },
+            {
               "name": "trainer-name",
               "type": "string",
               "value": "Kindra"
@@ -11243,6 +11386,11 @@
                   }
                 }
               ]
+            },
+            {
+              "name": "vs-seeker",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -11258,6 +11406,11 @@
           "name": "Route15Olivia",
           "opacity": 1,
           "properties": [
+            {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "girl"
+            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -11289,6 +11442,11 @@
               "value": "I love having my POK{e}MON greet me\nwhen I get home.\n\nIt's so reassuring."
             },
             {
+              "name": "text-rematch-intro",
+              "type": "string",
+              "value": "I raise POK{e}MON for protection\nbecause I live alone.\n\nThat hasn't changed."
+            },
+            {
               "name": "trainer-name",
               "type": "string",
               "value": "Olivia"
@@ -11314,6 +11472,11 @@
                   }
                 }
               ]
+            },
+            {
+              "name": "vs-seeker",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -11329,6 +11492,11 @@
           "name": "Route15Alex",
           "opacity": 1,
           "properties": [
+            {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "boy"
+            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -11363,6 +11531,11 @@
               "name": "text-post-defeat",
               "type": "string",
               "value": "I was just joking about the money.\nDon't take me all serious."
+            },
+            {
+              "name": "text-rematch-intro",
+              "type": "string",
+              "value": "Fork over all your cash when you\nlose to me, kid!"
             },
             {
               "name": "trainer-name",
@@ -11410,6 +11583,11 @@
                   }
                 }
               ]
+            },
+            {
+              "name": "vs-seeker",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -11425,6 +11603,11 @@
           "name": "Route15Ernest",
           "opacity": 1,
           "properties": [
+            {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "boy"
+            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -11459,6 +11642,11 @@
               "name": "text-post-defeat",
               "type": "string",
               "value": "Life's too short.\nIt's cool to live as an outlaw.\nTEAM ROCKET RULES!"
+            },
+            {
+              "name": "text-rematch-intro",
+              "type": "string",
+              "value": "Hey, kid! C'mon!\nI got these off some loser!"
             },
             {
               "name": "trainer-name",
@@ -11530,6 +11718,11 @@
                   }
                 }
               ]
+            },
+            {
+              "name": "vs-seeker",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -11546,6 +11739,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "girl"
+            },
+            {
               "name": "facing-direction",
               "type": "string",
               "value": "down"
@@ -11559,6 +11757,111 @@
               "name": "overworld-texture",
               "type": "string",
               "value": "picnicker"
+            },
+            {
+              "name": "rematch-teams",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "rematch-team",
+                  "type": "class",
+                  "value": {
+                    "only_if": {
+                      "key": "visited_fuchsia",
+                      "value": [
+                        {
+                          "type": "string",
+                          "value": "true"
+                        }
+                      ]
+                    },
+                    "pokemon": [
+                      {
+                        "propertytype": "trainer-pokemon",
+                        "type": "class",
+                        "value": {
+                          "level": 32,
+                          "species": "pikachu"
+                        }
+                      },
+                      {
+                        "propertytype": "trainer-pokemon",
+                        "type": "class",
+                        "value": {
+                          "level": 32,
+                          "species": "raichu"
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "propertytype": "rematch-team",
+                  "type": "class",
+                  "value": {
+                    "only_if": {
+                      "key": "defeated_rival_champion",
+                      "value": [
+                        {
+                          "type": "string",
+                          "value": "true"
+                        }
+                      ]
+                    },
+                    "pokemon": [
+                      {
+                        "propertytype": "trainer-pokemon",
+                        "type": "class",
+                        "value": {
+                          "level": 49,
+                          "species": "pikachu"
+                        }
+                      },
+                      {
+                        "propertytype": "trainer-pokemon",
+                        "type": "class",
+                        "value": {
+                          "level": 49,
+                          "species": "raichu"
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "propertytype": "rematch-team",
+                  "type": "class",
+                  "value": {
+                    "only_if": {
+                      "key": "defeated_rival_champion",
+                      "value": [
+                        {
+                          "type": "string",
+                          "value": "true"
+                        }
+                      ]
+                    },
+                    "pokemon": [
+                      {
+                        "propertytype": "trainer-pokemon",
+                        "type": "class",
+                        "value": {
+                          "level": 54,
+                          "species": "raichu"
+                        }
+                      },
+                      {
+                        "propertytype": "trainer-pokemon",
+                        "type": "class",
+                        "value": {
+                          "level": 54,
+                          "species": "raichu"
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
             },
             {
               "name": "seen-radius",
@@ -11579,6 +11882,11 @@
               "name": "text-post-defeat",
               "type": "string",
               "value": "I'm afraid of BIKERS. They look so\nugly and mean!"
+            },
+            {
+              "name": "text-rematch-intro",
+              "type": "string",
+              "value": "You look gentle, so I think I can\nbeat you.\n\nI'll give it one more go!"
             },
             {
               "name": "trainer-name",
@@ -11606,6 +11914,11 @@
                   }
                 }
               ]
+            },
+            {
+              "name": "vs-seeker",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -11622,6 +11935,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "girl"
+            },
+            {
               "name": "facing-direction",
               "type": "string",
               "value": "down"
@@ -11630,6 +11948,45 @@
               "name": "overworld-texture",
               "type": "string",
               "value": "lass"
+            },
+            {
+              "name": "rematch-teams",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "rematch-team",
+                  "type": "class",
+                  "value": {
+                    "only_if": {
+                      "key": "defeated_rival_champion",
+                      "value": [
+                        {
+                          "type": "string",
+                          "value": "true"
+                        }
+                      ]
+                    },
+                    "pokemon": [
+                      {
+                        "propertytype": "trainer-pokemon",
+                        "type": "class",
+                        "value": {
+                          "level": 49,
+                          "species": "pidgeot"
+                        }
+                      },
+                      {
+                        "propertytype": "trainer-pokemon",
+                        "type": "class",
+                        "value": {
+                          "level": 49,
+                          "species": "wigglytuff"
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
             },
             {
               "name": "seen-radius",
@@ -11650,6 +12007,11 @@
               "name": "text-post-defeat",
               "type": "string",
               "value": "I forgive you.\nI can take it.\nI'm a big girl now."
+            },
+            {
+              "name": "text-rematch-intro",
+              "type": "string",
+              "value": "Oh, you're a little cutie!\nSo like a darling POK{e}MON!\nI remember you now!"
             },
             {
               "name": "trainer-name",
@@ -11677,6 +12039,11 @@
                   }
                 }
               ]
+            },
+            {
+              "name": "vs-seeker",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -11692,6 +12059,11 @@
           "name": "Route15Celia",
           "opacity": 1,
           "properties": [
+            {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "girl"
+            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -11728,6 +12100,11 @@
               "value": "I trade POK{e}MON with my friends\nall the time."
             },
             {
+              "name": "text-rematch-intro",
+              "type": "string",
+              "value": "What's cool and happening?\nTrading POK{e}MON, of course."
+            },
+            {
               "name": "trainer-name",
               "type": "string",
               "value": "Celia"
@@ -11745,6 +12122,11 @@
                   }
                 }
               ]
+            },
+            {
+              "name": "vs-seeker",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -11761,6 +12143,26 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "battle-texture",
+              "type": "string",
+              "value": "crush_kin"
+            },
+            {
+              "name": "double-lead",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "double-partner",
+              "type": "string",
+              "value": "Route15Mya"
+            },
+            {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "boy"
+            },
+            {
               "name": "facing-direction",
               "type": "string",
               "value": "down"
@@ -11769,6 +12171,90 @@
               "name": "overworld-texture",
               "type": "string",
               "value": "black_belt"
+            },
+            {
+              "name": "rematch-teams",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "rematch-team",
+                  "type": "class",
+                  "value": {
+                    "only_if": {
+                      "key": "visited_fuchsia",
+                      "value": [
+                        {
+                          "type": "string",
+                          "value": "true"
+                        }
+                      ]
+                    },
+                    "pokemon": [
+                      {
+                        "propertytype": "trainer-pokemon",
+                        "type": "class",
+                        "value": {
+                          "item": "black_belt",
+                          "level": 33,
+                          "species": "hitmonchan"
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "propertytype": "rematch-team",
+                  "type": "class",
+                  "value": {
+                    "only_if": {
+                      "key": "defeated_rival_champion",
+                      "value": [
+                        {
+                          "type": "string",
+                          "value": "true"
+                        }
+                      ]
+                    },
+                    "pokemon": [
+                      {
+                        "propertytype": "trainer-pokemon",
+                        "type": "class",
+                        "value": {
+                          "item": "black_belt",
+                          "level": 51,
+                          "species": "hitmonchan"
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "propertytype": "rematch-team",
+                  "type": "class",
+                  "value": {
+                    "only_if": {
+                      "key": "defeated_rival_champion",
+                      "value": [
+                        {
+                          "type": "string",
+                          "value": "true"
+                        }
+                      ]
+                    },
+                    "pokemon": [
+                      {
+                        "propertytype": "trainer-pokemon",
+                        "type": "class",
+                        "value": {
+                          "item": "black_belt",
+                          "level": 56,
+                          "species": "hitmonchan"
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
             },
             {
               "name": "seen-radius",
@@ -11786,9 +12272,19 @@
               "value": "RON: My sister gets scary when we\nlose."
             },
             {
+              "name": "text-not-enough-pokemon",
+              "type": "string",
+              "value": "RON: Did you want to battle with\nmy sister and me?\n\nYou need two POK{e}MON, then."
+            },
+            {
               "name": "text-post-defeat",
               "type": "string",
               "value": "RON: Oh, bleah\u2026\nI wish I had a nice sister\u2026"
+            },
+            {
+              "name": "text-rematch-intro",
+              "type": "string",
+              "value": "RON: My sister's gotten more\npowerful\u2026"
             },
             {
               "name": "trainer-name",
@@ -11809,6 +12305,11 @@
                   }
                 }
               ]
+            },
+            {
+              "name": "vs-seeker",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -11825,6 +12326,21 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "battle-texture",
+              "type": "string",
+              "value": "crush_kin"
+            },
+            {
+              "name": "double-partner",
+              "type": "string",
+              "value": "Route15Ron"
+            },
+            {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "boy"
+            },
+            {
               "name": "facing-direction",
               "type": "string",
               "value": "down"
@@ -11833,6 +12349,90 @@
               "name": "overworld-texture",
               "type": "string",
               "value": "picnicker"
+            },
+            {
+              "name": "rematch-teams",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "rematch-team",
+                  "type": "class",
+                  "value": {
+                    "only_if": {
+                      "key": "visited_fuchsia",
+                      "value": [
+                        {
+                          "type": "string",
+                          "value": "true"
+                        }
+                      ]
+                    },
+                    "pokemon": [
+                      {
+                        "propertytype": "trainer-pokemon",
+                        "type": "class",
+                        "value": {
+                          "item": "black_belt",
+                          "level": 33,
+                          "species": "hitmonlee"
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "propertytype": "rematch-team",
+                  "type": "class",
+                  "value": {
+                    "only_if": {
+                      "key": "defeated_rival_champion",
+                      "value": [
+                        {
+                          "type": "string",
+                          "value": "true"
+                        }
+                      ]
+                    },
+                    "pokemon": [
+                      {
+                        "propertytype": "trainer-pokemon",
+                        "type": "class",
+                        "value": {
+                          "item": "black_belt",
+                          "level": 51,
+                          "species": "hitmonlee"
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "propertytype": "rematch-team",
+                  "type": "class",
+                  "value": {
+                    "only_if": {
+                      "key": "defeated_rival_champion",
+                      "value": [
+                        {
+                          "type": "string",
+                          "value": "true"
+                        }
+                      ]
+                    },
+                    "pokemon": [
+                      {
+                        "propertytype": "trainer-pokemon",
+                        "type": "class",
+                        "value": {
+                          "item": "black_belt",
+                          "level": 56,
+                          "species": "hitmonlee"
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
             },
             {
               "name": "seen-radius",
@@ -11850,9 +12450,19 @@
               "value": "MYA: You're perfect.\nHelp me train my little brother?"
             },
             {
+              "name": "text-not-enough-pokemon",
+              "type": "string",
+              "value": "MYA: Do you want to challenge us?\nYou'll need two POK{e}MON, though."
+            },
+            {
               "name": "text-post-defeat",
               "type": "string",
               "value": "MYA: Okay, we'll turn it up.\nI'll add to our training menu!"
+            },
+            {
+              "name": "text-rematch-intro",
+              "type": "string",
+              "value": "MYA: Hi, we keep meeting,\ndon't we?\n\nHelp me train my little brother\nagain?"
             },
             {
               "name": "trainer-name",
@@ -11873,6 +12483,11 @@
                   }
                 }
               ]
+            },
+            {
+              "name": "vs-seeker",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -12166,6 +12781,11 @@
               "name": "text",
               "type": "string",
               "value": "ROUTE 15\nWest to FUCHSIA CITY"
+            },
+            {
+              "name": "walk-into",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -12189,6 +12809,7 @@
       "propertytype": "map-settings",
       "type": "class",
       "value": {
+        "bgm": "route11",
         "encounter-rate": 21,
         "encounter-table": [
           {

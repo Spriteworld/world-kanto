@@ -18,7 +18,7 @@
       "source": "../tilesets/kanto_outside.json"
     },
     {
-      "firstgid": 1637,
+      "firstgid": 1636,
       "source": "../tilesets/kanto_dungeons.json"
     }
   ],
@@ -33754,6 +33754,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "door",
+              "type": "string",
+              "value": "fuchsia"
+            },
+            {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
@@ -33767,6 +33772,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "SafariZoneEastRestHouseW1"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "door"
             }
           ],
           "rotation": 0,
@@ -34593,6 +34603,11 @@
               "name": "text",
               "type": "string",
               "value": "AREA 1\nWEST: CENTER AREA"
+            },
+            {
+              "name": "walk-into",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -34617,6 +34632,11 @@
               "name": "text",
               "type": "string",
               "value": "REST HOUSE"
+            },
+            {
+              "name": "walk-into",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -34641,6 +34661,11 @@
               "name": "text",
               "type": "string",
               "value": "TRAINER TIPS\n\nThe remaining time declines only\nwhile you walk."
+            },
+            {
+              "name": "walk-into",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -34668,6 +34693,7 @@
       "propertytype": "map-settings",
       "type": "class",
       "value": {
+        "bgm": "safari_zone",
         "can_bike": true,
         "can_escape": false,
         "can_run": true,

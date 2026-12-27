@@ -29,7 +29,11 @@ export default {
   startTile:  { x: 2, y: 6, charLayer: 'ground' },
 
   /** Where a white-out sends the player before they have a heal location: home, in front of Mom (FRLG). */
-  defaultHealLocation: { map: 'KantoHeroHouseF1', x: 8, y: 6, charLayer: 'ground' },
+  defaultHealLocation: {
+    map: 'KantoHeroHouseF1', x: 8, y: 6, charLayer: 'ground',
+    // Where Teleport lands: below the front door.
+    outdoor: { map: 'KantoWorld', x: 86, y: 274, charLayer: 'ground' },
+  },
 
   /**
    * Wild encounter species pool.
@@ -66,6 +70,12 @@ export default {
   permadeath:       false,
 
   /**
+   * No Healing in Battle: when true, the player can't use items that restore HP, cure status or revive in battle.
+   * Options → Game Controls switches it during play.
+   */
+  noBattleHealing:  false,
+
+  /**
    * Move learnset source for wild Pokémon and trainer Pokémon with no explicit moves.
    *   'vanilla' — FRLG level-up learnset (most recently learned, up to 4)
    *   'random'  — random moves from the full FRLG move pool (same count as
@@ -90,10 +100,42 @@ export default {
   owEncounters:     true,
 
   /**
-   * Blind trainers: when true, trainers never spot the player by line of sight; they battle only when talked to.
+   * Route Tracker: whether the pause screen lists the wild Pokémon where the player is. 'always', 'off', or
+   * 'item' (only with the DexNav in the bag; an aide in Oak's lab gives it once the player has the Pokédex).
    * Options → Game Controls switches it during play.
    */
-  blindTrainers:    false,
+  routeTracker: 'always',
+
+  /**
+   * Fly to Routes: whether Fly can land on the routes the player has been to, not only in towns. 'always', 'off' (as in
+   * the games), or 'item' (only with the Sky Chart in the bag; the girl on Route 16 gives it along with HM02).
+   * Options → Game Controls switches it during play.
+   */
+  flyToRoutes: 'off',
+
+  /**
+   * Lead Abilities: what the first party Pokémon's ability does to wild encounters. 'frlg' (Stench and Illuminate alone)
+   * or 'emerald' (Synchronize, Static, Keen Eye and others too). Options → Game Controls switches it during play.
+   */
+  leadAbilities: 'frlg',
+
+  /**
+   * How trainers spot the player: 'normal' (the way they face), 'blind' (never: talk to them to battle) or 'all'
+   * (from anywhere near that they can walk over from). Options → Game Controls switches it during play.
+   */
+  trainerSight:     'normal',
+
+  /**
+   * The trainers who turn on the spot: 'normal' (each at its own rate), 'off' (they keep facing one way) or 'hell'
+   * (about four turns a second). Options → Game Controls switches it during play.
+   */
+  spinners:         'normal',
+
+  /** Percent added to the levels of trainers' Pokémon, -50 to 50. Options → Game Controls switches it during play. */
+  trainerLevels:    0,
+
+  /** The chance (percent) that a rod gets a bite: half the time in FireRed. Options → Game Controls switches it during play. */
+  rodsWork:         50,
 
   /**
    * Starter Pokémon offered to the player (e.g. in Oak's lab).
@@ -108,6 +150,14 @@ export default {
    * `[]` starts the PC empty. FRLG `gNewGamePCItems` is one Potion.
    */
   startPcItems:     [{ id: 'potion', qty: 1 }],
+
+  /**
+   * Free items for buying enough of something in a shop: [buy item, quantity, get item, quantity], item ids as in
+   * ITEM_IDS. Given once per purchase, however many are bought. `[]` for none, as in FRLG; this one is Emerald's.
+   */
+  shopBonuses: [
+    ['poke_ball', 10, 'premier_ball', 1],
+  ],
 
   /**
    * Multiplier applied to trainer prize money. Final payout is
@@ -197,6 +247,39 @@ export default {
     'has_boulderbadge', 'has_cascadebadge', 'has_thunderbadge', 'has_rainbowbadge',
     'has_soulbadge', 'has_marshbadge', 'has_volcanobadge', 'has_earthbadge',
   ],
+
+  /** The level of each gym leader's strongest Pokémon (their team in the gym's map), by the badge won: `playerLevelCap`. */
+  gymAceLevels: {
+    has_boulderbadge: 14,
+    has_cascadebadge: 21,
+    has_thunderbadge: 24,
+    has_rainbowbadge: 29,
+    has_soulbadge:    43,
+    has_marshbadge:   43,
+    has_volcanobadge: 47,
+    has_earthbadge:   50,
+  },
+
+  /**
+   * When true, the player's Pokémon can't level past the ace of the next gym (`gymAceLevels`, `trainerLevels`
+   * included). Options → Game Controls switches it during play.
+   */
+  playerLevelCap: false,
+
+  /** Whether HM moves need the badges below outside battle. Options → Game Controls switches it during play. */
+  hmsNeedBadges: true,
+
+  /** The badge that lets each HM move be used outside battle (pokefirered: FLAG_BADGE01_GET + the field move). */
+  hmBadges: {
+    flash:      'has_boulderbadge',
+    cut:        'has_cascadebadge',
+    fly:        'has_thunderbadge',
+    strength:   'has_rainbowbadge',
+    surf:       'has_soulbadge',
+    rock_smash: 'has_marshbadge',
+    waterfall:  'has_volcanobadge',
+    dive:       'has_volcanobadge', // the seventh, as in Emerald
+  },
 
   /** How the trainer card draws each badge (keyed by its badgeFlags flag): a shape (src/objects/menus/badgeShapes.js) and colour. */
   badges: {

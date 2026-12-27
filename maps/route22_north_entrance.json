@@ -1428,6 +1428,7 @@
       "propertytype": "map-settings",
       "type": "class",
       "value": {
+        "bgm": "viridian_forest",
         "can_bike": false,
         "can_escape": false,
         "can_run": false,

@@ -3781,6 +3781,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "gym_leader"
+            },
+            {
               "name": "facing-direction",
               "type": "string",
               "value": "down"
@@ -3820,7 +3825,7 @@
                   "propertytype": "cmd-give_item",
                   "type": "class",
                   "value": {
-                    "item": {}
+                    "item": "tm04_calm_mind"
                   }
                 },
                 {
@@ -3961,6 +3966,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "boy"
+            },
+            {
               "name": "facing-direction",
               "type": "string",
               "value": "down"
@@ -4023,6 +4033,11 @@
           "name": "SaffronGymMedium1",
           "opacity": 1,
           "properties": [
+            {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "girl"
+            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -4094,6 +4109,11 @@
           "name": "SaffronGymPsychic2",
           "opacity": 1,
           "properties": [
+            {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "boy"
+            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -4182,6 +4202,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "boy"
+            },
+            {
               "name": "facing-direction",
               "type": "string",
               "value": "down"
@@ -4261,6 +4286,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "boy"
+            },
+            {
               "name": "facing-direction",
               "type": "string",
               "value": "down"
@@ -4332,6 +4362,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "girl"
+            },
+            {
               "name": "facing-direction",
               "type": "string",
               "value": "down"
@@ -4394,6 +4429,11 @@
           "name": "SaffronGymTasha",
           "opacity": 1,
           "properties": [
+            {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "girl"
+            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -4555,5 +4595,15 @@
   "infinite": false,
   "compressionlevel": -1,
   "nextlayerid": 7,
-  "nextobjectid": 14
+  "nextobjectid": 14,
+  "properties": [
+    {
+      "name": "map-settings",
+      "propertytype": "map-settings",
+      "type": "class",
+      "value": {
+        "bgm": "gym"
+      }
+    }
+  ]
 }

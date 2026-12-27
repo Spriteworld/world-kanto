@@ -1,0 +1,110 @@
+[
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "else": [
+        {
+          "propertytype": "cmd-yes_no",
+          "type": "class",
+          "value": {
+            "cmd": "yes_no",
+            "no": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "Awww!\nOh, well…"
+                }
+              }
+            ],
+            "text": "I'm looking for the POK{e}MON\n{species:63}!\n\nWanna trade one for my\n{species:122}?",
+            "yes": [
+              {
+                "propertytype": "cmd-choose_pokemon",
+                "type": "class",
+                "value": {
+                  "cmd": "choose_pokemon",
+                  "else": [
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "Awww!\nOh, well…"
+                      }
+                    }
+                  ],
+                  "text": "Which POKéMON will you trade?",
+                  "then": [
+                    {
+                      "propertytype": "cmd-trade_pokemon",
+                      "type": "class",
+                      "value": {
+                        "ability": 0,
+                        "cmd": "trade_pokemon",
+                        "else": [
+                          {
+                            "propertytype": "cmd-text",
+                            "type": "class",
+                            "value": {
+                              "cmd": "text",
+                              "text": "What?\nThat's no {species:63}!"
+                            }
+                          }
+                        ],
+                        "from": "REYLEY",
+                        "ivs": "20,15,17,24,23,22",
+                        "nickname": "MIMIEN",
+                        "personality": 40110,
+                        "sid": 0,
+                        "slot_var": "trade_slot",
+                        "species": "122",
+                        "then": [
+                          {
+                            "propertytype": "cmd-set_flag",
+                            "type": "class",
+                            "value": {
+                              "cmd": "set_flag",
+                              "key": "did_mimien_trade",
+                              "value": true
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-text",
+                            "type": "class",
+                            "value": {
+                              "cmd": "text",
+                              "text": "Hey, thanks!"
+                            }
+                          }
+                        ],
+                        "tid": 1985,
+                        "wants": "63"
+                      }
+                    }
+                  ],
+                  "var": "trade_slot"
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "key": "did_mimien_trade",
+      "then": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "Isn't my old {species:122} great?"
+          }
+        }
+      ],
+      "value": "true"
+    }
+  }
+]

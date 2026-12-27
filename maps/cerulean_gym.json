@@ -1856,6 +1856,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "gym_leader"
+            },
+            {
               "name": "facing-direction",
               "type": "string",
               "value": "down"
@@ -1895,7 +1900,7 @@
                   "propertytype": "cmd-give_item",
                   "type": "class",
                   "value": {
-                    "item": {}
+                    "item": "tm03_water_pulse"
                   }
                 },
                 {
@@ -2004,6 +2009,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "girl"
+            },
+            {
               "name": "facing-direction",
               "type": "string",
               "value": "right"
@@ -2070,6 +2080,11 @@
               "name": "battle-texture",
               "type": "string",
               "value": "swimmer_m"
+            },
+            {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "boy"
             },
             {
               "name": "facing-direction",
@@ -2224,5 +2239,15 @@
   "infinite": false,
   "compressionlevel": -1,
   "nextlayerid": 7,
-  "nextobjectid": 9
+  "nextobjectid": 9,
+  "properties": [
+    {
+      "name": "map-settings",
+      "propertytype": "map-settings",
+      "type": "class",
+      "value": {
+        "bgm": "gym"
+      }
+    }
+  ]
 }

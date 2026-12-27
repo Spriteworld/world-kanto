@@ -1,0 +1,56 @@
+[
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "else": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "Go ahead! Laugh!\nI'm flat-out busted!\n\nNo more slots for me!\nI'm going straight!\n\nHere!\nI won't be needing this anymore!"
+          }
+        },
+        {
+          "propertytype": "cmd-give_item",
+          "type": "class",
+          "value": {
+            "cmd": "give_item",
+            "item": "coin_case"
+          }
+        },
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "{player} received a COIN CASE\nfrom the man."
+          }
+        },
+        {
+          "propertytype": "cmd-set_flag",
+          "type": "class",
+          "value": {
+            "cmd": "set_flag",
+            "key": "got_coin_case",
+            "value": true
+          }
+        }
+      ],
+      "key": "got_coin_case",
+      "then": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "I always thought I was going to\nwin it back…"
+          }
+        }
+      ],
+      "value": "true"
+    }
+  }
+]

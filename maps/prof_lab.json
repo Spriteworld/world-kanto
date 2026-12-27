@@ -1334,7 +1334,7 @@
         {
           "height": 32,
           "id": 5,
-          "name": "aide1",
+          "name": "ProfLabDexNavAide",
           "opacity": 1,
           "properties": [
             {
@@ -1349,9 +1349,91 @@
               "value": "scientist"
             },
             {
-              "name": "text",
-              "type": "string",
-              "value": "I study POK{e}MON as PROF. OAK's\nAIDE."
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_flag",
+                  "type": "class",
+                  "value": {
+                    "else": [
+                      {
+                        "propertytype": "cmd-if_flag",
+                        "type": "class",
+                        "value": {
+                          "else": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "text": "I study POK{e}MON as PROF. OAK's\nAIDE."
+                              }
+                            }
+                          ],
+                          "key": "has_pokedex",
+                          "then": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "text": "Oh, you're helping PROF. OAK with\nthe POK{e}DEX, too?\n\nThen you should have this!"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-give_item",
+                              "type": "class",
+                              "value": {
+                                "item": {
+                                  "item": "dexnav"
+                                }
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-set_flag",
+                              "type": "class",
+                              "value": {
+                                "key": "got_dexnav",
+                                "value": true
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "text": "{player} received a DEXNAV\nfrom the AIDE."
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "text": "It picks up the wild POK{e}MON that\nlive around you.\n\nKeep it in your BAG, and it can\nlist them on your MENU."
+                              }
+                            }
+                          ],
+                          "value": "true"
+                        }
+                      }
+                    ],
+                    "key": "got_dexnav",
+                    "then": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "text": "How's the DEXNAV working out?\n\nWhile you have it with you, it can\nlist the wild POK{e}MON nearby on\nyour MENU."
+                        }
+                      }
+                    ],
+                    "value": "true"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -1535,6 +1617,14 @@
               "type": "list",
               "value": [
                 {
+                  "propertytype": "cmd-bgm_start",
+                  "type": "class",
+                  "value": {
+                    "cmd": "bgm_start",
+                    "key": "encounter_rival"
+                  }
+                },
+                {
                   "propertytype": "cmd-show_exclamation",
                   "type": "class",
                   "value": {
@@ -1654,6 +1744,14 @@
                   }
                 },
                 {
+                  "propertytype": "cmd-bgm_start",
+                  "type": "class",
+                  "value": {
+                    "cmd": "bgm_start",
+                    "key": "rival_exit"
+                  }
+                },
+                {
                   "propertytype": "cmd-heal_party",
                   "type": "class",
                   "value": {}
@@ -1677,10 +1775,9 @@
                   "propertytype": "cmd-move_npc",
                   "type": "class",
                   "value": {
+                    "anchor": "PalletTownEntry",
                     "character": "Gary",
-                    "speed": 6,
-                    "x": 8,
-                    "y": 13
+                    "speed": 6
                   }
                 },
                 {
@@ -1688,6 +1785,14 @@
                   "type": "class",
                   "value": {
                     "name": "Gary"
+                  }
+                },
+                {
+                  "propertytype": "cmd-bgm_start",
+                  "type": "class",
+                  "value": {
+                    "cmd": "bgm_start",
+                    "key": "map"
                   }
                 }
               ]
@@ -3030,6 +3135,24 @@
                     "propertytype": "cmd-move_npc",
                     "type": "class",
                     "value": {
+                      "character": "Gary",
+                      "x": 7,
+                      "y": 7
+                    }
+                  },
+                  {
+                    "propertytype": "cmd-move_npc",
+                    "type": "class",
+                    "value": {
+                      "character": "Gary",
+                      "x": 6,
+                      "y": 7
+                    }
+                  },
+                  {
+                    "propertytype": "cmd-move_npc",
+                    "type": "class",
+                    "value": {
                       "anchor": "garyAnchor",
                       "character": "Gary"
                     }
@@ -3149,10 +3272,9 @@
                     "propertytype": "cmd-move_npc",
                     "type": "class",
                     "value": {
+                      "anchor": "PalletTownEntry",
                       "character": "Gary",
-                      "speed": 6,
-                      "x": 8,
-                      "y": 13
+                      "speed": 6
                     }
                   },
                   {

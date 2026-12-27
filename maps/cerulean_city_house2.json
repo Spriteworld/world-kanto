@@ -850,6 +850,54 @@
           "width": 32,
           "x": 224,
           "y": 192
+        },
+        {
+          "height": 32,
+          "id": 11,
+          "name": "CeruleanCityHouse2Read1",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "There are obvious signs of burglary\nhere..."
+            }
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 64,
+          "y": 32
+        },
+        {
+          "height": 32,
+          "id": 12,
+          "name": "CeruleanCityHouse2Read2",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "There are obvious signs of burglary\nhere..."
+            }
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 224,
+          "y": 32
         }
       ]
     },
@@ -903,7 +951,7 @@
   "infinite": false,
   "compressionlevel": -1,
   "nextlayerid": 9,
-  "nextobjectid": 11,
+  "nextobjectid": 13,
   "properties": [
     {
       "name": "frlg-gen",
@@ -915,6 +963,7 @@
       "propertytype": "map-settings",
       "type": "class",
       "value": {
+        "bgm": "fuchsia",
         "can_bike": false,
         "can_escape": false,
         "can_run": false,

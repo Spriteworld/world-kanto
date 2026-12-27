@@ -3088,6 +3088,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "rocket"
+            },
+            {
               "name": "facing-direction",
               "type": "string",
               "value": "up"
@@ -3158,6 +3163,11 @@
           "name": "RocketHideoutBF3Grunt",
           "opacity": 1,
           "properties": [
+            {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "rocket"
+            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -3275,6 +3285,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "RocketHideoutBF2W0"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "stairs_up_right"
             }
           ],
           "rotation": 0,
@@ -3328,6 +3343,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "RocketHideoutBF4W0"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "stairs_down_left"
             }
           ],
           "rotation": 0,
@@ -3502,6 +3522,7 @@
       "propertytype": "map-settings",
       "type": "class",
       "value": {
+        "bgm": "rocket_hideout",
         "can_bike": false,
         "can_escape": true,
         "can_run": true,

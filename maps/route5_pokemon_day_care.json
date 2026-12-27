@@ -809,6 +809,55 @@
           "width": 32,
           "x": 160,
           "y": 224
+        },
+        {
+          "height": 32,
+          "id": 7,
+          "name": "Route5PokemonDayCareGentleman",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "down"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "gentleman"
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-daycare",
+                  "type": "class",
+                  "value": {
+                    "cmd": "daycare",
+                    "id": "route5",
+                    "keeper": "solo"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 128,
+          "y": 128
         }
       ]
     },
@@ -862,7 +911,7 @@
   "infinite": false,
   "compressionlevel": -1,
   "nextlayerid": 9,
-  "nextobjectid": 7,
+  "nextobjectid": 8,
   "properties": [
     {
       "name": "frlg-gen",
@@ -874,6 +923,7 @@
       "propertytype": "map-settings",
       "type": "class",
       "value": {
+        "bgm": "pewter",
         "can_bike": false,
         "can_escape": false,
         "can_run": false,

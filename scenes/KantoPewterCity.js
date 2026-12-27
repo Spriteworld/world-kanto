@@ -8,7 +8,6 @@ export default class extends GameMap {
       map: KantoPewterCityMap,
       active: false,
       visible: false,
-      inside: true
     });
   }
 

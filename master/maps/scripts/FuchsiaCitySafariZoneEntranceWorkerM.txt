@@ -1,0 +1,30 @@
+[
+  {
+    "propertytype": "cmd-yes_no",
+    "type": "class",
+    "value": {
+      "cmd": "yes_no",
+      "no": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "Sorry, you're a regular here!"
+          }
+        }
+      ],
+      "text": "Hi! Is it your first time here at\nthe SAFARI ZONE?",
+      "yes": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "The SAFARI ZONE actually has\nfour zones in it.\n\nEach zone has different kinds of\nPOK{e}MON, even some rare ones.\n\nUse the supplied SAFARI BALLS to\ncatch them.\n\nYou can also throw BAIT or ROCKS\nbesides the SAFARI BALLS.\n\nIf you throw BAIT, the POK{e}MON\nbecomes less likely to flee, but\nharder to catch.\n\nIf you throw ROCKS, the POK{e}MON\nbecomes more likely to flee, but\neasier to catch.\n\nWhen you run out of time or SAFARI\nBALLS, it's game over for you!"
+          }
+        }
+      ]
+    }
+  }
+]

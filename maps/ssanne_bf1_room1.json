@@ -18,7 +18,7 @@
       "source": "../tilesets/kanto_outside.json"
     },
     {
-      "firstgid": 1637,
+      "firstgid": 1636,
       "source": "../tilesets/kanto_dungeons.json"
     }
   ],
@@ -82,9 +82,9 @@
         2843,
         2844,
         2081,
-        1278,
-        1278,
-        1278,
+        1277,
+        1277,
+        1277,
         2695,
         2845,
         2083
@@ -392,6 +392,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "boy"
+            },
+            {
               "name": "facing-direction",
               "type": "string",
               "value": "down"
@@ -470,6 +475,11 @@
           "name": "SSAnneBF1Room1Phillip",
           "opacity": 1,
           "properties": [
+            {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "boy"
+            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -598,6 +608,7 @@
       "propertytype": "map-settings",
       "type": "class",
       "value": {
+        "bgm": "ss_anne",
         "can_bike": false,
         "can_escape": false,
         "can_run": true,

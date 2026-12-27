@@ -2518,6 +2518,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "rocket"
+            },
+            {
               "name": "facing-direction",
               "type": "string",
               "value": "right"
@@ -2597,6 +2602,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "rocket"
+            },
+            {
               "name": "facing-direction",
               "type": "string",
               "value": "left"
@@ -2659,6 +2669,11 @@
           "name": "PokemonTowerF6Emilia",
           "opacity": 1,
           "properties": [
+            {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "rocket"
+            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -2760,6 +2775,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "PokemonTowerF7W0"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "stairs_up_left"
             }
           ],
           "rotation": 0,
@@ -2813,6 +2833,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "PokemonTowerF5W1"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "stairs_down_right"
             }
           ],
           "rotation": 0,
@@ -2869,6 +2894,276 @@
           "width": 32,
           "x": 480,
           "y": 480
+        },
+        {
+          "height": 32,
+          "id": 10,
+          "name": "PokemonTowerF6Ghost1",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "eq",
+                "key": "calmed_marowak_ghost",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "false"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-text",
+                  "type": "class",
+                  "value": {
+                    "cmd": "text",
+                    "text": "Be gone\u2026\nIntruders\u2026"
+                  }
+                },
+                {
+                  "propertytype": "cmd-start_battle",
+                  "type": "class",
+                  "value": {
+                    "cmd": "start_battle",
+                    "ghost": true,
+                    "team": [
+                      {
+                        "gender": "FEMALE",
+                        "ivs": {
+                          "attack": 31,
+                          "defense": 31,
+                          "hp": 31,
+                          "special-attack": 31,
+                          "special-defense": 31,
+                          "speed": 31
+                        },
+                        "level": 30,
+                        "nature": "serious",
+                        "species": "marowak"
+                      }
+                    ],
+                    "type": "wild"
+                  }
+                },
+                {
+                  "propertytype": "cmd-if_var",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_var",
+                    "else": [
+                      {
+                        "propertytype": "cmd-move_player",
+                        "type": "class",
+                        "value": {
+                          "cmd": "move_player",
+                          "path": [
+                            "up"
+                          ]
+                        }
+                      }
+                    ],
+                    "key": "battle_result",
+                    "then": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "The ghost was the restless spirit\nof CUBONE's mother!"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-cry",
+                        "type": "class",
+                        "value": {
+                          "cmd": "cry",
+                          "species": "marowak"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "The mother's spirit was calmed.\n\nIt departed to the afterlife\u2026"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-set_flag",
+                        "type": "class",
+                        "value": {
+                          "cmd": "set_flag",
+                          "key": "calmed_marowak_ghost",
+                          "value": true
+                        }
+                      }
+                    ],
+                    "value": "won"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "trigger",
+              "type": "string",
+              "value": "enter"
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
+          "visible": true,
+          "width": 32,
+          "x": 352,
+          "y": 480
+        },
+        {
+          "height": 32,
+          "id": 11,
+          "name": "PokemonTowerF6Ghost2",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "eq",
+                "key": "calmed_marowak_ghost",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "false"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-text",
+                  "type": "class",
+                  "value": {
+                    "cmd": "text",
+                    "text": "Be gone\u2026\nIntruders\u2026"
+                  }
+                },
+                {
+                  "propertytype": "cmd-start_battle",
+                  "type": "class",
+                  "value": {
+                    "cmd": "start_battle",
+                    "ghost": true,
+                    "team": [
+                      {
+                        "gender": "FEMALE",
+                        "ivs": {
+                          "attack": 31,
+                          "defense": 31,
+                          "hp": 31,
+                          "special-attack": 31,
+                          "special-defense": 31,
+                          "speed": 31
+                        },
+                        "level": 30,
+                        "nature": "serious",
+                        "species": "marowak"
+                      }
+                    ],
+                    "type": "wild"
+                  }
+                },
+                {
+                  "propertytype": "cmd-if_var",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_var",
+                    "else": [
+                      {
+                        "propertytype": "cmd-move_player",
+                        "type": "class",
+                        "value": {
+                          "cmd": "move_player",
+                          "path": [
+                            "up"
+                          ]
+                        }
+                      }
+                    ],
+                    "key": "battle_result",
+                    "then": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "The ghost was the restless spirit\nof CUBONE's mother!"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-cry",
+                        "type": "class",
+                        "value": {
+                          "cmd": "cry",
+                          "species": "marowak"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "The mother's spirit was calmed.\n\nIt departed to the afterlife\u2026"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-set_flag",
+                        "type": "class",
+                        "value": {
+                          "cmd": "set_flag",
+                          "key": "calmed_marowak_ghost",
+                          "value": true
+                        }
+                      }
+                    ],
+                    "value": "won"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "trigger",
+              "type": "string",
+              "value": "enter"
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
+          "visible": true,
+          "width": 32,
+          "x": 384,
+          "y": 512
         }
       ]
     },
@@ -2922,7 +3217,7 @@
   "infinite": false,
   "compressionlevel": -1,
   "nextlayerid": 9,
-  "nextobjectid": 10,
+  "nextobjectid": 12,
   "properties": [
     {
       "name": "frlg-gen",
@@ -2934,6 +3229,7 @@
       "propertytype": "map-settings",
       "type": "class",
       "value": {
+        "bgm": "poke_tower",
         "can_bike": false,
         "can_escape": true,
         "can_run": false,
@@ -2980,6 +3276,7 @@
             }
           }
         ],
+        "ghosts": true,
         "isCave": true
       }
     }

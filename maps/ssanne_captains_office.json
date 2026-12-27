@@ -18,7 +18,7 @@
       "source": "../tilesets/kanto_outside.json"
     },
     {
-      "firstgid": 1637,
+      "firstgid": 1636,
       "source": "../tilesets/kanto_dungeons.json"
     }
   ],
@@ -609,6 +609,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "SSAnneF2CorridorW2"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "stairs_down_left"
             }
           ],
           "rotation": 0,
@@ -689,6 +694,124 @@
           "width": 32,
           "x": 64,
           "y": 96
+        },
+        {
+          "height": 32,
+          "id": 6,
+          "name": "SSAnneCaptainsOfficeCaptain",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "up"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "sailor"
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_flag",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_flag",
+                    "else": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "CAPTAIN: Ooargh\u2026\nI feel hideous\u2026\nUrrp! Seasick\u2026"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "{player} rubbed the CAPTAIN's\nback!\n\nRub-rub\u2026\nRub-rub\u2026"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "CAPTAIN: Whew! Thank you!\nI'm feeling much better now.\n\nYou want to see my hidden CUT\ntechnique?\n\nI could show you my prized CUT\ntechnique if I weren't so ill\u2026\n\nI know! You can have this!\nThis HIDDEN MACHINE!\n\nTeach CUT to your POK{e}MON, and\nyou can see it CUT anytime!"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-give_item",
+                        "type": "class",
+                        "value": {
+                          "cmd": "give_item",
+                          "item": "hm01_cut"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "{player} obtained HM01\nfrom the CAPTAIN!"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-set_flag",
+                        "type": "class",
+                        "value": {
+                          "cmd": "set_flag",
+                          "key": "has_cut",
+                          "value": true
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "Using CUT, you can chop down\nsmall trees.\n\nWhy not try it with the trees\naround VERMILION CITY?"
+                        }
+                      }
+                    ],
+                    "key": "has_cut",
+                    "then": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "CAPTAIN: \u2026Whew!\n\nNow that I'm not sick anymore,\nI guess it's time.\n\nThe S.S. ANNE will set sail soon!\n\nFarewell, until our return to\nVERMILION CITY!"
+                        }
+                      }
+                    ],
+                    "value": "true"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 160,
+          "y": 128
         }
       ]
     }
@@ -696,7 +819,7 @@
   "infinite": false,
   "compressionlevel": -1,
   "nextlayerid": 7,
-  "nextobjectid": 6,
+  "nextobjectid": 7,
   "properties": [
     {
       "name": "frlg-gen",
@@ -708,6 +831,7 @@
       "propertytype": "map-settings",
       "type": "class",
       "value": {
+        "bgm": "ss_anne",
         "can_bike": false,
         "can_escape": false,
         "can_run": true,

@@ -1,0 +1,10 @@
+[
+  {
+    "propertytype": "cmd-prize_counter",
+    "type": "class",
+    "value": {
+      "cmd": "prize_counter",
+      "prizes": "smoke_ball=800, miracle_seed=1000, charcoal=1000, mystic_water=1000, yellow_flute=1600"
+    }
+  }
+]

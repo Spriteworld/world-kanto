@@ -1,5 +1,14 @@
 [
   {
+    "propertytype": "cmd-cry",
+    "type": "class",
+    "value": {
+      "cmd": "cry",
+      "mode": "encounter",
+      "species": "electrode"
+    }
+  },
+  {
     "propertytype": "cmd-start_battle",
     "type": "class",
     "value": {

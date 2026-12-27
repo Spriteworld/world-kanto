@@ -18,7 +18,7 @@
       "source": "../tilesets/kanto_outside.json"
     },
     {
-      "firstgid": 1637,
+      "firstgid": 1636,
       "source": "../tilesets/kanto_dungeons.json"
     }
   ],
@@ -10469,6 +10469,7 @@
         0,
         0,
         0,
+        2992,
         0,
         0,
         0,
@@ -10559,6 +10560,7 @@
         0,
         0,
         0,
+        2993,
         0,
         0,
         0,
@@ -11033,6 +11035,7 @@
         0,
         0,
         0,
+        2992,
         0,
         0,
         0,
@@ -11123,10 +11126,7 @@
         0,
         0,
         0,
-        0,
-        0,
-        0,
-        0,
+        2993,
         0,
         0,
         0,
@@ -21052,6 +21052,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "rocket"
+            },
+            {
               "name": "facing-direction",
               "type": "string",
               "value": "down"
@@ -21130,6 +21135,11 @@
           "name": "VictoryRoadF2Daisuke",
           "opacity": 1,
           "properties": [
+            {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "boy"
+            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -21223,6 +21233,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "boy"
+            },
+            {
               "name": "facing-direction",
               "type": "string",
               "value": "left"
@@ -21310,6 +21325,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "boy"
+            },
+            {
               "name": "facing-direction",
               "type": "string",
               "value": "down"
@@ -21380,6 +21400,11 @@
           "name": "VictoryRoadF2Gregory",
           "opacity": 1,
           "properties": [
+            {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "boy"
+            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -21887,40 +21912,11 @@
           "visible": true,
           "width": 32,
           "x": 1728,
-          "y": 1024
-        },
-        {
-          "height": 32,
-          "id": 23,
-          "name": "VictoryRoadF2Warp8",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "warp",
-              "type": "string",
-              "value": "KantoVictoryRoadF3"
-            },
-            {
-              "name": "warp-location",
-              "type": "string",
-              "value": "VictoryRoadF3W4"
-            }
-          ],
-          "rotation": 0,
-          "type": "warp",
-          "visible": true,
-          "width": 32,
-          "x": 1728,
           "y": 992
         },
         {
           "height": 32,
-          "id": 24,
+          "id": 23,
           "name": "VictoryRoadF2GuardSpec",
           "opacity": 1,
           "properties": [
@@ -21944,7 +21940,7 @@
         },
         {
           "height": 32,
-          "id": 25,
+          "id": 24,
           "name": "VictoryRoadF2Tm07",
           "opacity": 1,
           "properties": [
@@ -21968,7 +21964,7 @@
         },
         {
           "height": 32,
-          "id": 26,
+          "id": 25,
           "name": "VictoryRoadF2FullHeal",
           "opacity": 1,
           "properties": [
@@ -21992,7 +21988,7 @@
         },
         {
           "height": 32,
-          "id": 27,
+          "id": 26,
           "name": "VictoryRoadF2Tm37",
           "opacity": 1,
           "properties": [
@@ -22016,7 +22012,7 @@
         },
         {
           "height": 32,
-          "id": 28,
+          "id": 27,
           "name": "VictoryRoadF2Moltres",
           "opacity": 1,
           "properties": [
@@ -22117,6 +22113,175 @@
           "width": 32,
           "x": 1120,
           "y": 448
+        },
+        {
+          "height": 32,
+          "id": 28,
+          "name": "VictoryRoadF2Boulder1",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "strengthBoulder",
+          "visible": true,
+          "width": 32,
+          "x": 896,
+          "y": 608
+        },
+        {
+          "height": 32,
+          "id": 29,
+          "name": "VictoryRoadF2Boulder2",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "strengthBoulder",
+          "visible": true,
+          "width": 32,
+          "x": 832,
+          "y": 928
+        },
+        {
+          "height": 32,
+          "id": 30,
+          "name": "VictoryRoadF2Boulder3",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "eq",
+                "key": "victory_road_3f_boulder_fell",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "true"
+                  }
+                ]
+              }
+            }
+          ],
+          "rotation": 0,
+          "type": "strengthBoulder",
+          "visible": true,
+          "width": 32,
+          "x": 1696,
+          "y": 992
+        },
+        {
+          "height": 32,
+          "id": 31,
+          "name": "VictoryRoadF2Switch1",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "flag",
+              "type": "string",
+              "value": "victory_road_2f_switch_1"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "boulderSwitch",
+          "visible": true,
+          "width": 32,
+          "x": 704,
+          "y": 992
+        },
+        {
+          "height": 64,
+          "id": 32,
+          "name": "VictoryRoadF2Barrier1",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "flag",
+              "type": "string",
+              "value": "victory_road_2f_switch_1"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "rockBarrier",
+          "visible": true,
+          "width": 32,
+          "x": 1056,
+          "y": 704
+        },
+        {
+          "height": 32,
+          "id": 33,
+          "name": "VictoryRoadF2Switch2",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "flag",
+              "type": "string",
+              "value": "victory_road_2f_switch_2"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "boulderSwitch",
+          "visible": true,
+          "width": 32,
+          "x": 1088,
+          "y": 992
+        },
+        {
+          "height": 64,
+          "id": 34,
+          "name": "VictoryRoadF2Barrier2",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "flag",
+              "type": "string",
+              "value": "victory_road_2f_switch_2"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "rockBarrier",
+          "visible": true,
+          "width": 32,
+          "x": 1696,
+          "y": 896
         }
       ]
     }
@@ -22124,7 +22289,7 @@
   "infinite": false,
   "compressionlevel": -1,
   "nextlayerid": 7,
-  "nextobjectid": 29,
+  "nextobjectid": 35,
   "properties": [
     {
       "name": "frlg-gen",
@@ -22136,6 +22301,7 @@
       "propertytype": "map-settings",
       "type": "class",
       "value": {
+        "bgm": "mt_moon",
         "can_bike": true,
         "can_escape": true,
         "can_run": true,
@@ -22242,7 +22408,8 @@
             }
           }
         ],
-        "isCave": true
+        "isCave": true,
+        "keep_bgm": true
       }
     }
   ]

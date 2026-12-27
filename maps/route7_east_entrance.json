@@ -941,6 +941,44 @@
           "width": 32,
           "x": 192,
           "y": 64
+        },
+        {
+          "height": 32,
+          "id": 10,
+          "name": "Route7EastEntranceCounter1",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "counter",
+          "visible": true,
+          "width": 224,
+          "x": 96,
+          "y": 96
+        },
+        {
+          "height": 32,
+          "id": 11,
+          "name": "Route7EastEntranceCounter2",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "counter",
+          "visible": true,
+          "width": 224,
+          "x": 96,
+          "y": 224
         }
       ]
     },
@@ -994,7 +1032,7 @@
   "infinite": false,
   "compressionlevel": -1,
   "nextlayerid": 9,
-  "nextobjectid": 10,
+  "nextobjectid": 12,
   "properties": [
     {
       "name": "frlg-gen",
@@ -1006,6 +1044,7 @@
       "propertytype": "map-settings",
       "type": "class",
       "value": {
+        "bgm": "pewter",
         "can_bike": true,
         "can_escape": false,
         "can_run": true,

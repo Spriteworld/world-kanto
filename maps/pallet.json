@@ -4086,7 +4086,7 @@
         217,
         217,
         217,
-        1308,
+        1307,
         0,
         0,
         0,
@@ -4383,7 +4383,7 @@
         209,
         209,
         209,
-        1308,
+        1307,
         209,
         209,
         0,
@@ -5912,6 +5912,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "door",
+              "type": "string",
+              "value": "pallet"
+            },
+            {
               "name": "warp",
               "type": "string",
               "value": "KantoHeroHouseF1"
@@ -5920,6 +5925,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "PalletTownEntry"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "door"
             }
           ],
           "rotation": 0,
@@ -5935,6 +5945,11 @@
           "name": "ProfessorLabWarpV1",
           "opacity": 1,
           "properties": [
+            {
+              "name": "door",
+              "type": "string",
+              "value": "oaks_lab"
+            },
             {
               "name": "only_if",
               "propertytype": "only-if",
@@ -5960,6 +5975,11 @@
               "value": "PalletTownEntry"
             },
             {
+              "name": "warp-style",
+              "type": "string",
+              "value": "door"
+            },
+            {
               "name": "warp-variant",
               "type": "string",
               "value": "null"
@@ -5982,6 +6002,11 @@
               "name": "text",
               "type": "string",
               "value": "{player}'s House"
+            },
+            {
+              "name": "walk-into",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -6001,6 +6026,11 @@
               "name": "text",
               "type": "string",
               "value": "{rival}'s House"
+            },
+            {
+              "name": "walk-into",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -6020,6 +6050,11 @@
               "name": "text",
               "type": "string",
               "value": "TRAINERS TIPS\nPress {KEYBIND.MENU} to open the MENU"
+            },
+            {
+              "name": "walk-into",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -6039,6 +6074,11 @@
               "name": "text",
               "type": "string",
               "value": "PALLET TOWN\nShades of your journey await!"
+            },
+            {
+              "name": "walk-into",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -6058,6 +6098,11 @@
               "name": "text",
               "type": "string",
               "value": "OAK POK{e}MON RESEARCH LAB"
+            },
+            {
+              "name": "walk-into",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -6114,8 +6159,8 @@
           "type": "location-anchor",
           "visible": true,
           "width": 32,
-          "x": 832,
-          "y": 320
+          "x": 1024,
+          "y": 352
         },
         {
           "height": 32,
@@ -6136,6 +6181,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "door",
+              "type": "string",
+              "value": "oaks_lab"
+            },
+            {
               "name": "only_if",
               "propertytype": "only-if",
               "type": "class",
@@ -6152,6 +6202,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "PalletTownEntry"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "door"
             },
             {
               "name": "warp-variant",
@@ -6173,6 +6228,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "door",
+              "type": "string",
+              "value": "oaks_lab"
+            },
+            {
               "name": "only_if",
               "propertytype": "only-if",
               "type": "class",
@@ -6189,6 +6249,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "PalletTownEntry"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "door"
             },
             {
               "name": "warp-variant",
@@ -6210,6 +6275,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "door",
+              "type": "string",
+              "value": "oaks_lab"
+            },
+            {
               "name": "warp",
               "type": "string",
               "value": "KantoProfessorLab"
@@ -6218,6 +6288,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "PalletTownEntry"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "door"
             },
             {
               "name": "warp-variant",
@@ -6317,6 +6392,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "door",
+              "type": "string",
+              "value": "pallet"
+            },
+            {
               "name": "warp",
               "type": "string",
               "value": "KantoRivalHouse"
@@ -6325,6 +6405,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "PalletTownEntry"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "door"
             }
           ],
           "rotation": 0,
@@ -6394,7 +6479,7 @@
       "propertytype": "map-settings",
       "type": "class",
       "value": {
-        "bgm": "pallet.mp3",
+        "bgm": "pallet",
         "can_bike": true,
         "can_escape": false,
         "can_run": true,

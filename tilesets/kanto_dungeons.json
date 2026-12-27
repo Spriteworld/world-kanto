@@ -1,26 +1,16 @@
 {
- "columns": 8,
+ "columns": 32,
  "image": "kanto_dungeons.png",
- "imageheight": 5440,
- "imagewidth": 256,
+ "imageheight": 1376,
+ "imagewidth": 1024,
  "margin": 0,
  "name": "kanto_dungeons",
  "spacing": 0,
- "tilecount": 1360,
+ "tilecount": 1376,
  "tiledversion": "1.12.1",
  "tileheight": 32,
  "tilewidth": 32,
  "tiles": [
-  {
-   "id": 120,
-   "properties": [
-    {
-     "name": "ge_collide",
-     "type": "bool",
-     "value": false
-    }
-   ]
-  },
   {
    "id": 121,
    "properties": [
@@ -32,7 +22,7 @@
    ]
   },
   {
-   "id": 150,
+   "id": 122,
    "properties": [
     {
      "name": "ge_collide",
@@ -42,7 +32,7 @@
    ]
   },
   {
-   "id": 153,
+   "id": 151,
    "properties": [
     {
      "name": "ge_collide",
@@ -52,12 +42,12 @@
    ]
   },
   {
-   "id": 193,
+   "id": 154,
    "properties": [
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": true
+     "value": false
     }
    ]
   },
@@ -92,7 +82,7 @@
    ]
   },
   {
-   "id": 198,
+   "id": 197,
    "properties": [
     {
      "name": "ge_collide",
@@ -102,7 +92,7 @@
    ]
   },
   {
-   "id": 201,
+   "id": 199,
    "properties": [
     {
      "name": "ge_collide",
@@ -132,12 +122,12 @@
    ]
   },
   {
-   "id": 209,
+   "id": 204,
    "properties": [
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": false
+     "value": true
     }
    ]
   },
@@ -172,37 +162,7 @@
    ]
   },
   {
-   "id": 214,
-   "properties": [
-    {
-     "name": "ge_collide",
-     "type": "bool",
-     "value": true
-    }
-   ]
-  },
-  {
-   "id": 248,
-   "properties": [
-    {
-     "name": "ge_collide",
-     "type": "bool",
-     "value": true
-    }
-   ]
-  },
-  {
-   "id": 267,
-   "properties": [
-    {
-     "name": "ge_collide",
-     "type": "bool",
-     "value": true
-    }
-   ]
-  },
-  {
-   "id": 269,
+   "id": 213,
    "properties": [
     {
      "name": "ge_collide",
@@ -212,7 +172,7 @@
    ]
   },
   {
-   "id": 272,
+   "id": 215,
    "properties": [
     {
      "name": "ge_collide",
@@ -222,7 +182,27 @@
    ]
   },
   {
-   "id": 274,
+   "id": 249,
+   "properties": [
+    {
+     "name": "ge_collide",
+     "type": "bool",
+     "value": true
+    }
+   ]
+  },
+  {
+   "id": 268,
+   "properties": [
+    {
+     "name": "ge_collide",
+     "type": "bool",
+     "value": true
+    }
+   ]
+  },
+  {
+   "id": 270,
    "properties": [
     {
      "name": "ge_collide",
@@ -232,7 +212,17 @@
    ]
   },
   {
-   "id": 276,
+   "id": 273,
+   "properties": [
+    {
+     "name": "ge_collide",
+     "type": "bool",
+     "value": true
+    }
+   ]
+  },
+  {
+   "id": 275,
    "properties": [
     {
      "name": "ge_collide",
@@ -242,29 +232,25 @@
    ]
   },
   {
-   "id": 324,
+   "id": 277,
+   "properties": [
+    {
+     "name": "ge_collide",
+     "type": "bool",
+     "value": false
+    }
+   ]
+  },
+  {
+   "id": 325,
    "properties": []
   },
   {
-   "id": 326,
+   "id": 327,
    "properties": []
-  },
-  {
-   "id": 329,
-   "properties": [
-    {
-     "name": "ge_collide",
-     "type": "bool",
-     "value": true
-    }
-   ]
   },
   {
    "id": 330,
-   "properties": []
-  },
-  {
-   "id": 331,
    "properties": [
     {
      "name": "ge_collide",
@@ -274,7 +260,11 @@
    ]
   },
   {
-   "id": 337,
+   "id": 331,
+   "properties": []
+  },
+  {
+   "id": 332,
    "properties": [
     {
      "name": "ge_collide",
@@ -295,18 +285,6 @@
   },
   {
    "id": 339,
-   "properties": []
-  },
-  {
-   "id": 340,
-   "properties": []
-  },
-  {
-   "id": 342,
-   "properties": []
-  },
-  {
-   "id": 400,
    "properties": [
     {
      "name": "ge_collide",
@@ -316,12 +294,24 @@
    ]
   },
   {
+   "id": 340,
+   "properties": []
+  },
+  {
+   "id": 341,
+   "properties": []
+  },
+  {
+   "id": 343,
+   "properties": []
+  },
+  {
    "id": 401,
    "properties": [
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": false
+     "value": true
     }
    ]
   },
@@ -336,11 +326,7 @@
    ]
   },
   {
-   "id": 405,
-   "properties": []
-  },
-  {
-   "id": 409,
+   "id": 403,
    "properties": [
     {
      "name": "ge_collide",
@@ -348,6 +334,10 @@
      "value": false
     }
    ]
+  },
+  {
+   "id": 406,
+   "properties": []
   },
   {
    "id": 410,
@@ -360,17 +350,7 @@
    ]
   },
   {
-   "id": 412,
-   "properties": [
-    {
-     "name": "ge_collide",
-     "type": "bool",
-     "value": true
-    }
-   ]
-  },
-  {
-   "id": 444,
+   "id": 411,
    "properties": [
     {
      "name": "ge_collide",
@@ -380,7 +360,7 @@
    ]
   },
   {
-   "id": 446,
+   "id": 413,
    "properties": [
     {
      "name": "ge_collide",
@@ -390,7 +370,17 @@
    ]
   },
   {
-   "id": 448,
+   "id": 445,
+   "properties": [
+    {
+     "name": "ge_collide",
+     "type": "bool",
+     "value": false
+    }
+   ]
+  },
+  {
+   "id": 447,
    "properties": [
     {
      "name": "ge_collide",
@@ -675,11 +665,6 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": false
-    },
-    {
-     "name": "ge_collide_down",
-     "type": "bool",
      "value": true
     }
    ]
@@ -693,7 +678,7 @@
      "value": false
     },
     {
-     "name": "ge_collide_up",
+     "name": "ge_collide_down",
      "type": "bool",
      "value": true
     }
@@ -734,6 +719,11 @@
    "properties": [
     {
      "name": "ge_collide",
+     "type": "bool",
+     "value": false
+    },
+    {
+     "name": "ge_collide_up",
      "type": "bool",
      "value": true
     }
@@ -785,11 +775,6 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": false
-    },
-    {
-     "name": "ge_collide_down",
-     "type": "bool",
      "value": true
     }
    ]
@@ -799,6 +784,11 @@
    "properties": [
     {
      "name": "ge_collide",
+     "type": "bool",
+     "value": false
+    },
+    {
+     "name": "ge_collide_down",
      "type": "bool",
      "value": true
     }
@@ -849,11 +839,6 @@
    "properties": [
     {
      "name": "ge_collide",
-     "type": "bool",
-     "value": false
-    },
-    {
-     "name": "ge_collide_down",
      "type": "bool",
      "value": true
     }
@@ -910,6 +895,11 @@
     {
      "name": "ge_collide",
      "type": "bool",
+     "value": false
+    },
+    {
+     "name": "ge_collide_down",
+     "type": "bool",
      "value": true
     }
    ]
@@ -935,15 +925,10 @@
    ]
   },
   {
-   "id": 544,
+   "id": 498,
    "properties": [
     {
      "name": "ge_collide",
-     "type": "bool",
-     "value": true
-    },
-    {
-     "name": "sw_water",
      "type": "bool",
      "value": true
     }
@@ -970,7 +955,12 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": false
+     "value": true
+    },
+    {
+     "name": "sw_water",
+     "type": "bool",
+     "value": true
     }
    ]
   },
@@ -980,12 +970,7 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": true
-    },
-    {
-     "name": "sw_water",
-     "type": "bool",
-     "value": true
+     "value": false
     }
    ]
   },
@@ -995,16 +980,6 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": false
-    }
-   ]
-  },
-  {
-   "id": 549,
-   "properties": [
-    {
-     "name": "ge_collide",
-     "type": "bool",
      "value": true
     },
     {
@@ -1015,10 +990,25 @@
    ]
   },
   {
+   "id": 549,
+   "properties": [
+    {
+     "name": "ge_collide",
+     "type": "bool",
+     "value": false
+    }
+   ]
+  },
+  {
    "id": 550,
    "properties": [
     {
      "name": "ge_collide",
+     "type": "bool",
+     "value": true
+    },
+    {
+     "name": "sw_water",
      "type": "bool",
      "value": true
     }
@@ -1040,7 +1030,7 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": false
+     "value": true
     }
    ]
   },
@@ -1060,12 +1050,7 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": true
-    },
-    {
-     "name": "sw_water",
-     "type": "bool",
-     "value": true
+     "value": false
     }
    ]
   },
@@ -1091,12 +1076,23 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_water",
+     "type": "bool",
+     "value": true
     }
    ]
   },
   {
    "id": 557,
-   "properties": []
+   "properties": [
+    {
+     "name": "ge_collide",
+     "type": "bool",
+     "value": true
+    }
+   ]
   },
   {
    "id": 558,
@@ -1112,48 +1108,38 @@
   },
   {
    "id": 561,
-   "properties": [
-    {
-     "name": "ge_collide",
-     "type": "bool",
-     "value": true
-    }
-   ]
+   "properties": []
   },
   {
    "id": 562,
-   "properties": []
+   "properties": [
+    {
+     "name": "ge_collide",
+     "type": "bool",
+     "value": true
+    }
+   ]
   },
   {
    "id": 563,
-   "properties": [
-    {
-     "name": "ge_collide",
-     "type": "bool",
-     "value": true
-    }
-   ]
+   "properties": []
   },
   {
    "id": 564,
-   "properties": []
+   "properties": [
+    {
+     "name": "ge_collide",
+     "type": "bool",
+     "value": true
+    }
+   ]
   },
   {
    "id": 565,
-   "properties": [
-    {
-     "name": "ge_collide",
-     "type": "bool",
-     "value": true
-    }
-   ]
-  },
-  {
-   "id": 566,
    "properties": []
   },
   {
-   "id": 567,
+   "id": 566,
    "properties": [
     {
      "name": "ge_collide",
@@ -1161,6 +1147,10 @@
      "value": true
     }
    ]
+  },
+  {
+   "id": 567,
+   "properties": []
   },
   {
    "id": 568,
@@ -1168,30 +1158,26 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": false
+     "value": true
     }
    ]
   },
   {
    "id": 569,
-   "properties": []
+   "properties": [
+    {
+     "name": "ge_collide",
+     "type": "bool",
+     "value": false
+    }
+   ]
   },
   {
    "id": 570,
-   "properties": [
-    {
-     "name": "ge_collide",
-     "type": "bool",
-     "value": false
-    }
-   ]
+   "properties": []
   },
   {
    "id": 571,
-   "properties": []
-  },
-  {
-   "id": 572,
    "properties": [
     {
      "name": "ge_collide",
@@ -1201,8 +1187,18 @@
    ]
   },
   {
-   "id": 573,
+   "id": 572,
    "properties": []
+  },
+  {
+   "id": 573,
+   "properties": [
+    {
+     "name": "ge_collide",
+     "type": "bool",
+     "value": false
+    }
+   ]
   },
   {
    "id": 574,
@@ -1234,13 +1230,7 @@
   },
   {
    "id": 581,
-   "properties": [
-    {
-     "name": "ge_collide",
-     "type": "bool",
-     "value": true
-    }
-   ]
+   "properties": []
   },
   {
    "id": 582,
@@ -1288,13 +1278,19 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": false
+     "value": true
     }
    ]
   },
   {
    "id": 587,
-   "properties": []
+   "properties": [
+    {
+     "name": "ge_collide",
+     "type": "bool",
+     "value": false
+    }
+   ]
   },
   {
    "id": 588,
@@ -1306,18 +1302,7 @@
   },
   {
    "id": 590,
-   "properties": [
-    {
-     "name": "ge_collide",
-     "type": "bool",
-     "value": false
-    },
-    {
-     "name": "ge_collide_down",
-     "type": "bool",
-     "value": true
-    }
-   ]
+   "properties": []
   },
   {
    "id": 591,
@@ -1355,6 +1340,11 @@
     {
      "name": "ge_collide",
      "type": "bool",
+     "value": false
+    },
+    {
+     "name": "ge_collide_down",
+     "type": "bool",
      "value": true
     }
    ]
@@ -1365,20 +1355,20 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": false
-    },
-    {
-     "name": "ge_collide_up",
-     "type": "bool",
      "value": true
     }
    ]
   },
   {
-   "id": 687,
+   "id": 595,
    "properties": [
     {
      "name": "ge_collide",
+     "type": "bool",
+     "value": false
+    },
+    {
+     "name": "ge_collide_up",
      "type": "bool",
      "value": true
     }
@@ -1760,7 +1750,7 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": false
+     "value": true
     }
    ]
   },
@@ -1780,7 +1770,7 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": true
+     "value": false
     }
    ]
   },
@@ -1790,7 +1780,7 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": false
+     "value": true
     }
    ]
   },
@@ -1800,7 +1790,7 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": true
+     "value": false
     }
    ]
   },
@@ -1846,10 +1836,6 @@
   },
   {
    "id": 734,
-   "properties": []
-  },
-  {
-   "id": 735,
    "properties": [
     {
      "name": "ge_collide",
@@ -1859,7 +1845,21 @@
    ]
   },
   {
+   "id": 735,
+   "properties": []
+  },
+  {
    "id": 736,
+   "properties": [
+    {
+     "name": "ge_collide",
+     "type": "bool",
+     "value": true
+    }
+   ]
+  },
+  {
+   "id": 737,
    "properties": [
     {
      "name": "ge_collide",
@@ -1869,25 +1869,11 @@
    ]
   },
   {
-   "id": 737,
-   "properties": []
-  },
-  {
    "id": 738,
-   "properties": [
-    {
-     "name": "ge_collide",
-     "type": "bool",
-     "value": true
-    }
-   ]
+   "properties": []
   },
   {
    "id": 739,
-   "properties": []
-  },
-  {
-   "id": 740,
    "properties": [
     {
      "name": "ge_collide",
@@ -1895,6 +1881,10 @@
      "value": true
     }
    ]
+  },
+  {
+   "id": 740,
+   "properties": []
   },
   {
    "id": 741,
@@ -1942,11 +1932,6 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": false
-    },
-    {
-     "name": "ge_collide_down",
-     "type": "bool",
      "value": true
     }
    ]
@@ -1975,7 +1960,7 @@
      "value": false
     },
     {
-     "name": "ge_collide_up",
+     "name": "ge_collide_down",
      "type": "bool",
      "value": true
     }
@@ -2002,12 +1987,27 @@
     {
      "name": "ge_collide",
      "type": "bool",
+     "value": false
+    },
+    {
+     "name": "ge_collide_up",
+     "type": "bool",
      "value": true
     }
    ]
   },
   {
    "id": 750,
+   "properties": [
+    {
+     "name": "ge_collide",
+     "type": "bool",
+     "value": true
+    }
+   ]
+  },
+  {
+   "id": 751,
    "properties": [
     {
      "name": "ge_collide",
@@ -2022,15 +2022,15 @@
    ]
   },
   {
-   "id": 751,
-   "properties": []
-  },
-  {
    "id": 752,
    "properties": []
   },
   {
    "id": 753,
+   "properties": []
+  },
+  {
+   "id": 754,
    "properties": [
     {
      "name": "ge_collide",
@@ -2045,21 +2045,6 @@
    ]
   },
   {
-   "id": 754,
-   "properties": [
-    {
-     "name": "ge_collide",
-     "type": "bool",
-     "value": false
-    },
-    {
-     "name": "ge_collide_right",
-     "type": "bool",
-     "value": true
-    }
-   ]
-  },
-  {
    "id": 755,
    "properties": [
     {
@@ -2068,12 +2053,7 @@
      "value": false
     },
     {
-     "name": "ge_collide_left",
-     "type": "bool",
-     "value": true
-    },
-    {
-     "name": "ge_collide_up",
+     "name": "ge_collide_right",
      "type": "bool",
      "value": true
     }
@@ -2091,6 +2071,11 @@
      "name": "ge_collide_left",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "ge_collide_up",
+     "type": "bool",
+     "value": true
     }
    ]
   },
@@ -2099,6 +2084,11 @@
    "properties": [
     {
      "name": "ge_collide",
+     "type": "bool",
+     "value": false
+    },
+    {
+     "name": "ge_collide_left",
      "type": "bool",
      "value": true
     }
@@ -2119,11 +2109,6 @@
    "properties": [
     {
      "name": "ge_collide",
-     "type": "bool",
-     "value": false
-    },
-    {
-     "name": "ge_collide_down",
      "type": "bool",
      "value": true
     }
@@ -2179,6 +2164,11 @@
    "properties": [
     {
      "name": "ge_collide",
+     "type": "bool",
+     "value": false
+    },
+    {
+     "name": "ge_collide_down",
      "type": "bool",
      "value": true
     }
@@ -2249,11 +2239,6 @@
    "properties": [
     {
      "name": "ge_collide",
-     "type": "bool",
-     "value": true
-    },
-    {
-     "name": "sw_water",
      "type": "bool",
      "value": true
     }
@@ -2401,6 +2386,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_water",
+     "type": "bool",
+     "value": true
     }
    ]
   },
@@ -2410,7 +2400,7 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": false
+     "value": true
     }
    ]
   },
@@ -2430,7 +2420,7 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": true
+     "value": false
     }
    ]
   },
@@ -2439,11 +2429,6 @@
    "properties": [
     {
      "name": "ge_collide",
-     "type": "bool",
-     "value": true
-    },
-    {
-     "name": "sw_water",
      "type": "bool",
      "value": true
     }
@@ -2469,6 +2454,11 @@
    "properties": [
     {
      "name": "ge_collide",
+     "type": "bool",
+     "value": true
+    },
+    {
+     "name": "sw_water",
      "type": "bool",
      "value": true
     }
@@ -2529,11 +2519,6 @@
    "properties": [
     {
      "name": "ge_collide",
-     "type": "bool",
-     "value": true
-    },
-    {
-     "name": "sw_water",
      "type": "bool",
      "value": true
     }
@@ -2621,6 +2606,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_water",
+     "type": "bool",
+     "value": true
     }
    ]
   },
@@ -2629,11 +2619,6 @@
    "properties": [
     {
      "name": "ge_collide",
-     "type": "bool",
-     "value": true
-    },
-    {
-     "name": "sw_water",
      "type": "bool",
      "value": true
     }
@@ -2661,6 +2646,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_water",
+     "type": "bool",
+     "value": true
     }
    ]
   },
@@ -2669,11 +2659,6 @@
    "properties": [
     {
      "name": "ge_collide",
-     "type": "bool",
-     "value": true
-    },
-    {
-     "name": "sw_water",
      "type": "bool",
      "value": true
     }
@@ -2685,7 +2670,12 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": false
+     "value": true
+    },
+    {
+     "name": "sw_water",
+     "type": "bool",
+     "value": true
     }
    ]
   },
@@ -2716,11 +2706,6 @@
      "name": "ge_collide",
      "type": "bool",
      "value": false
-    },
-    {
-     "name": "sw_water",
-     "type": "bool",
-     "value": true
     }
    ]
   },
@@ -2791,6 +2776,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": false
+    },
+    {
+     "name": "sw_water",
+     "type": "bool",
+     "value": true
     }
    ]
   },
@@ -2800,7 +2790,7 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": true
+     "value": false
     }
    ]
   },
@@ -2810,7 +2800,7 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": false
+     "value": true
     }
    ]
   },
@@ -2820,7 +2810,7 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": true
+     "value": false
     }
    ]
   },
@@ -2840,7 +2830,7 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": false
+     "value": true
     }
    ]
   },
@@ -2850,7 +2840,7 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": true
+     "value": false
     }
    ]
   },
@@ -2890,7 +2880,7 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": false
+     "value": true
     }
    ]
   },
@@ -2900,7 +2890,7 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": true
+     "value": false
     }
    ]
   },
@@ -2970,7 +2960,7 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": false
+     "value": true
     }
    ]
   },
@@ -3090,16 +3080,12 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": true
+     "value": false
     }
    ]
   },
   {
    "id": 842,
-   "properties": []
-  },
-  {
-   "id": 843,
    "properties": [
     {
      "name": "ge_collide",
@@ -3107,6 +3093,10 @@
      "value": true
     }
    ]
+  },
+  {
+   "id": 843,
+   "properties": []
   },
   {
    "id": 844,
@@ -3114,7 +3104,7 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": false
+     "value": true
     }
    ]
   },
@@ -3134,7 +3124,7 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": true
+     "value": false
     }
    ]
   },
@@ -3180,17 +3170,17 @@
   },
   {
    "id": 851,
-   "properties": []
-  },
-  {
-   "id": 852,
    "properties": [
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": false
+     "value": true
     }
    ]
+  },
+  {
+   "id": 852,
+   "properties": []
   },
   {
    "id": 853,
@@ -3359,6 +3349,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": false
+    },
+    {
+     "name": "sw_sand",
+     "type": "bool",
+     "value": true
     }
    ]
   },
@@ -3419,12 +3414,28 @@
      "name": "ge_collide",
      "type": "bool",
      "value": false
+    },
+    {
+     "name": "sw_sand",
+     "type": "bool",
+     "value": true
     }
    ]
   },
   {
    "id": 876,
-   "properties": []
+   "properties": [
+    {
+     "name": "ge_collide",
+     "type": "bool",
+     "value": false
+    },
+    {
+     "name": "sw_sand",
+     "type": "bool",
+     "value": true
+    }
+   ]
   },
   {
    "id": 877,
@@ -3436,13 +3447,7 @@
   },
   {
    "id": 879,
-   "properties": [
-    {
-     "name": "ge_collide",
-     "type": "bool",
-     "value": false
-    }
-   ]
+   "properties": []
   },
   {
    "id": 880,
@@ -3536,7 +3541,13 @@
   },
   {
    "id": 889,
-   "properties": []
+   "properties": [
+    {
+     "name": "ge_collide",
+     "type": "bool",
+     "value": false
+    }
+   ]
   },
   {
    "id": 890,
@@ -3548,13 +3559,7 @@
   },
   {
    "id": 892,
-   "properties": [
-    {
-     "name": "ge_collide",
-     "type": "bool",
-     "value": false
-    }
-   ]
+   "properties": []
   },
   {
    "id": 893,
@@ -3948,10 +3953,6 @@
   },
   {
    "id": 932,
-   "properties": []
-  },
-  {
-   "id": 933,
    "properties": [
     {
      "name": "ge_collide",
@@ -3959,6 +3960,10 @@
      "value": false
     }
    ]
+  },
+  {
+   "id": 933,
+   "properties": []
   },
   {
    "id": 934,
@@ -3972,14 +3977,6 @@
   },
   {
    "id": 935,
-   "properties": []
-  },
-  {
-   "id": 936,
-   "properties": []
-  },
-  {
-   "id": 937,
    "properties": [
     {
      "name": "ge_collide",
@@ -3987,6 +3984,14 @@
      "value": false
     }
    ]
+  },
+  {
+   "id": 936,
+   "properties": []
+  },
+  {
+   "id": 937,
+   "properties": []
   },
   {
    "id": 938,
@@ -4214,7 +4219,7 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": true
+     "value": false
     }
    ]
   },
@@ -4364,7 +4369,7 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": false
+     "value": true
     }
    ]
   },
@@ -4394,7 +4399,7 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": true
+     "value": false
     }
    ]
   },
@@ -4494,26 +4499,6 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": false
-    },
-    {
-     "name": "ge_collide_down",
-     "type": "bool",
-     "value": true
-    },
-    {
-     "name": "ge_collide_left",
-     "type": "bool",
-     "value": true
-    },
-    {
-     "name": "ge_collide_right",
-     "type": "bool",
-     "value": true
-    },
-    {
-     "name": "sw_jump",
-     "type": "bool",
      "value": true
     }
    ]
@@ -4554,6 +4539,26 @@
     {
      "name": "ge_collide",
      "type": "bool",
+     "value": false
+    },
+    {
+     "name": "ge_collide_down",
+     "type": "bool",
+     "value": true
+    },
+    {
+     "name": "ge_collide_left",
+     "type": "bool",
+     "value": true
+    },
+    {
+     "name": "ge_collide_right",
+     "type": "bool",
+     "value": true
+    },
+    {
+     "name": "sw_jump",
+     "type": "bool",
      "value": true
     }
    ]
@@ -4584,6 +4589,16 @@
     {
      "name": "ge_collide",
      "type": "bool",
+     "value": true
+    }
+   ]
+  },
+  {
+   "id": 994,
+   "properties": [
+    {
+     "name": "ge_collide",
+     "type": "bool",
      "value": false
     },
     {
@@ -4603,16 +4618,6 @@
     },
     {
      "name": "sw_jump",
-     "type": "bool",
-     "value": true
-    }
-   ]
-  },
-  {
-   "id": 994,
-   "properties": [
-    {
-     "name": "ge_collide",
      "type": "bool",
      "value": true
     }
@@ -4664,7 +4669,7 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": false
+     "value": true
     }
    ]
   },
@@ -4680,17 +4685,17 @@
   },
   {
    "id": 1001,
-   "properties": []
-  },
-  {
-   "id": 1002,
    "properties": [
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": true
+     "value": false
     }
    ]
+  },
+  {
+   "id": 1002,
+   "properties": []
   },
   {
    "id": 1003,
@@ -4788,7 +4793,7 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": false
+     "value": true
     }
    ]
   },
@@ -4828,7 +4833,7 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": true
+     "value": false
     }
    ]
   },
@@ -4848,7 +4853,7 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": false
+     "value": true
     }
    ]
   },
@@ -4858,7 +4863,7 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": true
+     "value": false
     }
    ]
   },
@@ -4948,7 +4953,7 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": false
+     "value": true
     }
    ]
   },
@@ -4958,7 +4963,7 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": true
+     "value": false
     }
    ]
   },
@@ -4998,7 +5003,7 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": false
+     "value": true
     }
    ]
   },
@@ -5018,16 +5023,12 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": true
+     "value": false
     }
    ]
   },
   {
    "id": 1036,
-   "properties": []
-  },
-  {
-   "id": 1037,
    "properties": [
     {
      "name": "ge_collide",
@@ -5035,6 +5036,10 @@
      "value": true
     }
    ]
+  },
+  {
+   "id": 1037,
+   "properties": []
   },
   {
    "id": 1038,
@@ -5082,7 +5087,7 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": false
+     "value": true
     }
    ]
   },
@@ -5092,7 +5097,7 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": true
+     "value": false
     }
    ]
   },
@@ -5112,7 +5117,7 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": false
+     "value": true
     }
    ]
   },
@@ -5122,7 +5127,7 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": true
+     "value": false
     }
    ]
   },
@@ -5142,7 +5147,7 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": false
+     "value": true
     }
    ]
   },
@@ -5152,7 +5157,7 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": true
+     "value": false
     }
    ]
   },
@@ -5172,7 +5177,7 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": false
+     "value": true
     }
    ]
   },
@@ -5182,7 +5187,7 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": true
+     "value": false
     }
    ]
   },
@@ -5192,7 +5197,7 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": false
+     "value": true
     }
    ]
   },
@@ -5202,7 +5207,7 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": true
+     "value": false
     }
    ]
   },
@@ -5212,7 +5217,7 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": false
+     "value": true
     }
    ]
   },
@@ -5232,7 +5237,7 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": true
+     "value": false
     }
    ]
   },
@@ -5252,23 +5257,23 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": false
+     "value": true
     }
    ]
   },
   {
    "id": 1060,
-   "properties": []
-  },
-  {
-   "id": 1061,
    "properties": [
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": true
+     "value": false
     }
    ]
+  },
+  {
+   "id": 1061,
+   "properties": []
   },
   {
    "id": 1062,
@@ -5299,9 +5304,9 @@
      "value": true
     },
     {
-     "name": "sw_water",
-     "type": "bool",
-     "value": true
+     "name": "sw_read",
+     "type": "string",
+     "value": "trash_bin"
     }
    ]
   },
@@ -5311,7 +5316,12 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": false
+     "value": true
+    },
+    {
+     "name": "sw_water",
+     "type": "bool",
+     "value": true
     }
    ]
   },
@@ -5331,12 +5341,7 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": true
-    },
-    {
-     "name": "sw_water",
-     "type": "bool",
-     "value": true
+     "value": false
     }
    ]
   },
@@ -5345,6 +5350,11 @@
    "properties": [
     {
      "name": "ge_collide",
+     "type": "bool",
+     "value": true
+    },
+    {
+     "name": "sw_water",
      "type": "bool",
      "value": true
     }
@@ -5496,7 +5506,7 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": false
+     "value": true
     }
    ]
   },
@@ -5516,7 +5526,7 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": true
+     "value": false
     }
    ]
   },
@@ -5566,7 +5576,7 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": false
+     "value": true
     }
    ]
   },
@@ -5606,7 +5616,7 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": true
+     "value": false
     }
    ]
   },
@@ -5636,7 +5646,7 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": false
+     "value": true
     }
    ]
   },
@@ -5646,7 +5656,7 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": true
+     "value": false
     }
    ]
   },
@@ -5666,7 +5676,7 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": false
+     "value": true
     }
    ]
   },
@@ -5676,30 +5686,26 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": true
+     "value": false
     }
    ]
   },
   {
    "id": 1102,
-   "properties": []
+   "properties": [
+    {
+     "name": "ge_collide",
+     "type": "bool",
+     "value": true
+    }
+   ]
   },
   {
    "id": 1103,
-   "properties": [
-    {
-     "name": "ge_collide",
-     "type": "bool",
-     "value": false
-    }
-   ]
-  },
-  {
-   "id": 1104,
    "properties": []
   },
   {
-   "id": 1105,
+   "id": 1104,
    "properties": [
     {
      "name": "ge_collide",
@@ -5707,6 +5713,10 @@
      "value": false
     }
    ]
+  },
+  {
+   "id": 1105,
+   "properties": []
   },
   {
    "id": 1106,
@@ -5714,13 +5724,19 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": true
+     "value": false
     }
    ]
   },
   {
    "id": 1107,
-   "properties": []
+   "properties": [
+    {
+     "name": "ge_collide",
+     "type": "bool",
+     "value": true
+    }
+   ]
   },
   {
    "id": 1108,
@@ -5728,13 +5744,7 @@
   },
   {
    "id": 1109,
-   "properties": [
-    {
-     "name": "ge_collide",
-     "type": "bool",
-     "value": false
-    }
-   ]
+   "properties": []
   },
   {
    "id": 1110,
@@ -5742,7 +5752,7 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": true
+     "value": false
     }
    ]
   },
@@ -5818,14 +5828,6 @@
   },
   {
    "id": 1118,
-   "properties": []
-  },
-  {
-   "id": 1119,
-   "properties": []
-  },
-  {
-   "id": 1120,
    "properties": [
     {
      "name": "ge_collide",
@@ -5833,6 +5835,14 @@
      "value": true
     }
    ]
+  },
+  {
+   "id": 1119,
+   "properties": []
+  },
+  {
+   "id": 1120,
+   "properties": []
   },
   {
    "id": 1121,
@@ -5866,14 +5876,6 @@
   },
   {
    "id": 1124,
-   "properties": []
-  },
-  {
-   "id": 1125,
-   "properties": []
-  },
-  {
-   "id": 1126,
    "properties": [
     {
      "name": "ge_collide",
@@ -5881,6 +5883,14 @@
      "value": true
     }
    ]
+  },
+  {
+   "id": 1125,
+   "properties": []
+  },
+  {
+   "id": 1126,
+   "properties": []
   },
   {
    "id": 1127,
@@ -5914,24 +5924,20 @@
   },
   {
    "id": 1130,
-   "properties": []
+   "properties": [
+    {
+     "name": "ge_collide",
+     "type": "bool",
+     "value": true
+    }
+   ]
   },
   {
    "id": 1131,
-   "properties": [
-    {
-     "name": "ge_collide",
-     "type": "bool",
-     "value": true
-    }
-   ]
-  },
-  {
-   "id": 1132,
    "properties": []
   },
   {
-   "id": 1133,
+   "id": 1132,
    "properties": [
     {
      "name": "ge_collide",
@@ -5939,6 +5945,10 @@
      "value": true
     }
    ]
+  },
+  {
+   "id": 1133,
+   "properties": []
   },
   {
    "id": 1134,
@@ -5952,14 +5962,6 @@
   },
   {
    "id": 1135,
-   "properties": []
-  },
-  {
-   "id": 1136,
-   "properties": []
-  },
-  {
-   "id": 1137,
    "properties": [
     {
      "name": "ge_collide",
@@ -5967,6 +5969,14 @@
      "value": true
     }
    ]
+  },
+  {
+   "id": 1136,
+   "properties": []
+  },
+  {
+   "id": 1137,
+   "properties": []
   },
   {
    "id": 1138,
@@ -5995,6 +6005,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "tasty_food"
     }
    ]
   },
@@ -6005,6 +6020,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "trash_bin"
     }
    ]
   },
@@ -6035,6 +6055,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "kitchen"
     }
    ]
   },
@@ -6045,6 +6070,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "kitchen"
     }
    ]
   },
@@ -6064,23 +6094,23 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": false
+     "value": true
     }
    ]
   },
   {
    "id": 1148,
-   "properties": []
-  },
-  {
-   "id": 1149,
    "properties": [
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": true
+     "value": false
     }
    ]
+  },
+  {
+   "id": 1149,
+   "properties": []
   },
   {
    "id": 1150,
@@ -6099,6 +6129,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "kitchen"
     }
    ]
   },
@@ -6109,6 +6144,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "kitchen"
     }
    ]
   },
@@ -6118,7 +6158,12 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": false
+     "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "tasty_food"
     }
    ]
   },
@@ -6148,7 +6193,7 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": true
+     "value": false
     }
    ]
   },
@@ -6179,6 +6224,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "town_map"
     }
    ]
   },
@@ -6189,6 +6239,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "town_map"
     }
    ]
   },
@@ -6198,7 +6253,7 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": false
+     "value": true
     }
    ]
   },
@@ -6218,7 +6273,7 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": true
+     "value": false
     }
    ]
   },
@@ -6229,6 +6284,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "bookshelf"
     }
    ]
   },
@@ -6318,7 +6378,7 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": false
+     "value": true
     }
    ]
   },
@@ -6338,7 +6398,7 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": true
+     "value": false
     }
    ]
   },
@@ -6358,7 +6418,7 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": false
+     "value": true
     }
    ]
   },
@@ -6368,7 +6428,7 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": true
+     "value": false
     }
    ]
   },
@@ -6378,7 +6438,7 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": false
+     "value": true
     }
    ]
   },
@@ -6388,7 +6448,7 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": true
+     "value": false
     }
    ]
   },
@@ -6408,7 +6468,12 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": false
+     "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "cup"
     }
    ]
   },
@@ -6428,7 +6493,7 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": true
+     "value": false
     }
    ]
   },
@@ -6438,7 +6503,7 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": false
+     "value": true
     }
    ]
   },
@@ -6448,7 +6513,7 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": true
+     "value": false
     }
    ]
   },
@@ -6518,7 +6583,7 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": false
+     "value": true
     }
    ]
   },
@@ -6528,7 +6593,7 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": true
+     "value": false
     }
    ]
   },
@@ -6538,7 +6603,7 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": false
+     "value": true
     }
    ]
   },
@@ -6548,7 +6613,7 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": true
+     "value": false
     }
    ]
   },
@@ -6569,6 +6634,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "cup"
     }
    ]
   },
@@ -6578,7 +6648,7 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": false
+     "value": true
     }
    ]
   },
@@ -6588,7 +6658,7 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": true
+     "value": false
     }
    ]
   },
@@ -6598,7 +6668,7 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": false
+     "value": true
     }
    ]
   },
@@ -6638,7 +6708,7 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": true
+     "value": false
     }
    ]
   },
@@ -6648,7 +6718,7 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": false
+     "value": true
     }
    ]
   },
@@ -6668,7 +6738,7 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": true
+     "value": false
     }
    ]
   },
@@ -6754,10 +6824,6 @@
   },
   {
    "id": 1217,
-   "properties": []
-  },
-  {
-   "id": 1218,
    "properties": [
     {
      "name": "ge_collide",
@@ -6765,6 +6831,10 @@
      "value": true
     }
    ]
+  },
+  {
+   "id": 1218,
+   "properties": []
   },
   {
    "id": 1219,
@@ -6788,10 +6858,6 @@
   },
   {
    "id": 1221,
-   "properties": []
-  },
-  {
-   "id": 1222,
    "properties": [
     {
      "name": "ge_collide",
@@ -6799,6 +6865,10 @@
      "value": true
     }
    ]
+  },
+  {
+   "id": 1222,
+   "properties": []
   },
   {
    "id": 1223,
@@ -6862,10 +6932,20 @@
   },
   {
    "id": 1229,
-   "properties": []
+   "properties": [
+    {
+     "name": "ge_collide",
+     "type": "bool",
+     "value": true
+    }
+   ]
   },
   {
    "id": 1230,
+   "properties": []
+  },
+  {
+   "id": 1231,
    "properties": [
     {
      "name": "ge_collide",
@@ -6875,18 +6955,8 @@
    ]
   },
   {
-   "id": 1231,
-   "properties": []
-  },
-  {
    "id": 1232,
-   "properties": [
-    {
-     "name": "ge_collide",
-     "type": "bool",
-     "value": true
-    }
-   ]
+   "properties": []
   },
   {
    "id": 1233,
@@ -6960,10 +7030,6 @@
   },
   {
    "id": 1240,
-   "properties": []
-  },
-  {
-   "id": 1241,
    "properties": [
     {
      "name": "ge_collide",
@@ -6971,6 +7037,10 @@
      "value": true
     }
    ]
+  },
+  {
+   "id": 1241,
+   "properties": []
   },
   {
    "id": 1242,
@@ -6988,7 +7058,7 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": false
+     "value": true
     }
    ]
   },
@@ -7028,7 +7098,7 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": true
+     "value": false
     }
    ]
   },
@@ -7038,7 +7108,7 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": false
+     "value": true
     }
    ]
   },
@@ -7108,12 +7178,7 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": true
-    },
-    {
-     "name": "sw_water",
-     "type": "bool",
-     "value": true
+     "value": false
     }
    ]
   },
@@ -7122,6 +7187,11 @@
    "properties": [
     {
      "name": "ge_collide",
+     "type": "bool",
+     "value": true
+    },
+    {
+     "name": "sw_water",
      "type": "bool",
      "value": true
     }
@@ -7143,7 +7213,7 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": false
+     "value": true
     }
    ]
   },
@@ -7153,7 +7223,7 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": true
+     "value": false
     }
    ]
   },
@@ -7183,7 +7253,7 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": false
+     "value": true
     }
    ]
   },
@@ -7193,7 +7263,7 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": true
+     "value": false
     }
    ]
   },
@@ -7212,11 +7282,6 @@
    "properties": [
     {
      "name": "ge_collide",
-     "type": "bool",
-     "value": false
-    },
-    {
-     "name": "ge_collide_down",
      "type": "bool",
      "value": true
     }
@@ -7273,10 +7338,10 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": true
+     "value": false
     },
     {
-     "name": "sw_water",
+     "name": "ge_collide_down",
      "type": "bool",
      "value": true
     }
@@ -7304,6 +7369,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_water",
+     "type": "bool",
+     "value": true
     }
    ]
   },
@@ -7313,16 +7383,26 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": false
+     "value": true
     }
    ]
   },
   {
    "id": 1273,
-   "properties": []
+   "properties": [
+    {
+     "name": "ge_collide",
+     "type": "bool",
+     "value": false
+    }
+   ]
   },
   {
    "id": 1274,
+   "properties": []
+  },
+  {
+   "id": 1275,
    "properties": [
     {
      "name": "ge_collide",
@@ -7331,16 +7411,6 @@
     },
     {
      "name": "ge_collide_up",
-     "type": "bool",
-     "value": true
-    }
-   ]
-  },
-  {
-   "id": 1275,
-   "properties": [
-    {
-     "name": "ge_collide",
      "type": "bool",
      "value": true
     }
@@ -7393,11 +7463,6 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
-    },
-    {
-     "name": "sw_water",
-     "type": "bool",
-     "value": true
     }
    ]
   },
@@ -7422,10 +7487,10 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": false
+     "value": true
     },
     {
-     "name": "ge_collide_down",
+     "name": "sw_water",
      "type": "bool",
      "value": true
     }
@@ -7453,6 +7518,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": false
+    },
+    {
+     "name": "ge_collide_down",
+     "type": "bool",
+     "value": true
     }
    ]
   },
@@ -7488,7 +7558,13 @@
   },
   {
    "id": 1288,
-   "properties": []
+   "properties": [
+    {
+     "name": "ge_collide",
+     "type": "bool",
+     "value": false
+    }
+   ]
   },
   {
    "id": 1289,
@@ -7516,34 +7592,24 @@
   },
   {
    "id": 1295,
-   "properties": [
-    {
-     "name": "ge_collide",
-     "type": "bool",
-     "value": true
-    }
-   ]
+   "properties": []
   },
   {
    "id": 1296,
-   "properties": []
+   "properties": [
+    {
+     "name": "ge_collide",
+     "type": "bool",
+     "value": true
+    }
+   ]
   },
   {
    "id": 1297,
-   "properties": [
-    {
-     "name": "ge_collide",
-     "type": "bool",
-     "value": true
-    }
-   ]
-  },
-  {
-   "id": 1298,
    "properties": []
   },
   {
-   "id": 1299,
+   "id": 1298,
    "properties": [
     {
      "name": "ge_collide",
@@ -7551,6 +7617,10 @@
      "value": true
     }
    ]
+  },
+  {
+   "id": 1299,
+   "properties": []
   },
   {
    "id": 1300,
@@ -7608,7 +7678,7 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": false
+     "value": true
     }
    ]
   },
@@ -7628,7 +7698,7 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": true
+     "value": false
     }
    ]
   },
@@ -7708,7 +7778,7 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": false
+     "value": true
     }
    ]
   },
@@ -7728,7 +7798,7 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": true
+     "value": false
     }
    ]
   },
@@ -7748,7 +7818,7 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": false
+     "value": true
     }
    ]
   },
@@ -7758,7 +7828,7 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": true
+     "value": false
     }
    ]
   },
@@ -7799,11 +7869,6 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
-    },
-    {
-     "name": "sw_water",
-     "type": "bool",
-     "value": true
     }
    ]
   },
@@ -7812,6 +7877,11 @@
    "properties": [
     {
      "name": "ge_collide",
+     "type": "bool",
+     "value": true
+    },
+    {
+     "name": "sw_water",
      "type": "bool",
      "value": true
     }
@@ -7863,13 +7933,19 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": false
+     "value": true
     }
    ]
   },
   {
    "id": 1331,
-   "properties": []
+   "properties": [
+    {
+     "name": "ge_collide",
+     "type": "bool",
+     "value": false
+    }
+   ]
   },
   {
    "id": 1332,
@@ -7877,24 +7953,13 @@
   },
   {
    "id": 1333,
-   "properties": [
-    {
-     "name": "ge_collide",
-     "type": "bool",
-     "value": true
-    }
-   ]
+   "properties": []
   },
   {
    "id": 1334,
    "properties": [
     {
      "name": "ge_collide",
-     "type": "bool",
-     "value": false
-    },
-    {
-     "name": "ge_collide_down",
      "type": "bool",
      "value": true
     }
@@ -7909,7 +7974,7 @@
      "value": false
     },
     {
-     "name": "ge_collide_up",
+     "name": "ge_collide_down",
      "type": "bool",
      "value": true
     }
@@ -7920,6 +7985,11 @@
    "properties": [
     {
      "name": "ge_collide",
+     "type": "bool",
+     "value": false
+    },
+    {
+     "name": "ge_collide_up",
      "type": "bool",
      "value": true
     }
@@ -7961,11 +8031,6 @@
     {
      "name": "ge_collide",
      "type": "bool",
-     "value": false
-    },
-    {
-     "name": "ge_collide_up",
-     "type": "bool",
      "value": true
     }
    ]
@@ -7990,6 +8055,11 @@
    "properties": [
     {
      "name": "ge_collide",
+     "type": "bool",
+     "value": false
+    },
+    {
+     "name": "ge_collide_up",
      "type": "bool",
      "value": true
     }
@@ -8107,6 +8177,36 @@
   },
   {
    "id": 1354,
+   "properties": [
+    {
+     "name": "ge_collide",
+     "type": "bool",
+     "value": true
+    }
+   ]
+  },
+  {
+   "id": 1355,
+   "properties": [
+    {
+     "name": "ge_collide",
+     "type": "bool",
+     "value": true
+    }
+   ]
+  },
+  {
+   "id": 1356,
+   "properties": [
+    {
+     "name": "ge_collide",
+     "type": "bool",
+     "value": true
+    }
+   ]
+  },
+  {
+   "id": 1357,
    "properties": [
     {
      "name": "ge_collide",

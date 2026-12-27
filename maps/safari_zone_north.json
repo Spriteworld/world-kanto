@@ -18,7 +18,7 @@
       "source": "../tilesets/kanto_outside.json"
     },
     {
-      "firstgid": 1637,
+      "firstgid": 1636,
       "source": "../tilesets/kanto_dungeons.json"
     }
   ],
@@ -38044,6 +38044,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "door",
+              "type": "string",
+              "value": "fuchsia"
+            },
+            {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
@@ -38057,6 +38062,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "SafariZoneNorthRestHouseW1"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "door"
             }
           ],
           "rotation": 0,
@@ -38740,6 +38750,11 @@
               "name": "text",
               "type": "string",
               "value": "TRAINER TIPS\n\nThe SECRET HOUSE is still ahead."
+            },
+            {
+              "name": "walk-into",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -38764,6 +38779,11 @@
               "name": "text",
               "type": "string",
               "value": "AREA 2"
+            },
+            {
+              "name": "walk-into",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -38788,6 +38808,11 @@
               "name": "text",
               "type": "string",
               "value": "TRAINER TIPS\n\nPOK{e}MON hide in tall grass.\n\nZigzag through grassy areas to\nflush them out."
+            },
+            {
+              "name": "walk-into",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -38812,6 +38837,11 @@
               "name": "text",
               "type": "string",
               "value": "TRAINER TIPS\n\nWin a free HM for finding the\nSECRET HOUSE."
+            },
+            {
+              "name": "walk-into",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -38836,6 +38866,11 @@
               "name": "text",
               "type": "string",
               "value": "REST HOUSE"
+            },
+            {
+              "name": "walk-into",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -38863,6 +38898,7 @@
       "propertytype": "map-settings",
       "type": "class",
       "value": {
+        "bgm": "safari_zone",
         "can_bike": true,
         "can_escape": false,
         "can_run": true,

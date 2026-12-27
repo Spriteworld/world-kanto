@@ -964,6 +964,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "UndergroundPathNorthSouthTunnelW0"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "stairs_down_left"
             }
           ],
           "rotation": 0,
@@ -971,6 +976,193 @@
           "visible": true,
           "width": 32,
           "x": 224,
+          "y": 128
+        },
+        {
+          "height": 32,
+          "id": 9,
+          "name": "UndergroundPathNorthEntranceLittleGirl",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "down"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "lass"
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_flag",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_flag",
+                    "else": [
+                      {
+                        "propertytype": "cmd-yes_no",
+                        "type": "class",
+                        "value": {
+                          "cmd": "yes_no",
+                          "no": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "That's too bad."
+                              }
+                            }
+                          ],
+                          "text": "Hi!\nDo you have a {species:32}?\n\nWant to trade it for my\n{species:29}?",
+                          "yes": [
+                            {
+                              "propertytype": "cmd-choose_pokemon",
+                              "type": "class",
+                              "value": {
+                                "cmd": "choose_pokemon",
+                                "else": [
+                                  {
+                                    "propertytype": "cmd-text",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "text",
+                                      "text": "That's too bad."
+                                    }
+                                  }
+                                ],
+                                "text": "Which POK\u00e9MON will you trade?",
+                                "then": [
+                                  {
+                                    "propertytype": "cmd-trade_pokemon",
+                                    "type": "class",
+                                    "value": {
+                                      "ability": 0,
+                                      "cmd": "trade_pokemon",
+                                      "else": [
+                                        {
+                                          "propertytype": "cmd-text",
+                                          "type": "class",
+                                          "value": {
+                                            "cmd": "text",
+                                            "text": "\u2026This is no {species:32}.\n\nIf you get one, trade it with me."
+                                          }
+                                        }
+                                      ],
+                                      "from": "SAIGE",
+                                      "item": "tiny_mushroom",
+                                      "ivs": "22,18,25,19,15,22",
+                                      "nickname": "MS. NIDO",
+                                      "personality": 1284967305,
+                                      "sid": 0,
+                                      "slot_var": "trade_slot",
+                                      "species": "29",
+                                      "then": [
+                                        {
+                                          "propertytype": "cmd-set_flag",
+                                          "type": "class",
+                                          "value": {
+                                            "cmd": "set_flag",
+                                            "key": "did_ms_nido_trade",
+                                            "value": true
+                                          }
+                                        },
+                                        {
+                                          "propertytype": "cmd-text",
+                                          "type": "class",
+                                          "value": {
+                                            "cmd": "text",
+                                            "text": "Thanks, you're a pal!"
+                                          }
+                                        }
+                                      ],
+                                      "tid": 63184,
+                                      "wants": "32"
+                                    }
+                                  }
+                                ],
+                                "var": "trade_slot"
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ],
+                    "key": "did_ms_nido_trade",
+                    "then": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "How is my old {species:29}?\nMy {species:32} is doing great!"
+                        }
+                      }
+                    ],
+                    "value": "true"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 160,
+          "y": 192
+        },
+        {
+          "height": 64,
+          "id": 10,
+          "name": "UndergroundPathNorthEntranceCounter1",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "counter",
+          "visible": true,
+          "width": 32,
+          "x": 64,
+          "y": 128
+        },
+        {
+          "height": 64,
+          "id": 11,
+          "name": "UndergroundPathNorthEntranceCounter2",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "counter",
+          "visible": true,
+          "width": 32,
+          "x": 320,
           "y": 128
         }
       ]
@@ -1025,7 +1217,7 @@
   "infinite": false,
   "compressionlevel": -1,
   "nextlayerid": 9,
-  "nextobjectid": 9,
+  "nextobjectid": 12,
   "properties": [
     {
       "name": "frlg-gen",
@@ -1037,6 +1229,7 @@
       "propertytype": "map-settings",
       "type": "class",
       "value": {
+        "bgm": "pewter",
         "can_bike": false,
         "can_escape": false,
         "can_run": true,

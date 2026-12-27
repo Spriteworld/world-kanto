@@ -12845,6 +12845,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "CeladonCityCondominiumsF3W1"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "stairs_down_right"
             }
           ],
           "rotation": 0,
@@ -12898,6 +12903,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "CeladonCityCondominiumsF3W2"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "stairs_down_right"
             }
           ],
           "rotation": 0,
@@ -13072,6 +13082,7 @@
       "propertytype": "map-settings",
       "type": "class",
       "value": {
+        "bgm": "celadon",
         "can_bike": false,
         "can_escape": false,
         "can_run": false,

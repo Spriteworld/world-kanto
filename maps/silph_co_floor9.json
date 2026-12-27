@@ -1443,6 +1443,8 @@
         0,
         0,
         0,
+        1058,
+        1051,
         0,
         0,
         0,
@@ -1472,6 +1474,8 @@
         0,
         0,
         0,
+        3091,
+        3091,
         0,
         0,
         0,
@@ -1502,6 +1506,7 @@
         0,
         0,
         0,
+        1938,
         0,
         0,
         0,
@@ -1512,6 +1517,8 @@
         0,
         0,
         0,
+        3092,
+        3093,
         0,
         0,
         0,
@@ -1541,6 +1548,8 @@
         0,
         0,
         0,
+        3094,
+        3095,
         0,
         0,
         0,
@@ -1570,6 +1579,8 @@
         0,
         0,
         0,
+        3096,
+        3098,
         0,
         0,
         0,
@@ -1618,6 +1629,8 @@
         0,
         0,
         0,
+        1058,
+        1051,
         0,
         0,
         0,
@@ -1647,6 +1660,8 @@
         0,
         0,
         0,
+        3091,
+        3091,
         0,
         0,
         0,
@@ -1677,6 +1692,7 @@
         0,
         0,
         0,
+        1938,
         0,
         0,
         0,
@@ -1697,6 +1713,8 @@
         0,
         0,
         0,
+        3092,
+        3093,
         0,
         0,
         0,
@@ -1726,6 +1744,8 @@
         0,
         0,
         0,
+        3094,
+        3095,
         0,
         0,
         0,
@@ -1755,28 +1775,8 @@
         0,
         0,
         0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
+        3096,
+        3098,
         0,
         0,
         0,
@@ -2052,6 +2052,8 @@
         0,
         0,
         0,
+        3090,
+        3090,
         0,
         0,
         0,
@@ -2186,6 +2188,8 @@
         0,
         0,
         0,
+        3097,
+        3099,
         0,
         0,
         0,
@@ -2234,6 +2238,8 @@
         0,
         0,
         0,
+        3090,
+        3090,
         0,
         0,
         0,
@@ -2378,14 +2384,8 @@
         0,
         0,
         0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
+        3097,
+        3099,
         0,
         0,
         0,
@@ -3063,6 +3063,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "rocket"
+            },
+            {
               "name": "facing-direction",
               "type": "string",
               "value": "down"
@@ -3154,6 +3159,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "rocket"
+            },
+            {
               "name": "facing-direction",
               "type": "string",
               "value": "up"
@@ -3232,6 +3242,11 @@
           "name": "SilphCoF9Grunt",
           "opacity": 1,
           "properties": [
+            {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "rocket"
+            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -3349,6 +3364,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "SilphCoF8W0"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "stairs_down_left"
             }
           ],
           "rotation": 0,
@@ -3402,6 +3422,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "SilphCoF5W3"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "pad"
             }
           ],
           "rotation": 0,
@@ -3455,6 +3480,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "SilphCoF3W4"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "pad"
             }
           ],
           "rotation": 0,
@@ -3508,6 +3538,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "SilphCoF10W3"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "stairs_up_right"
             }
           ],
           "rotation": 0,
@@ -3548,6 +3583,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "door",
+              "type": "string",
+              "value": "silph_co_elevator"
+            },
+            {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
@@ -3561,6 +3601,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "SilphCoElevatorW0"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "door"
             }
           ],
           "rotation": 0,
@@ -3685,6 +3730,1590 @@
           "width": 32,
           "x": 544,
           "y": 32
+        },
+        {
+          "height": 32,
+          "id": 18,
+          "name": "SilphCoF9Door1Lock1",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_flag",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_flag",
+                    "else": [
+                      {
+                        "propertytype": "cmd-if_has_item",
+                        "type": "class",
+                        "value": {
+                          "cmd": "if_has_item",
+                          "else": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "No!\nIt needs a CARD KEY!"
+                              }
+                            }
+                          ],
+                          "item": "card_key",
+                          "then": [
+                            {
+                              "propertytype": "cmd-play_sound",
+                              "type": "class",
+                              "value": {
+                                "cmd": "play_sound",
+                                "key": "level_up"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "Bingo!\nThe CARD KEY opened the door!"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-set_flag",
+                              "type": "class",
+                              "value": {
+                                "cmd": "set_flag",
+                                "key": "silph_9f_door_1",
+                                "value": true
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-play_sound",
+                              "type": "class",
+                              "value": {
+                                "cmd": "play_sound",
+                                "key": "unlock"
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ],
+                    "key": "silph_9f_door_1",
+                    "then": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "The door is open\u2026"
+                        }
+                      }
+                    ],
+                    "value": "true"
+                  }
+                }
+              ]
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
+          "visible": true,
+          "width": 32,
+          "x": 96,
+          "y": 320
+        },
+        {
+          "height": 32,
+          "id": 19,
+          "name": "SilphCoF9Door1Lock2",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_flag",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_flag",
+                    "else": [
+                      {
+                        "propertytype": "cmd-if_has_item",
+                        "type": "class",
+                        "value": {
+                          "cmd": "if_has_item",
+                          "else": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "No!\nIt needs a CARD KEY!"
+                              }
+                            }
+                          ],
+                          "item": "card_key",
+                          "then": [
+                            {
+                              "propertytype": "cmd-play_sound",
+                              "type": "class",
+                              "value": {
+                                "cmd": "play_sound",
+                                "key": "level_up"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "Bingo!\nThe CARD KEY opened the door!"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-set_flag",
+                              "type": "class",
+                              "value": {
+                                "cmd": "set_flag",
+                                "key": "silph_9f_door_1",
+                                "value": true
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-play_sound",
+                              "type": "class",
+                              "value": {
+                                "cmd": "play_sound",
+                                "key": "unlock"
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ],
+                    "key": "silph_9f_door_1",
+                    "then": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "The door is open\u2026"
+                        }
+                      }
+                    ],
+                    "value": "true"
+                  }
+                }
+              ]
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
+          "visible": true,
+          "width": 32,
+          "x": 96,
+          "y": 352
+        },
+        {
+          "height": 32,
+          "id": 20,
+          "name": "SilphCoF9Door2Lock1",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_flag",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_flag",
+                    "else": [
+                      {
+                        "propertytype": "cmd-if_has_item",
+                        "type": "class",
+                        "value": {
+                          "cmd": "if_has_item",
+                          "else": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "No!\nIt needs a CARD KEY!"
+                              }
+                            }
+                          ],
+                          "item": "card_key",
+                          "then": [
+                            {
+                              "propertytype": "cmd-play_sound",
+                              "type": "class",
+                              "value": {
+                                "cmd": "play_sound",
+                                "key": "level_up"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "Bingo!\nThe CARD KEY opened the door!"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-set_flag",
+                              "type": "class",
+                              "value": {
+                                "cmd": "set_flag",
+                                "key": "silph_9f_door_2",
+                                "value": true
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-play_sound",
+                              "type": "class",
+                              "value": {
+                                "cmd": "play_sound",
+                                "key": "unlock"
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ],
+                    "key": "silph_9f_door_2",
+                    "then": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "The door is open\u2026"
+                        }
+                      }
+                    ],
+                    "value": "true"
+                  }
+                }
+              ]
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
+          "visible": true,
+          "width": 32,
+          "x": 416,
+          "y": 512
+        },
+        {
+          "height": 32,
+          "id": 21,
+          "name": "SilphCoF9Door2Lock2",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_flag",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_flag",
+                    "else": [
+                      {
+                        "propertytype": "cmd-if_has_item",
+                        "type": "class",
+                        "value": {
+                          "cmd": "if_has_item",
+                          "else": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "No!\nIt needs a CARD KEY!"
+                              }
+                            }
+                          ],
+                          "item": "card_key",
+                          "then": [
+                            {
+                              "propertytype": "cmd-play_sound",
+                              "type": "class",
+                              "value": {
+                                "cmd": "play_sound",
+                                "key": "level_up"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "Bingo!\nThe CARD KEY opened the door!"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-set_flag",
+                              "type": "class",
+                              "value": {
+                                "cmd": "set_flag",
+                                "key": "silph_9f_door_2",
+                                "value": true
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-play_sound",
+                              "type": "class",
+                              "value": {
+                                "cmd": "play_sound",
+                                "key": "unlock"
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ],
+                    "key": "silph_9f_door_2",
+                    "then": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "The door is open\u2026"
+                        }
+                      }
+                    ],
+                    "value": "true"
+                  }
+                }
+              ]
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
+          "visible": true,
+          "width": 32,
+          "x": 416,
+          "y": 544
+        },
+        {
+          "height": 32,
+          "id": 22,
+          "name": "SilphCoF9Door3Lock1",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_flag",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_flag",
+                    "else": [
+                      {
+                        "propertytype": "cmd-if_has_item",
+                        "type": "class",
+                        "value": {
+                          "cmd": "if_has_item",
+                          "else": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "No!\nIt needs a CARD KEY!"
+                              }
+                            }
+                          ],
+                          "item": "card_key",
+                          "then": [
+                            {
+                              "propertytype": "cmd-play_sound",
+                              "type": "class",
+                              "value": {
+                                "cmd": "play_sound",
+                                "key": "level_up"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "Bingo!\nThe CARD KEY opened the door!"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-set_flag",
+                              "type": "class",
+                              "value": {
+                                "cmd": "set_flag",
+                                "key": "silph_9f_door_3",
+                                "value": true
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-play_sound",
+                              "type": "class",
+                              "value": {
+                                "cmd": "play_sound",
+                                "key": "unlock"
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ],
+                    "key": "silph_9f_door_3",
+                    "then": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "The door is open\u2026"
+                        }
+                      }
+                    ],
+                    "value": "true"
+                  }
+                }
+              ]
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
+          "visible": true,
+          "width": 32,
+          "x": 672,
+          "y": 192
+        },
+        {
+          "height": 32,
+          "id": 23,
+          "name": "SilphCoF9Door3Lock2",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_flag",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_flag",
+                    "else": [
+                      {
+                        "propertytype": "cmd-if_has_item",
+                        "type": "class",
+                        "value": {
+                          "cmd": "if_has_item",
+                          "else": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "No!\nIt needs a CARD KEY!"
+                              }
+                            }
+                          ],
+                          "item": "card_key",
+                          "then": [
+                            {
+                              "propertytype": "cmd-play_sound",
+                              "type": "class",
+                              "value": {
+                                "cmd": "play_sound",
+                                "key": "level_up"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "Bingo!\nThe CARD KEY opened the door!"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-set_flag",
+                              "type": "class",
+                              "value": {
+                                "cmd": "set_flag",
+                                "key": "silph_9f_door_3",
+                                "value": true
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-play_sound",
+                              "type": "class",
+                              "value": {
+                                "cmd": "play_sound",
+                                "key": "unlock"
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ],
+                    "key": "silph_9f_door_3",
+                    "then": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "The door is open\u2026"
+                        }
+                      }
+                    ],
+                    "value": "true"
+                  }
+                }
+              ]
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
+          "visible": true,
+          "width": 32,
+          "x": 704,
+          "y": 192
+        },
+        {
+          "height": 32,
+          "id": 24,
+          "name": "SilphCoF9Door3Lock3",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_flag",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_flag",
+                    "else": [
+                      {
+                        "propertytype": "cmd-if_has_item",
+                        "type": "class",
+                        "value": {
+                          "cmd": "if_has_item",
+                          "else": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "No!\nIt needs a CARD KEY!"
+                              }
+                            }
+                          ],
+                          "item": "card_key",
+                          "then": [
+                            {
+                              "propertytype": "cmd-play_sound",
+                              "type": "class",
+                              "value": {
+                                "cmd": "play_sound",
+                                "key": "level_up"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "Bingo!\nThe CARD KEY opened the door!"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-set_flag",
+                              "type": "class",
+                              "value": {
+                                "cmd": "set_flag",
+                                "key": "silph_9f_door_3",
+                                "value": true
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-play_sound",
+                              "type": "class",
+                              "value": {
+                                "cmd": "play_sound",
+                                "key": "unlock"
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ],
+                    "key": "silph_9f_door_3",
+                    "then": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "The door is open\u2026"
+                        }
+                      }
+                    ],
+                    "value": "true"
+                  }
+                }
+              ]
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
+          "visible": true,
+          "width": 32,
+          "x": 704,
+          "y": 224
+        },
+        {
+          "height": 32,
+          "id": 25,
+          "name": "SilphCoF9Door3Lock4",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_flag",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_flag",
+                    "else": [
+                      {
+                        "propertytype": "cmd-if_has_item",
+                        "type": "class",
+                        "value": {
+                          "cmd": "if_has_item",
+                          "else": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "No!\nIt needs a CARD KEY!"
+                              }
+                            }
+                          ],
+                          "item": "card_key",
+                          "then": [
+                            {
+                              "propertytype": "cmd-play_sound",
+                              "type": "class",
+                              "value": {
+                                "cmd": "play_sound",
+                                "key": "level_up"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "Bingo!\nThe CARD KEY opened the door!"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-set_flag",
+                              "type": "class",
+                              "value": {
+                                "cmd": "set_flag",
+                                "key": "silph_9f_door_3",
+                                "value": true
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-play_sound",
+                              "type": "class",
+                              "value": {
+                                "cmd": "play_sound",
+                                "key": "unlock"
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ],
+                    "key": "silph_9f_door_3",
+                    "then": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "The door is open\u2026"
+                        }
+                      }
+                    ],
+                    "value": "true"
+                  }
+                }
+              ]
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
+          "visible": true,
+          "width": 32,
+          "x": 672,
+          "y": 224
+        },
+        {
+          "height": 32,
+          "id": 26,
+          "name": "SilphCoF9Door4Lock1",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_flag",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_flag",
+                    "else": [
+                      {
+                        "propertytype": "cmd-if_has_item",
+                        "type": "class",
+                        "value": {
+                          "cmd": "if_has_item",
+                          "else": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "No!\nIt needs a CARD KEY!"
+                              }
+                            }
+                          ],
+                          "item": "card_key",
+                          "then": [
+                            {
+                              "propertytype": "cmd-play_sound",
+                              "type": "class",
+                              "value": {
+                                "cmd": "play_sound",
+                                "key": "level_up"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "Bingo!\nThe CARD KEY opened the door!"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-set_flag",
+                              "type": "class",
+                              "value": {
+                                "cmd": "set_flag",
+                                "key": "silph_9f_door_4",
+                                "value": true
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-play_sound",
+                              "type": "class",
+                              "value": {
+                                "cmd": "play_sound",
+                                "key": "unlock"
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ],
+                    "key": "silph_9f_door_4",
+                    "then": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "The door is open\u2026"
+                        }
+                      }
+                    ],
+                    "value": "true"
+                  }
+                }
+              ]
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
+          "visible": true,
+          "width": 32,
+          "x": 672,
+          "y": 416
+        },
+        {
+          "height": 32,
+          "id": 27,
+          "name": "SilphCoF9Door4Lock2",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_flag",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_flag",
+                    "else": [
+                      {
+                        "propertytype": "cmd-if_has_item",
+                        "type": "class",
+                        "value": {
+                          "cmd": "if_has_item",
+                          "else": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "No!\nIt needs a CARD KEY!"
+                              }
+                            }
+                          ],
+                          "item": "card_key",
+                          "then": [
+                            {
+                              "propertytype": "cmd-play_sound",
+                              "type": "class",
+                              "value": {
+                                "cmd": "play_sound",
+                                "key": "level_up"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "Bingo!\nThe CARD KEY opened the door!"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-set_flag",
+                              "type": "class",
+                              "value": {
+                                "cmd": "set_flag",
+                                "key": "silph_9f_door_4",
+                                "value": true
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-play_sound",
+                              "type": "class",
+                              "value": {
+                                "cmd": "play_sound",
+                                "key": "unlock"
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ],
+                    "key": "silph_9f_door_4",
+                    "then": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "The door is open\u2026"
+                        }
+                      }
+                    ],
+                    "value": "true"
+                  }
+                }
+              ]
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
+          "visible": true,
+          "width": 32,
+          "x": 672,
+          "y": 384
+        },
+        {
+          "height": 32,
+          "id": 28,
+          "name": "SilphCoF9Door4Lock3",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_flag",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_flag",
+                    "else": [
+                      {
+                        "propertytype": "cmd-if_has_item",
+                        "type": "class",
+                        "value": {
+                          "cmd": "if_has_item",
+                          "else": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "No!\nIt needs a CARD KEY!"
+                              }
+                            }
+                          ],
+                          "item": "card_key",
+                          "then": [
+                            {
+                              "propertytype": "cmd-play_sound",
+                              "type": "class",
+                              "value": {
+                                "cmd": "play_sound",
+                                "key": "level_up"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "Bingo!\nThe CARD KEY opened the door!"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-set_flag",
+                              "type": "class",
+                              "value": {
+                                "cmd": "set_flag",
+                                "key": "silph_9f_door_4",
+                                "value": true
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-play_sound",
+                              "type": "class",
+                              "value": {
+                                "cmd": "play_sound",
+                                "key": "unlock"
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ],
+                    "key": "silph_9f_door_4",
+                    "then": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "The door is open\u2026"
+                        }
+                      }
+                    ],
+                    "value": "true"
+                  }
+                }
+              ]
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
+          "visible": true,
+          "width": 32,
+          "x": 704,
+          "y": 384
+        },
+        {
+          "height": 32,
+          "id": 29,
+          "name": "SilphCoF9Door4Lock4",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_flag",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_flag",
+                    "else": [
+                      {
+                        "propertytype": "cmd-if_has_item",
+                        "type": "class",
+                        "value": {
+                          "cmd": "if_has_item",
+                          "else": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "No!\nIt needs a CARD KEY!"
+                              }
+                            }
+                          ],
+                          "item": "card_key",
+                          "then": [
+                            {
+                              "propertytype": "cmd-play_sound",
+                              "type": "class",
+                              "value": {
+                                "cmd": "play_sound",
+                                "key": "level_up"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "Bingo!\nThe CARD KEY opened the door!"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-set_flag",
+                              "type": "class",
+                              "value": {
+                                "cmd": "set_flag",
+                                "key": "silph_9f_door_4",
+                                "value": true
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-play_sound",
+                              "type": "class",
+                              "value": {
+                                "cmd": "play_sound",
+                                "key": "unlock"
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ],
+                    "key": "silph_9f_door_4",
+                    "then": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "The door is open\u2026"
+                        }
+                      }
+                    ],
+                    "value": "true"
+                  }
+                }
+              ]
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
+          "visible": true,
+          "width": 32,
+          "x": 704,
+          "y": 416
+        },
+        {
+          "height": 32,
+          "id": 30,
+          "name": "SilphCoF9Door1Lock3",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_flag",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_flag",
+                    "else": [
+                      {
+                        "propertytype": "cmd-if_has_item",
+                        "type": "class",
+                        "value": {
+                          "cmd": "if_has_item",
+                          "else": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "No!\nIt needs a CARD KEY!"
+                              }
+                            }
+                          ],
+                          "item": "card_key",
+                          "then": [
+                            {
+                              "propertytype": "cmd-play_sound",
+                              "type": "class",
+                              "value": {
+                                "cmd": "play_sound",
+                                "key": "level_up"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "Bingo!\nThe CARD KEY opened the door!"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-set_flag",
+                              "type": "class",
+                              "value": {
+                                "cmd": "set_flag",
+                                "key": "silph_9f_door_1",
+                                "value": true
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-play_sound",
+                              "type": "class",
+                              "value": {
+                                "cmd": "play_sound",
+                                "key": "unlock"
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ],
+                    "key": "silph_9f_door_1",
+                    "then": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "The door is open\u2026"
+                        }
+                      }
+                    ],
+                    "value": "true"
+                  }
+                }
+              ]
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
+          "visible": true,
+          "width": 32,
+          "x": 64,
+          "y": 352
+        },
+        {
+          "height": 32,
+          "id": 31,
+          "name": "SilphCoF9Door1Lock4",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_flag",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_flag",
+                    "else": [
+                      {
+                        "propertytype": "cmd-if_has_item",
+                        "type": "class",
+                        "value": {
+                          "cmd": "if_has_item",
+                          "else": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "No!\nIt needs a CARD KEY!"
+                              }
+                            }
+                          ],
+                          "item": "card_key",
+                          "then": [
+                            {
+                              "propertytype": "cmd-play_sound",
+                              "type": "class",
+                              "value": {
+                                "cmd": "play_sound",
+                                "key": "level_up"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "Bingo!\nThe CARD KEY opened the door!"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-set_flag",
+                              "type": "class",
+                              "value": {
+                                "cmd": "set_flag",
+                                "key": "silph_9f_door_1",
+                                "value": true
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-play_sound",
+                              "type": "class",
+                              "value": {
+                                "cmd": "play_sound",
+                                "key": "unlock"
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ],
+                    "key": "silph_9f_door_1",
+                    "then": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "The door is open\u2026"
+                        }
+                      }
+                    ],
+                    "value": "true"
+                  }
+                }
+              ]
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
+          "visible": true,
+          "width": 32,
+          "x": 64,
+          "y": 320
+        },
+        {
+          "height": 32,
+          "id": 32,
+          "name": "SilphCoF9Door2Lock3",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_flag",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_flag",
+                    "else": [
+                      {
+                        "propertytype": "cmd-if_has_item",
+                        "type": "class",
+                        "value": {
+                          "cmd": "if_has_item",
+                          "else": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "No!\nIt needs a CARD KEY!"
+                              }
+                            }
+                          ],
+                          "item": "card_key",
+                          "then": [
+                            {
+                              "propertytype": "cmd-play_sound",
+                              "type": "class",
+                              "value": {
+                                "cmd": "play_sound",
+                                "key": "level_up"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "Bingo!\nThe CARD KEY opened the door!"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-set_flag",
+                              "type": "class",
+                              "value": {
+                                "cmd": "set_flag",
+                                "key": "silph_9f_door_2",
+                                "value": true
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-play_sound",
+                              "type": "class",
+                              "value": {
+                                "cmd": "play_sound",
+                                "key": "unlock"
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ],
+                    "key": "silph_9f_door_2",
+                    "then": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "The door is open\u2026"
+                        }
+                      }
+                    ],
+                    "value": "true"
+                  }
+                }
+              ]
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
+          "visible": true,
+          "width": 32,
+          "x": 384,
+          "y": 512
+        },
+        {
+          "height": 32,
+          "id": 33,
+          "name": "SilphCoF9Door2Lock4",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_flag",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_flag",
+                    "else": [
+                      {
+                        "propertytype": "cmd-if_has_item",
+                        "type": "class",
+                        "value": {
+                          "cmd": "if_has_item",
+                          "else": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "No!\nIt needs a CARD KEY!"
+                              }
+                            }
+                          ],
+                          "item": "card_key",
+                          "then": [
+                            {
+                              "propertytype": "cmd-play_sound",
+                              "type": "class",
+                              "value": {
+                                "cmd": "play_sound",
+                                "key": "level_up"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "Bingo!\nThe CARD KEY opened the door!"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-set_flag",
+                              "type": "class",
+                              "value": {
+                                "cmd": "set_flag",
+                                "key": "silph_9f_door_2",
+                                "value": true
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-play_sound",
+                              "type": "class",
+                              "value": {
+                                "cmd": "play_sound",
+                                "key": "unlock"
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ],
+                    "key": "silph_9f_door_2",
+                    "then": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "The door is open\u2026"
+                        }
+                      }
+                    ],
+                    "value": "true"
+                  }
+                }
+              ]
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
+          "visible": true,
+          "width": 32,
+          "x": 384,
+          "y": 544
         }
       ]
     },
@@ -3699,15 +5328,442 @@
       "y": 0,
       "objects": [
         {
-          "height": 32,
-          "id": 1,
-          "name": "player",
+          "height": 96,
+          "id": 34,
+          "name": "SilphCoF9Door1",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "hidden_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "eq",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "silph_9f_door_1"
+                  }
+                ]
+              }
+            }
+          ],
           "rotation": 0,
-          "type": "playerSpawn",
+          "type": "placeable",
+          "visible": true,
+          "width": 64,
+          "x": 64,
+          "y": 288
+        },
+        {
+          "height": 32,
+          "id": 35,
+          "name": "SilphCoF9Door1Top",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "hidden_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "eq",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "silph_9f_door_1"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "layer",
+              "type": "string",
+              "value": "middle"
+            }
+          ],
+          "rotation": 0,
+          "type": "placeable",
+          "visible": true,
+          "width": 64,
+          "x": 64,
+          "y": 352
+        },
+        {
+          "height": 32,
+          "id": 36,
+          "name": "SilphCoF9Door1OpenWall",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "hidden_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "nin",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "silph_9f_door_1"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "layer",
+              "type": "string",
+              "value": "top"
+            }
+          ],
+          "rotation": 0,
+          "type": "placeable",
+          "visible": true,
+          "width": 64,
+          "x": 64,
+          "y": 352
+        },
+        {
+          "height": 96,
+          "id": 37,
+          "name": "SilphCoF9Door2",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "hidden_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "eq",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "silph_9f_door_2"
+                  }
+                ]
+              }
+            }
+          ],
+          "rotation": 0,
+          "type": "placeable",
+          "visible": true,
+          "width": 64,
+          "x": 384,
+          "y": 480
+        },
+        {
+          "height": 32,
+          "id": 38,
+          "name": "SilphCoF9Door2Top",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "hidden_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "eq",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "silph_9f_door_2"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "layer",
+              "type": "string",
+              "value": "middle"
+            }
+          ],
+          "rotation": 0,
+          "type": "placeable",
+          "visible": true,
+          "width": 64,
+          "x": 384,
+          "y": 544
+        },
+        {
+          "height": 32,
+          "id": 39,
+          "name": "SilphCoF9Door2OpenWall",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "hidden_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "nin",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "silph_9f_door_2"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "layer",
+              "type": "string",
+              "value": "top"
+            }
+          ],
+          "rotation": 0,
+          "type": "placeable",
+          "visible": true,
+          "width": 64,
+          "x": 384,
+          "y": 544
+        },
+        {
+          "height": 64,
+          "id": 40,
+          "name": "SilphCoF9Door3",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "hidden_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "eq",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "silph_9f_door_3"
+                  }
+                ]
+              }
+            }
+          ],
+          "rotation": 0,
+          "type": "placeable",
+          "visible": true,
+          "width": 64,
+          "x": 672,
+          "y": 192
+        },
+        {
+          "height": 32,
+          "id": 41,
+          "name": "SilphCoF9Door3_2",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "hidden_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "eq",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "silph_9f_door_3"
+                  }
+                ]
+              }
+            }
+          ],
+          "rotation": 0,
+          "type": "placeable",
           "visible": true,
           "width": 32,
-          "x": 480,
-          "y": 288
+          "x": 704,
+          "y": 256
+        },
+        {
+          "height": 32,
+          "id": 42,
+          "name": "SilphCoF9Door3Top",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "hidden_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "eq",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "silph_9f_door_3"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "layer",
+              "type": "string",
+              "value": "middle"
+            }
+          ],
+          "rotation": 0,
+          "type": "placeable",
+          "visible": true,
+          "width": 64,
+          "x": 672,
+          "y": 192
+        },
+        {
+          "height": 64,
+          "id": 43,
+          "name": "SilphCoF9Door4",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "hidden_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "eq",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "silph_9f_door_4"
+                  }
+                ]
+              }
+            }
+          ],
+          "rotation": 0,
+          "type": "placeable",
+          "visible": true,
+          "width": 64,
+          "x": 672,
+          "y": 384
+        },
+        {
+          "height": 32,
+          "id": 44,
+          "name": "SilphCoF9Door4_2",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "hidden_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "eq",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "silph_9f_door_4"
+                  }
+                ]
+              }
+            }
+          ],
+          "rotation": 0,
+          "type": "placeable",
+          "visible": true,
+          "width": 32,
+          "x": 704,
+          "y": 448
+        },
+        {
+          "height": 32,
+          "id": 45,
+          "name": "SilphCoF9Door4Top",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "hidden_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "eq",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "silph_9f_door_4"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "layer",
+              "type": "string",
+              "value": "middle"
+            }
+          ],
+          "rotation": 0,
+          "type": "placeable",
+          "visible": true,
+          "width": 64,
+          "x": 672,
+          "y": 384
         }
       ]
     },
@@ -3738,7 +5794,7 @@
   "infinite": false,
   "compressionlevel": -1,
   "nextlayerid": 9,
-  "nextobjectid": 18,
+  "nextobjectid": 46,
   "properties": [
     {
       "name": "frlg-gen",
@@ -3750,6 +5806,7 @@
       "propertytype": "map-settings",
       "type": "class",
       "value": {
+        "bgm": "silph",
         "can_bike": false,
         "can_escape": true,
         "can_run": true,

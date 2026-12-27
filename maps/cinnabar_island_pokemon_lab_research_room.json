@@ -1080,6 +1080,102 @@
           "width": 32,
           "x": 96,
           "y": 32
+        },
+        {
+          "height": 32,
+          "id": 6,
+          "name": "CinnabarIslandPokemonLabResearchRoomRead1",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Wow!\nTons of POK{e}MON stuff!"
+            }
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 352,
+          "y": 32
+        },
+        {
+          "height": 32,
+          "id": 7,
+          "name": "CinnabarIslandPokemonLabResearchRoomRead2",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Wow!\nTons of POK{e}MON stuff!"
+            }
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 384,
+          "y": 32
+        },
+        {
+          "height": 32,
+          "id": 8,
+          "name": "CinnabarIslandPokemonLabResearchRoomRead3",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Wow!\nTons of POK{e}MON stuff!"
+            }
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 416,
+          "y": 32
+        },
+        {
+          "height": 32,
+          "id": 9,
+          "name": "CinnabarIslandPokemonLabResearchRoomRead4",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Wow!\nTons of POK{e}MON stuff!"
+            }
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 448,
+          "y": 32
         }
       ]
     },
@@ -1133,7 +1229,7 @@
   "infinite": false,
   "compressionlevel": -1,
   "nextlayerid": 9,
-  "nextobjectid": 6,
+  "nextobjectid": 10,
   "properties": [
     {
       "name": "frlg-gen",
@@ -1145,6 +1241,7 @@
       "propertytype": "map-settings",
       "type": "class",
       "value": {
+        "bgm": "cinnabar",
         "can_bike": false,
         "can_escape": false,
         "can_run": false,

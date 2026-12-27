@@ -2555,6 +2555,144 @@
           "width": 32,
           "x": 224,
           "y": 448
+        },
+        {
+          "height": 32,
+          "id": 9,
+          "name": "IndigoPlateauPokemonCenterF1Counter1",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "counter",
+          "visible": true,
+          "width": 32,
+          "x": 0,
+          "y": 160
+        },
+        {
+          "height": 32,
+          "id": 10,
+          "name": "IndigoPlateauPokemonCenterF1Counter2",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "counter",
+          "visible": true,
+          "width": 32,
+          "x": 32,
+          "y": 224
+        },
+        {
+          "height": 32,
+          "id": 11,
+          "name": "IndigoPlateauPokemonCenterF1Counter3",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "counter",
+          "visible": true,
+          "width": 32,
+          "x": 0,
+          "y": 256
+        },
+        {
+          "height": 32,
+          "id": 12,
+          "name": "IndigoPlateauPokemonCenterF1Counter4",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "counter",
+          "visible": true,
+          "width": 32,
+          "x": 320,
+          "y": 320
+        },
+        {
+          "height": 32,
+          "id": 13,
+          "name": "IndigoPlateauPokemonCenterF1Counter5",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "counter",
+          "visible": true,
+          "width": 32,
+          "x": 512,
+          "y": 320
+        },
+        {
+          "height": 32,
+          "id": 14,
+          "name": "IndigoPlateauPokemonCenterF1Counter6",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "counter",
+          "visible": true,
+          "width": 160,
+          "x": 352,
+          "y": 352
+        },
+        {
+          "height": 32,
+          "id": 15,
+          "name": "IndigoPlateauPokemonCenterF1Read1",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "INDIGO PLATEAU\n\nThe highest POK{e}MON authority!\nPOK{e}MON LEAGUE HQ"
+            }
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 192,
+          "y": 64
         }
       ]
     },
@@ -2608,7 +2746,7 @@
   "infinite": false,
   "compressionlevel": -1,
   "nextlayerid": 9,
-  "nextobjectid": 9,
+  "nextobjectid": 16,
   "properties": [
     {
       "name": "frlg-gen",
@@ -2620,10 +2758,12 @@
       "propertytype": "map-settings",
       "type": "class",
       "value": {
+        "bgm": "gym",
         "can_bike": false,
         "can_escape": false,
         "can_run": false,
-        "can_see": true
+        "can_see": true,
+        "keep_bgm": true
       }
     }
   ]

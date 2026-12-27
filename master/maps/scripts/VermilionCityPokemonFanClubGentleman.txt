@@ -1,0 +1,84 @@
+[
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "else": [
+        {
+          "propertytype": "cmd-yes_no",
+          "type": "class",
+          "value": {
+            "cmd": "yes_no",
+            "no": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "Oh. Come back when you want to\nhear my story!"
+                }
+              }
+            ],
+            "text": "I chair the POK{e}MON Fan Club!\n\nI raise more than a hundred\nPOK{e}MON!\n\nI'm very fussy when it comes to\nPOK{e}MON! I surely am!\n\nSo…\n\nDid you come visit to hear about\nmy POK{e}MON?",
+            "yes": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "Good!\nThen listen up!\n\nMy favorite RAPIDASH…\n\nIt's…cute…lovely…smart… \nplus…amazing…you think so?…\noh yes…it's…stunning…\nkindly…love it!\n\nHug it…when…sleeping…warm\nand cuddly…spectacular…\nravishing…\n…Oops! Look at the time!\nI kept you too long!\n\nThanks for hearing me out!\nI want you to have this!"
+                }
+              },
+              {
+                "propertytype": "cmd-set_flag",
+                "type": "class",
+                "value": {
+                  "cmd": "set_flag",
+                  "key": "got_bike_voucher",
+                  "value": true
+                }
+              },
+              {
+                "propertytype": "cmd-give_item",
+                "type": "class",
+                "value": {
+                  "cmd": "give_item",
+                  "item": "bike_voucher"
+                }
+              },
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "{player} received a BIKE VOUCHER\nfrom the CHAIRMAN."
+                }
+              },
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "Take that BIKE VOUCHER to the\nBIKE SHOP in CERULEAN CITY.\n\nExchange that for a BICYCLE\nfree of charge!\n\nDon't worry, my favorite FEAROW\nwill FLY me anywhere I need to go.\n\nSo, I have no need for a BICYCLE.\n\nI hope you like cycling!"
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "key": "got_bike_voucher",
+      "then": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "Hello, {player}!\n\nDid you come see me about my\nPOK{e}MON again?\n\nNo?\nToo bad!"
+          }
+        }
+      ],
+      "value": "true"
+    }
+  }
+]

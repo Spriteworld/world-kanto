@@ -3,6 +3,7 @@
 import { readFileSync, readdirSync } from 'fs';
 import { resolve } from 'path';
 import kantoItems from './items.js';
+import gameDef from './gameDef.js';
 
 const itemIds = new Set(kantoItems.items.map(e => e.instance.getId()));
 const mapsDir = resolve(__dirname, 'maps');
@@ -24,7 +25,7 @@ function mapItems(json) {
 const used = new Map();
 for (const file of readdirSync(mapsDir).filter(f => f.endsWith('.json'))) {
   for (const id of mapItems(JSON.parse(readFileSync(resolve(mapsDir, file), 'utf8')))) {
-    if (id === 'none') continue; // the Game Corner's hidden coins
+    if (id === 'coins') continue; // the Game Corner's hidden coins go in the Coin Case
     if (!used.has(id)) used.set(id, file);
   }
 }
@@ -51,4 +52,33 @@ test('names the valuables and held items', () => {
 
 test('ids are unique', () => {
   expect(itemIds.size).toBe(kantoItems.items.length);
+});
+
+test('the shop bonuses are [buy item, quantity, get item, quantity] with items Kanto registers', () => {
+  for (const [buy, need, get, qty] of gameDef.shopBonuses) {
+    expect(itemIds).toContain(buy);
+    expect(itemIds).toContain(get);
+    expect(need).toBeGreaterThan(0);
+    expect(qty).toBeGreaterThan(0);
+  }
+});
+
+// A give_item left blank in Tiled gives nothing, while the text after it says the player received something.
+test('every give_item in a script says which item', () => {
+  const bad = [];
+  let count = 0;
+  const walk = (node, file) => {
+    if (!node || typeof node !== 'object') return;
+    if (node.propertytype === 'cmd-give_item') {
+      const { item } = node.value;
+      count += 1;
+      if (!itemIds.has(item?.item ?? item)) bad.push(`${file}: ${JSON.stringify(item)}`);
+    }
+    Object.values(node).forEach(v => walk(v, file));
+  };
+  for (const file of readdirSync(mapsDir).filter(f => f.endsWith('.json'))) {
+    walk(JSON.parse(readFileSync(resolve(mapsDir, file), 'utf8')), file);
+  }
+  expect(count).toBeGreaterThan(0);
+  expect(bad).toEqual([]);
 });

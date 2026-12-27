@@ -764,6 +764,155 @@
           "width": 32,
           "x": 160,
           "y": 224
+        },
+        {
+          "height": 32,
+          "id": 7,
+          "name": "VermilionCityHouse2LittleGirl",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "up"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "lass"
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_flag",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_flag",
+                    "else": [
+                      {
+                        "propertytype": "cmd-yes_no",
+                        "type": "class",
+                        "value": {
+                          "cmd": "yes_no",
+                          "no": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "That's too bad."
+                              }
+                            }
+                          ],
+                          "text": "Hi!\nDo you have a {species:21}?\n\nWant to trade it for my\n{species:83}?",
+                          "yes": [
+                            {
+                              "propertytype": "cmd-choose_pokemon",
+                              "type": "class",
+                              "value": {
+                                "cmd": "choose_pokemon",
+                                "else": [
+                                  {
+                                    "propertytype": "cmd-text",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "text",
+                                      "text": "That's too bad."
+                                    }
+                                  }
+                                ],
+                                "text": "Which POK\u00e9MON will you trade?",
+                                "then": [
+                                  {
+                                    "propertytype": "cmd-trade_pokemon",
+                                    "type": "class",
+                                    "value": {
+                                      "ability": 0,
+                                      "cmd": "trade_pokemon",
+                                      "else": [
+                                        {
+                                          "propertytype": "cmd-text",
+                                          "type": "class",
+                                          "value": {
+                                            "cmd": "text",
+                                            "text": "\u2026This is no {species:21}.\n\nIf you get one, please trade it\nto me!"
+                                          }
+                                        }
+                                      ],
+                                      "from": "ELYSSA",
+                                      "item": "stick",
+                                      "ivs": "20,25,21,24,15,20",
+                                      "nickname": "CH'DING",
+                                      "personality": 353977303,
+                                      "sid": 0,
+                                      "slot_var": "trade_slot",
+                                      "species": "83",
+                                      "then": [
+                                        {
+                                          "propertytype": "cmd-set_flag",
+                                          "type": "class",
+                                          "value": {
+                                            "cmd": "set_flag",
+                                            "key": "did_ch_ding_trade",
+                                            "value": true
+                                          }
+                                        },
+                                        {
+                                          "propertytype": "cmd-text",
+                                          "type": "class",
+                                          "value": {
+                                            "cmd": "text",
+                                            "text": "Thank you!"
+                                          }
+                                        }
+                                      ],
+                                      "tid": 8810,
+                                      "wants": "21"
+                                    }
+                                  }
+                                ],
+                                "var": "trade_slot"
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ],
+                    "key": "did_ch_ding_trade",
+                    "then": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "How is my old {species:83}?\n\nMy {species:21} is doing great!"
+                        }
+                      }
+                    ],
+                    "value": "true"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 128,
+          "y": 128
         }
       ]
     },
@@ -817,7 +966,7 @@
   "infinite": false,
   "compressionlevel": -1,
   "nextlayerid": 9,
-  "nextobjectid": 7,
+  "nextobjectid": 8,
   "properties": [
     {
       "name": "frlg-gen",
@@ -829,6 +978,7 @@
       "propertytype": "map-settings",
       "type": "class",
       "value": {
+        "bgm": "vermilion",
         "can_bike": false,
         "can_escape": false,
         "can_run": false,

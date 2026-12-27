@@ -1,0 +1,9 @@
+[
+  {
+    "propertytype": "cmd-coin_clerk",
+    "type": "class",
+    "value": {
+      "cmd": "coin_clerk"
+    }
+  }
+]

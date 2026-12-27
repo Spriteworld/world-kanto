@@ -4246,7 +4246,7 @@
         444,
         446,
         447,
-        1308,
+        1307,
         487,
         492,
         492,
@@ -4650,7 +4650,7 @@
         0,
         0,
         0,
-        1308,
+        1307,
         0,
         0,
         0,
@@ -4758,7 +4758,7 @@
         0,
         0,
         0,
-        1308,
+        1307,
         0,
         0,
         0,
@@ -5062,7 +5062,7 @@
         492,
         492,
         480,
-        1308,
+        1307,
         0,
         0,
         0,
@@ -6110,7 +6110,6 @@
         0,
         0,
         0,
-        1251,
         0,
         0,
         0,
@@ -6154,13 +6153,6 @@
         0,
         0,
         0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        247,
         0,
         0,
         0,
@@ -6176,6 +6168,7 @@
         0,
         0,
         0,
+        247,
         0,
         0,
         0,
@@ -6188,7 +6181,14 @@
         0,
         0,
         0,
-        1251,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
         0,
         0,
         0,
@@ -6529,7 +6529,6 @@
         0,
         0,
         0,
-        1251,
         0,
         0,
         0,
@@ -6549,7 +6548,8 @@
         0,
         0,
         0,
-        1251,
+        0,
+        0,
         0,
         0,
         0,
@@ -6967,7 +6967,7 @@
         0,
         0,
         0,
-        1251,
+        0,
         0,
         0,
         0,
@@ -7361,7 +7361,7 @@
         0,
         0,
         0,
-        1251,
+        0,
         0,
         0,
         0,
@@ -7736,8 +7736,8 @@
         0,
         0,
         0,
-        1251,
-        1251,
+        0,
+        0,
         0,
         0,
         0,
@@ -7781,6 +7781,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "door",
+              "type": "string",
+              "value": "sliding_double"
+            },
+            {
               "name": "warp",
               "type": "string",
               "value": "KantoSaffronGym"
@@ -7794,6 +7799,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "SaffronCityEntry"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "door"
             },
             {
               "name": "warp-variant",
@@ -7815,6 +7825,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "door",
+              "type": "string",
+              "value": "sliding_single"
+            },
+            {
               "name": "warp",
               "type": "string",
               "value": "KantoPokeMart"
@@ -7828,6 +7843,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "PokeMartEntry"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "door"
             },
             {
               "name": "warp-variant",
@@ -7849,6 +7869,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "door",
+              "type": "string",
+              "value": "sliding_single"
+            },
+            {
               "name": "warp",
               "type": "string",
               "value": "KantoPokemonCenter"
@@ -7862,6 +7887,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "PokemonCenterEntry"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "door"
             },
             {
               "name": "warp-variant",
@@ -7907,6 +7937,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "door",
+              "type": "string",
+              "value": "silph_co"
+            },
+            {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
@@ -7919,7 +7954,12 @@
             {
               "name": "warp-location",
               "type": "string",
-              "value": "SilphCoF1W0"
+              "value": "SilphCoF1W1"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "door"
             }
           ],
           "rotation": 0,
@@ -8008,6 +8048,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "door",
+              "type": "string",
+              "value": "saffron"
+            },
+            {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
@@ -8020,7 +8065,12 @@
             {
               "name": "warp-location",
               "type": "string",
-              "value": "SaffronCityCopycatsHouseF1W0"
+              "value": "SaffronCityCopycatsHouseF1W1"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "door"
             }
           ],
           "rotation": 0,
@@ -8121,7 +8171,7 @@
             {
               "name": "warp-location",
               "type": "string",
-              "value": "SaffronCityDojoW0"
+              "value": "SaffronCityDojoW1"
             }
           ],
           "rotation": 0,
@@ -8210,6 +8260,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "door",
+              "type": "string",
+              "value": "saffron"
+            },
+            {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
@@ -8222,7 +8277,12 @@
             {
               "name": "warp-location",
               "type": "string",
-              "value": "SaffronCityHouseW0"
+              "value": "SaffronCityHouseW1"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "door"
             }
           ],
           "rotation": 0,
@@ -8311,6 +8371,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "door",
+              "type": "string",
+              "value": "saffron"
+            },
+            {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
@@ -8323,7 +8388,12 @@
             {
               "name": "warp-location",
               "type": "string",
-              "value": "SaffronCityMrPsychicsHouseW0"
+              "value": "SaffronCityMrPsychicsHouseW1"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "door"
             }
           ],
           "rotation": 0,
@@ -8412,6 +8482,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "door",
+              "type": "string",
+              "value": "saffron"
+            },
+            {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
@@ -8425,6 +8500,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "SaffronCityPokemonTrainerFanClubW0"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "door"
             }
           ],
           "rotation": 0,
@@ -9027,6 +9107,11 @@
               "name": "text",
               "type": "string",
               "value": "SAFFRON CITY\nShining, Golden Land of Commerce"
+            },
+            {
+              "name": "walk-into",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -9051,6 +9136,11 @@
               "name": "text",
               "type": "string",
               "value": "FIGHTING DOJO"
+            },
+            {
+              "name": "walk-into",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -9075,6 +9165,11 @@
               "name": "text",
               "type": "string",
               "value": "SILPH's latest product!\nRelease to be determined\u2026"
+            },
+            {
+              "name": "walk-into",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -9099,6 +9194,11 @@
               "name": "text",
               "type": "string",
               "value": "TRAINER TIPS\n\nThe new GREAT BALL offers improved\ncatching rates.\n\nTry it on those hard-to-catch\nPOK{e}MON."
+            },
+            {
+              "name": "walk-into",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -9123,6 +9223,11 @@
               "name": "text",
               "type": "string",
               "value": "SILPH CO. OFFICE BUILDING"
+            },
+            {
+              "name": "walk-into",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -9147,6 +9252,11 @@
               "name": "text",
               "type": "string",
               "value": "TRAINER TIPS\n\nFULL HEAL cures all ailments like\nburns, paralysis, poisoning,\nfreezing, and sleep.\n\nIt costs a bit more, but it's more\nconvenient than buying other items."
+            },
+            {
+              "name": "walk-into",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -9171,6 +9281,11 @@
               "name": "text",
               "type": "string",
               "value": "SAFFRON CITY POK{e}MON GYM\nLEADER: SABRINA\nThe Master of PSYCHIC POK{e}MON!"
+            },
+            {
+              "name": "walk-into",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -9195,6 +9310,11 @@
               "name": "text",
               "type": "string",
               "value": "MR. PSYCHIC'S HOUSE"
+            },
+            {
+              "name": "walk-into",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -9219,6 +9339,11 @@
               "name": "text",
               "type": "string",
               "value": "POK{e}MON TRAINER FAN CLUB\n\nMany TRAINERS have scribbled their\nnames on this sign."
+            },
+            {
+              "name": "walk-into",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -9234,6 +9359,16 @@
       "visible": true,
       "x": 0,
       "y": 0
+    }
+  ],
+  "properties": [
+    {
+      "name": "map-settings",
+      "propertytype": "map-settings",
+      "type": "class",
+      "value": {
+        "bgm": "pewter"
+      }
     }
   ]
 }

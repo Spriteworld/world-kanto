@@ -18,7 +18,7 @@
       "source": "../tilesets/kanto_outside.json"
     },
     {
-      "firstgid": 1637,
+      "firstgid": 1636,
       "source": "../tilesets/kanto_dungeons.json"
     }
   ],
@@ -34,7 +34,7 @@
       "x": 0,
       "y": 0,
       "data": [
-        1278,
+        1277,
         1835,
         2631,
         2631,
@@ -56,7 +56,7 @@
         2631,
         2631,
         1838,
-        1278,
+        1277,
         1851,
         1840,
         2644,
@@ -78,7 +78,7 @@
         2644,
         2643,
         2635,
-        1278,
+        1277,
         2645,
         2692,
         2650,
@@ -166,7 +166,7 @@
         2652,
         2652,
         2635,
-        1278,
+        1277,
         2658,
         2658,
         2658,
@@ -982,6 +982,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "SSAnneF2CorridorW1"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "stairs_down_right"
             }
           ],
           "rotation": 0,
@@ -1106,6 +1111,7 @@
       "propertytype": "map-settings",
       "type": "class",
       "value": {
+        "bgm": "ss_anne",
         "can_bike": false,
         "can_escape": false,
         "can_run": true,

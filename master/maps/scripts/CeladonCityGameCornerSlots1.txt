@@ -1,0 +1,51 @@
+[
+  {
+    "propertytype": "cmd-if_facing",
+    "type": "class",
+    "value": {
+      "cmd": "if_facing",
+      "direction": "left",
+      "else": [],
+      "then": [
+        {
+          "propertytype": "cmd-if_has_item",
+          "type": "class",
+          "value": {
+            "cmd": "if_has_item",
+            "else": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "A COIN CASE is required…"
+                }
+              }
+            ],
+            "item": "coin_case",
+            "then": [
+              {
+                "propertytype": "cmd-yes_no",
+                "type": "class",
+                "value": {
+                  "cmd": "yes_no",
+                  "no": [],
+                  "text": "A slot machine!\nWant to play?",
+                  "yes": [
+                    {
+                      "propertytype": "cmd-slot_machine",
+                      "type": "class",
+                      "value": {
+                        "cmd": "slot_machine"
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+]

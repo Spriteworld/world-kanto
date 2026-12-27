@@ -1,5 +1,13 @@
 [
   {
+    "propertytype": "cmd-bgm_start",
+    "type": "class",
+    "value": {
+      "cmd": "bgm_start",
+      "key": "encounter_rival"
+    }
+  },
+  {
     "propertytype": "cmd-spawn_npc",
     "type": "class",
     "value": {
@@ -238,6 +246,14 @@
     }
   },
   {
+    "propertytype": "cmd-bgm_start",
+    "type": "class",
+    "value": {
+      "cmd": "bgm_start",
+      "key": "rival_exit"
+    }
+  },
+  {
     "propertytype": "cmd-set_flag",
     "type": "class",
     "value": {
@@ -273,6 +289,14 @@
     "type": "class",
     "value": {
       "name": "CeruleanRival"
+    }
+  },
+  {
+    "propertytype": "cmd-bgm_start",
+    "type": "class",
+    "value": {
+      "cmd": "bgm_start",
+      "key": "map"
     }
   }
 ]

@@ -1,0 +1,31 @@
+[
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "else": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "Hey!\n\nYou have better things to do,\nchamp in the making!\n\nCELADON GYM's LEADER is ERIKA.\n\nShe is a user of GRASS-type\nPOK{e}MON, and at one with nature.\n\nShe might appear docile because of\nher flower arranging…\n\nBut she's not one to be taken\nlightly!"
+          }
+        }
+      ],
+      "key": "has_rainbowbadge",
+      "then": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "They offer rare POK{e}MON that can\nbe exchanged for your COINS.\n\nBut, I just can't seem to win!"
+          }
+        }
+      ],
+      "value": "true"
+    }
+  }
+]

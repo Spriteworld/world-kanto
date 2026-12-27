@@ -1,0 +1,76 @@
+[
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "else": [
+        {
+          "propertytype": "cmd-if_has_item",
+          "type": "class",
+          "value": {
+            "cmd": "if_has_item",
+            "else": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "No!\nIt needs a CARD KEY!"
+                }
+              }
+            ],
+            "item": "card_key",
+            "then": [
+              {
+                "propertytype": "cmd-play_sound",
+                "type": "class",
+                "value": {
+                  "cmd": "play_sound",
+                  "key": "level_up"
+                }
+              },
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "Bingo!\nThe CARD KEY opened the door!"
+                }
+              },
+              {
+                "propertytype": "cmd-set_flag",
+                "type": "class",
+                "value": {
+                  "cmd": "set_flag",
+                  "key": "silph_5f_door_1",
+                  "value": true
+                }
+              },
+              {
+                "propertytype": "cmd-play_sound",
+                "type": "class",
+                "value": {
+                  "cmd": "play_sound",
+                  "key": "unlock"
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "key": "silph_5f_door_1",
+      "then": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "The door is open…"
+          }
+        }
+      ],
+      "value": "true"
+    }
+  }
+]

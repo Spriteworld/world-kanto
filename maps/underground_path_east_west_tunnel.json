@@ -2955,6 +2955,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "UndergroundPathEastEntranceW3"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "stairs_up_right"
             }
           ],
           "rotation": 0,
@@ -3008,6 +3013,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "UndergroundPathWestEntranceW3"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "stairs_up_left"
             }
           ],
           "rotation": 0,
@@ -3284,6 +3294,7 @@
       "propertytype": "map-settings",
       "type": "class",
       "value": {
+        "bgm": "route1",
         "can_bike": true,
         "can_escape": false,
         "can_run": true,

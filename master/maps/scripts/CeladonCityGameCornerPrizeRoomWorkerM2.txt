@@ -1,0 +1,10 @@
+[
+  {
+    "propertytype": "cmd-prize_counter",
+    "type": "class",
+    "value": {
+      "cmd": "prize_counter",
+      "prizes": "tm13_ice_beam=4000, tm23_iron_tail=3500, tm24_thunderbolt=4000, tm30_shadow_ball=4500, tm35_flamethrower=4000"
+    }
+  }
+]

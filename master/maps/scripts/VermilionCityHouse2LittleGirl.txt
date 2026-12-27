@@ -1,0 +1,111 @@
+[
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "else": [
+        {
+          "propertytype": "cmd-yes_no",
+          "type": "class",
+          "value": {
+            "cmd": "yes_no",
+            "no": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "That's too bad."
+                }
+              }
+            ],
+            "text": "Hi!\nDo you have a {species:21}?\n\nWant to trade it for my\n{species:83}?",
+            "yes": [
+              {
+                "propertytype": "cmd-choose_pokemon",
+                "type": "class",
+                "value": {
+                  "cmd": "choose_pokemon",
+                  "else": [
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "That's too bad."
+                      }
+                    }
+                  ],
+                  "text": "Which POKéMON will you trade?",
+                  "then": [
+                    {
+                      "propertytype": "cmd-trade_pokemon",
+                      "type": "class",
+                      "value": {
+                        "ability": 0,
+                        "cmd": "trade_pokemon",
+                        "else": [
+                          {
+                            "propertytype": "cmd-text",
+                            "type": "class",
+                            "value": {
+                              "cmd": "text",
+                              "text": "…This is no {species:21}.\n\nIf you get one, please trade it\nto me!"
+                            }
+                          }
+                        ],
+                        "from": "ELYSSA",
+                        "item": "stick",
+                        "ivs": "20,25,21,24,15,20",
+                        "nickname": "CH'DING",
+                        "personality": 353977303,
+                        "sid": 0,
+                        "slot_var": "trade_slot",
+                        "species": "83",
+                        "then": [
+                          {
+                            "propertytype": "cmd-set_flag",
+                            "type": "class",
+                            "value": {
+                              "cmd": "set_flag",
+                              "key": "did_ch_ding_trade",
+                              "value": true
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-text",
+                            "type": "class",
+                            "value": {
+                              "cmd": "text",
+                              "text": "Thank you!"
+                            }
+                          }
+                        ],
+                        "tid": 8810,
+                        "wants": "21"
+                      }
+                    }
+                  ],
+                  "var": "trade_slot"
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "key": "did_ch_ding_trade",
+      "then": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "How is my old {species:83}?\n\nMy {species:21} is doing great!"
+          }
+        }
+      ],
+      "value": "true"
+    }
+  }
+]

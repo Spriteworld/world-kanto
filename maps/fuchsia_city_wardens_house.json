@@ -1104,6 +1104,209 @@
           "width": 32,
           "x": 192,
           "y": 128
+        },
+        {
+          "height": 32,
+          "id": 12,
+          "name": "FuchsiaCityWardensHouseOldMan2",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "movement-behavior",
+              "type": "string",
+              "value": "spinner"
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "old_man"
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_flag",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_flag",
+                    "else": [
+                      {
+                        "propertytype": "cmd-if_has_item",
+                        "type": "class",
+                        "value": {
+                          "cmd": "if_has_item",
+                          "else": [
+                            {
+                              "propertytype": "cmd-yes_no",
+                              "type": "class",
+                              "value": {
+                                "cmd": "yes_no",
+                                "no": [
+                                  {
+                                    "propertytype": "cmd-text",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "text",
+                                      "text": "Ha?\nHe ohay heh ha hoo ee haheh!"
+                                    }
+                                  }
+                                ],
+                                "text": "WARDEN: Hif fuff hefifoo!\n\nHa lof ha feef ee hafahi ho.\nHeff hee fwee!",
+                                "yes": [
+                                  {
+                                    "propertytype": "cmd-text",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "text",
+                                      "text": "Ah howhee ho hoo!\nEef ee hafahi ho!"
+                                    }
+                                  }
+                                ]
+                              }
+                            }
+                          ],
+                          "item": "gold_teeth",
+                          "then": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "{player} gave the GOLD TEETH\nto the WARDEN."
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-remove_item",
+                              "type": "class",
+                              "value": {
+                                "cmd": "remove_item",
+                                "item": "gold_teeth"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "The WARDEN popped in his teeth!"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-if_flag",
+                              "type": "class",
+                              "value": {
+                                "cmd": "if_flag",
+                                "else": [
+                                  {
+                                    "propertytype": "cmd-text",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "text",
+                                      "text": "WARDEN: Thanks, son!\nYou're a real lifesaver!\n\nNo one could understand a word\nthat I said, not a one!\n\nI was too ashamed to show my face\naround the OFFICE, even.\n\nLet me give you something for your\ntrouble."
+                                    }
+                                  }
+                                ],
+                                "key": "player_gender",
+                                "then": [
+                                  {
+                                    "propertytype": "cmd-text",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "text",
+                                      "text": "WARDEN: Thank you, lassie!\nYou're a real lifesaver!\n\nNo one could understand a word\nthat I said, not a one!\n\nI was too ashamed to show my face\naround the OFFICE, even.\n\nLet me give you something for your\ntrouble."
+                                    }
+                                  }
+                                ],
+                                "value": "female"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-give_item",
+                              "type": "class",
+                              "value": {
+                                "cmd": "give_item",
+                                "item": "hm04_strength"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "{player} received HM04\nfrom the WARDEN."
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-set_flag",
+                              "type": "class",
+                              "value": {
+                                "cmd": "set_flag",
+                                "key": "has_strength",
+                                "value": true
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ],
+                    "key": "has_strength",
+                    "then": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "WARDEN: Inside HM04 you'll find\nSTRENGTH.\n\nIt lets POK{e}MON move boulders when\nyou're outside of battle.\n\nOh yes, did you find the SECRET\nHOUSE in the SAFARI ZONE?"
+                        }
+                      }
+                    ],
+                    "value": "true"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "spin-rate",
+              "type": "int",
+              "value": 2000
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 96,
+          "y": 160
+        },
+        {
+          "height": 32,
+          "id": 13,
+          "name": "FuchsiaCityWardensHouseCounter1",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "counter",
+          "visible": true,
+          "width": 32,
+          "x": 384,
+          "y": 128
         }
       ]
     },
@@ -1157,7 +1360,7 @@
   "infinite": false,
   "compressionlevel": -1,
   "nextlayerid": 9,
-  "nextobjectid": 12,
+  "nextobjectid": 14,
   "properties": [
     {
       "name": "frlg-gen",
@@ -1169,6 +1372,7 @@
       "propertytype": "map-settings",
       "type": "class",
       "value": {
+        "bgm": "fuchsia",
         "can_bike": false,
         "can_escape": false,
         "can_run": false,

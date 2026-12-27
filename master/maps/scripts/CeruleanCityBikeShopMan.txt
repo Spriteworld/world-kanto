@@ -1,0 +1,110 @@
+[
+  {
+    "propertytype": "cmd-if_has_item",
+    "type": "class",
+    "value": {
+      "cmd": "if_has_item",
+      "else": [
+        {
+          "propertytype": "cmd-if_has_item",
+          "type": "class",
+          "value": {
+            "cmd": "if_has_item",
+            "else": [
+              {
+                "propertytype": "cmd-yes_no",
+                "type": "class",
+                "value": {
+                  "cmd": "yes_no",
+                  "no": [
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "Thank you!\nCome back again sometime!"
+                      }
+                    }
+                  ],
+                  "text": "Hi!\nWelcome to our BIKE SHOP.\n\nHave we got just the BIKE for\nyou!\n\nBICYCLE  ¥1,000,000\nWould you like it?",
+                  "yes": [
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "Sorry!\nYou can't afford it!"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "Thank you!\nCome back again sometime!"
+                      }
+                    }
+                  ]
+                }
+              }
+            ],
+            "item": "bike_voucher",
+            "then": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "Oh, that's…\n\nA BIKE VOUCHER!\n\nOkay!\nHere you go!"
+                }
+              },
+              {
+                "propertytype": "cmd-remove_item",
+                "type": "class",
+                "value": {
+                  "cmd": "remove_item",
+                  "item": "bike_voucher"
+                }
+              },
+              {
+                "propertytype": "cmd-give_item",
+                "type": "class",
+                "value": {
+                  "cmd": "give_item",
+                  "item": "bicycle"
+                }
+              },
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "{player} exchanged the\nBIKE VOUCHER for a BICYCLE."
+                }
+              },
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "Thank you!\nCome back again sometime!"
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "item": "bicycle",
+      "then": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "How do you like your new BICYCLE?\nDo you like how it rides?\n\nYou can take it out on CYCLING\nROAD and even into caves!"
+          }
+        }
+      ]
+    }
+  }
+]

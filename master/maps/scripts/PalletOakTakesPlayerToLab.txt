@@ -31,7 +31,7 @@
     "type": "class",
     "value": {
       "anchor": "OakRunningAfterPlayer",
-      "facing": "up",
+      "facing": "down",
       "name": "Oak",
       "texture": "professor_oak"
     }
@@ -50,7 +50,8 @@
     "value": {
       "character1": "Oak",
       "character2": "player",
-      "side": "down"
+      "side": "down",
+      "speed": 6
     }
   },
   {
@@ -82,7 +83,8 @@
     "type": "class",
     "value": {
       "anchor": "ProfessorLabWarp",
-      "character": "Oak"
+      "character": "Oak",
+      "speed": 4
     }
   },
   {

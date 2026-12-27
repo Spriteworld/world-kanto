@@ -2556,6 +2556,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "rocket"
+            },
+            {
               "name": "facing-direction",
               "type": "string",
               "value": "down"
@@ -2595,7 +2600,7 @@
                   "propertytype": "cmd-give_item",
                   "type": "class",
                   "value": {
-                    "item": {}
+                    "item": "tm26_earthquake"
                   }
                 },
                 {
@@ -2748,6 +2753,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "boy"
+            },
+            {
               "name": "facing-direction",
               "type": "string",
               "value": "down"
@@ -2877,6 +2887,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "boy"
+            },
+            {
               "name": "facing-direction",
               "type": "string",
               "value": "left"
@@ -2940,6 +2955,11 @@
           "name": "ViridianGymTamer",
           "opacity": 1,
           "properties": [
+            {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "boy"
+            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -3013,6 +3033,11 @@
           "name": "ViridianGymBlackBelt2",
           "opacity": 1,
           "properties": [
+            {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "boy"
+            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -3095,6 +3120,11 @@
           "name": "ViridianGymCooltrainerM2",
           "opacity": 1,
           "properties": [
+            {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "boy"
+            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -3225,6 +3255,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "boy"
+            },
+            {
               "name": "facing-direction",
               "type": "string",
               "value": "down"
@@ -3287,6 +3322,11 @@
           "name": "ViridianGymCooltrainerM3",
           "opacity": 1,
           "properties": [
+            {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "boy"
+            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -3416,6 +3456,11 @@
           "name": "ViridianGymCole",
           "opacity": 1,
           "properties": [
+            {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "boy"
+            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -3583,6 +3628,11 @@
               "name": "item",
               "type": "string",
               "value": "macho_brace"
+            },
+            {
+              "name": "underfoot",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -3598,5 +3648,15 @@
   "infinite": false,
   "compressionlevel": -1,
   "nextlayerid": 7,
-  "nextobjectid": 16
+  "nextobjectid": 16,
+  "properties": [
+    {
+      "name": "map-settings",
+      "propertytype": "map-settings",
+      "type": "class",
+      "value": {
+        "bgm": "gym"
+      }
+    }
+  ]
 }

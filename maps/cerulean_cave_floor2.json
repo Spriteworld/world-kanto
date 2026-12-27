@@ -18,7 +18,7 @@
       "source": "../tilesets/kanto_outside.json"
     },
     {
-      "firstgid": 1637,
+      "firstgid": 1636,
       "source": "../tilesets/kanto_dungeons.json"
     }
   ],
@@ -19304,6 +19304,196 @@
           "width": 32,
           "x": 1696,
           "y": 768
+        },
+        {
+          "height": 32,
+          "id": 16,
+          "name": "CeruleanCaveF2Rock1",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "rockSmash",
+          "visible": true,
+          "width": 32,
+          "x": 1696,
+          "y": 704
+        },
+        {
+          "height": 32,
+          "id": 17,
+          "name": "CeruleanCaveF2Rock2",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "rockSmash",
+          "visible": true,
+          "width": 32,
+          "x": 1696,
+          "y": 672
+        },
+        {
+          "height": 32,
+          "id": 18,
+          "name": "CeruleanCaveF2Rock3",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "rockSmash",
+          "visible": true,
+          "width": 32,
+          "x": 1440,
+          "y": 736
+        },
+        {
+          "height": 32,
+          "id": 19,
+          "name": "CeruleanCaveF2Rock4",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "rockSmash",
+          "visible": true,
+          "width": 32,
+          "x": 1536,
+          "y": 1024
+        },
+        {
+          "height": 32,
+          "id": 20,
+          "name": "CeruleanCaveF2Rock5",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "rockSmash",
+          "visible": true,
+          "width": 32,
+          "x": 1600,
+          "y": 1024
+        },
+        {
+          "height": 32,
+          "id": 21,
+          "name": "CeruleanCaveF2Rock6",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "rockSmash",
+          "visible": true,
+          "width": 32,
+          "x": 928,
+          "y": 800
+        },
+        {
+          "height": 32,
+          "id": 22,
+          "name": "CeruleanCaveF2Rock7",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "rockSmash",
+          "visible": true,
+          "width": 32,
+          "x": 1376,
+          "y": 896
+        },
+        {
+          "height": 32,
+          "id": 23,
+          "name": "CeruleanCaveF2Rock8",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "rockSmash",
+          "visible": true,
+          "width": 32,
+          "x": 1056,
+          "y": 576
+        },
+        {
+          "height": 32,
+          "id": 24,
+          "name": "CeruleanCaveF2Rock9",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "rockSmash",
+          "visible": true,
+          "width": 32,
+          "x": 768,
+          "y": 768
+        },
+        {
+          "height": 32,
+          "id": 25,
+          "name": "CeruleanCaveF2Rock10",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "rockSmash",
+          "visible": true,
+          "width": 32,
+          "x": 960,
+          "y": 1024
         }
       ]
     }
@@ -19311,7 +19501,7 @@
   "infinite": false,
   "compressionlevel": -1,
   "nextlayerid": 7,
-  "nextobjectid": 16,
+  "nextobjectid": 26,
   "properties": [
     {
       "name": "frlg-gen",
@@ -19323,6 +19513,7 @@
       "propertytype": "map-settings",
       "type": "class",
       "value": {
+        "bgm": "rocket_hideout",
         "can_bike": true,
         "can_escape": true,
         "can_run": true,

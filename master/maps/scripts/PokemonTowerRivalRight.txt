@@ -1,5 +1,13 @@
 [
   {
+    "propertytype": "cmd-bgm_start",
+    "type": "class",
+    "value": {
+      "cmd": "bgm_start",
+      "key": "encounter_rival"
+    }
+  },
+  {
     "propertytype": "cmd-show_exclamation",
     "type": "class",
     "value": {
@@ -222,6 +230,14 @@
     }
   },
   {
+    "propertytype": "cmd-bgm_start",
+    "type": "class",
+    "value": {
+      "cmd": "bgm_start",
+      "key": "rival_exit"
+    }
+  },
+  {
     "propertytype": "cmd-set_flag",
     "type": "class",
     "value": {
@@ -249,6 +265,14 @@
     "type": "class",
     "value": {
       "name": "PokemonTowerRival"
+    }
+  },
+  {
+    "propertytype": "cmd-bgm_start",
+    "type": "class",
+    "value": {
+      "cmd": "bgm_start",
+      "key": "map"
     }
   }
 ]

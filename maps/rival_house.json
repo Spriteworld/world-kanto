@@ -1154,6 +1154,7 @@
       "propertytype": "map-settings",
       "type": "class",
       "value": {
+        "bgm": "pallet",
         "can_bike": false,
         "can_escape": false,
         "encounter-table": []

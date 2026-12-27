@@ -1,0 +1,111 @@
+[
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "else": [
+        {
+          "propertytype": "cmd-yes_no",
+          "type": "class",
+          "value": {
+            "cmd": "yes_no",
+            "no": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "That's too bad."
+                }
+              }
+            ],
+            "text": "Hi!\nDo you have a {species:48}?\n\nWant to trade it for my\n{species:114}?",
+            "yes": [
+              {
+                "propertytype": "cmd-choose_pokemon",
+                "type": "class",
+                "value": {
+                  "cmd": "choose_pokemon",
+                  "else": [
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "That's too bad."
+                      }
+                    }
+                  ],
+                  "text": "Which POKéMON will you trade?",
+                  "then": [
+                    {
+                      "propertytype": "cmd-trade_pokemon",
+                      "type": "class",
+                      "value": {
+                        "ability": 0,
+                        "cmd": "trade_pokemon",
+                        "else": [
+                          {
+                            "propertytype": "cmd-text",
+                            "type": "class",
+                            "value": {
+                              "cmd": "text",
+                              "text": "…This is no {species:48}.\n\nIf you get one, trade it with me."
+                            }
+                          }
+                        ],
+                        "from": "NORMA",
+                        "item": "stardust",
+                        "ivs": "22,17,25,16,23,20",
+                        "nickname": "TANGENY",
+                        "personality": 1551363322,
+                        "sid": 0,
+                        "slot_var": "trade_slot",
+                        "species": "114",
+                        "then": [
+                          {
+                            "propertytype": "cmd-set_flag",
+                            "type": "class",
+                            "value": {
+                              "cmd": "set_flag",
+                              "key": "did_tangeny_trade",
+                              "value": true
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-text",
+                            "type": "class",
+                            "value": {
+                              "cmd": "text",
+                              "text": "Thanks, you're a pal!"
+                            }
+                          }
+                        ],
+                        "tid": 60042,
+                        "wants": "48"
+                      }
+                    }
+                  ],
+                  "var": "trade_slot"
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "key": "did_tangeny_trade",
+      "then": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "How is my old {species:114}?\nMy {species:48} is doing great!"
+          }
+        }
+      ],
+      "value": "true"
+    }
+  }
+]

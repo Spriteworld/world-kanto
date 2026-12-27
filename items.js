@@ -96,8 +96,14 @@ const entries = [
 
   // Key items — Kanto
   { cls: Items.Bicycle },
+  // Emerald's bikes: no one in Kanto has them, but the Test map's bike course gives them out.
+  { cls: Items.MachBike },
+  { cls: Items.AcroBike },
   { cls: Items.TownMap },
   { cls: Items.VsSeeker },
+  { cls: Items.WailmerPail },
+  { cls: Items.DexNav },
+  { cls: Items.SkyChart },
   { cls: Items.OldRod },
   { cls: Items.GoodRod },
   { cls: Items.SuperRod },
@@ -122,6 +128,7 @@ const entries = [
   { cls: Items.HM05Flash },
   { cls: Items.HM06RockSmash },
   { cls: Items.HM07Waterfall },
+  { cls: Items.HM08Dive },
 
   { cls: OaksParcel },
 ];

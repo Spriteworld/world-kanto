@@ -1,5 +1,13 @@
 [
   {
+    "propertytype": "cmd-bgm_start",
+    "type": "class",
+    "value": {
+      "cmd": "bgm_start",
+      "key": "encounter_rival"
+    }
+  },
+  {
     "propertytype": "cmd-move_player",
     "type": "class",
     "value": {

@@ -18,7 +18,7 @@
       "source": "../tilesets/kanto_outside.json"
     },
     {
-      "firstgid": 1637,
+      "firstgid": 1636,
       "source": "../tilesets/kanto_dungeons.json"
     }
   ],
@@ -28282,6 +28282,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "rocket"
+            },
+            {
               "name": "facing-direction",
               "type": "string",
               "value": "down"
@@ -28365,6 +28370,11 @@
           "name": "RockTunnelBF1Dudley",
           "opacity": 1,
           "properties": [
+            {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "boy"
+            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -28457,6 +28467,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "girl"
+            },
+            {
               "name": "facing-direction",
               "type": "string",
               "value": "down"
@@ -28536,6 +28551,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "boy"
+            },
+            {
               "name": "facing-direction",
               "type": "string",
               "value": "down"
@@ -28602,6 +28622,11 @@
           "name": "RockTunnelBF1Eric",
           "opacity": 1,
           "properties": [
+            {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "boy"
+            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -28674,6 +28699,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "rocket"
+            },
+            {
               "name": "facing-direction",
               "type": "string",
               "value": "right"
@@ -28745,6 +28775,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "girl"
+            },
+            {
               "name": "facing-direction",
               "type": "string",
               "value": "right"
@@ -28815,6 +28850,11 @@
           "name": "RockTunnelBF1Winston",
           "opacity": 1,
           "properties": [
+            {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "rocket"
+            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -29131,6 +29171,291 @@
           "width": 32,
           "x": 928,
           "y": 448
+        },
+        {
+          "height": 32,
+          "id": 19,
+          "name": "RockTunnelBF1Rock1",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "rockSmash",
+          "visible": true,
+          "width": 32,
+          "x": 672,
+          "y": 1024
+        },
+        {
+          "height": 32,
+          "id": 20,
+          "name": "RockTunnelBF1Rock2",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "rockSmash",
+          "visible": true,
+          "width": 32,
+          "x": 672,
+          "y": 1088
+        },
+        {
+          "height": 32,
+          "id": 21,
+          "name": "RockTunnelBF1Rock3",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "rockSmash",
+          "visible": true,
+          "width": 32,
+          "x": 768,
+          "y": 1120
+        },
+        {
+          "height": 32,
+          "id": 22,
+          "name": "RockTunnelBF1Rock4",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "rockSmash",
+          "visible": true,
+          "width": 32,
+          "x": 704,
+          "y": 1120
+        },
+        {
+          "height": 32,
+          "id": 23,
+          "name": "RockTunnelBF1Rock5",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "rockSmash",
+          "visible": true,
+          "width": 32,
+          "x": 1888,
+          "y": 1216
+        },
+        {
+          "height": 32,
+          "id": 24,
+          "name": "RockTunnelBF1Rock6",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "rockSmash",
+          "visible": true,
+          "width": 32,
+          "x": 1984,
+          "y": 1216
+        },
+        {
+          "height": 32,
+          "id": 25,
+          "name": "RockTunnelBF1Rock7",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "rockSmash",
+          "visible": true,
+          "width": 32,
+          "x": 2016,
+          "y": 1280
+        },
+        {
+          "height": 32,
+          "id": 26,
+          "name": "RockTunnelBF1Rock8",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "rockSmash",
+          "visible": true,
+          "width": 32,
+          "x": 2080,
+          "y": 1344
+        },
+        {
+          "height": 32,
+          "id": 27,
+          "name": "RockTunnelBF1Rock9",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "rockSmash",
+          "visible": true,
+          "width": 32,
+          "x": 2080,
+          "y": 1440
+        },
+        {
+          "height": 32,
+          "id": 28,
+          "name": "RockTunnelBF1Rock10",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "rockSmash",
+          "visible": true,
+          "width": 32,
+          "x": 1440,
+          "y": 416
+        },
+        {
+          "height": 32,
+          "id": 29,
+          "name": "RockTunnelBF1Rock11",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "rockSmash",
+          "visible": true,
+          "width": 32,
+          "x": 1504,
+          "y": 512
+        },
+        {
+          "height": 32,
+          "id": 30,
+          "name": "RockTunnelBF1Rock12",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "rockSmash",
+          "visible": true,
+          "width": 32,
+          "x": 1376,
+          "y": 448
+        },
+        {
+          "height": 32,
+          "id": 31,
+          "name": "RockTunnelBF1Rock13",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "rockSmash",
+          "visible": true,
+          "width": 32,
+          "x": 1472,
+          "y": 448
+        },
+        {
+          "height": 32,
+          "id": 32,
+          "name": "RockTunnelBF1Rock14",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "rockSmash",
+          "visible": true,
+          "width": 32,
+          "x": 1408,
+          "y": 608
+        },
+        {
+          "height": 32,
+          "id": 33,
+          "name": "RockTunnelBF1Rock15",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "rockSmash",
+          "visible": true,
+          "width": 32,
+          "x": 1504,
+          "y": 576
         }
       ]
     }
@@ -29138,7 +29463,7 @@
   "infinite": false,
   "compressionlevel": -1,
   "nextlayerid": 7,
-  "nextobjectid": 19,
+  "nextobjectid": 34,
   "properties": [
     {
       "name": "frlg-gen",
@@ -29150,6 +29475,7 @@
       "propertytype": "map-settings",
       "type": "class",
       "value": {
+        "bgm": "mt_moon",
         "can_bike": true,
         "can_escape": true,
         "can_run": true,

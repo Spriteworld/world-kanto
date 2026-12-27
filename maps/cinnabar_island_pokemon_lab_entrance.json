@@ -2052,6 +2052,11 @@
               "name": "text",
               "type": "string",
               "value": "POK{e}MON LAB\nMeeting Room"
+            },
+            {
+              "name": "walk-into",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -2076,6 +2081,11 @@
               "name": "text",
               "type": "string",
               "value": "POK{e}MON LAB\nR & D Room"
+            },
+            {
+              "name": "walk-into",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -2100,6 +2110,11 @@
               "name": "text",
               "type": "string",
               "value": "POK{e}MON LAB\nTesting Room"
+            },
+            {
+              "name": "walk-into",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -2108,6 +2123,63 @@
           "width": 32,
           "x": 768,
           "y": 160
+        },
+        {
+          "height": 32,
+          "id": 18,
+          "name": "CinnabarIslandPokemonLabEntranceCounter1",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "counter",
+          "visible": true,
+          "width": 32,
+          "x": 0,
+          "y": 128
+        },
+        {
+          "height": 96,
+          "id": 19,
+          "name": "CinnabarIslandPokemonLabEntranceCounter2",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "counter",
+          "visible": true,
+          "width": 32,
+          "x": 32,
+          "y": 160
+        },
+        {
+          "height": 32,
+          "id": 20,
+          "name": "CinnabarIslandPokemonLabEntranceCounter3",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "counter",
+          "visible": true,
+          "width": 32,
+          "x": 0,
+          "y": 224
         }
       ]
     },
@@ -2161,7 +2233,7 @@
   "infinite": false,
   "compressionlevel": -1,
   "nextlayerid": 9,
-  "nextobjectid": 18,
+  "nextobjectid": 21,
   "properties": [
     {
       "name": "frlg-gen",
@@ -2173,6 +2245,7 @@
       "propertytype": "map-settings",
       "type": "class",
       "value": {
+        "bgm": "cinnabar",
         "can_bike": false,
         "can_escape": false,
         "can_run": false,

@@ -963,6 +963,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "gym_leader"
+            },
+            {
               "name": "facing-direction",
               "type": "string",
               "value": "down"
@@ -1261,6 +1266,7 @@
       "propertytype": "map-settings",
       "type": "class",
       "value": {
+        "bgm": "rocket_hideout",
         "can_bike": false,
         "can_escape": false,
         "can_run": false,

@@ -4456,7 +4456,7 @@
         24,
         25,
         0,
-        1308,
+        1307,
         258,
         686,
         294,
@@ -6091,14 +6091,14 @@
         0,
         0,
         0,
-        1251,
         0,
         0,
         0,
         0,
         0,
         0,
-        1251,
+        0,
+        0,
         0,
         0,
         0,
@@ -6119,14 +6119,12 @@
         0,
         0,
         0,
-        1251,
         0,
         0,
         0,
         0,
         0,
         0,
-        1251,
         0,
         0,
         0,
@@ -6195,7 +6193,9 @@
         0,
         0,
         0,
-        1251,
+        0,
+        0,
+        0,
         0,
         0,
         0,
@@ -7031,6 +7031,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "door",
+              "type": "string",
+              "value": "general"
+            },
+            {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
@@ -7043,7 +7048,12 @@
             {
               "name": "warp-location",
               "type": "string",
-              "value": "UndergroundPathWestEntranceW0"
+              "value": "UndergroundPathWestEntranceW1"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "door"
             }
           ],
           "rotation": 0,
@@ -7270,6 +7280,11 @@
               "name": "text",
               "type": "string",
               "value": "UNDERGROUND PATH\nCELADON CITY - LAVENDER TOWN"
+            },
+            {
+              "name": "walk-into",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -7293,6 +7308,7 @@
       "propertytype": "map-settings",
       "type": "class",
       "value": {
+        "bgm": "route3",
         "can_escape": false,
         "can_run": true,
         "can_see": true,

@@ -18,7 +18,7 @@
       "source": "../tilesets/kanto_outside.json"
     },
     {
-      "firstgid": 1637,
+      "firstgid": 1636,
       "source": "../tilesets/kanto_dungeons.json"
     }
   ],
@@ -8278,6 +8278,7 @@
       "propertytype": "map-settings",
       "type": "class",
       "value": {
+        "bgm": "viridian_forest",
         "can_bike": true,
         "can_escape": true,
         "can_run": true,

@@ -1,5 +1,13 @@
 [
   {
+    "propertytype": "cmd-bgm_start",
+    "type": "class",
+    "value": {
+      "cmd": "bgm_start",
+      "key": "encounter_rival"
+    }
+  },
+  {
     "propertytype": "cmd-show_exclamation",
     "type": "class",
     "value": {
@@ -119,6 +127,14 @@
     }
   },
   {
+    "propertytype": "cmd-bgm_start",
+    "type": "class",
+    "value": {
+      "cmd": "bgm_start",
+      "key": "rival_exit"
+    }
+  },
+  {
     "propertytype": "cmd-heal_party",
     "type": "class",
     "value": {}
@@ -142,10 +158,9 @@
     "propertytype": "cmd-move_npc",
     "type": "class",
     "value": {
+      "anchor": "PalletTownEntry",
       "character": "Gary",
-      "speed": 6,
-      "x": 8,
-      "y": 13
+      "speed": 6
     }
   },
   {
@@ -153,6 +168,14 @@
     "type": "class",
     "value": {
       "name": "Gary"
+    }
+  },
+  {
+    "propertytype": "cmd-bgm_start",
+    "type": "class",
+    "value": {
+      "cmd": "bgm_start",
+      "key": "map"
     }
   }
 ]

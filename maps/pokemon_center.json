@@ -2989,18 +2989,285 @@
           "width": 32,
           "x": 480,
           "y": 224
+        },
+        {
+          "height": 32,
+          "id": 43,
+          "name": "PokemonCenterRoute10Scientist",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "down"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "type": "variant",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "route10"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "scientist"
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_flag",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_flag",
+                    "else": [
+                      {
+                        "propertytype": "cmd-yes_no",
+                        "type": "class",
+                        "value": {
+                          "cmd": "yes_no",
+                          "no": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "\u2026Oh. I see.\n\nWhen you get 20 kinds of POK{e}MON,\ncome back for the EVERSTONE."
+                              }
+                            }
+                          ],
+                          "text": "Oh\u2026 {player}!\nI've been looking for you!\n\nIt's me, one of the ever-present\nAIDES to PROF. OAK.\n\nIf your POK{e}DEX has complete data\non twenty species, I'm supposed to\ngive you a reward from PROF. OAK.\n\nHe entrusted me with this\nEVERSTONE.\n\nSo, {player}, let me ask you.\n\nHave you gathered data on at least\ntwenty kinds of POK{e}MON?",
+                          "yes": [
+                            {
+                              "propertytype": "cmd-if_flag",
+                              "type": "class",
+                              "value": {
+                                "cmd": "if_flag",
+                                "comparison": "gte",
+                                "else": [
+                                  {
+                                    "propertytype": "cmd-text",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "text",
+                                      "text": "Let's see\u2026\nUh-oh! You have caught only\n{flag:dex_caught} kinds of POK{e}MON!\n\nYou need 20 kinds\nif you want the EVERSTONE."
+                                    }
+                                  }
+                                ],
+                                "key": "dex_caught",
+                                "then": [
+                                  {
+                                    "propertytype": "cmd-text",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "text",
+                                      "text": "Great! You have caught or owned\n{flag:dex_caught} kinds of POK{e}MON!\n\nCongratulations!\nHere you go!"
+                                    }
+                                  },
+                                  {
+                                    "propertytype": "cmd-give_item",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "give_item",
+                                      "item": "everstone"
+                                    }
+                                  },
+                                  {
+                                    "propertytype": "cmd-text",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "text",
+                                      "text": "{player} received the EVERSTONE\nfrom the AIDE."
+                                    }
+                                  },
+                                  {
+                                    "propertytype": "cmd-set_flag",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "set_flag",
+                                      "key": "got_everstone_from_aide",
+                                      "value": true
+                                    }
+                                  },
+                                  {
+                                    "propertytype": "cmd-text",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "text",
+                                      "text": "Making POK{e}MON evolve certainly\ncan add to the POK{e}DEX.\n\nHowever, at times, you may not\nwant a certain POK{e}MON to evolve.\n\nIn that case, give the EVERSTONE\nto that POK{e}MON.\n\nIt will prevent evolution according\nto the PROFESSOR."
+                                    }
+                                  }
+                                ],
+                                "value": "20"
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ],
+                    "key": "got_everstone_from_aide",
+                    "then": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "Making POK{e}MON evolve certainly\ncan add to the POK{e}DEX.\n\nHowever, at times, you may not\nwant a certain POK{e}MON to evolve.\n\nIn that case, give the EVERSTONE\nto that POK{e}MON.\n\nIt will prevent evolution according\nto the PROFESSOR."
+                        }
+                      }
+                    ],
+                    "value": "true"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 416,
+          "y": 192
+        },
+        {
+          "height": 32,
+          "id": 44,
+          "name": "PokemonCenterVermilionCooltrainerF",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "down"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "type": "variant",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "vermilion"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "ace_trainer"
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_flag",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_flag",
+                    "else": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "The urge to battle with someone\nyou've tangled with before\u2026\n\nHave you ever had that urge?\nI'm sure you have.\n\nI wanted to battle certain people\nagain over and over, too.\n\nSo, I've been giving these away.\nPlease, take one!"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-give_item",
+                        "type": "class",
+                        "value": {
+                          "cmd": "give_item",
+                          "item": "vs_seeker"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-set_flag",
+                        "type": "class",
+                        "value": {
+                          "cmd": "set_flag",
+                          "key": "got_vs_seeker",
+                          "value": true
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "Use that device and you'll find\nTRAINERS looking for a rematch.\n\nYou have to charge its battery to\nuse it, though."
+                        }
+                      }
+                    ],
+                    "key": "got_vs_seeker",
+                    "then": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "How do you use the VS SEEKER?\nThere's nothing to it.\n\nUse it like beep-beep-beep, and\nTRAINERS around you will notice.\n\nIf any TRAINER wants a rematch,\nit will let you know immediately.\n\nCharge its battery and use it\nwhile you're on a road."
+                        }
+                      }
+                    ],
+                    "value": "true"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 224,
+          "y": 160
         }
       ]
     }
   ],
   "nextlayerid": 7,
-  "nextobjectid": 43,
+  "nextobjectid": 45,
   "properties": [
     {
       "name": "map-settings",
       "propertytype": "map-settings",
       "type": "class",
       "value": {
+        "bgm": "poke_center",
         "can_bike": false,
         "can_escape": false,
         "can_run": true,

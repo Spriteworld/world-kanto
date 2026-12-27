@@ -5840,7 +5840,7 @@
         889,
         890,
         891,
-        1308,
+        1307,
         179,
         179,
         179,
@@ -6806,7 +6806,7 @@
         176,
         176,
         176,
-        1308,
+        1307,
         176,
         176,
         176,
@@ -8145,7 +8145,7 @@
         0,
         0,
         0,
-        1251,
+        0,
         0,
         0,
         0,
@@ -8296,7 +8296,7 @@
         0,
         0,
         0,
-        1251,
+        0,
         0,
         0,
         0,
@@ -8524,7 +8524,7 @@
         0,
         0,
         0,
-        1251,
+        0,
         0,
         0,
         0,
@@ -9507,7 +9507,7 @@
         0,
         0,
         0,
-        1251,
+        0,
         0,
         0,
         0,
@@ -9890,6 +9890,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "door",
+              "type": "string",
+              "value": "sliding_single"
+            },
+            {
               "name": "warp",
               "type": "string",
               "value": "KantoPokemonCenter"
@@ -9903,6 +9908,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "PokemonCenterEntry"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "door"
             },
             {
               "name": "warp-variant",
@@ -9924,6 +9934,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "door",
+              "type": "string",
+              "value": "sliding_single"
+            },
+            {
               "name": "warp",
               "type": "string",
               "value": "KantoPokeMart"
@@ -9937,6 +9952,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "PokeMartEntry"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "door"
             },
             {
               "name": "warp-variant",
@@ -10071,6 +10091,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "door",
+              "type": "string",
+              "value": "sliding_double"
+            },
+            {
               "name": "warp",
               "type": "string",
               "value": "KantoPewterGym"
@@ -10084,6 +10109,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "PewterCityEntry"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "door"
             },
             {
               "name": "warp-variant",
@@ -10177,7 +10207,7 @@
             {
               "name": "warp-location",
               "type": "string",
-              "value": "PewterCityMuseumF1W0"
+              "value": "PewterCityMuseumF1W1"
             }
           ],
           "rotation": 0,
@@ -10266,6 +10296,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "door",
+              "type": "string",
+              "value": "pewter"
+            },
+            {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
@@ -10279,6 +10314,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "PewterCityMuseumF1W3"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "door"
             }
           ],
           "rotation": 0,
@@ -10343,6 +10383,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "door",
+              "type": "string",
+              "value": "pewter"
+            },
+            {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
@@ -10355,7 +10400,12 @@
             {
               "name": "warp-location",
               "type": "string",
-              "value": "PewterCityHouse1W0"
+              "value": "PewterCityHouse1W1"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "door"
             }
           ],
           "rotation": 0,
@@ -10444,6 +10494,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "door",
+              "type": "string",
+              "value": "pewter"
+            },
+            {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
@@ -10456,7 +10511,12 @@
             {
               "name": "warp-location",
               "type": "string",
-              "value": "PewterCityHouse2W0"
+              "value": "PewterCityHouse2W1"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "door"
             }
           ],
           "rotation": 0,
@@ -10602,6 +10662,11 @@
               "name": "text",
               "type": "string",
               "value": "PEWTER MUSEUM OF SCIENCE"
+            },
+            {
+              "name": "walk-into",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -10650,6 +10715,11 @@
               "name": "text",
               "type": "string",
               "value": "PEWTER CITY POK{e}MON GYM\nLEADER: BROCK\nThe Rock-Solid POK{e}MON TRAINER!"
+            },
+            {
+              "name": "walk-into",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -10674,6 +10744,11 @@
               "name": "text",
               "type": "string",
               "value": "TRAINER TIPS\n\nAll POK{e}MON that appear in battle,\nhowever briefly, earn EXP Points."
+            },
+            {
+              "name": "walk-into",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -10698,6 +10773,11 @@
               "name": "text",
               "type": "string",
               "value": "PEWTER CITY\nA Stone Gray City"
+            },
+            {
+              "name": "walk-into",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -10741,6 +10821,7 @@
       "propertytype": "map-settings",
       "type": "class",
       "value": {
+        "bgm": "pewter",
         "can_escape": false,
         "encounter-table": []
       }

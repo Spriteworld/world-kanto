@@ -2599,6 +2599,14 @@
               "type": "list",
               "value": [
                 {
+                  "propertytype": "cmd-bgm_start",
+                  "type": "class",
+                  "value": {
+                    "cmd": "bgm_start",
+                    "key": "encounter_rival"
+                  }
+                },
+                {
                   "propertytype": "cmd-show_exclamation",
                   "type": "class",
                   "value": {
@@ -2821,6 +2829,14 @@
                   }
                 },
                 {
+                  "propertytype": "cmd-bgm_start",
+                  "type": "class",
+                  "value": {
+                    "cmd": "bgm_start",
+                    "key": "rival_exit"
+                  }
+                },
+                {
                   "propertytype": "cmd-set_flag",
                   "type": "class",
                   "value": {
@@ -2848,6 +2864,14 @@
                   "type": "class",
                   "value": {
                     "name": "PokemonTowerRival"
+                  }
+                },
+                {
+                  "propertytype": "cmd-bgm_start",
+                  "type": "class",
+                  "value": {
+                    "cmd": "bgm_start",
+                    "key": "map"
                   }
                 }
               ]
@@ -2897,6 +2921,14 @@
               "type": "list",
               "value": [
                 {
+                  "propertytype": "cmd-bgm_start",
+                  "type": "class",
+                  "value": {
+                    "cmd": "bgm_start",
+                    "key": "encounter_rival"
+                  }
+                },
+                {
                   "propertytype": "cmd-show_exclamation",
                   "type": "class",
                   "value": {
@@ -3119,6 +3151,14 @@
                   }
                 },
                 {
+                  "propertytype": "cmd-bgm_start",
+                  "type": "class",
+                  "value": {
+                    "cmd": "bgm_start",
+                    "key": "rival_exit"
+                  }
+                },
+                {
                   "propertytype": "cmd-set_flag",
                   "type": "class",
                   "value": {
@@ -3146,6 +3186,14 @@
                   "type": "class",
                   "value": {
                     "name": "PokemonTowerRival"
+                  }
+                },
+                {
+                  "propertytype": "cmd-bgm_start",
+                  "type": "class",
+                  "value": {
+                    "cmd": "bgm_start",
+                    "key": "map"
                   }
                 }
               ]
@@ -3208,6 +3256,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "PokemonTowerF3W0"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "stairs_up_left"
             }
           ],
           "rotation": 0,
@@ -3261,6 +3314,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "PokemonTowerF1W3"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "stairs_down_right"
             }
           ],
           "rotation": 0,
@@ -3368,10 +3426,12 @@
       "propertytype": "map-settings",
       "type": "class",
       "value": {
+        "bgm": "poke_tower",
         "can_bike": false,
         "can_escape": true,
         "can_run": false,
-        "can_see": true
+        "can_see": true,
+        "ghosts": true
       }
     }
   ]

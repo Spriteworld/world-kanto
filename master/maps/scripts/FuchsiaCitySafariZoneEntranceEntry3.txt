@@ -1,0 +1,181 @@
+[
+  {
+    "propertytype": "cmd-text",
+    "type": "class",
+    "value": {
+      "cmd": "text",
+      "text": "Welcome to the SAFARI ZONE!"
+    }
+  },
+  {
+    "propertytype": "cmd-look-npc",
+    "type": "class",
+    "value": {
+      "cmd": "look",
+      "direction": "right",
+      "target": "player"
+    }
+  },
+  {
+    "propertytype": "cmd-yes_no",
+    "type": "class",
+    "value": {
+      "cmd": "yes_no",
+      "no": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "Okay.\nPlease come again!"
+          }
+        },
+        {
+          "propertytype": "cmd-move_player",
+          "type": "class",
+          "value": {
+            "cmd": "move_player",
+            "x": 3,
+            "y": 4
+          }
+        }
+      ],
+      "text": "For just ¥500, you can play the\nSAFARI GAME.\n\nYou can roam the wide-open safari\nand catch what you like.\n\nWould you like to play?",
+      "yes": [
+        {
+          "propertytype": "cmd-if_flag",
+          "type": "class",
+          "value": {
+            "cmd": "if_flag",
+            "else": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "Excuse me!\nYour PC BOX is full."
+                }
+              },
+              {
+                "propertytype": "cmd-move_player",
+                "type": "class",
+                "value": {
+                  "cmd": "move_player",
+                  "x": 3,
+                  "y": 4
+                }
+              }
+            ],
+            "key": "pokemon_room",
+            "then": [
+              {
+                "propertytype": "cmd-if_money",
+                "type": "class",
+                "value": {
+                  "amount": 500,
+                  "cmd": "if_money",
+                  "else": [
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "Oops!\nNot enough money!"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-move_player",
+                      "type": "class",
+                      "value": {
+                        "cmd": "move_player",
+                        "x": 3,
+                        "y": 4
+                      }
+                    }
+                  ],
+                  "then": [
+                    {
+                      "propertytype": "cmd-take_money",
+                      "type": "class",
+                      "value": {
+                        "amount": 500,
+                        "cmd": "take_money"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "That'll be ¥500, please!\n\nWe only use a special kind of \nPOK{e} BALLS here."
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-play_sound",
+                      "type": "class",
+                      "value": {
+                        "cmd": "play_sound",
+                        "key": "level_up"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "{player} received 30 SAFARI BALLS\nfrom the attendant."
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "We'll call you on the PA when you\nrun out of time or SAFARI BALLS.\n\nWell, I'll wish you the best of\nluck!"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-move_player",
+                      "type": "class",
+                      "value": {
+                        "cmd": "move_player",
+                        "x": 3,
+                        "y": 2
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-move_player",
+                      "type": "class",
+                      "value": {
+                        "cmd": "move_player",
+                        "x": 4,
+                        "y": 2
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-safari_start",
+                      "type": "class",
+                      "value": {
+                        "cmd": "safari_start"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-move_player",
+                      "type": "class",
+                      "value": {
+                        "cmd": "move_player",
+                        "x": 4,
+                        "y": 1
+                      }
+                    }
+                  ]
+                }
+              }
+            ],
+            "value": "true"
+          }
+        }
+      ]
+    }
+  }
+]

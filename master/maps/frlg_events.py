@@ -135,7 +135,8 @@ class Scripts:
     def __init__(self, root):
         root = pathlib.Path(root)
         files = sorted(root.glob('data/maps/*/scripts.inc')) + sorted(root.glob('data/maps/*/text.inc')) \
-            + sorted(root.glob('data/scripts/*.inc')) + sorted(root.glob('data/text/*.inc'))
+            + sorted(root.glob('data/scripts/*.inc')) + sorted(root.glob('data/text/*.inc')) \
+            + [root / 'data/event_scripts.s']
         self.body = {}      # label → list of statement lines
         self.text = {}      # label → project text
         for f in files:
@@ -269,7 +270,7 @@ class Trainers:
         th = (root / 'src/data/trainers.h').read_text()
         tp = (root / 'src/data/trainer_parties.h').read_text()
         self.parties = {}
-        for m in re.finditer(r'static const struct (\w+) (\w+)\[\] = \{(.*?)\n\};', tp, re.S):
+        for m in re.finditer(r'static const struct (\w+) (\w+)\[\] = \{(.*?)\};', tp, re.S):
             mons = []
             for blk in re.findall(r'\{([^{}]*(?:\{[^{}]*\}[^{}]*)*)\}', m.group(3)):
                 mon = {}
@@ -377,12 +378,19 @@ def classify(mj, scripts, trainers, item_ball_item, species):
         out.append(Event('npc', o['x'], o['y'], dict(base, text=text)))
     for b in mj.get('bg_events') or []:
         if b['type'] == 'hidden_item':
-            out.append(Event('hidden', b['x'], b['y'], {'item': b['item'], 'flag': b.get('flag')}))
+            out.append(Event('hidden', b['x'], b['y'], {'item': b['item'], 'flag': b.get('flag'), 'underfoot': b.get('underfoot'),
+                                                        'quantity': b.get('quantity')}))
         elif b['type'] == 'sign':
             out.append(Event('sign', b['x'], b['y'], {'script': b.get('script', ''),
                                                       'text': scripts.first_text(b.get('script', '')),
                                                       'facing': b.get('player_facing_dir', '')}))
     return out
+
+
+def player_facing(facing):
+    """The `player-facing` of a sign that is only read from one side (BG_EVENT_PLAYER_FACING_*)."""
+    way = {'NORTH': 'up', 'SOUTH': 'down', 'WEST': 'left', 'EAST': 'right'}.get(facing.rsplit('_', 1)[-1])
+    return {'player-facing': way} if way else {}
 
 
 def init_hidden_flags(root):

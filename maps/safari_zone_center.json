@@ -18,7 +18,7 @@
       "source": "../tilesets/kanto_outside.json"
     },
     {
-      "firstgid": 1637,
+      "firstgid": 1636,
       "source": "../tilesets/kanto_dungeons.json"
     }
   ],
@@ -33556,6 +33556,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "door",
+              "type": "string",
+              "value": "fuchsia"
+            },
+            {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
@@ -33569,6 +33574,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "SafariZoneCenterRestHouseW1"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "door"
             }
           ],
           "rotation": 0,
@@ -34241,6 +34251,11 @@
               "name": "text",
               "type": "string",
               "value": "REST HOUSE"
+            },
+            {
+              "name": "walk-into",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -34265,6 +34280,11 @@
               "name": "text",
               "type": "string",
               "value": "TRAINER TIPS\n\nPress START to check\nremaining time."
+            },
+            {
+              "name": "walk-into",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -34289,6 +34309,11 @@
               "name": "text",
               "type": "string",
               "value": "CENTER AREA"
+            },
+            {
+              "name": "walk-into",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -34316,6 +34341,7 @@
       "propertytype": "map-settings",
       "type": "class",
       "value": {
+        "bgm": "safari_zone",
         "can_bike": true,
         "can_escape": false,
         "can_run": true,

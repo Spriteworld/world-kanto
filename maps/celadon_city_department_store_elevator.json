@@ -324,7 +324,7 @@
             {
               "name": "warp",
               "type": "string",
-              "value": "_lastmap_"
+              "value": "_elevator_"
             }
           ],
           "rotation": 0,
@@ -372,7 +372,7 @@
             {
               "name": "warp",
               "type": "string",
-              "value": "_lastmap_"
+              "value": "_elevator_"
             }
           ],
           "rotation": 0,
@@ -381,6 +381,146 @@
           "width": 32,
           "x": 64,
           "y": 192
+        },
+        {
+          "height": 32,
+          "id": 5,
+          "name": "CeladonCityDepartmentStoreElevatorPanel",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "floors",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "elevator-floor",
+                  "type": "class",
+                  "value": {
+                    "label": "5F",
+                    "warp": "KantoCeladonCityDepartmentStoreF5",
+                    "warp-location": "CeladonCityDepartmentStoreF5W0"
+                  }
+                },
+                {
+                  "propertytype": "elevator-floor",
+                  "type": "class",
+                  "value": {
+                    "label": "4F",
+                    "warp": "KantoCeladonCityDepartmentStoreF4",
+                    "warp-location": "CeladonCityDepartmentStoreF4W0"
+                  }
+                },
+                {
+                  "propertytype": "elevator-floor",
+                  "type": "class",
+                  "value": {
+                    "label": "3F",
+                    "warp": "KantoCeladonCityDepartmentStoreF3",
+                    "warp-location": "CeladonCityDepartmentStoreF3W0"
+                  }
+                },
+                {
+                  "propertytype": "elevator-floor",
+                  "type": "class",
+                  "value": {
+                    "label": "2F",
+                    "warp": "KantoCeladonCityDepartmentStoreF2",
+                    "warp-location": "CeladonCityDepartmentStoreF2W0"
+                  }
+                },
+                {
+                  "propertytype": "elevator-floor",
+                  "type": "class",
+                  "value": {
+                    "label": "1F",
+                    "warp": "KantoCeladonCityDepartmentStoreF1",
+                    "warp-location": "CeladonCityDepartmentStoreF1W6"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "elevator",
+          "visible": true,
+          "width": 32,
+          "x": 0,
+          "y": 64
+        },
+        {
+          "height": 32,
+          "id": 6,
+          "name": "CeladonCityDepartmentStoreElevatorPanel1",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "floors",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "elevator-floor",
+                  "type": "class",
+                  "value": {
+                    "label": "5F",
+                    "warp": "KantoCeladonCityDepartmentStoreF5",
+                    "warp-location": "CeladonCityDepartmentStoreF5W0"
+                  }
+                },
+                {
+                  "propertytype": "elevator-floor",
+                  "type": "class",
+                  "value": {
+                    "label": "4F",
+                    "warp": "KantoCeladonCityDepartmentStoreF4",
+                    "warp-location": "CeladonCityDepartmentStoreF4W0"
+                  }
+                },
+                {
+                  "propertytype": "elevator-floor",
+                  "type": "class",
+                  "value": {
+                    "label": "3F",
+                    "warp": "KantoCeladonCityDepartmentStoreF3",
+                    "warp-location": "CeladonCityDepartmentStoreF3W0"
+                  }
+                },
+                {
+                  "propertytype": "elevator-floor",
+                  "type": "class",
+                  "value": {
+                    "label": "2F",
+                    "warp": "KantoCeladonCityDepartmentStoreF2",
+                    "warp-location": "CeladonCityDepartmentStoreF2W0"
+                  }
+                },
+                {
+                  "propertytype": "elevator-floor",
+                  "type": "class",
+                  "value": {
+                    "label": "1F",
+                    "warp": "KantoCeladonCityDepartmentStoreF1",
+                    "warp-location": "CeladonCityDepartmentStoreF1W6"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "elevator",
+          "visible": true,
+          "width": 32,
+          "x": 128,
+          "y": 32
         }
       ]
     },
@@ -434,7 +574,7 @@
   "infinite": false,
   "compressionlevel": -1,
   "nextlayerid": 9,
-  "nextobjectid": 5,
+  "nextobjectid": 7,
   "properties": [
     {
       "name": "frlg-gen",
@@ -446,6 +586,7 @@
       "propertytype": "map-settings",
       "type": "class",
       "value": {
+        "bgm": "poke_center",
         "can_bike": false,
         "can_escape": false,
         "can_run": false,

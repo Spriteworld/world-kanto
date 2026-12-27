@@ -6561,7 +6561,7 @@
         0,
         0,
         0,
-        1308,
+        1307,
         166,
         179,
         179,
@@ -9596,6 +9596,11 @@
               "name": "text",
               "type": "string",
               "value": "Route 1\n"
+            },
+            {
+              "name": "walk-into",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -9770,7 +9775,7 @@
                   "type": "class",
                   "value": {
                     "anchor": "OakRunningAfterPlayer",
-                    "facing": "up",
+                    "facing": "down",
                     "name": "Oak",
                     "texture": "professor_oak"
                   }
@@ -9789,7 +9794,8 @@
                   "value": {
                     "character1": "Oak",
                     "character2": "player",
-                    "side": "down"
+                    "side": "down",
+                    "speed": 6
                   }
                 },
                 {
@@ -9821,7 +9827,8 @@
                   "type": "class",
                   "value": {
                     "anchor": "ProfessorLabWarp",
-                    "character": "Oak"
+                    "character": "Oak",
+                    "speed": 4
                   }
                 },
                 {
@@ -10175,6 +10182,7 @@
       "propertytype": "map-settings",
       "type": "class",
       "value": {
+        "bgm": "route1",
         "can_bike": true,
         "can_escape": false,
         "can_run": true,

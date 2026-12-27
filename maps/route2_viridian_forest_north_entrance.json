@@ -1399,6 +1399,7 @@
       "propertytype": "map-settings",
       "type": "class",
       "value": {
+        "bgm": "pewter",
         "can_bike": true,
         "can_escape": false,
         "can_run": true,

@@ -802,6 +802,207 @@
           "width": 32,
           "x": 192,
           "y": 224
+        },
+        {
+          "height": 32,
+          "id": 9,
+          "name": "CeladonCityGameCornerPrizeRoomWorkerM",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "down"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "engineer"
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-prize_counter",
+                  "type": "class",
+                  "value": {
+                    "cmd": "prize_counter",
+                    "prizes": "63@9=180, 35@8=500, 147@18=2800, 123@25=5500, 137@26=9999"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 128,
+          "y": 64
+        },
+        {
+          "height": 32,
+          "id": 10,
+          "name": "CeladonCityGameCornerPrizeRoomWorkerM2",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "down"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "engineer"
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-prize_counter",
+                  "type": "class",
+                  "value": {
+                    "cmd": "prize_counter",
+                    "prizes": "tm13_ice_beam=4000, tm23_iron_tail=3500, tm24_thunderbolt=4000, tm30_shadow_ball=4500, tm35_flamethrower=4000"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 192,
+          "y": 64
+        },
+        {
+          "height": 32,
+          "id": 11,
+          "name": "CeladonCityGameCornerPrizeRoomWorkerM3",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "down"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "engineer"
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-prize_counter",
+                  "type": "class",
+                  "value": {
+                    "cmd": "prize_counter",
+                    "prizes": "smoke_ball=800, miracle_seed=1000, charcoal=1000, mystic_water=1000, yellow_flute=1600"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 64,
+          "y": 64
+        },
+        {
+          "height": 64,
+          "id": 12,
+          "name": "CeladonCityGameCornerPrizeRoomCounter1",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "counter",
+          "visible": true,
+          "width": 32,
+          "x": 0,
+          "y": 32
+        },
+        {
+          "height": 64,
+          "id": 13,
+          "name": "CeladonCityGameCornerPrizeRoomCounter2",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "counter",
+          "visible": true,
+          "width": 32,
+          "x": 256,
+          "y": 32
+        },
+        {
+          "height": 32,
+          "id": 14,
+          "name": "CeladonCityGameCornerPrizeRoomCounter3",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "counter",
+          "visible": true,
+          "width": 224,
+          "x": 32,
+          "y": 96
         }
       ]
     },
@@ -855,7 +1056,7 @@
   "infinite": false,
   "compressionlevel": -1,
   "nextlayerid": 9,
-  "nextobjectid": 9,
+  "nextobjectid": 15,
   "properties": [
     {
       "name": "frlg-gen",
@@ -867,6 +1068,7 @@
       "propertytype": "map-settings",
       "type": "class",
       "value": {
+        "bgm": "celadon",
         "can_bike": false,
         "can_escape": false,
         "can_run": false,

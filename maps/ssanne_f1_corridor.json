@@ -18,7 +18,7 @@
       "source": "../tilesets/kanto_outside.json"
     },
     {
-      "firstgid": 1637,
+      "firstgid": 1636,
       "source": "../tilesets/kanto_dungeons.json"
     }
   ],
@@ -654,37 +654,37 @@
         2658,
         2658,
         2672,
-        1278,
-        1278,
-        1278,
-        1278,
-        1278,
-        1278,
-        1278,
-        1278,
-        1278,
-        1278,
-        1278,
-        1278,
-        1278,
-        1278,
-        1278,
-        1278,
-        1278,
-        1278,
-        1278,
-        1278,
-        1278,
-        1278,
-        1278,
-        1278,
-        1278,
-        1278,
-        1278,
-        1278,
-        1278,
-        1278,
-        1278
+        1277,
+        1277,
+        1277,
+        1277,
+        1277,
+        1277,
+        1277,
+        1277,
+        1277,
+        1277,
+        1277,
+        1277,
+        1277,
+        1277,
+        1277,
+        1277,
+        1277,
+        1277,
+        1277,
+        1277,
+        1277,
+        1277,
+        1277,
+        1277,
+        1277,
+        1277,
+        1277,
+        1277,
+        1277,
+        1277,
+        1277
       ],
       "properties": []
     },
@@ -3414,6 +3414,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "SSAnneF2CorridorW0"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "stairs_up_left"
             }
           ],
           "rotation": 0,
@@ -3507,6 +3512,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "door",
+              "type": "string",
+              "value": "ss_anne"
+            },
+            {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
@@ -3520,6 +3530,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "SSAnneF1CorridorW2Out"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "door"
             }
           ],
           "rotation": 0,
@@ -3679,6 +3694,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "SSAnneBF1CorridorW0"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "stairs_down_left"
             }
           ],
           "rotation": 0,
@@ -4145,6 +4165,7 @@
       "propertytype": "map-settings",
       "type": "class",
       "value": {
+        "bgm": "ss_anne",
         "can_bike": false,
         "can_escape": false,
         "can_run": true,

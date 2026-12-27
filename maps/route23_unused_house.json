@@ -669,10 +669,12 @@
       "propertytype": "map-settings",
       "type": "class",
       "value": {
+        "bgm": "victory_road",
         "can_bike": false,
         "can_escape": false,
         "can_run": false,
-        "can_see": true
+        "can_see": true,
+        "keep_bgm": true
       }
     }
   ]

@@ -669,6 +669,7 @@
       "propertytype": "map-settings",
       "type": "class",
       "value": {
+        "bgm": "route3",
         "can_bike": false,
         "can_escape": false,
         "can_run": false,

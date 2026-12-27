@@ -2714,6 +2714,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "PokemonTowerF2W1"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "stairs_up_right"
             }
           ],
           "rotation": 0,
@@ -2912,6 +2917,44 @@
           "width": 32,
           "x": 256,
           "y": 384
+        },
+        {
+          "height": 32,
+          "id": 14,
+          "name": "PokemonTowerF1Counter1",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "counter",
+          "visible": true,
+          "width": 192,
+          "x": 480,
+          "y": 384
+        },
+        {
+          "height": 128,
+          "id": 15,
+          "name": "PokemonTowerF1Counter2",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "counter",
+          "visible": true,
+          "width": 32,
+          "x": 480,
+          "y": 416
         }
       ]
     },
@@ -2965,7 +3008,7 @@
   "infinite": false,
   "compressionlevel": -1,
   "nextlayerid": 9,
-  "nextobjectid": 14,
+  "nextobjectid": 16,
   "properties": [
     {
       "name": "frlg-gen",
@@ -2977,10 +3020,12 @@
       "propertytype": "map-settings",
       "type": "class",
       "value": {
+        "bgm": "poke_tower",
         "can_bike": false,
         "can_escape": true,
         "can_run": false,
-        "can_see": true
+        "can_see": true,
+        "ghosts": true
       }
     }
   ]

@@ -1196,6 +1196,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "gym_leader"
+            },
+            {
               "name": "facing-direction",
               "type": "string",
               "value": "down"
@@ -1242,7 +1247,7 @@
                   "propertytype": "cmd-give_item",
                   "type": "class",
                   "value": {
-                    "item": {}
+                    "item": "tm39_rock_tomb"
                   }
                 },
                 {
@@ -1333,6 +1338,11 @@
           "name": "PewterGymCamper",
           "opacity": 1,
           "properties": [
+            {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "boy"
+            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -1457,5 +1467,15 @@
   "infinite": false,
   "compressionlevel": -1,
   "nextlayerid": 7,
-  "nextobjectid": 7
+  "nextobjectid": 7,
+  "properties": [
+    {
+      "name": "map-settings",
+      "propertytype": "map-settings",
+      "type": "class",
+      "value": {
+        "bgm": "gym"
+      }
+    }
+  ]
 }

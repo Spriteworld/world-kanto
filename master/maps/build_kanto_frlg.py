@@ -24,8 +24,20 @@ import sys
 
 from PIL import Image
 
+import frlg_aides as A
+import frlg_hms as H
+import frlg_trades as T
+import frlg_cycling as Y
+import frlg_gamecorner as G
+import frlg_ghosts as X
+import frlg_daycare as C
 import frlg_decomp as F
+import frlg_doubles as D
 import frlg_events as E
+import frlg_puzzles as P
+import frlg_rematches as R
+import frlg_safari as Z
+import frlg_warps as W
 
 # The shared map pipeline lives in worlds/_mapbuild (see worlds/_mapbuild/update_maps.py). Paths
 # keep their symlinks, as lib.py's do: a world checked out as a link into the character
@@ -139,7 +151,8 @@ def camel(const):
 # ── Tiled property helpers ─────────────────────────────────────────────────
 
 def tprop(name, value):
-    t = 'bool' if isinstance(value, bool) else 'int' if isinstance(value, int) else 'string'
+    t = ('bool' if isinstance(value, bool) else 'int' if isinstance(value, int)
+         else 'list' if isinstance(value, list) else 'string')
     return {'name': name, 'type': t, 'value': value}
 
 
@@ -152,9 +165,10 @@ def is_gen(obj):
 
 
 def rel_props(props):
-    """The tile properties that decide behaviour, with false/empty dropped."""
+    """The tile properties that decide behaviour, with false/empty dropped. Sand only decides looks (frlg_steps.py)
+    and `sw_read` what A says (frlg_reads.py)."""
     return {k: v for k, v in props.items()
-            if (k.startswith('ge_collide') or k.startswith('sw_')) and v not in (False, None, '')}
+            if (k.startswith('ge_collide') or k.startswith('sw_')) and k not in ('sw_sand', 'sw_read') and v not in (False, None, '')}
 
 
 # ── Tile catalogue (image → gids) ──────────────────────────────────────────
@@ -427,7 +441,8 @@ def convert_tiles(fm, cat):
                 gid = cat.get(bot[1], want, ok)
             else:
                 cat.stats['reused'] += 1
-            out['floor'][i] = gid
+            # A waterfall is water with a wall's props: a surfer goes up it (the frlg_puzzles.py `waterfall` object).
+            out['water' if beh == F.MB_WATERFALL else 'floor'][i] = gid
             if not top_empty:
                 out['top'][i] = cat.get(key16(pair.render(m, (1,))), {}, ok_top)
     return out
@@ -809,6 +824,7 @@ class Events:
         self.extra = extra
         self.scripts = E.Scripts(d.root)
         self.trainers = E.Trainers(d.root)
+        self.rematches = R.rows(d.root)
         self.species = E.species_numbers(d.root)
         self.init_hidden = E.init_hidden_flags(d.root)
         self.added = collections.Counter()
@@ -957,12 +973,18 @@ class Events:
         if e.kind == 'npc' and fn in NO_NPC_MAPS:
             return None
         if e.kind in ('item', 'hidden'):
-            it = dd['item']
-            stem = base + ('Hidden' if e.kind == 'hidden' else '') + camel(it[5:])
-            p = {'item': E.item_id(it)}
-            if e.kind == 'hidden':
-                p = {'hidden': True, **p}
+            it = A.hidden_item(dd) if e.kind == 'hidden' else E.item_id(dd['item'])
+            stem = base + ('HiddenCoins' if it == 'coins' else ('Hidden' if e.kind == 'hidden' else '') + camel(dd['item'][5:]))
+            p = A.hidden_props(dd, it) if e.kind == 'hidden' else {'item': it}
             return obj(nxt(), uniq(stem), 'item', x, y, p)
+        by_hand = {**C.SCRIPTS, **Z.SCRIPTS, **A.scripts(self.scripts.text), **H.scripts(self.scripts.text),
+                   **R.scripts(self.scripts.text), **Y.scripts(self.scripts.text),
+                   **T.scripts(self.scripts.text), **G.scripts(self.scripts.text)}
+        if e.kind == 'npc' and dd.get('script') in by_hand:
+            return obj(nxt(), uniq(base + camel(dd['gfx'])), 'npc', x, y,
+                       {'overworld-texture': E.GFX_TEXTURE.get(dd['gfx'], E.DEFAULT_TEXTURE), 'script': by_hand[dd['script']],
+                        'script-repeatable': True,
+                        **E.movement(dd['movement'], dd['range'])})
         why = self.scripts.scripted(dd.get('script') or '') if e.kind in ('npc', 'sign', 'pokemon') else None
         if why:
             self.skipped['scripted (needs hand scripting)'].append(f'{fn} {e.kind} ({e.x},{e.y}) {dd["script"]}: {why}')
@@ -971,7 +993,7 @@ class Events:
             if not dd.get('text'):
                 self.skipped['sign without text'].append(f'{fn} ({e.x},{e.y}) {dd.get("script")}')
                 return None
-            return obj(nxt(), uniq(base + 'Sign'), 'sign', x, y, {'text': dd['text']})
+            return obj(nxt(), uniq(base + 'Sign'), 'sign', x, y, {'text': dd['text'], **E.player_facing(dd['facing'])})
         mv = E.movement(dd['movement'], dd['range'])
         extra = []
         if flag.startswith('FLAG_HIDE_') and e.kind in ('npc', 'pokemon'):
@@ -989,13 +1011,20 @@ class Events:
             for k, v in (('text-intro', intro), ('text-defeated', defeat), ('text-post-defeat', post)):
                 if v:
                     p[k] = v
+            name, team, i = info.get('name', 'trainer'), self.trainers.team(const), None
             if op == 'trainerbattle_double':
-                self.skipped['double battle (placed as single)'].append(f'{fn} {const}')
-            o = obj(nxt(), uniq(base + camel(info.get('name', 'trainer').replace(' ', '_'))), 'trainer', x, y, p)
-            o['properties'].insert(-1, {'name': 'trainer-pokemon', 'type': 'list', 'value': self.trainers.team(const)})
+                i = D.half(info, dd['script'])
+                name, team = D.halves(info)[i], team[i:i + 1]
+                p['trainer-name'] = name
+                p.update(D.props(info, i, base, D.pairs(self.scripts, self.trainers)[const, i]))
+            o = obj(nxt(), uniq(base + camel(name.replace(' ', '_'))), 'trainer', x, y, p)
+            o['properties'].insert(-1, {'name': 'trainer-pokemon', 'type': 'list', 'value': team})
             if self.trainers.items(const):
                 o['properties'].insert(-1, {'name': 'trainer-items', 'type': 'list', 'value': self.trainers.items(const)})
             o['properties'][:-1] = sorted(o['properties'][:-1], key=lambda q: q['name'])
+            if const in self.rematches:
+                intro = R.intros(self.scripts).get((const, dd['script']))
+                R.put(o, R.props(const, self.rematches, intro, self.trainers, i))
             return o
         if e.kind == 'npc':
             if not dd.get('text'):
@@ -1131,6 +1160,7 @@ def main():
     cats = {k: Catalogue(m, extra) for k, m in masters.items()}
     ids = {k: next_id_fn(m) for k, m in masters.items()}
     out_id = next_id_fn(outdoor_master)
+    texts = E.Scripts(d.root).text
 
     # A location made by an earlier run stays where it is, if its size is unchanged: hand-made
     # objects (trainers, NPCs, signs) are placed inside generated locations and don't move
@@ -1168,6 +1198,7 @@ def main():
                 print(f'  {name} moved: hand-made objects left at its old place, move them by hand: '
                       f'{", ".join(left)}')
 
+    falls_down, fall_lands = P.falls(d, names)
     unresolved = []
     kept = set()
     for n in names:
@@ -1195,6 +1226,10 @@ def main():
         warps = fm.json.get('warp_events', [])
         warp_tiles = {(w['x'], w['y']) for w in warps}
         for i, w in enumerate(warps):
+            if (n, i) in fall_lands:  # only where a fall ends: no way back up
+                inter.append(obj(nxt(), f'{loc}W{i}', 'warpLocation', ox + w['x'], oy + w['y'],
+                                 {**({'surf': True} if fall_lands[(n, i)] else {}), 'warp-dir': 'down'}))
+                continue
             ax, ay, face = arrival(fm, w['x'], w['y'], warp_tiles)
             inter.append(obj(nxt(), f'{loc}W{i}', 'warpLocation', ox + ax, oy + ay, {'warp-dir': face}))
             dest, did = w['dest_map'], str(w['dest_warp_id'])
@@ -1221,19 +1256,22 @@ def main():
                     out_name = f'{loc}W{i}Out'
                     objs = layer(outdoor_master, 'interactions')['objects']
                     objs.append(obj(out_id(), out_name, 'warpLocation', off[0] + bx, off[1] + by,
-                                    {'warp-dir': bface}))
+                                    {**({'cycling_road': True} if out_name in Y.ROAD_SIDE else {}),
+                                     'warp-dir': bface}))
                     # Every outdoor tile of that door (FRLG doors on docks and
-                    # gate edges are 2-3 warps wide) leads in here.
-                    door_tiles = [(q['x'], q['y']) for q in ow if q['dest_map'] == door['dest_map']
+                    # gate edges are 2-3 warps wide) leads in here, to the exit its own
+                    # event names: the middle of a mat 3 wide, not this first one (W{i}).
+                    door_tiles = [(q['x'], q['y'], q['dest_warp_id']) for q in ow if q['dest_map'] == door['dest_map']
                                   and abs(q['x'] - door['x']) + abs(q['y'] - door['y']) <= 2]
-                    for n_, (qx, qy) in enumerate(door_tiles):
+                    for n_, (qx, qy, qid) in enumerate(door_tiles):
                         tx, ty = off[0] + qx, off[1] + qy
                         hit = next((o for o in objs if o.get('type') == 'warp'
                                     and o['x'] <= tx * TS < o['x'] + max(o['width'], TS)
                                     and o['y'] <= ty * TS < o['y'] + max(o['height'], TS)), None)
                         if hit is None:
                             objs.append(obj(out_id(), f'{loc}W{i}Door' + (str(n_) if n_ else ''), 'warp', tx, ty,
-                                            {'warp': 'Kanto' + loc, 'warp-location': f'{loc}W{i}'}))
+                                            {'warp': 'Kanto' + loc, 'warp-location': f'{loc}W{qid}',
+                                             **W.door_props(outdoor_master, tx, ty)}))
                         elif not is_gen(hit):
                             hp = props_of(hit)
                             kept.add(f'{oname} door ({tx},{ty}) keeps existing warp {hit["name"]!r} → '
@@ -1244,7 +1282,28 @@ def main():
             else:
                 p = {}
                 unresolved.append(f'{loc} W{i} → {dest} #{did} (no target, wire by hand)')
-            inter.append(obj(nxt(), f'{loc}Warp{i}', 'warp', ox + w['x'], oy + w['y'], p))
+            if (n, i) in falls_down:
+                p['fall'] = True
+            p.update(W.props(d, fm, i))
+            o = obj(nxt(), f'{loc}Warp{i}', 'warp', ox + w['x'], oy + w['y'], p)
+            if G.warp_only_if(n, i):
+                o['properties'].append({'name': 'only_if', 'propertytype': 'only-if', 'type': 'class', 'value': G.warp_only_if(n, i)})
+            inter.append(o)
+
+        for name, otype, x, y, w, h, p in P.objects(d, n, fm) + Z.objects(n, fm) + Y.objects(n, fm, texts) \
+                + G.objects(n, fm, texts) + X.objects(n, fm, texts):
+            only_if = p.pop('only_if', None)
+            o = obj(nxt(), name, otype, ox + x, oy + y, p, w, h)
+            if only_if:
+                o['properties'].append({'name': 'only_if', 'propertytype': 'only-if', 'type': 'class', 'value': only_if})
+            inter.append(o)
+        if n in P.SWITCHES:
+            for _, (x, y), _ in P.SWITCHES[n]:
+                for j, gid in enumerate(P.barrier_gids(cat, fm.pair)):
+                    layer(m, 'ground')['data'][(oy + fm.pad[1] + y + j) * m['width'] + ox + fm.pad[0] + x] = gid
+
+        for x, y, gid in G.cover(n, cat, fm):
+            layer(m, 'ground')['data'][(oy + y) * m['width'] + ox + x] = gid
 
         seen = collections.Counter()
         def uniq(base):
@@ -1254,12 +1313,16 @@ def main():
             if o.get('graphics_id') == 'OBJ_EVENT_GFX_ITEM_BALL':
                 it = d.item_ball_item(o.get('script', ''))
                 if it:
-                    inter.append(obj(nxt(), uniq(loc + camel(it[5:])), 'item', ox + o['x'], oy + o['y'],
-                                     {'item': E.item_id(it)}))
+                    o = obj(nxt(), uniq(loc + camel(it[5:])), 'item', ox + o['x'], oy + o['y'], {'item': E.item_id(it)})
+                    if X.item_only_if(o['name']):
+                        o['properties'].append({'name': 'only_if', 'propertytype': 'only-if', 'type': 'class',
+                                                'value': X.item_only_if(o['name'])})
+                    inter.append(o)
         for b in fm.json.get('bg_events', []):
             if b.get('type') == 'hidden_item':
-                inter.append(obj(nxt(), uniq(loc + 'Hidden' + camel(b['item'][5:])), 'item',
-                                 ox + b['x'], oy + b['y'], {'hidden': True, 'item': E.item_id(b['item'])}))
+                it = A.hidden_item(b)
+                inter.append(obj(nxt(), uniq(loc + 'Hidden' + ('Coins' if it == 'coins' else camel(b['item'][5:]))), 'item',
+                                 ox + b['x'], oy + b['y'], A.hidden_props(b, it)))
 
         settings = {
             'can_bike': bool(fm.json.get('allow_cycling')),
@@ -1267,6 +1330,8 @@ def main():
             'can_run': bool(fm.json.get('allow_running')),
             'can_see': not fm.json.get('requires_flash'),
         }
+        if n in X.HAUNTED:
+            settings['ghosts'] = True
         entry = wild.get(fm.const)
         if entry:
             has_grass = any(fm.behavior(x, y) == F.MB_TALL_GRASS for y in range(fm.h) for x in range(fm.w))
@@ -1294,6 +1359,12 @@ def main():
         lo['properties'].insert(0, {'name': 'map-settings', 'propertytype': 'map-settings',
                                     'type': 'class', 'value': settings})
         layer(m, 'maps')['objects'].append(lo)
+
+    for n in Y.SLOPES:
+        off = outdoor.offset(n)
+        for name, otype, x, y, w, h, p in Y.slopes(n, d.load_map(n)):
+            layer(outdoor_master, 'interactions')['objects'].append(
+                obj(out_id(), name, otype, off[0] + x, off[1] + y, p, w, h))
 
     ev = Events(d, extra)
     for n in names:

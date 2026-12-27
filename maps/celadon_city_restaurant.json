@@ -1250,6 +1250,157 @@
           "width": 32,
           "x": 96,
           "y": 224
+        },
+        {
+          "height": 32,
+          "id": 11,
+          "name": "CeladonCityRestaurantBaldingMan",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "down"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "gentleman"
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_flag",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_flag",
+                    "else": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "Go ahead! Laugh!\nI'm flat-out busted!\n\nNo more slots for me!\nI'm going straight!\n\nHere!\nI won't be needing this anymore!"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-give_item",
+                        "type": "class",
+                        "value": {
+                          "cmd": "give_item",
+                          "item": "coin_case"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "{player} received a COIN CASE\nfrom the man."
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-set_flag",
+                        "type": "class",
+                        "value": {
+                          "cmd": "set_flag",
+                          "key": "got_coin_case",
+                          "value": true
+                        }
+                      }
+                    ],
+                    "key": "got_coin_case",
+                    "then": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "I always thought I was going to\nwin it back\u2026"
+                        }
+                      }
+                    ],
+                    "value": "true"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 32,
+          "y": 64
+        },
+        {
+          "height": 64,
+          "id": 12,
+          "name": "CeladonCityRestaurantCounter1",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "counter",
+          "visible": true,
+          "width": 32,
+          "x": 320,
+          "y": 64
+        },
+        {
+          "height": 96,
+          "id": 13,
+          "name": "CeladonCityRestaurantCounter2",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "counter",
+          "visible": true,
+          "width": 32,
+          "x": 320,
+          "y": 160
+        },
+        {
+          "height": 32,
+          "id": 14,
+          "name": "CeladonCityRestaurantCounter3",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "counter",
+          "visible": true,
+          "width": 128,
+          "x": 352,
+          "y": 256
         }
       ]
     },
@@ -1303,7 +1454,7 @@
   "infinite": false,
   "compressionlevel": -1,
   "nextlayerid": 9,
-  "nextobjectid": 11,
+  "nextobjectid": 15,
   "properties": [
     {
       "name": "frlg-gen",
@@ -1315,6 +1466,7 @@
       "propertytype": "map-settings",
       "type": "class",
       "value": {
+        "bgm": "celadon",
         "can_bike": false,
         "can_escape": false,
         "can_run": false,

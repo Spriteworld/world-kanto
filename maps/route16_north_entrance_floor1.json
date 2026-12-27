@@ -1537,6 +1537,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "Route16NorthEntranceF2W0"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "stairs_up_right"
             }
           ],
           "rotation": 0,
@@ -1623,6 +1628,539 @@
           "width": 32,
           "x": 224,
           "y": 128
+        },
+        {
+          "height": 32,
+          "id": 13,
+          "name": "Route16NorthEntranceF1NeedBike1",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "eq",
+                "key": "has_item:bicycle",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "false"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-text",
+                  "type": "class",
+                  "value": {
+                    "cmd": "text",
+                    "text": "Excuse me!\nWait up, please!"
+                  }
+                },
+                {
+                  "propertytype": "cmd-look-npc",
+                  "type": "class",
+                  "value": {
+                    "cmd": "look",
+                    "direction": "up",
+                    "target": "player"
+                  }
+                },
+                {
+                  "propertytype": "cmd-wait",
+                  "type": "class",
+                  "value": {
+                    "cmd": "wait",
+                    "duration": 333
+                  }
+                },
+                {
+                  "propertytype": "cmd-text",
+                  "type": "class",
+                  "value": {
+                    "cmd": "text",
+                    "text": "No pedestrians are allowed on\nCYCLING ROAD!"
+                  }
+                },
+                {
+                  "propertytype": "cmd-move_player",
+                  "type": "class",
+                  "value": {
+                    "cmd": "move_player",
+                    "x": 7,
+                    "y": 10
+                  }
+                }
+              ]
+            },
+            {
+              "name": "trigger",
+              "type": "string",
+              "value": "enter"
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
+          "visible": true,
+          "width": 32,
+          "x": 192,
+          "y": 320
+        },
+        {
+          "height": 32,
+          "id": 14,
+          "name": "Route16NorthEntranceF1NeedBike2",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "eq",
+                "key": "has_item:bicycle",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "false"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-text",
+                  "type": "class",
+                  "value": {
+                    "cmd": "text",
+                    "text": "Excuse me!\nWait up, please!"
+                  }
+                },
+                {
+                  "propertytype": "cmd-look-npc",
+                  "type": "class",
+                  "value": {
+                    "cmd": "look",
+                    "direction": "up",
+                    "target": "player"
+                  }
+                },
+                {
+                  "propertytype": "cmd-wait",
+                  "type": "class",
+                  "value": {
+                    "cmd": "wait",
+                    "duration": 333
+                  }
+                },
+                {
+                  "propertytype": "cmd-move_player",
+                  "type": "class",
+                  "value": {
+                    "cmd": "move_player",
+                    "x": 6,
+                    "y": 10
+                  }
+                },
+                {
+                  "propertytype": "cmd-text",
+                  "type": "class",
+                  "value": {
+                    "cmd": "text",
+                    "text": "No pedestrians are allowed on\nCYCLING ROAD!"
+                  }
+                },
+                {
+                  "propertytype": "cmd-move_player",
+                  "type": "class",
+                  "value": {
+                    "cmd": "move_player",
+                    "x": 7,
+                    "y": 10
+                  }
+                }
+              ]
+            },
+            {
+              "name": "trigger",
+              "type": "string",
+              "value": "enter"
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
+          "visible": true,
+          "width": 32,
+          "x": 192,
+          "y": 352
+        },
+        {
+          "height": 32,
+          "id": 15,
+          "name": "Route16NorthEntranceF1NeedBike3",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "eq",
+                "key": "has_item:bicycle",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "false"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-text",
+                  "type": "class",
+                  "value": {
+                    "cmd": "text",
+                    "text": "Excuse me!\nWait up, please!"
+                  }
+                },
+                {
+                  "propertytype": "cmd-look-npc",
+                  "type": "class",
+                  "value": {
+                    "cmd": "look",
+                    "direction": "up",
+                    "target": "player"
+                  }
+                },
+                {
+                  "propertytype": "cmd-wait",
+                  "type": "class",
+                  "value": {
+                    "cmd": "wait",
+                    "duration": 333
+                  }
+                },
+                {
+                  "propertytype": "cmd-move_player",
+                  "type": "class",
+                  "value": {
+                    "cmd": "move_player",
+                    "x": 6,
+                    "y": 10
+                  }
+                },
+                {
+                  "propertytype": "cmd-text",
+                  "type": "class",
+                  "value": {
+                    "cmd": "text",
+                    "text": "No pedestrians are allowed on\nCYCLING ROAD!"
+                  }
+                },
+                {
+                  "propertytype": "cmd-move_player",
+                  "type": "class",
+                  "value": {
+                    "cmd": "move_player",
+                    "x": 7,
+                    "y": 10
+                  }
+                }
+              ]
+            },
+            {
+              "name": "trigger",
+              "type": "string",
+              "value": "enter"
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
+          "visible": true,
+          "width": 32,
+          "x": 192,
+          "y": 384
+        },
+        {
+          "height": 32,
+          "id": 16,
+          "name": "Route16NorthEntranceF1NeedBike4",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "eq",
+                "key": "has_item:bicycle",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "false"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-text",
+                  "type": "class",
+                  "value": {
+                    "cmd": "text",
+                    "text": "Excuse me!\nWait up, please!"
+                  }
+                },
+                {
+                  "propertytype": "cmd-look-npc",
+                  "type": "class",
+                  "value": {
+                    "cmd": "look",
+                    "direction": "up",
+                    "target": "player"
+                  }
+                },
+                {
+                  "propertytype": "cmd-wait",
+                  "type": "class",
+                  "value": {
+                    "cmd": "wait",
+                    "duration": 333
+                  }
+                },
+                {
+                  "propertytype": "cmd-move_player",
+                  "type": "class",
+                  "value": {
+                    "cmd": "move_player",
+                    "x": 6,
+                    "y": 10
+                  }
+                },
+                {
+                  "propertytype": "cmd-text",
+                  "type": "class",
+                  "value": {
+                    "cmd": "text",
+                    "text": "No pedestrians are allowed on\nCYCLING ROAD!"
+                  }
+                },
+                {
+                  "propertytype": "cmd-move_player",
+                  "type": "class",
+                  "value": {
+                    "cmd": "move_player",
+                    "x": 7,
+                    "y": 10
+                  }
+                }
+              ]
+            },
+            {
+              "name": "trigger",
+              "type": "string",
+              "value": "enter"
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
+          "visible": true,
+          "width": 32,
+          "x": 192,
+          "y": 416
+        },
+        {
+          "height": 32,
+          "id": 17,
+          "name": "Route16NorthEntranceF1NeedBike5",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "eq",
+                "key": "has_item:bicycle",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "false"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-text",
+                  "type": "class",
+                  "value": {
+                    "cmd": "text",
+                    "text": "Excuse me!\nWait up, please!"
+                  }
+                },
+                {
+                  "propertytype": "cmd-look-npc",
+                  "type": "class",
+                  "value": {
+                    "cmd": "look",
+                    "direction": "up",
+                    "target": "player"
+                  }
+                },
+                {
+                  "propertytype": "cmd-wait",
+                  "type": "class",
+                  "value": {
+                    "cmd": "wait",
+                    "duration": 333
+                  }
+                },
+                {
+                  "propertytype": "cmd-move_player",
+                  "type": "class",
+                  "value": {
+                    "cmd": "move_player",
+                    "x": 6,
+                    "y": 10
+                  }
+                },
+                {
+                  "propertytype": "cmd-text",
+                  "type": "class",
+                  "value": {
+                    "cmd": "text",
+                    "text": "No pedestrians are allowed on\nCYCLING ROAD!"
+                  }
+                },
+                {
+                  "propertytype": "cmd-move_player",
+                  "type": "class",
+                  "value": {
+                    "cmd": "move_player",
+                    "x": 7,
+                    "y": 10
+                  }
+                }
+              ]
+            },
+            {
+              "name": "trigger",
+              "type": "string",
+              "value": "enter"
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
+          "visible": true,
+          "width": 32,
+          "x": 192,
+          "y": 448
+        },
+        {
+          "height": 32,
+          "id": 18,
+          "name": "Route16NorthEntranceF1Counter1",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "counter",
+          "visible": true,
+          "width": 288,
+          "x": 64,
+          "y": 288
+        },
+        {
+          "height": 32,
+          "id": 19,
+          "name": "Route16NorthEntranceF1Counter2",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "counter",
+          "visible": true,
+          "width": 160,
+          "x": 64,
+          "y": 480
+        },
+        {
+          "height": 64,
+          "id": 20,
+          "name": "Route16NorthEntranceF1Counter3",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "counter",
+          "visible": true,
+          "width": 32,
+          "x": 224,
+          "y": 512
         }
       ]
     },
@@ -1676,7 +2214,7 @@
   "infinite": false,
   "compressionlevel": -1,
   "nextlayerid": 9,
-  "nextobjectid": 13,
+  "nextobjectid": 21,
   "properties": [
     {
       "name": "frlg-gen",
@@ -1688,6 +2226,7 @@
       "propertytype": "map-settings",
       "type": "class",
       "value": {
+        "bgm": "pewter",
         "can_bike": true,
         "can_escape": false,
         "can_run": true,

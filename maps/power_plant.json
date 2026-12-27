@@ -10498,6 +10498,15 @@
               "type": "list",
               "value": [
                 {
+                  "propertytype": "cmd-cry",
+                  "type": "class",
+                  "value": {
+                    "cmd": "cry",
+                    "mode": "encounter",
+                    "species": "electrode"
+                  }
+                },
+                {
                   "propertytype": "cmd-start_battle",
                   "type": "class",
                   "value": {
@@ -10593,6 +10602,15 @@
               "name": "script",
               "type": "list",
               "value": [
+                {
+                  "propertytype": "cmd-cry",
+                  "type": "class",
+                  "value": {
+                    "cmd": "cry",
+                    "mode": "encounter",
+                    "species": "electrode"
+                  }
+                },
                 {
                   "propertytype": "cmd-start_battle",
                   "type": "class",
@@ -10714,6 +10732,7 @@
       "propertytype": "map-settings",
       "type": "class",
       "value": {
+        "bgm": "poke_mansion",
         "can_bike": false,
         "can_escape": true,
         "can_run": true,

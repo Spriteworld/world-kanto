@@ -1,0 +1,80 @@
+[
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "else": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "CAPTAIN: Ooargh…\nI feel hideous…\nUrrp! Seasick…"
+          }
+        },
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "{player} rubbed the CAPTAIN's\nback!\n\nRub-rub…\nRub-rub…"
+          }
+        },
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "CAPTAIN: Whew! Thank you!\nI'm feeling much better now.\n\nYou want to see my hidden CUT\ntechnique?\n\nI could show you my prized CUT\ntechnique if I weren't so ill…\n\nI know! You can have this!\nThis HIDDEN MACHINE!\n\nTeach CUT to your POK{e}MON, and\nyou can see it CUT anytime!"
+          }
+        },
+        {
+          "propertytype": "cmd-give_item",
+          "type": "class",
+          "value": {
+            "cmd": "give_item",
+            "item": "hm01_cut"
+          }
+        },
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "{player} obtained HM01\nfrom the CAPTAIN!"
+          }
+        },
+        {
+          "propertytype": "cmd-set_flag",
+          "type": "class",
+          "value": {
+            "cmd": "set_flag",
+            "key": "has_cut",
+            "value": true
+          }
+        },
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "Using CUT, you can chop down\nsmall trees.\n\nWhy not try it with the trees\naround VERMILION CITY?"
+          }
+        }
+      ],
+      "key": "has_cut",
+      "then": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "CAPTAIN: …Whew!\n\nNow that I'm not sick anymore,\nI guess it's time.\n\nThe S.S. ANNE will set sail soon!\n\nFarewell, until our return to\nVERMILION CITY!"
+          }
+        }
+      ],
+      "value": "true"
+    }
+  }
+]

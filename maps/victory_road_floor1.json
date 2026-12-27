@@ -18,7 +18,7 @@
       "source": "../tilesets/kanto_outside.json"
     },
     {
-      "firstgid": 1637,
+      "firstgid": 1636,
       "source": "../tilesets/kanto_dungeons.json"
     }
   ],
@@ -10478,6 +10478,7 @@
         0,
         0,
         0,
+        2992,
         0,
         0,
         0,
@@ -10565,8 +10566,7 @@
         0,
         0,
         0,
-        0,
-        0,
+        2993,
         0,
         0,
         0,
@@ -20362,6 +20362,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "boy"
+            },
+            {
               "name": "facing-direction",
               "type": "string",
               "value": "down"
@@ -20490,6 +20495,11 @@
           "name": "VictoryRoadF1Naomi",
           "opacity": 1,
           "properties": [
+            {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "boy"
+            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -20824,6 +20834,111 @@
           "width": 32,
           "x": 1152,
           "y": 416
+        },
+        {
+          "height": 32,
+          "id": 11,
+          "name": "VictoryRoadF1Boulder1",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "strengthBoulder",
+          "visible": true,
+          "width": 32,
+          "x": 864,
+          "y": 960
+        },
+        {
+          "height": 32,
+          "id": 12,
+          "name": "VictoryRoadF1Boulder2",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "strengthBoulder",
+          "visible": true,
+          "width": 32,
+          "x": 768,
+          "y": 768
+        },
+        {
+          "height": 32,
+          "id": 13,
+          "name": "VictoryRoadF1Boulder3",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "strengthBoulder",
+          "visible": true,
+          "width": 32,
+          "x": 1152,
+          "y": 480
+        },
+        {
+          "height": 32,
+          "id": 14,
+          "name": "VictoryRoadF1Switch1",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "flag",
+              "type": "string",
+              "value": "victory_road_1f_switch"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "boulderSwitch",
+          "visible": true,
+          "width": 32,
+          "x": 1280,
+          "y": 896
+        },
+        {
+          "height": 64,
+          "id": 15,
+          "name": "VictoryRoadF1Barrier1",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "flag",
+              "type": "string",
+              "value": "victory_road_1f_switch"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "rockBarrier",
+          "visible": true,
+          "width": 32,
+          "x": 1024,
+          "y": 832
         }
       ]
     }
@@ -20831,7 +20946,7 @@
   "infinite": false,
   "compressionlevel": -1,
   "nextlayerid": 7,
-  "nextobjectid": 11,
+  "nextobjectid": 16,
   "properties": [
     {
       "name": "frlg-gen",
@@ -20843,6 +20958,7 @@
       "propertytype": "map-settings",
       "type": "class",
       "value": {
+        "bgm": "mt_moon",
         "can_bike": true,
         "can_escape": true,
         "can_run": true,
@@ -20939,7 +21055,8 @@
             }
           }
         ],
-        "isCave": true
+        "isCave": true,
+        "keep_bgm": true
       }
     }
   ]

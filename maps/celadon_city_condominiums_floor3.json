@@ -1655,6 +1655,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "CeladonCityCondominiumsF2W1"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "stairs_down_left"
             }
           ],
           "rotation": 0,
@@ -1708,6 +1713,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "CeladonCityCondominiumsRoofW0"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "stairs_up_right"
             }
           ],
           "rotation": 0,
@@ -1761,6 +1771,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "CeladonCityCondominiumsRoofW1"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "stairs_up_right"
             }
           ],
           "rotation": 0,
@@ -1814,6 +1829,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "CeladonCityCondominiumsF2W2"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "stairs_down_left"
             }
           ],
           "rotation": 0,
@@ -1940,6 +1960,11 @@
               "name": "text",
               "type": "string",
               "value": "GAME FREAK Development Room"
+            },
+            {
+              "name": "walk-into",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -1959,6 +1984,11 @@
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "player-facing",
+              "type": "string",
+              "value": "up"
             },
             {
               "name": "text",
@@ -1985,6 +2015,11 @@
               "value": true
             },
             {
+              "name": "player-facing",
+              "type": "string",
+              "value": "up"
+            },
+            {
               "name": "text",
               "type": "string",
               "value": "Someone's playing a game instead of\nworking!"
@@ -2007,6 +2042,11 @@
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "player-facing",
+              "type": "string",
+              "value": "up"
             },
             {
               "name": "text",
@@ -2036,6 +2076,11 @@
               "name": "text",
               "type": "string",
               "value": "GAME FREAK Development Room"
+            },
+            {
+              "name": "walk-into",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -2055,6 +2100,11 @@
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "player-facing",
+              "type": "string",
+              "value": "up"
             },
             {
               "name": "text",
@@ -2081,6 +2131,11 @@
               "value": true
             },
             {
+              "name": "player-facing",
+              "type": "string",
+              "value": "up"
+            },
+            {
               "name": "text",
               "type": "string",
               "value": "It's the game program! Messing with\nit could bug out the game!"
@@ -2103,6 +2158,11 @@
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "player-facing",
+              "type": "string",
+              "value": "up"
             },
             {
               "name": "text",
@@ -2181,6 +2241,7 @@
       "propertytype": "map-settings",
       "type": "class",
       "value": {
+        "bgm": "celadon",
         "can_bike": false,
         "can_escape": false,
         "can_run": false,

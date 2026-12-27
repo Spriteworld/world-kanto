@@ -1,8 +1,11 @@
 import { GameMap, Tile } from '@Objects';
-import { lazyLoadBgm } from '@Utilities/AudioManager.js';
+import { pointInPolygon } from '@Objects/interactables/encounter.js';
 import { placeName } from '@Utilities/placeName.js';
 import { MAP_REGISTRY, WORLD_MAP_KEYS, TILESET_JSON_REGISTRY } from '@/worlds/registry.js';
 import { gameState } from '@Data/gameState.js';
+import store from '@/store/index.js';
+import boulderReset from '../boulderReset.js';
+import flyPoints from '../flyPoints.js';
 import KantoMap from '../master/maps/kanto.json';
 import kantoWorldRaw from '../maps/kanto.world?raw';
 import kantoOutsideJson from '../tilesets/kanto_outside.json';
@@ -29,6 +32,7 @@ const WORLD_SCENE_KEYS = new Set(Object.values(WORLD_MAP_KEYS));
 export default class KantoWorld extends GameMap {
   constructor() {
     super({ mapName: 'KantoWorld', map: null });
+    this.zoneMusic = true;  // the player's zone has the music, once it's known
   }
 
   preload() {
@@ -43,6 +47,7 @@ export default class KantoWorld extends GameMap {
   }
 
   create() {
+    store.commit('game/PATCH_FLAGS', boulderReset(store.state.game.gameFlags));
     this.loadMap();
     this._initLocationZones();
     this.createCharacters();
@@ -69,7 +74,7 @@ export default class KantoWorld extends GameMap {
   }
 
   /**
-   * Build location zone rectangles (in merged-world tile space) from the
+   * Build location zones (in merged-world tile space) from the
    * "maps" objectgroup in kanto.json.  Called once in create().
    */
   _initLocationZones() {
@@ -83,16 +88,19 @@ export default class KantoWorld extends GameMap {
       return {
         name: obj.name,
         bgm:  mapSettings?.bgm ?? null,
+        keepBgm: mapSettings?.keep_bgm ?? false,
         weather: mapSettings?.weather_type ?? 'none',
         // Convert kanto.json pixel origin → merged-world tile coords.
         x: (obj.x - KANTO_OFFSET_X - minX) / Tile.WIDTH,
         y: (obj.y - KANTO_OFFSET_Y - minY) / Tile.HEIGHT,
         w: obj.width  / Tile.WIDTH,
         h: obj.height / Tile.HEIGHT,
+        // An L-shaped location (Routes 10 and 19): its points from x, y, in tiles. Tiled gives it no width or height.
+        polygon: obj.polygon?.map(p => ({ x: p.x / Tile.WIDTH, y: p.y / Tile.HEIGHT })) ?? null,
       };
     });
     this._currentLocation    = null;
-    this._currentBgmKey      = null;
+    this._bgmZone            = null;
     this._weatherChecked     = false;
   }
 
@@ -126,7 +134,8 @@ export default class KantoWorld extends GameMap {
    * @param {{x:number, y:number}} tilePos
    */
   _checkLocation(tilePos) {
-    const zone = this._locationZones.find(z =>
+    const zone = this._locationZones.find(z => z.polygon ?
+      pointInPolygon(tilePos.x + 0.5 - z.x, tilePos.y + 0.5 - z.y, z.polygon) :
       tilePos.x >= z.x && tilePos.x < z.x + z.w &&
       tilePos.y >= z.y && tilePos.y < z.y + z.h
     );
@@ -137,18 +146,23 @@ export default class KantoWorld extends GameMap {
     if (!name) return;
 
     this.game.events.emit('toast', placeName(name));
+
+    // A town, or a route under the Fly to Routes rule, can be flown to from the first visit on.
+    const flag = flyPoints.find(p => p.zone === name)?.flag;
+    if (flag && !store.state.game.gameFlags[flag]) store.commit('game/PATCH_FLAGS', { [flag]: true });
   }
 
   /**
-   * If the current location zone has a BGM key that differs from the one
-   * already playing, start loading and playing it.
+   * Entering another zone with music of its own changes the map's music, which plays unless it is already on
+   * (GameMap.playMapMusic).
    */
   _checkForBGM() {
     const zone   = this._locationZones.find(z => z.name === this._currentLocation);
     const bgmKey = zone?.bgm ?? null;
-    if (!bgmKey || bgmKey === this._currentBgmKey) return;
-    this._currentBgmKey = bgmKey;
-    lazyLoadBgm(this, bgmKey);
+    if (!bgmKey || zone.name === this._bgmZone) return;
+    this._bgmZone = zone.name;
+    this._mapBgm = { ...this._mapBgm, own: bgmKey, keep: zone.keepBgm };
+    this.playMapMusic();
   }
 
   /**

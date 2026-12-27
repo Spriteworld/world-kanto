@@ -7841,6 +7841,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "boy"
+            },
+            {
               "name": "facing-direction",
               "type": "string",
               "value": "left"
@@ -7871,6 +7876,11 @@
               "value": "I did my best. I have no regrets!"
             },
             {
+              "name": "text-rematch-intro",
+              "type": "string",
+              "value": "Okay!\nI'll stomp you!"
+            },
+            {
               "name": "trainer-name",
               "type": "string",
               "value": "Ethan"
@@ -7888,6 +7898,11 @@
                   }
                 }
               ]
+            },
+            {
+              "name": "vs-seeker",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -7904,6 +7919,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "girl"
+            },
+            {
               "name": "facing-direction",
               "type": "string",
               "value": "right"
@@ -7912,6 +7932,69 @@
               "name": "overworld-texture",
               "type": "string",
               "value": "lass"
+            },
+            {
+              "name": "rematch-teams",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "rematch-team",
+                  "type": "class",
+                  "value": {
+                    "pokemon": [
+                      {
+                        "propertytype": "trainer-pokemon",
+                        "type": "class",
+                        "value": {
+                          "level": 20,
+                          "species": "pidgey"
+                        }
+                      },
+                      {
+                        "propertytype": "trainer-pokemon",
+                        "type": "class",
+                        "value": {
+                          "level": 20,
+                          "species": "nidoran_f"
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "propertytype": "rematch-team",
+                  "type": "class",
+                  "value": {
+                    "only_if": {
+                      "key": "visited_fuchsia",
+                      "value": [
+                        {
+                          "type": "string",
+                          "value": "true"
+                        }
+                      ]
+                    },
+                    "pokemon": [
+                      {
+                        "propertytype": "trainer-pokemon",
+                        "type": "class",
+                        "value": {
+                          "level": 28,
+                          "species": "pidgeotto"
+                        }
+                      },
+                      {
+                        "propertytype": "trainer-pokemon",
+                        "type": "class",
+                        "value": {
+                          "level": 28,
+                          "species": "nidorina"
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
             },
             {
               "name": "seen-radius",
@@ -7932,6 +8015,11 @@
               "name": "text-post-defeat",
               "type": "string",
               "value": "I did my best, so I've no regrets!"
+            },
+            {
+              "name": "text-rematch-intro",
+              "type": "string",
+              "value": "You always look so busy\u2026\nAren't you getting tired?"
             },
             {
               "name": "trainer-name",
@@ -7959,6 +8047,11 @@
                   }
                 }
               ]
+            },
+            {
+              "name": "vs-seeker",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -7975,6 +8068,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "boy"
+            },
+            {
               "name": "facing-direction",
               "type": "string",
               "value": "left"
@@ -7983,6 +8081,126 @@
               "name": "overworld-texture",
               "type": "string",
               "value": "youngster"
+            },
+            {
+              "name": "rematch-teams",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "rematch-team",
+                  "type": "class",
+                  "value": {
+                    "pokemon": [
+                      {
+                        "propertytype": "trainer-pokemon",
+                        "type": "class",
+                        "value": {
+                          "level": 19,
+                          "species": "raticate"
+                        }
+                      },
+                      {
+                        "propertytype": "trainer-pokemon",
+                        "type": "class",
+                        "value": {
+                          "level": 19,
+                          "species": "ekans"
+                        }
+                      },
+                      {
+                        "propertytype": "trainer-pokemon",
+                        "type": "class",
+                        "value": {
+                          "level": 19,
+                          "species": "zubat"
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "propertytype": "rematch-team",
+                  "type": "class",
+                  "value": {
+                    "only_if": {
+                      "key": "visited_fuchsia",
+                      "value": [
+                        {
+                          "type": "string",
+                          "value": "true"
+                        }
+                      ]
+                    },
+                    "pokemon": [
+                      {
+                        "propertytype": "trainer-pokemon",
+                        "type": "class",
+                        "value": {
+                          "level": 27,
+                          "species": "raticate"
+                        }
+                      },
+                      {
+                        "propertytype": "trainer-pokemon",
+                        "type": "class",
+                        "value": {
+                          "level": 27,
+                          "species": "ekans"
+                        }
+                      },
+                      {
+                        "propertytype": "trainer-pokemon",
+                        "type": "class",
+                        "value": {
+                          "level": 27,
+                          "species": "golbat"
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "propertytype": "rematch-team",
+                  "type": "class",
+                  "value": {
+                    "only_if": {
+                      "key": "defeated_rival_champion",
+                      "value": [
+                        {
+                          "type": "string",
+                          "value": "true"
+                        }
+                      ]
+                    },
+                    "pokemon": [
+                      {
+                        "propertytype": "trainer-pokemon",
+                        "type": "class",
+                        "value": {
+                          "level": 52,
+                          "species": "raticate"
+                        }
+                      },
+                      {
+                        "propertytype": "trainer-pokemon",
+                        "type": "class",
+                        "value": {
+                          "level": 52,
+                          "species": "arbok"
+                        }
+                      },
+                      {
+                        "propertytype": "trainer-pokemon",
+                        "type": "class",
+                        "value": {
+                          "level": 52,
+                          "species": "golbat"
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
             },
             {
               "name": "seen-radius",
@@ -8003,6 +8221,11 @@
               "name": "text-post-defeat",
               "type": "string",
               "value": "I did my best. I have no regrets!"
+            },
+            {
+              "name": "text-rematch-intro",
+              "type": "string",
+              "value": "You really must love coming to\nNUGGET BRIDGE."
             },
             {
               "name": "trainer-name",
@@ -8030,6 +8253,11 @@
                   }
                 }
               ]
+            },
+            {
+              "name": "vs-seeker",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -8045,6 +8273,11 @@
           "name": "Route24Ali",
           "opacity": 1,
           "properties": [
+            {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "girl"
+            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -8074,6 +8307,11 @@
               "name": "text-post-defeat",
               "type": "string",
               "value": "I did my best. I have no regrets!"
+            },
+            {
+              "name": "text-rematch-intro",
+              "type": "string",
+              "value": "The time we battled\u2026\n\nEven though I was the second in\nline, I was the best, wasn't I?"
             },
             {
               "name": "trainer-name",
@@ -8109,6 +8347,11 @@
                   }
                 }
               ]
+            },
+            {
+              "name": "vs-seeker",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -8124,6 +8367,11 @@
           "name": "Route24Cale",
           "opacity": 1,
           "properties": [
+            {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "boy"
+            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -8153,6 +8401,11 @@
               "name": "text-post-defeat",
               "type": "string",
               "value": "I did my best. I have no regrets!"
+            },
+            {
+              "name": "text-rematch-intro",
+              "type": "string",
+              "value": "People call this the NUGGET\nBRIDGE!\n\nYou've already beaten us, so you're\nnot allowed to take the challenge\u2026\n\n\u2026But, you're welcome to battle with\nus again."
             },
             {
               "name": "trainer-name",
@@ -8196,6 +8449,11 @@
                   }
                 }
               ]
+            },
+            {
+              "name": "vs-seeker",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -8211,6 +8469,11 @@
           "name": "Route24Shane",
           "opacity": 1,
           "properties": [
+            {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "boy"
+            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -8242,6 +8505,11 @@
               "value": "I hid because the people on the\nbridge frightened me."
             },
             {
+              "name": "text-rematch-intro",
+              "type": "string",
+              "value": "I saw your feat from the grass!"
+            },
+            {
               "name": "trainer-name",
               "type": "string",
               "value": "Shane"
@@ -8267,6 +8535,11 @@
                   }
                 }
               ]
+            },
+            {
+              "name": "vs-seeker",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -8405,6 +8678,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "rocket"
+            },
+            {
               "name": "facing-direction",
               "type": "string",
               "value": "left"
@@ -8507,6 +8785,7 @@
       "propertytype": "map-settings",
       "type": "class",
       "value": {
+        "bgm": "route24",
         "can_escape": false,
         "encounter-rate": 21,
         "encounter-table": [

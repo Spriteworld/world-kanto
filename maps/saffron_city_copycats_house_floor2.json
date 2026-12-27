@@ -695,6 +695,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "SaffronCityCopycatsHouseF1W3"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "stairs_down_left"
             }
           ],
           "rotation": 0,
@@ -784,6 +789,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "cry",
+              "type": "bool",
+              "value": false
+            },
+            {
               "name": "facing-direction",
               "type": "string",
               "value": "down"
@@ -817,6 +827,11 @@
           "name": "SaffronCityCopycatsHouseF2Jigglypuff",
           "opacity": 1,
           "properties": [
+            {
+              "name": "cry",
+              "type": "bool",
+              "value": false
+            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -957,6 +972,7 @@
       "propertytype": "map-settings",
       "type": "class",
       "value": {
+        "bgm": "pewter",
         "can_bike": false,
         "can_escape": false,
         "can_run": false,

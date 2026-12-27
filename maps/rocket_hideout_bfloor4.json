@@ -1611,6 +1611,32 @@
         0,
         0,
         0,
+        981,
+        981,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3115,
+        3115,
         0,
         0,
         0,
@@ -1634,33 +1660,7 @@
         0,
         0,
         0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
+        1884,
         0,
         0,
         0,
@@ -2255,8 +2255,8 @@
         0,
         0,
         0,
-        0,
-        0,
+        3114,
+        3114,
         0,
         0,
         0,
@@ -3241,6 +3241,22 @@
               "name": "item",
               "type": "string",
               "value": "silph_scope"
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "eq",
+                "key": "trainer_defeated_RocketHideoutBF4Giovanni",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "true"
+                  }
+                ]
+              }
             }
           ],
           "rotation": 0,
@@ -3260,6 +3276,22 @@
               "name": "item",
               "type": "string",
               "value": "lift_key"
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "eq",
+                "key": "trainer_defeated_RocketHideoutBF4Grunt1",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "true"
+                  }
+                ]
+              }
             }
           ],
           "rotation": 0,
@@ -3276,14 +3308,71 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "rocket"
+            },
+            {
               "name": "facing-direction",
               "type": "string",
               "value": "down"
             },
             {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "eq",
+                "key": "trainer_defeated_RocketHideoutBF4Giovanni",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "false"
+                  }
+                ]
+              }
+            },
+            {
               "name": "overworld-texture",
               "type": "string",
               "value": "giovanni"
+            },
+            {
+              "name": "post-defeat-script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-text",
+                  "type": "class",
+                  "value": {
+                    "cmd": "text",
+                    "text": "I see that you raise POK{e}MON with\nutmost care.\n\nA child like you would never\nunderstand what I hope to achieve.\n\nI shall step aside this time!\n\nI hope we meet again\u2026"
+                  }
+                },
+                {
+                  "propertytype": "cmd-fade_out",
+                  "type": "class",
+                  "value": {
+                    "cmd": "fade_out"
+                  }
+                },
+                {
+                  "propertytype": "cmd-remove_npc",
+                  "type": "class",
+                  "value": {
+                    "cmd": "remove_npc",
+                    "name": "trainer_RocketHideoutBF4Giovanni"
+                  }
+                },
+                {
+                  "propertytype": "cmd-fade_in",
+                  "type": "class",
+                  "value": {
+                    "cmd": "fade_in"
+                  }
+                }
+              ]
             },
             {
               "name": "seen-radius",
@@ -3360,6 +3449,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "rocket"
+            },
+            {
               "name": "facing-direction",
               "type": "string",
               "value": "down"
@@ -3430,6 +3524,11 @@
           "name": "RocketHideoutBF4Grunt",
           "opacity": 1,
           "properties": [
+            {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "rocket"
+            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -3509,6 +3608,11 @@
           "name": "RocketHideoutBF4Grunt2",
           "opacity": 1,
           "properties": [
+            {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "rocket"
+            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -3626,6 +3730,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "RocketHideoutBF3W1"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "stairs_up_right"
             }
           ],
           "rotation": 0,
@@ -3666,6 +3775,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "door",
+              "type": "string",
+              "value": "hideout_elevator"
+            },
+            {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
@@ -3679,6 +3793,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "RocketHideoutElevatorW1"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "door"
             }
           ],
           "rotation": 0,
@@ -3884,15 +4003,123 @@
       "y": 0,
       "objects": [
         {
-          "height": 32,
-          "id": 1,
-          "name": "player",
+          "height": 64,
+          "id": 18,
+          "name": "RocketHideoutBF4Barrier",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "hidden_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "eq",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "trainer_defeated_RocketHideoutBF4Grunt"
+                  },
+                  {
+                    "type": "string",
+                    "value": "trainer_defeated_RocketHideoutBF4Grunt2"
+                  }
+                ]
+              }
+            }
+          ],
           "rotation": 0,
-          "type": "playerSpawn",
+          "type": "placeable",
+          "visible": true,
+          "width": 64,
+          "x": 544,
+          "y": 384
+        },
+        {
+          "height": 32,
+          "id": 19,
+          "name": "RocketHideoutBF4Barrier_2",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "hidden_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "eq",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "trainer_defeated_RocketHideoutBF4Grunt"
+                  },
+                  {
+                    "type": "string",
+                    "value": "trainer_defeated_RocketHideoutBF4Grunt2"
+                  }
+                ]
+              }
+            }
+          ],
+          "rotation": 0,
+          "type": "placeable",
           "visible": true,
           "width": 32,
-          "x": 384,
-          "y": 416
+          "x": 576,
+          "y": 448
+        },
+        {
+          "height": 32,
+          "id": 20,
+          "name": "RocketHideoutBF4BarrierTop",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "hidden_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "eq",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "trainer_defeated_RocketHideoutBF4Grunt"
+                  },
+                  {
+                    "type": "string",
+                    "value": "trainer_defeated_RocketHideoutBF4Grunt2"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "layer",
+              "type": "string",
+              "value": "middle"
+            }
+          ],
+          "rotation": 0,
+          "type": "placeable",
+          "visible": true,
+          "width": 64,
+          "x": 544,
+          "y": 384
         }
       ]
     },
@@ -3923,7 +4150,7 @@
   "infinite": false,
   "compressionlevel": -1,
   "nextlayerid": 9,
-  "nextobjectid": 18,
+  "nextobjectid": 21,
   "properties": [
     {
       "name": "frlg-gen",
@@ -3935,6 +4162,7 @@
       "propertytype": "map-settings",
       "type": "class",
       "value": {
+        "bgm": "rocket_hideout",
         "can_bike": false,
         "can_escape": true,
         "can_run": true,

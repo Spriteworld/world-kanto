@@ -1,0 +1,106 @@
+[
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "else": [
+        {
+          "propertytype": "cmd-yes_no",
+          "type": "class",
+          "value": {
+            "cmd": "yes_no",
+            "no": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "…Oh. I see.\n\nWhen you get 40 kinds of POK{e}MON,\ncome back for the AMULET COIN."
+                }
+              }
+            ],
+            "text": "Hi! Remember me?\nI'm one of PROF. OAK's AIDES.\n\nIf your POK{e}DEX has complete data\non 40 species, I'm supposed to\ngive you a reward.\n\nPROF. OAK entrusted me with an\nAMULET COIN for you.\n\nSo, {player}, let me ask you.\n\nHave you gathered data on at least\n40 kinds of POK{e}MON?",
+            "yes": [
+              {
+                "propertytype": "cmd-if_flag",
+                "type": "class",
+                "value": {
+                  "cmd": "if_flag",
+                  "comparison": "gte",
+                  "else": [
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "Let's see…\nUh-oh! You have caught only\n{flag:dex_caught} kinds of POK{e}MON!\n\nYou need 40 kinds\nif you want the AMULET COIN."
+                      }
+                    }
+                  ],
+                  "key": "dex_caught",
+                  "then": [
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "Great! You have caught or owned\n{flag:dex_caught} kinds of POK{e}MON!\n\nCongratulations!\nHere you go!"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-give_item",
+                      "type": "class",
+                      "value": {
+                        "cmd": "give_item",
+                        "item": "amulet_coin"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "{player} received the AMULET COIN\nfrom the AIDE."
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-set_flag",
+                      "type": "class",
+                      "value": {
+                        "cmd": "set_flag",
+                        "key": "got_amulet_coin_from_aide",
+                        "value": true
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "An AMULET COIN is an item to be\nheld by a POK{e}MON.\n\nIf the POK{e}MON appears in a winning\nbattle, you will earn more money."
+                      }
+                    }
+                  ],
+                  "value": "40"
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "key": "got_amulet_coin_from_aide",
+      "then": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "An AMULET COIN is an item to be\nheld by a POK{e}MON.\n\nIf the POK{e}MON appears in a winning\nbattle, you will earn more money."
+          }
+        }
+      ],
+      "value": "true"
+    }
+  }
+]

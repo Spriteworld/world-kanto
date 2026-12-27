@@ -1,0 +1,10 @@
+[
+  {
+    "propertytype": "cmd-prize_counter",
+    "type": "class",
+    "value": {
+      "cmd": "prize_counter",
+      "prizes": "63@9=180, 35@8=500, 147@18=2800, 123@25=5500, 137@26=9999"
+    }
+  }
+]

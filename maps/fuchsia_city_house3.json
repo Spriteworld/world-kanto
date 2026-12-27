@@ -658,6 +658,54 @@
           "width": 32,
           "x": 128,
           "y": 224
+        },
+        {
+          "height": 32,
+          "id": 3,
+          "name": "FuchsiaCityHouse3BaldingMan",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "right"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "gentleman"
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-pokemon_service",
+                  "type": "class",
+                  "value": {
+                    "cmd": "pokemon_service",
+                    "service": "move_deleter"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 128,
+          "y": 128
         }
       ]
     },
@@ -711,7 +759,7 @@
   "infinite": false,
   "compressionlevel": -1,
   "nextlayerid": 9,
-  "nextobjectid": 3,
+  "nextobjectid": 4,
   "properties": [
     {
       "name": "frlg-gen",
@@ -723,6 +771,7 @@
       "propertytype": "map-settings",
       "type": "class",
       "value": {
+        "bgm": "fuchsia",
         "can_bike": false,
         "can_escape": false,
         "can_run": false,

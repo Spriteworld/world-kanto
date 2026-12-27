@@ -1387,11 +1387,11 @@
         231,
         228,
         232,
-        1306,
-        1307,
         1305,
         1306,
-        1307,
+        1304,
+        1305,
+        1306,
         232,
         230,
         232,
@@ -1419,13 +1419,13 @@
         0,
         231,
         228,
+        1449,
         1450,
         1451,
         1452,
         1453,
         1454,
         1455,
-        1456,
         230,
         232,
         232,
@@ -1452,13 +1452,13 @@
         0,
         231,
         228,
+        1456,
         1457,
         1458,
         1459,
         1460,
         1461,
         1462,
-        1463,
         230,
         232,
         232,
@@ -1485,13 +1485,13 @@
         0,
         231,
         228,
+        1463,
         1464,
         1465,
         1466,
         1467,
         1468,
         1469,
-        1470,
         230,
         232,
         232,
@@ -1515,16 +1515,16 @@
         0,
         0,
         0,
-        1308,
+        1307,
         231,
         228,
+        1470,
         1471,
         1472,
         1473,
         1474,
         1475,
         1476,
-        1477,
         230,
         232,
         232,
@@ -1551,13 +1551,13 @@
         0,
         231,
         234,
+        1477,
         1478,
         1479,
         1480,
         1481,
         1482,
         1483,
-        1484,
         236,
         232,
         232,
@@ -1584,13 +1584,13 @@
         0,
         237,
         238,
+        1484,
         1485,
         1486,
         1487,
         1488,
         1489,
         1490,
-        1491,
         216,
         232,
         232,
@@ -1623,7 +1623,7 @@
         0,
         0,
         0,
-        1308,
+        1307,
         231,
         232,
         232,
@@ -1741,7 +1741,7 @@
         0,
         0,
         0,
-        1308,
+        1307,
         937,
         938,
         939,
@@ -1749,7 +1749,7 @@
         941,
         0,
         0,
-        1308,
+        1307,
         0,
         0,
         0,
@@ -2075,13 +2075,13 @@
         0,
         0,
         0,
+        1442,
         1443,
         1444,
         1445,
         1446,
         1447,
         1448,
-        1449,
         0,
         0,
         0,
@@ -2276,7 +2276,7 @@
         0,
         0,
         0,
-        1251,
+        0,
         0,
         0,
         0,
@@ -2433,7 +2433,7 @@
         0,
         0,
         0,
-        1251,
+        0,
         0,
         0,
         0,
@@ -2593,12 +2593,12 @@
         0,
         0,
         0,
-        1251,
         0,
         0,
         0,
         0,
-        1251,
+        0,
+        0,
         0,
         0,
         0,
@@ -2741,6 +2741,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "door",
+              "type": "string",
+              "value": "sliding_single"
+            },
+            {
               "name": "warp",
               "type": "string",
               "value": "KantoPokemonCenter"
@@ -2754,6 +2759,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "PokemonCenterEntry"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "door"
             },
             {
               "name": "warp-variant",
@@ -2775,6 +2785,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "door",
+              "type": "string",
+              "value": "sliding_single"
+            },
+            {
               "name": "warp",
               "type": "string",
               "value": "KantoPokeMart"
@@ -2788,6 +2803,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "PokeMartEntry"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "door"
             },
             {
               "name": "warp-variant",
@@ -2845,7 +2865,7 @@
             {
               "name": "warp-location",
               "type": "string",
-              "value": "PokemonTowerF1W0"
+              "value": "PokemonTowerF1W1"
             }
           ],
           "rotation": 0,
@@ -2934,6 +2954,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "door",
+              "type": "string",
+              "value": "lavender"
+            },
+            {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
@@ -2946,7 +2971,12 @@
             {
               "name": "warp-location",
               "type": "string",
-              "value": "LavenderTownVolunteerPokemonHouseW0"
+              "value": "LavenderTownVolunteerPokemonHouseW1"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "door"
             }
           ],
           "rotation": 0,
@@ -3035,6 +3065,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "door",
+              "type": "string",
+              "value": "lavender"
+            },
+            {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
@@ -3047,7 +3082,12 @@
             {
               "name": "warp-location",
               "type": "string",
-              "value": "LavenderTownHouse1W0"
+              "value": "LavenderTownHouse1W1"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "door"
             }
           ],
           "rotation": 0,
@@ -3136,6 +3176,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "door",
+              "type": "string",
+              "value": "lavender"
+            },
+            {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
@@ -3148,7 +3193,12 @@
             {
               "name": "warp-location",
               "type": "string",
-              "value": "LavenderTownHouse2W0"
+              "value": "LavenderTownHouse2W1"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "door"
             }
           ],
           "rotation": 0,
@@ -3304,6 +3354,11 @@
               "name": "text",
               "type": "string",
               "value": "New SILPH SCOPE!\nMake the Invisible Plain to See!\n\nSILPH CO."
+            },
+            {
+              "name": "walk-into",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -3328,6 +3383,11 @@
               "name": "text",
               "type": "string",
               "value": "LAVENDER TOWN\nThe Noble Purple Town"
+            },
+            {
+              "name": "walk-into",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -3352,6 +3412,11 @@
               "name": "text",
               "type": "string",
               "value": "POK{e}MON TOWER\nBecalm the Spirits of POK{e}MON"
+            },
+            {
+              "name": "walk-into",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -3376,6 +3441,11 @@
               "name": "text",
               "type": "string",
               "value": "LAVENDER VOLUNTEER\nPOK{e}MON HOUSE"
+            },
+            {
+              "name": "walk-into",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -3391,6 +3461,16 @@
       "visible": true,
       "x": 0,
       "y": 0
+    }
+  ],
+  "properties": [
+    {
+      "name": "map-settings",
+      "propertytype": "map-settings",
+      "type": "class",
+      "value": {
+        "bgm": "lavender"
+      }
     }
   ]
 }

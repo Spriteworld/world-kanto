@@ -1117,6 +1117,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "door",
+              "type": "string",
+              "value": "dept_store_elevator"
+            },
+            {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
@@ -1130,6 +1135,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "CeladonCityDepartmentStoreElevatorW0"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "door"
             }
           ],
           "rotation": 0,
@@ -1183,6 +1193,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "CeladonCityDepartmentStoreF4W2"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "stairs_down_right"
             }
           ],
           "rotation": 0,
@@ -1236,6 +1251,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "CeladonCityDepartmentStoreRoofW0"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "stairs_up_left"
             }
           ],
           "rotation": 0,
@@ -1348,6 +1368,11 @@
               "name": "text",
               "type": "string",
               "value": "5F: DRUGSTORE"
+            },
+            {
+              "name": "walk-into",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -1356,6 +1381,44 @@
           "width": 32,
           "x": 256,
           "y": 32
+        },
+        {
+          "height": 128,
+          "id": 10,
+          "name": "CeladonCityDepartmentStoreF5Counter1",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "counter",
+          "visible": true,
+          "width": 32,
+          "x": 64,
+          "y": 160
+        },
+        {
+          "height": 32,
+          "id": 11,
+          "name": "CeladonCityDepartmentStoreF5Counter2",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "counter",
+          "visible": true,
+          "width": 64,
+          "x": 0,
+          "y": 256
         }
       ]
     },
@@ -1409,7 +1472,7 @@
   "infinite": false,
   "compressionlevel": -1,
   "nextlayerid": 9,
-  "nextobjectid": 10,
+  "nextobjectid": 12,
   "properties": [
     {
       "name": "frlg-gen",
@@ -1421,6 +1484,7 @@
       "propertytype": "map-settings",
       "type": "class",
       "value": {
+        "bgm": "poke_center",
         "can_bike": false,
         "can_escape": false,
         "can_run": false,

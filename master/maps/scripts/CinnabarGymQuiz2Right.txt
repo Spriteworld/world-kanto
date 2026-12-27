@@ -1,0 +1,123 @@
+[
+  {
+    "propertytype": "cmd-text",
+    "type": "class",
+    "value": {
+      "cmd": "text",
+      "text": "POK{e}MON Quiz!\n\nGet it right, and the door opens to\nthe next room.\n\nGet it wrong, and face a TRAINER!\n\nIf you want to conserve your\nPOK{e}MON for the GYM LEADER…\n\nThen get it right!\nHere we go!"
+    }
+  },
+  {
+    "propertytype": "cmd-yes_no",
+    "type": "class",
+    "value": {
+      "cmd": "yes_no",
+      "no": [
+        {
+          "propertytype": "cmd-play_sound",
+          "type": "class",
+          "value": {
+            "cmd": "play_sound",
+            "key": "level_up"
+          }
+        },
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "You're absolutely correct!\n\nGo on through!"
+          }
+        },
+        {
+          "propertytype": "cmd-if_flag",
+          "type": "class",
+          "value": {
+            "cmd": "if_flag",
+            "else": [
+              {
+                "propertytype": "cmd-play_sound",
+                "type": "class",
+                "value": {
+                  "cmd": "play_sound",
+                  "key": "unlock"
+                }
+              },
+              {
+                "propertytype": "cmd-set_flag",
+                "type": "class",
+                "value": {
+                  "cmd": "set_flag",
+                  "key": "cinnabar_gym_quiz_2",
+                  "value": true
+                }
+              }
+            ],
+            "key": "cinnabar_gym_quiz_2",
+            "then": [],
+            "value": "true"
+          }
+        }
+      ],
+      "text": "There are nine certified POK{e}MON\nLEAGUE BADGES?",
+      "yes": [
+        {
+          "propertytype": "cmd-play_sound",
+          "type": "class",
+          "value": {
+            "cmd": "play_sound",
+            "key": "boo"
+          }
+        },
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "Sorry!\nBad call!"
+          }
+        },
+        {
+          "propertytype": "cmd-if_flag",
+          "type": "class",
+          "value": {
+            "cmd": "if_flag",
+            "else": [
+              {
+                "propertytype": "cmd-fight_trainer",
+                "type": "class",
+                "value": {
+                  "cmd": "fight_trainer",
+                  "trainer": "CinnabarGymNerd3"
+                }
+              },
+              {
+                "propertytype": "cmd-if_flag",
+                "type": "class",
+                "value": {
+                  "cmd": "if_flag",
+                  "else": [],
+                  "key": "trainer_defeated_CinnabarGymNerd3",
+                  "then": [
+                    {
+                      "propertytype": "cmd-play_sound",
+                      "type": "class",
+                      "value": {
+                        "cmd": "play_sound",
+                        "key": "unlock"
+                      }
+                    }
+                  ],
+                  "value": "true"
+                }
+              }
+            ],
+            "key": "trainer_defeated_CinnabarGymNerd3",
+            "then": [],
+            "value": "true"
+          }
+        }
+      ]
+    }
+  }
+]

@@ -9931,7 +9931,7 @@
         199,
         199,
         199,
-        1308,
+        1307,
         237,
         238,
         243,
@@ -12843,7 +12843,7 @@
         0,
         0,
         0,
-        1251,
+        0,
         0,
         0,
         0,
@@ -13111,14 +13111,12 @@
         0,
         0,
         0,
-        1251,
         0,
         0,
         0,
         0,
         0,
         0,
-        1251,
         0,
         0,
         0,
@@ -13183,14 +13181,16 @@
         0,
         0,
         0,
-        1251,
         0,
         0,
         0,
         0,
         0,
         0,
-        1251,
+        0,
+        0,
+        0,
+        0,
         0,
         0,
         0,
@@ -14514,6 +14514,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "boy"
+            },
+            {
               "name": "facing-direction",
               "type": "string",
               "value": "down"
@@ -14549,6 +14554,11 @@
               "value": "I did my best.\nI have no regrets."
             },
             {
+              "name": "text-rematch-intro",
+              "type": "string",
+              "value": "You know, right?\nLet's go, but don't cheat!"
+            },
+            {
               "name": "trainer-name",
               "type": "string",
               "value": "Eddie"
@@ -14566,6 +14576,11 @@
                   }
                 }
               ]
+            },
+            {
+              "name": "vs-seeker",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -14581,6 +14596,11 @@
           "name": "Route11Hugo",
           "opacity": 1,
           "properties": [
+            {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "boy"
+            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -14617,6 +14637,11 @@
               "value": "POK{e}MON is life!\nAnd to live is to play games!"
             },
             {
+              "name": "text-rematch-intro",
+              "type": "string",
+              "value": "Win, lose, or draw!\nNow for our rematch!"
+            },
+            {
               "name": "trainer-name",
               "type": "string",
               "value": "Hugo"
@@ -14642,6 +14667,11 @@
                   }
                 }
               ]
+            },
+            {
+              "name": "vs-seeker",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -14657,6 +14687,11 @@
           "name": "Route11Dillon",
           "opacity": 1,
           "properties": [
+            {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "boy"
+            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -14693,6 +14728,11 @@
               "value": "What now?\nLeave me alone!"
             },
             {
+              "name": "text-rematch-intro",
+              "type": "string",
+              "value": "I became a TRAINER a while ago.\nBut, I think I can win."
+            },
+            {
               "name": "trainer-name",
               "type": "string",
               "value": "Dillon"
@@ -14718,6 +14758,11 @@
                   }
                 }
               ]
+            },
+            {
+              "name": "vs-seeker",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -14733,6 +14778,11 @@
           "name": "Route11Dave",
           "opacity": 1,
           "properties": [
+            {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "boy"
+            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -14769,6 +14819,11 @@
               "value": "Tch\u2026\nI better go find stronger ones!"
             },
             {
+              "name": "text-rematch-intro",
+              "type": "string",
+              "value": "I raised my POK{e}MON carefully.\nThey should be ready by now.\nThis time, they should win, too."
+            },
+            {
               "name": "trainer-name",
               "type": "string",
               "value": "Dave"
@@ -14794,6 +14849,11 @@
                   }
                 }
               ]
+            },
+            {
+              "name": "vs-seeker",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -14809,6 +14869,11 @@
           "name": "Route11Jasper",
           "opacity": 1,
           "properties": [
+            {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "boy"
+            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -14845,6 +14910,11 @@
               "value": "You can't be a coward in the world\nof POK{e}MON!"
             },
             {
+              "name": "text-rematch-intro",
+              "type": "string",
+              "value": "Competing is the ultimate thrill.\nI still can't get enough!"
+            },
+            {
               "name": "trainer-name",
               "type": "string",
               "value": "Jasper"
@@ -14870,6 +14940,11 @@
                   }
                 }
               ]
+            },
+            {
+              "name": "vs-seeker",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -14886,6 +14961,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "boy"
+            },
+            {
               "name": "facing-direction",
               "type": "string",
               "value": "down"
@@ -14899,6 +14979,45 @@
               "name": "overworld-texture",
               "type": "string",
               "value": "gentleman"
+            },
+            {
+              "name": "rematch-teams",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "rematch-team",
+                  "type": "class",
+                  "value": {
+                    "only_if": {
+                      "key": "visited_fuchsia",
+                      "value": [
+                        {
+                          "type": "string",
+                          "value": "true"
+                        }
+                      ]
+                    },
+                    "pokemon": [
+                      {
+                        "propertytype": "trainer-pokemon",
+                        "type": "class",
+                        "value": {
+                          "level": 29,
+                          "species": "growlithe"
+                        }
+                      },
+                      {
+                        "propertytype": "trainer-pokemon",
+                        "type": "class",
+                        "value": {
+                          "level": 29,
+                          "species": "vulpix"
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
             },
             {
               "name": "seen-radius",
@@ -14919,6 +15038,11 @@
               "name": "text-post-defeat",
               "type": "string",
               "value": "I was unlucky, as always."
+            },
+            {
+              "name": "text-rematch-intro",
+              "type": "string",
+              "value": "I have never won before\u2026\n\nPerhaps I am destined to remain\nthat way\u2026"
             },
             {
               "name": "trainer-name",
@@ -14946,6 +15070,11 @@
                   }
                 }
               ]
+            },
+            {
+              "name": "vs-seeker",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -14961,6 +15090,11 @@
           "name": "Route11Braxton",
           "opacity": 1,
           "properties": [
+            {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "boy"
+            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -14997,6 +15131,11 @@
               "value": "Spread the word to save energy!"
             },
             {
+              "name": "text-rematch-intro",
+              "type": "string",
+              "value": "Hi, there!\n\nBut be careful!\nI'm still laying down some cables!"
+            },
+            {
               "name": "trainer-name",
               "type": "string",
               "value": "Braxton"
@@ -15014,6 +15153,11 @@
                   }
                 }
               ]
+            },
+            {
+              "name": "vs-seeker",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -15030,6 +15174,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "boy"
+            },
+            {
               "name": "facing-direction",
               "type": "string",
               "value": "down"
@@ -15043,6 +15192,94 @@
               "name": "overworld-texture",
               "type": "string",
               "value": "youngster"
+            },
+            {
+              "name": "rematch-teams",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "rematch-team",
+                  "type": "class",
+                  "value": {
+                    "only_if": {
+                      "key": "visited_celadon",
+                      "value": [
+                        {
+                          "type": "string",
+                          "value": "true"
+                        }
+                      ]
+                    },
+                    "pokemon": [
+                      {
+                        "propertytype": "trainer-pokemon",
+                        "type": "class",
+                        "value": {
+                          "level": 22,
+                          "species": "rattata"
+                        }
+                      },
+                      {
+                        "propertytype": "trainer-pokemon",
+                        "type": "class",
+                        "value": {
+                          "level": 22,
+                          "species": "raticate"
+                        }
+                      },
+                      {
+                        "propertytype": "trainer-pokemon",
+                        "type": "class",
+                        "value": {
+                          "level": 22,
+                          "species": "raticate"
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "propertytype": "rematch-team",
+                  "type": "class",
+                  "value": {
+                    "only_if": {
+                      "key": "defeated_rival_champion",
+                      "value": [
+                        {
+                          "type": "string",
+                          "value": "true"
+                        }
+                      ]
+                    },
+                    "pokemon": [
+                      {
+                        "propertytype": "trainer-pokemon",
+                        "type": "class",
+                        "value": {
+                          "level": 47,
+                          "species": "raticate"
+                        }
+                      },
+                      {
+                        "propertytype": "trainer-pokemon",
+                        "type": "class",
+                        "value": {
+                          "level": 47,
+                          "species": "raticate"
+                        }
+                      },
+                      {
+                        "propertytype": "trainer-pokemon",
+                        "type": "class",
+                        "value": {
+                          "level": 47,
+                          "species": "raticate"
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
             },
             {
               "name": "seen-radius",
@@ -15063,6 +15300,11 @@
               "name": "text-post-defeat",
               "type": "string",
               "value": "There's a fat POK{e}MON that comes\ndown from the mountains.\n\nI bet it'd be strong if you can\ncatch it."
+            },
+            {
+              "name": "text-rematch-intro",
+              "type": "string",
+              "value": "I'm the best in my class.\nI train every morning and night!"
             },
             {
               "name": "trainer-name",
@@ -15098,6 +15340,11 @@
                   }
                 }
               ]
+            },
+            {
+              "name": "vs-seeker",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -15113,6 +15360,11 @@
           "name": "Route11Dirk",
           "opacity": 1,
           "properties": [
+            {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "boy"
+            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -15149,6 +15401,11 @@
               "value": "You were just lucky, that's all."
             },
             {
+              "name": "text-rematch-intro",
+              "type": "string",
+              "value": "Fwahaha!\nI have never lost!\n\n\u2026And if I did, I've forgotten all\nabout it!"
+            },
+            {
               "name": "trainer-name",
               "type": "string",
               "value": "Dirk"
@@ -15174,6 +15431,11 @@
                   }
                 }
               ]
+            },
+            {
+              "name": "vs-seeker",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -15190,6 +15452,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "boy"
+            },
+            {
               "name": "facing-direction",
               "type": "string",
               "value": "left"
@@ -15203,6 +15470,53 @@
               "name": "overworld-texture",
               "type": "string",
               "value": "engineer"
+            },
+            {
+              "name": "rematch-teams",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "rematch-team",
+                  "type": "class",
+                  "value": {
+                    "only_if": {
+                      "key": "visited_fuchsia",
+                      "value": [
+                        {
+                          "type": "string",
+                          "value": "true"
+                        }
+                      ]
+                    },
+                    "pokemon": [
+                      {
+                        "propertytype": "trainer-pokemon",
+                        "type": "class",
+                        "value": {
+                          "level": 28,
+                          "species": "magneton"
+                        }
+                      },
+                      {
+                        "propertytype": "trainer-pokemon",
+                        "type": "class",
+                        "value": {
+                          "level": 28,
+                          "species": "magneton"
+                        }
+                      },
+                      {
+                        "propertytype": "trainer-pokemon",
+                        "type": "class",
+                        "value": {
+                          "level": 28,
+                          "species": "magneton"
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
             },
             {
               "name": "seen-radius",
@@ -15223,6 +15537,11 @@
               "name": "text-post-defeat",
               "type": "string",
               "value": "Well, better get back to work."
+            },
+            {
+              "name": "text-rematch-intro",
+              "type": "string",
+              "value": "Keep your eyes out for live wires!"
             },
             {
               "name": "trainer-name",
@@ -15258,6 +15577,11 @@
                   }
                 }
               ]
+            },
+            {
+              "name": "vs-seeker",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -15856,6 +16180,11 @@
               "name": "text",
               "type": "string",
               "value": "DIGLETT'S CAVE"
+            },
+            {
+              "name": "walk-into",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -15879,6 +16208,7 @@
       "propertytype": "map-settings",
       "type": "class",
       "value": {
+        "bgm": "route11",
         "encounter-rate": 21,
         "encounter-table": [
           {

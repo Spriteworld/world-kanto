@@ -1,0 +1,26 @@
+[
+  {
+    "propertytype": "cmd-text",
+    "type": "class",
+    "value": {
+      "cmd": "text",
+      "text": "Did you catch your fair share?\nCome again!"
+    }
+  },
+  {
+    "propertytype": "cmd-move_player",
+    "type": "class",
+    "value": {
+      "cmd": "move_player",
+      "x": 4,
+      "y": 4
+    }
+  },
+  {
+    "propertytype": "cmd-safari_end",
+    "type": "class",
+    "value": {
+      "cmd": "safari_end"
+    }
+  }
+]

@@ -9382,7 +9382,7 @@
         199,
         199,
         199,
-        1308,
+        1307,
         199,
         199,
         199,
@@ -9721,7 +9721,7 @@
         0,
         0,
         0,
-        1308,
+        1307,
         0,
         0,
         0,
@@ -11462,7 +11462,7 @@
         0,
         0,
         0,
-        1251,
+        0,
         0,
         0,
         0,
@@ -11533,14 +11533,12 @@
         0,
         0,
         0,
-        1251,
         0,
         0,
         0,
         0,
         0,
         0,
-        1251,
         0,
         0,
         0,
@@ -11594,14 +11592,16 @@
         0,
         0,
         0,
-        1251,
         0,
         0,
         0,
         0,
         0,
         0,
-        1251,
+        0,
+        0,
+        0,
+        0,
         0,
         0,
         0,
@@ -11960,14 +11960,12 @@
         0,
         0,
         0,
-        1251,
         0,
         0,
         0,
         0,
         0,
         0,
-        1251,
         0,
         0,
         0,
@@ -12021,14 +12019,16 @@
         0,
         0,
         0,
-        1251,
         0,
         0,
         0,
         0,
         0,
         0,
-        1251,
+        0,
+        0,
+        0,
+        0,
         0,
         0,
         0,
@@ -12314,6 +12314,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "cry",
+              "type": "bool",
+              "value": false
+            },
+            {
               "name": "only_if",
               "propertytype": "only-if",
               "type": "class",
@@ -12364,6 +12369,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "boy"
+            },
+            {
               "name": "facing-direction",
               "type": "string",
               "value": "down"
@@ -12399,6 +12409,11 @@
               "value": "We like just hanging here.\nWhat's it to you?"
             },
             {
+              "name": "text-rematch-intro",
+              "type": "string",
+              "value": "What do you want?"
+            },
+            {
               "name": "trainer-name",
               "type": "string",
               "value": "Lao"
@@ -12432,6 +12447,11 @@
                   }
                 }
               ]
+            },
+            {
+              "name": "vs-seeker",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -12447,6 +12467,11 @@
           "name": "Route16Koji",
           "opacity": 1,
           "properties": [
+            {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "boy"
+            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -12483,6 +12508,11 @@
               "value": "Forget it, who needs your BIKE!"
             },
             {
+              "name": "text-rematch-intro",
+              "type": "string",
+              "value": "Nice BIKE!\nHand it over quick!"
+            },
+            {
               "name": "trainer-name",
               "type": "string",
               "value": "Koji"
@@ -12516,6 +12546,11 @@
                   }
                 }
               ]
+            },
+            {
+              "name": "vs-seeker",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -12531,6 +12566,11 @@
           "name": "Route16Luke",
           "opacity": 1,
           "properties": [
+            {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "boy"
+            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -12567,6 +12607,11 @@
               "value": "I hate losing!\nGet out of my face!"
             },
             {
+              "name": "text-rematch-intro",
+              "type": "string",
+              "value": "Come out and play, little mouse.\nI'll treat you right!"
+            },
+            {
               "name": "trainer-name",
               "type": "string",
               "value": "Luke"
@@ -12592,6 +12637,11 @@
                   }
                 }
               ]
+            },
+            {
+              "name": "vs-seeker",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -12608,6 +12658,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "boy"
+            },
+            {
               "name": "facing-direction",
               "type": "string",
               "value": "down"
@@ -12621,6 +12676,53 @@
               "name": "overworld-texture",
               "type": "string",
               "value": "sailor"
+            },
+            {
+              "name": "rematch-teams",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "rematch-team",
+                  "type": "class",
+                  "value": {
+                    "only_if": {
+                      "key": "defeated_rival_champion",
+                      "value": [
+                        {
+                          "type": "string",
+                          "value": "true"
+                        }
+                      ]
+                    },
+                    "pokemon": [
+                      {
+                        "propertytype": "trainer-pokemon",
+                        "type": "class",
+                        "value": {
+                          "level": 48,
+                          "species": "weezing"
+                        }
+                      },
+                      {
+                        "propertytype": "trainer-pokemon",
+                        "type": "class",
+                        "value": {
+                          "level": 48,
+                          "species": "weezing"
+                        }
+                      },
+                      {
+                        "propertytype": "trainer-pokemon",
+                        "type": "class",
+                        "value": {
+                          "level": 48,
+                          "species": "weezing"
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
             },
             {
               "name": "seen-radius",
@@ -12641,6 +12743,11 @@
               "name": "text-post-defeat",
               "type": "string",
               "value": "I get my kicks by harassing people\nwith my stinking POK{e}MON.\n\nThey're great for startling people.\nAnd, they bite, too."
+            },
+            {
+              "name": "text-rematch-intro",
+              "type": "string",
+              "value": "Hey, there!\nWe'll have ourselves a good time!"
             },
             {
               "name": "trainer-name",
@@ -12688,6 +12795,11 @@
                   }
                 }
               ]
+            },
+            {
+              "name": "vs-seeker",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -12703,6 +12815,11 @@
           "name": "Route16Hideo",
           "opacity": 1,
           "properties": [
+            {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "boy"
+            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -12739,6 +12856,11 @@
               "value": "We'll always be hanging around here\neven if you don't like it.\n\nYou can detour to VERMILION from\nFUCHSIA going along the coast."
             },
             {
+              "name": "text-rematch-intro",
+              "type": "string",
+              "value": "Hey, wait a second!\nDon't call me and then run away!"
+            },
+            {
               "name": "trainer-name",
               "type": "string",
               "value": "Hideo"
@@ -12756,6 +12878,11 @@
                   }
                 }
               ]
+            },
+            {
+              "name": "vs-seeker",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -12772,6 +12899,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "boy"
+            },
+            {
               "name": "facing-direction",
               "type": "string",
               "value": "down"
@@ -12785,6 +12917,45 @@
               "name": "overworld-texture",
               "type": "string",
               "value": "black_belt"
+            },
+            {
+              "name": "rematch-teams",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "rematch-team",
+                  "type": "class",
+                  "value": {
+                    "only_if": {
+                      "key": "defeated_rival_champion",
+                      "value": [
+                        {
+                          "type": "string",
+                          "value": "true"
+                        }
+                      ]
+                    },
+                    "pokemon": [
+                      {
+                        "propertytype": "trainer-pokemon",
+                        "type": "class",
+                        "value": {
+                          "level": 49,
+                          "species": "primeape"
+                        }
+                      },
+                      {
+                        "propertytype": "trainer-pokemon",
+                        "type": "class",
+                        "value": {
+                          "level": 49,
+                          "species": "machoke"
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
             },
             {
               "name": "seen-radius",
@@ -12805,6 +12976,11 @@
               "name": "text-post-defeat",
               "type": "string",
               "value": "If I'm going to have POK{e}MON, they\nmay as well be ferocious.\n\nI'd use them to leave my enemies\nin tatters."
+            },
+            {
+              "name": "text-rematch-intro",
+              "type": "string",
+              "value": "I'm feeling hungry and mean!\nI really need a punching bag!"
             },
             {
               "name": "trainer-name",
@@ -12832,6 +13008,11 @@
                   }
                 }
               ]
+            },
+            {
+              "name": "vs-seeker",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -12847,6 +13028,26 @@
           "name": "Route16Lea",
           "opacity": 1,
           "properties": [
+            {
+              "name": "battle-texture",
+              "type": "string",
+              "value": "young_couple"
+            },
+            {
+              "name": "double-lead",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "double-partner",
+              "type": "string",
+              "value": "Route16Jed"
+            },
+            {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "girl"
+            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -12873,9 +13074,19 @@
               "value": "LEA: Sometimes, the intensity of\nour love scares me."
             },
             {
+              "name": "text-not-enough-pokemon",
+              "type": "string",
+              "value": "LEA: Oh, you don't have two\nPOK{e}MON with you?\n\nDoesn't it feel lonely for you or\nyour POK{e}MON?"
+            },
+            {
               "name": "text-post-defeat",
               "type": "string",
               "value": "LEA: Ehehe, I'm sorry.\nJED is so cool."
+            },
+            {
+              "name": "text-rematch-intro",
+              "type": "string",
+              "value": "LEA: Sometimes, the intensity of\nour love scares me."
             },
             {
               "name": "trainer-name",
@@ -12895,6 +13106,11 @@
                   }
                 }
               ]
+            },
+            {
+              "name": "vs-seeker",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -12910,6 +13126,21 @@
           "name": "Route16Jed",
           "opacity": 1,
           "properties": [
+            {
+              "name": "battle-texture",
+              "type": "string",
+              "value": "young_couple"
+            },
+            {
+              "name": "double-partner",
+              "type": "string",
+              "value": "Route16Lea"
+            },
+            {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "girl"
+            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -12936,9 +13167,19 @@
               "value": "JED: Our love knows no bounds.\nWe're in love and we show it!"
             },
             {
+              "name": "text-not-enough-pokemon",
+              "type": "string",
+              "value": "JED: You have just one POK{e}MON?\nIs there no love in your heart?"
+            },
+            {
               "name": "text-post-defeat",
               "type": "string",
               "value": "JED: Listen, LEA.\nYou need to focus less on me."
+            },
+            {
+              "name": "text-rematch-intro",
+              "type": "string",
+              "value": "JED: Are you here to see our\nlove, which knows no bounds?"
             },
             {
               "name": "trainer-name",
@@ -12958,6 +13199,11 @@
                   }
                 }
               ]
+            },
+            {
+              "name": "vs-seeker",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -13006,6 +13252,11 @@
               "name": "item",
               "type": "string",
               "value": "leftovers"
+            },
+            {
+              "name": "underfoot",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -13063,6 +13314,15 @@
                   "value": {
                     "cmd": "text",
                     "text": "SNORLAX woke up!\n\nIt attacked in a grumpy rage!"
+                  }
+                },
+                {
+                  "propertytype": "cmd-cry",
+                  "type": "class",
+                  "value": {
+                    "cmd": "cry",
+                    "mode": "encounter",
+                    "species": "snorlax"
                   }
                 },
                 {
@@ -13186,6 +13446,15 @@
                   }
                 },
                 {
+                  "propertytype": "cmd-cry",
+                  "type": "class",
+                  "value": {
+                    "cmd": "cry",
+                    "mode": "encounter",
+                    "species": "snorlax"
+                  }
+                },
+                {
                   "propertytype": "cmd-start_battle",
                   "type": "class",
                   "value": {
@@ -13286,6 +13555,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "door",
+              "type": "string",
+              "value": "general"
+            },
+            {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
@@ -13298,7 +13572,12 @@
             {
               "name": "warp-location",
               "type": "string",
-              "value": "Route16HouseW0"
+              "value": "Route16HouseW1"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "door"
             }
           ],
           "rotation": 0,
@@ -13469,6 +13748,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "cycling_road",
+              "type": "bool",
+              "value": true
+            },
+            {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
@@ -13583,6 +13867,11 @@
               "name": "text",
               "type": "string",
               "value": "ROUTE 16\nCELADON CITY - FUCHSIA CITY"
+            },
+            {
+              "name": "walk-into",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -13607,6 +13896,11 @@
               "name": "text",
               "type": "string",
               "value": "Enjoy the slope!\nCYCLING ROAD"
+            },
+            {
+              "name": "walk-into",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -13630,6 +13924,7 @@
       "propertytype": "map-settings",
       "type": "class",
       "value": {
+        "bgm": "route3",
         "encounter-rate": 21,
         "encounter-table": [
           {

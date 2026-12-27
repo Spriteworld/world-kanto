@@ -1,0 +1,105 @@
+[
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "else": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "Kid, do you want to play?"
+          }
+        },
+        {
+          "propertytype": "cmd-if_has_item",
+          "type": "class",
+          "value": {
+            "cmd": "if_has_item",
+            "else": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "Oops!\nDon't have the COIN CASE!"
+                }
+              }
+            ],
+            "item": "coin_case",
+            "then": [
+              {
+                "propertytype": "cmd-if_coins",
+                "type": "class",
+                "value": {
+                  "amount": 9989,
+                  "cmd": "if_coins",
+                  "comparison": "gt",
+                  "else": [
+                    {
+                      "propertytype": "cmd-give_coins",
+                      "type": "class",
+                      "value": {
+                        "amount": 10,
+                        "cmd": "give_coins"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-play_sound",
+                      "type": "class",
+                      "value": {
+                        "cmd": "play_sound",
+                        "key": "item_get"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-set_flag",
+                      "type": "class",
+                      "value": {
+                        "cmd": "set_flag",
+                        "key": "got_10_coins_from_gambler",
+                        "value": true
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "{player} received 10 COINS\nfrom the man."
+                      }
+                    }
+                  ],
+                  "then": [
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "You don't need my COINS!"
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "key": "got_10_coins_from_gambler",
+      "then": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "Wins seem to come and go.\nNothing's a sure thing."
+          }
+        }
+      ],
+      "value": "true"
+    }
+  }
+]

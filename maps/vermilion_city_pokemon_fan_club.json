@@ -1217,6 +1217,128 @@
           "width": 32,
           "x": 288,
           "y": 32
+        },
+        {
+          "height": 32,
+          "id": 14,
+          "name": "VermilionCityPokemonFanClubGentleman",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "down"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "gentleman"
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_flag",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_flag",
+                    "else": [
+                      {
+                        "propertytype": "cmd-yes_no",
+                        "type": "class",
+                        "value": {
+                          "cmd": "yes_no",
+                          "no": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "Oh. Come back when you want to\nhear my story!"
+                              }
+                            }
+                          ],
+                          "text": "I chair the POK{e}MON Fan Club!\n\nI raise more than a hundred\nPOK{e}MON!\n\nI'm very fussy when it comes to\nPOK{e}MON! I surely am!\n\nSo\u2026\n\nDid you come visit to hear about\nmy POK{e}MON?",
+                          "yes": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "Good!\nThen listen up!\n\nMy favorite RAPIDASH\u2026\n\nIt's\u2026cute\u2026lovely\u2026smart\u2026 \nplus\u2026amazing\u2026you think so?\u2026\noh yes\u2026it's\u2026stunning\u2026\nkindly\u2026love it!\n\nHug it\u2026when\u2026sleeping\u2026warm\nand cuddly\u2026spectacular\u2026\nravishing\u2026\n\u2026Oops! Look at the time!\nI kept you too long!\n\nThanks for hearing me out!\nI want you to have this!"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-set_flag",
+                              "type": "class",
+                              "value": {
+                                "cmd": "set_flag",
+                                "key": "got_bike_voucher",
+                                "value": true
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-give_item",
+                              "type": "class",
+                              "value": {
+                                "cmd": "give_item",
+                                "item": "bike_voucher"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "{player} received a BIKE VOUCHER\nfrom the CHAIRMAN."
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "Take that BIKE VOUCHER to the\nBIKE SHOP in CERULEAN CITY.\n\nExchange that for a BICYCLE\nfree of charge!\n\nDon't worry, my favorite FEAROW\nwill FLY me anywhere I need to go.\n\nSo, I have no need for a BICYCLE.\n\nI hope you like cycling!"
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ],
+                    "key": "got_bike_voucher",
+                    "then": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "Hello, {player}!\n\nDid you come see me about my\nPOK{e}MON again?\n\nNo?\nToo bad!"
+                        }
+                      }
+                    ],
+                    "value": "true"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 160,
+          "y": 128
         }
       ]
     },
@@ -1270,7 +1392,7 @@
   "infinite": false,
   "compressionlevel": -1,
   "nextlayerid": 9,
-  "nextobjectid": 14,
+  "nextobjectid": 15,
   "properties": [
     {
       "name": "frlg-gen",
@@ -1282,6 +1404,7 @@
       "propertytype": "map-settings",
       "type": "class",
       "value": {
+        "bgm": "vermilion",
         "can_bike": false,
         "can_escape": false,
         "can_run": false,

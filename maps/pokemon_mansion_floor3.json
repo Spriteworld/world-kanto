@@ -203,7 +203,7 @@
         909,
         2017,
         2014,
-        910,
+        3105,
         2009,
         2014,
         2014,
@@ -241,7 +241,7 @@
         909,
         2017,
         2014,
-        914,
+        3106,
         2009,
         2026,
         639,
@@ -465,9 +465,9 @@
         898,
         891,
         907,
-        877,
-        877,
-        877,
+        2009,
+        2014,
+        2014,
         906,
         891,
         891,
@@ -503,9 +503,9 @@
         898,
         896,
         912,
-        2033,
-        2034,
-        2035,
+        2009,
+        2014,
+        2014,
         911,
         896,
         896,
@@ -2882,6 +2882,7 @@
         0,
         0,
         0,
+        2014,
         0,
         0,
         0,
@@ -2890,6 +2891,7 @@
         0,
         0,
         0,
+        910,
         0,
         0,
         0,
@@ -2927,6 +2929,7 @@
         0,
         0,
         0,
+        914,
         0,
         0,
         0,
@@ -2964,6 +2967,7 @@
         0,
         0,
         0,
+        3107,
         0,
         0,
         0,
@@ -3001,6 +3005,7 @@
         0,
         0,
         0,
+        2078,
         0,
         0,
         0,
@@ -3038,6 +3043,7 @@
         0,
         0,
         0,
+        2079,
         0,
         0,
         0,
@@ -3147,6 +3153,9 @@
         0,
         0,
         0,
+        877,
+        877,
+        877,
         0,
         0,
         0,
@@ -3182,18 +3191,9 @@
         0,
         0,
         0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
+        2033,
+        2034,
+        2035,
         0,
         0,
         0,
@@ -4232,6 +4232,7 @@
         0,
         0,
         0,
+        3104,
         0,
         0,
         0,
@@ -4502,10 +4503,9 @@
         0,
         0,
         0,
-        0,
-        0,
-        0,
-        0,
+        3100,
+        3101,
+        3102,
         0,
         0,
         0,
@@ -5576,7 +5576,7 @@
         0,
         0,
         0,
-        1079,
+        3103,
         0,
         0,
         0,
@@ -5847,9 +5847,9 @@
         0,
         0,
         0,
-        953,
-        954,
-        955,
+        0,
+        0,
+        0,
         0,
         0,
         0,
@@ -6768,6 +6768,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "rocket"
+            },
+            {
               "name": "facing-direction",
               "type": "string",
               "value": "down"
@@ -6830,6 +6835,11 @@
           "name": "PokemonMansionF3Braydon",
           "opacity": 1,
           "properties": [
+            {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "rocket"
+            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -6947,6 +6957,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "PokemonMansionF2W0"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "stairs_down_left"
             }
           ],
           "rotation": 0,
@@ -7000,6 +7015,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "PokemonMansionF2W1"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "stairs_down_left"
             }
           ],
           "rotation": 0,
@@ -7053,6 +7073,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "PokemonMansionF2W3"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "stairs_down_left"
             }
           ],
           "rotation": 0,
@@ -7092,6 +7117,11 @@
           "name": "PokemonMansionF3Warp3",
           "opacity": 1,
           "properties": [
+            {
+              "name": "fall",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "frlg-gen",
               "type": "bool",
@@ -7146,6 +7176,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "fall",
+              "type": "bool",
+              "value": true
+            },
+            {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
@@ -7198,6 +7233,11 @@
           "name": "PokemonMansionF3Warp5",
           "opacity": 1,
           "properties": [
+            {
+              "name": "fall",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "frlg-gen",
               "type": "bool",
@@ -7252,6 +7292,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "fall",
+              "type": "bool",
+              "value": true
+            },
+            {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
@@ -7304,6 +7349,11 @@
           "name": "PokemonMansionF3Warp7",
           "opacity": 1,
           "properties": [
+            {
+              "name": "fall",
+              "type": "bool",
+              "value": true
+            },
             {
               "name": "frlg-gen",
               "type": "bool",
@@ -7427,6 +7477,103 @@
           "width": 32,
           "x": 256,
           "y": 512
+        },
+        {
+          "height": 32,
+          "id": 23,
+          "name": "PokemonMansionF3Switch1",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "player-facing",
+              "type": "string",
+              "value": "up"
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-yes_no",
+                  "type": "class",
+                  "value": {
+                    "cmd": "yes_no",
+                    "no": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "Not quite yet!"
+                        }
+                      }
+                    ],
+                    "text": "A secret switch!\n\nPress it?",
+                    "yes": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "Who wouldn't?"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-if_flag",
+                        "type": "class",
+                        "value": {
+                          "cmd": "if_flag",
+                          "else": [
+                            {
+                              "propertytype": "cmd-set_flag",
+                              "type": "class",
+                              "value": {
+                                "cmd": "set_flag",
+                                "key": "pokemon_mansion_switch_state",
+                                "value": true
+                              }
+                            }
+                          ],
+                          "key": "pokemon_mansion_switch_state",
+                          "then": [
+                            {
+                              "propertytype": "cmd-set_flag",
+                              "type": "class",
+                              "value": {
+                                "cmd": "set_flag",
+                                "key": "pokemon_mansion_switch_state",
+                                "value": false
+                              }
+                            }
+                          ],
+                          "value": "true"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-play_sound",
+                        "type": "class",
+                        "value": {
+                          "cmd": "play_sound",
+                          "key": "unlock"
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
+          "visible": true,
+          "width": 32,
+          "x": 384,
+          "y": 160
         }
       ]
     },
@@ -7442,14 +7589,295 @@
       "objects": [
         {
           "height": 32,
-          "id": 1,
-          "name": "player",
+          "id": 24,
+          "name": "PokemonMansionF3Switch",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "hidden_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "eq",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "pokemon_mansion_switch_state"
+                  }
+                ]
+              }
+            }
+          ],
           "rotation": 0,
-          "type": "playerSpawn",
+          "type": "placeable",
           "visible": true,
           "width": 32,
-          "x": 608,
-          "y": 544
+          "x": 384,
+          "y": 128
+        },
+        {
+          "height": 64,
+          "id": 25,
+          "name": "PokemonMansionF3Switch_2",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "hidden_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "eq",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "pokemon_mansion_switch_state"
+                  }
+                ]
+              }
+            }
+          ],
+          "rotation": 0,
+          "type": "placeable",
+          "visible": true,
+          "width": 32,
+          "x": 672,
+          "y": 128
+        },
+        {
+          "height": 64,
+          "id": 26,
+          "name": "PokemonMansionF3Switch_3",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "hidden_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "eq",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "pokemon_mansion_switch_state"
+                  }
+                ]
+              }
+            }
+          ],
+          "rotation": 0,
+          "type": "placeable",
+          "visible": true,
+          "width": 96,
+          "x": 544,
+          "y": 352
+        },
+        {
+          "height": 32,
+          "id": 27,
+          "name": "PokemonMansionF3SwitchTop",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "hidden_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "eq",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "pokemon_mansion_switch_state"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "layer",
+              "type": "string",
+              "value": "middle"
+            }
+          ],
+          "rotation": 0,
+          "type": "placeable",
+          "visible": true,
+          "width": 32,
+          "x": 384,
+          "y": 128
+        },
+        {
+          "height": 32,
+          "id": 28,
+          "name": "PokemonMansionF3SwitchTop_2",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "hidden_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "eq",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "pokemon_mansion_switch_state"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "layer",
+              "type": "string",
+              "value": "middle"
+            }
+          ],
+          "rotation": 0,
+          "type": "placeable",
+          "visible": true,
+          "width": 96,
+          "x": 544,
+          "y": 352
+        },
+        {
+          "height": 32,
+          "id": 29,
+          "name": "PokemonMansionF3SwitchWall",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "hidden_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "eq",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "pokemon_mansion_switch_state"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "layer",
+              "type": "string",
+              "value": "top"
+            }
+          ],
+          "rotation": 0,
+          "type": "placeable",
+          "visible": true,
+          "width": 32,
+          "x": 672,
+          "y": 256
+        },
+        {
+          "height": 96,
+          "id": 30,
+          "name": "PokemonMansionF3SwitchOpen",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "hidden_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "nin",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "pokemon_mansion_switch_state"
+                  }
+                ]
+              }
+            }
+          ],
+          "rotation": 0,
+          "type": "placeable",
+          "visible": true,
+          "width": 32,
+          "x": 672,
+          "y": 192
+        },
+        {
+          "height": 32,
+          "id": 31,
+          "name": "PokemonMansionF3SwitchOpenWall",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "hidden_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "nin",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "pokemon_mansion_switch_state"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "layer",
+              "type": "string",
+              "value": "top"
+            }
+          ],
+          "rotation": 0,
+          "type": "placeable",
+          "visible": true,
+          "width": 32,
+          "x": 384,
+          "y": 128
         }
       ]
     },
@@ -7480,7 +7908,7 @@
   "infinite": false,
   "compressionlevel": -1,
   "nextlayerid": 9,
-  "nextobjectid": 23,
+  "nextobjectid": 32,
   "properties": [
     {
       "name": "frlg-gen",
@@ -7492,6 +7920,7 @@
       "propertytype": "map-settings",
       "type": "class",
       "value": {
+        "bgm": "poke_mansion",
         "can_bike": false,
         "can_escape": true,
         "can_run": true,

@@ -8455,7 +8455,7 @@
         0,
         0,
         0,
-        1251,
+        0,
         0,
         0,
         0,
@@ -9968,6 +9968,11 @@
               "name": "text",
               "type": "string",
               "value": "VIRIDIAN CITY \nThe Eternally Green Paradise"
+            },
+            {
+              "name": "walk-into",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -10063,6 +10068,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "door",
+              "type": "string",
+              "value": "sliding_single"
+            },
+            {
               "name": "warp",
               "type": "string",
               "value": "KantoPokemonCenter"
@@ -10076,6 +10086,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "PokemonCenterEntry"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "door"
             },
             {
               "name": "warp-variant",
@@ -10235,6 +10250,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "door",
+              "type": "string",
+              "value": "sliding_single"
+            },
+            {
               "name": "only_if",
               "propertytype": "only-if",
               "type": "class",
@@ -10264,6 +10284,11 @@
               "value": "PokeMartEntry"
             },
             {
+              "name": "warp-style",
+              "type": "string",
+              "value": "door"
+            },
+            {
               "name": "warp-variant",
               "type": "string",
               "value": "viridian"
@@ -10283,6 +10308,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "door",
+              "type": "string",
+              "value": "viridian"
+            },
+            {
               "name": "warp",
               "type": "string",
               "value": "KantoViridianCitySchool"
@@ -10296,6 +10326,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "ViridianCitySchoolW1"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "door"
             }
           ],
           "rotation": 0,
@@ -10312,6 +10347,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "door",
+              "type": "string",
+              "value": "viridian"
+            },
+            {
               "name": "warp",
               "type": "string",
               "value": "KantoViridianCityHouse"
@@ -10325,6 +10365,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "ViridianCityEntry"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "door"
             }
           ],
           "rotation": 0,
@@ -10385,6 +10430,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "door",
+              "type": "string",
+              "value": "sliding_single"
+            },
+            {
               "name": "only_if",
               "propertytype": "only-if",
               "type": "class",
@@ -10414,6 +10464,11 @@
               "value": "PokeMartEntry"
             },
             {
+              "name": "warp-style",
+              "type": "string",
+              "value": "door"
+            },
+            {
               "name": "warp-variant",
               "type": "string",
               "value": "viridian_oaks_parcel"
@@ -10432,6 +10487,11 @@
           "name": "ViridianGymWarp",
           "opacity": 1,
           "properties": [
+            {
+              "name": "door",
+              "type": "string",
+              "value": "sliding_double"
+            },
             {
               "name": "only_if",
               "propertytype": "only-if",
@@ -10461,6 +10521,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "ViridianCityEntry"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "door"
             },
             {
               "name": "warp-variant",
@@ -10754,6 +10819,11 @@
               "name": "text",
               "type": "string",
               "value": "VIRIDIAN CITY POK{e}MON GYM"
+            },
+            {
+              "name": "walk-into",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -10797,6 +10867,7 @@
       "propertytype": "map-settings",
       "type": "class",
       "value": {
+        "bgm": "pewter",
         "can_escape": false,
         "can_run": true,
         "encounter-table": [

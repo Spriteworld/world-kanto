@@ -1535,6 +1535,14 @@
               "type": "list",
               "value": [
                 {
+                  "propertytype": "cmd-bgm_start",
+                  "type": "class",
+                  "value": {
+                    "cmd": "bgm_start",
+                    "key": "encounter_rival"
+                  }
+                },
+                {
                   "propertytype": "cmd-move_player",
                   "type": "class",
                   "value": {
@@ -2240,6 +2248,7 @@
       "propertytype": "map-settings",
       "type": "class",
       "value": {
+        "bgm": "victory_road",
         "can_bike": false,
         "can_escape": false,
         "can_run": false,

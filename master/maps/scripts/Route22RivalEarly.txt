@@ -14,6 +14,14 @@
             "key": "has_earthbadge",
             "then": [
               {
+                "propertytype": "cmd-bgm_start",
+                "type": "class",
+                "value": {
+                  "cmd": "bgm_start",
+                  "key": "encounter_rival"
+                }
+              },
+              {
                 "propertytype": "cmd-spawn_npc",
                 "type": "class",
                 "value": {
@@ -193,6 +201,14 @@
                 }
               },
               {
+                "propertytype": "cmd-bgm_start",
+                "type": "class",
+                "value": {
+                  "cmd": "bgm_start",
+                  "key": "rival_exit"
+                }
+              },
+              {
                 "propertytype": "cmd-text",
                 "type": "class",
                 "value": {
@@ -220,6 +236,14 @@
                 "value": {
                   "key": "defeated_rival_route22_early",
                   "value": true
+                }
+              },
+              {
+                "propertytype": "cmd-bgm_start",
+                "type": "class",
+                "value": {
+                  "cmd": "bgm_start",
+                  "key": "map"
                 }
               }
             ],

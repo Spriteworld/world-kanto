@@ -3638,6 +3638,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "rocket"
+            },
+            {
               "name": "facing-direction",
               "type": "string",
               "value": "down"
@@ -3794,6 +3799,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "RocketHideoutBF3W0"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "stairs_down_right"
             }
           ],
           "rotation": 0,
@@ -3847,6 +3857,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "RocketHideoutBF1W1"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "stairs_up_right"
             }
           ],
           "rotation": 0,
@@ -3900,6 +3915,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "RocketHideoutBF1W2"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "stairs_up_right"
             }
           ],
           "rotation": 0,
@@ -3940,6 +3960,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "door",
+              "type": "string",
+              "value": "hideout_elevator"
+            },
+            {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
@@ -3953,6 +3978,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "RocketHideoutElevatorW1"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "door"
             }
           ],
           "rotation": 0,
@@ -4175,6 +4205,7 @@
       "propertytype": "map-settings",
       "type": "class",
       "value": {
+        "bgm": "rocket_hideout",
         "can_bike": false,
         "can_escape": true,
         "can_run": true,

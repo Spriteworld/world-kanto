@@ -1,12 +1,12 @@
 {
- "columns": 8,
+ "columns": 32,
  "image": "kanto_inside.png",
- "imageheight": 12352,
- "imagewidth": 256,
+ "imageheight": 3136,
+ "imagewidth": 1024,
  "margin": 0,
  "name": "kanto_inside",
  "spacing": 0,
- "tilecount": 3088,
+ "tilecount": 3136,
  "tiledversion": "1.12.1",
  "tileheight": 32,
  "tilewidth": 32,
@@ -138,6 +138,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "town_map"
     }
    ]
   },
@@ -148,6 +153,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "town_map"
     }
    ]
   },
@@ -334,6 +344,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "kitchen"
     }
    ]
   },
@@ -344,6 +359,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "kitchen"
     }
    ]
   },
@@ -394,6 +414,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "bookshelf"
     }
    ]
   },
@@ -404,6 +429,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "bookshelf"
     }
    ]
   },
@@ -434,6 +464,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "tv"
     }
    ]
   },
@@ -444,6 +479,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "cabinet"
     }
    ]
   },
@@ -534,6 +574,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "blinking_lights"
     }
    ]
   },
@@ -544,6 +589,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "dresser"
     }
    ]
   },
@@ -644,6 +694,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "blinking_lights"
     }
    ]
   },
@@ -714,6 +769,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "computer"
     }
    ]
   },
@@ -1302,6 +1362,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "bookshelf"
     }
    ]
   },
@@ -1312,6 +1377,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "bookshelf"
     }
    ]
   },
@@ -1900,6 +1970,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "mart_shelf"
     }
    ]
   },
@@ -1910,6 +1985,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "mart_shelf"
     }
    ]
   },
@@ -1980,6 +2060,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "mart_shelf"
     }
    ]
   },
@@ -1990,6 +2075,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "mart_shelf"
     }
    ]
   },
@@ -2060,6 +2150,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "mart_shelf"
     }
    ]
   },
@@ -2070,6 +2165,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "mart_shelf"
     }
    ]
   },
@@ -2172,6 +2272,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "mart_shelf"
     }
    ]
   },
@@ -2192,6 +2297,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "mart_shelf"
     }
    ]
   },
@@ -6129,6 +6239,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "painting"
     }
    ]
   },
@@ -6139,6 +6254,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "painting"
     }
    ]
   },
@@ -6149,6 +6269,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "painting"
     }
    ]
   },
@@ -6229,6 +6354,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "blinking_lights"
     }
    ]
   },
@@ -6239,6 +6369,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "bookshelf"
     }
    ]
   },
@@ -6299,6 +6434,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "computer"
     }
    ]
   },
@@ -6309,6 +6449,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "cup"
     }
    ]
   },
@@ -6421,6 +6566,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "computer"
     }
    ]
   },
@@ -6485,6 +6635,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "food"
     }
    ]
   },
@@ -6535,6 +6690,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "power_plant_machine"
     }
    ]
   },
@@ -6545,6 +6705,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "power_plant_machine"
     }
    ]
   },
@@ -6555,6 +6720,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "power_plant_machine"
     }
    ]
   },
@@ -6687,6 +6857,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "indigo_goal"
     }
    ]
   },
@@ -7815,6 +7990,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "mart_shelf"
     }
    ]
   },
@@ -7829,6 +8009,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "mart_shelf"
     }
    ]
   },
@@ -7839,6 +8024,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "mart_shelf"
     }
    ]
   },
@@ -7933,6 +8123,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "telephone"
     }
    ]
   },
@@ -8443,27 +8638,7 @@
    "properties": []
   },
   {
-   "id": 870,
-   "properties": [
-    {
-     "name": "ge_collide",
-     "type": "bool",
-     "value": true
-    }
-   ]
-  },
-  {
    "id": 871,
-   "properties": [
-    {
-     "name": "ge_collide",
-     "type": "bool",
-     "value": true
-    }
-   ]
-  },
-  {
-   "id": 872,
    "properties": [
     {
      "name": "ge_collide",
@@ -9177,68 +9352,6 @@
    ]
   },
   {
-   "id": 947,
-   "properties": []
-  },
-  {
-   "id": 948,
-   "properties": []
-  },
-  {
-   "id": 949,
-   "properties": []
-  },
-  {
-   "id": 950,
-   "properties": [
-    {
-     "name": "ge_collide",
-     "type": "bool",
-     "value": true
-    }
-   ]
-  },
-  {
-   "id": 951,
-   "properties": [
-    {
-     "name": "ge_collide",
-     "type": "bool",
-     "value": true
-    }
-   ]
-  },
-  {
-   "id": 952,
-   "properties": [
-    {
-     "name": "ge_collide",
-     "type": "bool",
-     "value": true
-    }
-   ]
-  },
-  {
-   "id": 953,
-   "properties": [
-    {
-     "name": "ge_collide",
-     "type": "bool",
-     "value": true
-    }
-   ]
-  },
-  {
-   "id": 954,
-   "properties": [
-    {
-     "name": "ge_collide",
-     "type": "bool",
-     "value": true
-    }
-   ]
-  },
-  {
    "id": 955,
    "properties": [
     {
@@ -9273,6 +9386,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "computer"
     }
    ]
   },
@@ -9283,6 +9401,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "computer"
     }
    ]
   },
@@ -9517,6 +9640,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "blueprints"
     }
    ]
   },
@@ -9527,6 +9655,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "blueprints"
     }
    ]
   },
@@ -9537,6 +9670,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "computer"
     }
    ]
   },
@@ -9575,6 +9713,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "computer"
     }
    ]
   },
@@ -9585,6 +9728,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "computer"
     }
    ]
   },
@@ -9645,6 +9793,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "telephone"
     }
    ]
   },
@@ -10359,10 +10512,6 @@
    ]
   },
   {
-   "id": 1073,
-   "properties": []
-  },
-  {
    "id": 1074,
    "properties": [
     {
@@ -10573,6 +10722,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "power_plant_machine"
     }
    ]
   },
@@ -10583,6 +10737,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "power_plant_machine"
     }
    ]
   },
@@ -10883,6 +11042,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "blueprints"
     }
    ]
   },
@@ -12175,6 +12339,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "tools"
     }
    ]
   },
@@ -12185,6 +12354,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "tools"
     }
    ]
   },
@@ -12195,6 +12369,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "tools"
     }
    ]
   },
@@ -12325,6 +12504,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "town_map"
     }
    ]
   },
@@ -12373,6 +12557,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "bookshelf"
     }
    ]
   },
@@ -12383,6 +12572,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "bookshelf"
     }
    ]
   },
@@ -12831,6 +13025,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "burglary"
     }
    ]
   },
@@ -12841,6 +13040,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "burglary"
     }
    ]
   },
@@ -12851,6 +13055,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "burglary"
     }
    ]
   },
@@ -12861,6 +13070,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "burglary"
     }
    ]
   },
@@ -12969,6 +13183,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "tools"
     }
    ]
   },
@@ -12979,6 +13198,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "tools"
     }
    ]
   },
@@ -13607,6 +13831,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "blueprints"
     }
    ]
   },
@@ -14389,6 +14618,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "mart_shelf"
     }
    ]
   },
@@ -14399,6 +14633,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "mart_shelf"
     }
    ]
   },
@@ -14511,6 +14750,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "cup"
     }
    ]
   },
@@ -14571,6 +14815,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "tasty_food"
     }
    ]
   },
@@ -14661,6 +14910,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "kitchen"
     }
    ]
   },
@@ -14671,6 +14925,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "kitchen"
     }
    ]
   },
@@ -14681,6 +14940,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "dresser"
     }
    ]
   },
@@ -14691,6 +14955,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "dresser"
     }
    ]
   },
@@ -14711,6 +14980,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "tasty_food"
     }
    ]
   },
@@ -18183,6 +18457,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "blueprints"
     }
    ]
   },
@@ -18213,6 +18492,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "blueprints"
     }
    ]
   },
@@ -18855,6 +19139,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "blueprints"
     }
    ]
   },
@@ -19025,6 +19314,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "computer"
     }
    ]
   },
@@ -20369,6 +20663,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "computer"
     }
    ]
   },
@@ -22982,6 +23281,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "power_plant_machine"
     }
    ]
   },
@@ -22992,6 +23296,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "power_plant_machine"
     }
    ]
   },
@@ -23002,6 +23311,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "power_plant_machine"
     }
    ]
   },
@@ -23022,6 +23336,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "power_plant_machine"
     }
    ]
   },
@@ -23032,6 +23351,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "power_plant_machine"
     }
    ]
   },
@@ -23042,6 +23366,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "power_plant_machine"
     }
    ]
   },
@@ -23120,6 +23449,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "blinking_lights"
     }
    ]
   },
@@ -23850,6 +24184,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "cabinet"
     }
    ]
   },
@@ -24120,6 +24459,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "cabinet"
     }
    ]
   },
@@ -24404,6 +24748,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "burglary"
     }
    ]
   },
@@ -24518,6 +24867,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "burglary"
     }
    ]
   },
@@ -24578,6 +24932,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "burglary"
     }
    ]
   },
@@ -24628,6 +24987,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "burglary"
     }
    ]
   },
@@ -24638,6 +25002,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "burglary"
     }
    ]
   },
@@ -28073,6 +28442,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "painting"
     }
    ]
   },
@@ -28323,6 +28697,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "computer"
     }
    ]
   },
@@ -28343,6 +28722,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "power_plant_machine"
     }
    ]
   },
@@ -28353,6 +28737,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "power_plant_machine"
     }
    ]
   },
@@ -28403,6 +28792,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "power_plant_machine"
     }
    ]
   },
@@ -28413,6 +28807,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "power_plant_machine"
     }
    ]
   },
@@ -29043,6 +29442,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "cabinet"
     }
    ]
   },
@@ -29497,6 +29901,11 @@
      "name": "ge_collide",
      "type": "bool",
      "value": true
+    },
+    {
+     "name": "sw_read",
+     "type": "string",
+     "value": "cabinet"
     }
    ]
   },
@@ -29823,6 +30232,280 @@
   {
    "id": 3081,
    "properties": []
+  },
+  {
+   "id": 3082,
+   "properties": [
+    {
+     "name": "ge_collide",
+     "type": "bool",
+     "value": true
+    }
+   ]
+  },
+  {
+   "id": 3083,
+   "properties": [
+    {
+     "name": "ge_collide",
+     "type": "bool",
+     "value": false
+    }
+   ]
+  },
+  {
+   "id": 3084,
+   "properties": []
+  },
+  {
+   "id": 3085,
+   "properties": [
+    {
+     "name": "ge_collide",
+     "type": "bool",
+     "value": true
+    }
+   ]
+  },
+  {
+   "id": 3086,
+   "properties": [
+    {
+     "name": "ge_collide",
+     "type": "bool",
+     "value": true
+    }
+   ]
+  },
+  {
+   "id": 3087,
+   "properties": [
+    {
+     "name": "ge_collide",
+     "type": "bool",
+     "value": true
+    }
+   ]
+  },
+  {
+   "id": 3088,
+   "properties": [
+    {
+     "name": "ge_collide",
+     "type": "bool",
+     "value": true
+    }
+   ]
+  },
+  {
+   "id": 3089,
+   "properties": [
+    {
+     "name": "ge_collide",
+     "type": "bool",
+     "value": true
+    }
+   ]
+  },
+  {
+   "id": 3090,
+   "properties": [
+    {
+     "name": "ge_collide",
+     "type": "bool",
+     "value": true
+    }
+   ]
+  },
+  {
+   "id": 3091,
+   "properties": []
+  },
+  {
+   "id": 3092,
+   "properties": [
+    {
+     "name": "ge_collide",
+     "type": "bool",
+     "value": true
+    }
+   ]
+  },
+  {
+   "id": 3093,
+   "properties": []
+  },
+  {
+   "id": 3094,
+   "properties": []
+  },
+  {
+   "id": 3095,
+   "properties": []
+  },
+  {
+   "id": 3096,
+   "properties": []
+  },
+  {
+   "id": 3097,
+   "properties": []
+  },
+  {
+   "id": 3098,
+   "properties": []
+  },
+  {
+   "id": 3099,
+   "properties": [
+    {
+     "name": "ge_collide",
+     "type": "bool",
+     "value": true
+    }
+   ]
+  },
+  {
+   "id": 3100,
+   "properties": [
+    {
+     "name": "ge_collide",
+     "type": "bool",
+     "value": true
+    }
+   ]
+  },
+  {
+   "id": 3101,
+   "properties": [
+    {
+     "name": "ge_collide",
+     "type": "bool",
+     "value": true
+    }
+   ]
+  },
+  {
+   "id": 3102,
+   "properties": []
+  },
+  {
+   "id": 3103,
+   "properties": [
+    {
+     "name": "ge_collide",
+     "type": "bool",
+     "value": true
+    }
+   ]
+  },
+  {
+   "id": 3104,
+   "properties": [
+    {
+     "name": "ge_collide",
+     "type": "bool",
+     "value": true
+    }
+   ]
+  },
+  {
+   "id": 3105,
+   "properties": [
+    {
+     "name": "ge_collide",
+     "type": "bool",
+     "value": true
+    }
+   ]
+  },
+  {
+   "id": 3106,
+   "properties": [
+    {
+     "name": "ge_collide",
+     "type": "bool",
+     "value": true
+    }
+   ]
+  },
+  {
+   "id": 3107,
+   "properties": [
+    {
+     "name": "ge_collide",
+     "type": "bool",
+     "value": true
+    }
+   ]
+  },
+  {
+   "id": 3108,
+   "properties": []
+  },
+  {
+   "id": 3109,
+   "properties": [
+    {
+     "name": "ge_collide",
+     "type": "bool",
+     "value": true
+    }
+   ]
+  },
+  {
+   "id": 3110,
+   "properties": []
+  },
+  {
+   "id": 3111,
+   "properties": [
+    {
+     "name": "ge_collide",
+     "type": "bool",
+     "value": true
+    }
+   ]
+  },
+  {
+   "id": 3112,
+   "properties": [
+    {
+     "name": "ge_collide",
+     "type": "bool",
+     "value": true
+    }
+   ]
+  },
+  {
+   "id": 3113,
+   "properties": [
+    {
+     "name": "ge_collide",
+     "type": "bool",
+     "value": true
+    }
+   ]
+  },
+  {
+   "id": 3114,
+   "properties": [
+    {
+     "name": "ge_collide",
+     "type": "bool",
+     "value": true
+    }
+   ]
+  },
+  {
+   "id": 3115,
+   "properties": [
+    {
+     "name": "ge_collide",
+     "type": "bool",
+     "value": true
+    }
+   ]
   }
  ],
  "type": "tileset",

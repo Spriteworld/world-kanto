@@ -16,6 +16,15 @@
     }
   },
   {
+    "propertytype": "cmd-cry",
+    "type": "class",
+    "value": {
+      "cmd": "cry",
+      "mode": "encounter",
+      "species": "snorlax"
+    }
+  },
+  {
     "propertytype": "cmd-start_battle",
     "type": "class",
     "value": {

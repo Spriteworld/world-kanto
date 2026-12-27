@@ -2518,6 +2518,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "rocket"
+            },
+            {
               "name": "facing-direction",
               "type": "string",
               "value": "right"
@@ -2597,6 +2602,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "rocket"
+            },
+            {
               "name": "facing-direction",
               "type": "string",
               "value": "left"
@@ -2667,6 +2677,11 @@
           "name": "PokemonTowerF7Grunt2",
           "opacity": 1,
           "properties": [
+            {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "rocket"
+            },
             {
               "name": "facing-direction",
               "type": "string",
@@ -2792,6 +2807,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "PokemonTowerF6W0"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "stairs_down_left"
             }
           ],
           "rotation": 0,
@@ -2821,6 +2841,11 @@
               "name": "item",
               "type": "string",
               "value": "soothe_bell"
+            },
+            {
+              "name": "underfoot",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -2894,6 +2919,7 @@
       "propertytype": "map-settings",
       "type": "class",
       "value": {
+        "bgm": "poke_tower",
         "can_bike": false,
         "can_escape": true,
         "can_run": false,
@@ -2940,6 +2966,7 @@
             }
           }
         ],
+        "ghosts": true,
         "isCave": true
       }
     }
