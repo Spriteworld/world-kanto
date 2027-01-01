@@ -638,35 +638,6 @@
         {
           "height": 32,
           "id": 2,
-          "name": "FuchsiaCityHouse2Warp0",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "warp",
-              "type": "string",
-              "value": "KantoWorld"
-            },
-            {
-              "name": "warp-location",
-              "type": "string",
-              "value": "FuchsiaCityHouse2W0Out"
-            }
-          ],
-          "rotation": 0,
-          "type": "warp",
-          "visible": true,
-          "width": 32,
-          "x": 64,
-          "y": 288
-        },
-        {
-          "height": 32,
-          "id": 3,
           "name": "FuchsiaCityHouse2W1",
           "opacity": 1,
           "properties": [
@@ -686,11 +657,11 @@
           "visible": true,
           "width": 32,
           "x": 96,
-          "y": 224
+          "y": 256
         },
         {
           "height": 32,
-          "id": 4,
+          "id": 3,
           "name": "FuchsiaCityHouse2Warp1",
           "opacity": 1,
           "properties": [
@@ -708,6 +679,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "FuchsiaCityHouse2W1Out"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "mat_down"
             }
           ],
           "rotation": 0,
@@ -719,7 +695,7 @@
         },
         {
           "height": 32,
-          "id": 5,
+          "id": 4,
           "name": "FuchsiaCityHouse2W2",
           "opacity": 1,
           "properties": [
@@ -743,36 +719,7 @@
         },
         {
           "height": 32,
-          "id": 6,
-          "name": "FuchsiaCityHouse2Warp2",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "warp",
-              "type": "string",
-              "value": "KantoWorld"
-            },
-            {
-              "name": "warp-location",
-              "type": "string",
-              "value": "FuchsiaCityHouse2W2Out"
-            }
-          ],
-          "rotation": 0,
-          "type": "warp",
-          "visible": true,
-          "width": 32,
-          "x": 128,
-          "y": 288
-        },
-        {
-          "height": 32,
-          "id": 7,
+          "id": 5,
           "name": "FuchsiaCityHouse2W3",
           "opacity": 1,
           "properties": [
@@ -796,7 +743,7 @@
         },
         {
           "height": 32,
-          "id": 8,
+          "id": 6,
           "name": "FuchsiaCityHouse2Warp3",
           "opacity": 1,
           "properties": [
@@ -822,6 +769,128 @@
           "width": 32,
           "x": 96,
           "y": 32
+        },
+        {
+          "height": 32,
+          "id": 7,
+          "name": "FuchsiaCityHouse2Fisher",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "right"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "fisherman"
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_flag",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_flag",
+                    "else": [
+                      {
+                        "propertytype": "cmd-yes_no",
+                        "type": "class",
+                        "value": {
+                          "cmd": "yes_no",
+                          "no": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "Oh\u2026\nThat's so disappointing\u2026"
+                              }
+                            }
+                          ],
+                          "text": "I'm the FISHING GURU's older\nbrother.\n\nI simply looove fishing!\nI can't bear to go without.\n\nTell me, do you like to fish?",
+                          "yes": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "Grand! I like your style.\nI think we can be friends.\n\nTake this and fish, young friend!"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-give_item",
+                              "type": "class",
+                              "value": {
+                                "cmd": "give_item",
+                                "item": "good_rod"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "{player} received a GOOD ROD from\nthe FISHING GURU's brother."
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-set_flag",
+                              "type": "class",
+                              "value": {
+                                "cmd": "set_flag",
+                                "key": "got_good_rod",
+                                "value": true
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "Fishing is a way of life!\nIt is like the finest poetry.\n\nA crummy OLD ROD could only catch\nMAGIKARP, yes?\n\nBut with a GOOD ROD, you can\ncatch much better POK{e}MON."
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ],
+                    "key": "got_good_rod",
+                    "then": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "Hello there, {player}!\n\nHow are the fish biting?"
+                        }
+                      }
+                    ],
+                    "value": "true"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 192,
+          "y": 160
         }
       ]
     },
@@ -875,7 +944,7 @@
   "infinite": false,
   "compressionlevel": -1,
   "nextlayerid": 9,
-  "nextobjectid": 9,
+  "nextobjectid": 8,
   "properties": [
     {
       "name": "frlg-gen",

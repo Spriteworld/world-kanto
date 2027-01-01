@@ -1,0 +1,360 @@
+[
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "else": [
+        {
+          "propertytype": "cmd-show_exclamation",
+          "type": "class",
+          "value": {
+            "cmd": "show_exclamation",
+            "target": "OneIslandBill"
+          }
+        },
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "BILL: Oh, hey!\n{player}!"
+          }
+        },
+        {
+          "propertytype": "cmd-move_player",
+          "type": "class",
+          "value": {
+            "cmd": "move_player",
+            "x": 13,
+            "y": 7
+          }
+        },
+        {
+          "propertytype": "cmd-look-npc",
+          "type": "class",
+          "value": {
+            "cmd": "look-npc",
+            "direction": "right",
+            "target": "player"
+          }
+        },
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "BILL: What kept you so long?\nBeen out having a good time?\n\nWe got it done.\nThe PCs are up and running!"
+          }
+        },
+        {
+          "propertytype": "cmd-look-npc",
+          "type": "class",
+          "value": {
+            "cmd": "look-npc",
+            "direction": "down",
+            "target": "player"
+          }
+        },
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "CELIO: The job went incredibly\nquick.\n\nBILL is one amazing guy…"
+          }
+        },
+        {
+          "propertytype": "cmd-look-npc",
+          "type": "class",
+          "value": {
+            "cmd": "look-npc",
+            "direction": "down",
+            "target": "OneIslandBill"
+          }
+        },
+        {
+          "propertytype": "cmd-look-npc",
+          "type": "class",
+          "value": {
+            "cmd": "look-npc",
+            "direction": "up",
+            "target": "OneIslandCelio"
+          }
+        },
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "BILL: No, no! There was almost\nnothing left for me to do.\n\nCELIO, I have to hand it to you.\nYou've learned a lot."
+          }
+        },
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "CELIO: Oh, really?\nEhehe…"
+          }
+        },
+        {
+          "propertytype": "cmd-look-npc",
+          "type": "class",
+          "value": {
+            "cmd": "look-npc",
+            "direction": "left",
+            "target": "OneIslandBill"
+          }
+        },
+        {
+          "propertytype": "cmd-look-npc",
+          "type": "class",
+          "value": {
+            "cmd": "look-npc",
+            "direction": "right",
+            "target": "player"
+          }
+        },
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "BILL: Well, there you have it.\nI'm finished with the job.\nWe should head back to KANTO.\n\nCELIO, I'll be seeing you again."
+          }
+        },
+        {
+          "propertytype": "cmd-look-npc",
+          "type": "class",
+          "value": {
+            "cmd": "look-npc",
+            "direction": "down",
+            "target": "OneIslandBill"
+          }
+        },
+        {
+          "propertytype": "cmd-look-npc",
+          "type": "class",
+          "value": {
+            "cmd": "look-npc",
+            "direction": "left",
+            "target": "OneIslandCelio"
+          }
+        },
+        {
+          "propertytype": "cmd-look-npc",
+          "type": "class",
+          "value": {
+            "cmd": "look-npc",
+            "direction": "down",
+            "target": "player"
+          }
+        },
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "CELIO: {player}, I'm really sorry\nthat we sent you off alone today.\n\nI promise, I will show you around\nthese islands sometime."
+          }
+        },
+        {
+          "propertytype": "cmd-set_flag",
+          "type": "class",
+          "value": {
+            "cmd": "set_flag",
+            "key": "sevii_detour_finished",
+            "value": true
+          }
+        },
+        {
+          "propertytype": "cmd-set_flag",
+          "type": "class",
+          "value": {
+            "cmd": "set_flag",
+            "key": "sevii_bill_here",
+            "value": false
+          }
+        },
+        {
+          "propertytype": "cmd-parallel",
+          "type": "class",
+          "value": {
+            "branches": [
+              {
+                "propertytype": "cmd-move_player",
+                "type": "class",
+                "value": {
+                  "cmd": "move_player",
+                  "path": [
+                    "left",
+                    "left",
+                    "left",
+                    "left"
+                  ]
+                }
+              },
+              {
+                "propertytype": "branch",
+                "type": "class",
+                "value": {
+                  "commands": [
+                    {
+                      "propertytype": "cmd-wait",
+                      "type": "class",
+                      "value": {
+                        "cmd": "wait",
+                        "duration": 300
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-move_npc",
+                      "type": "class",
+                      "value": {
+                        "character": "OneIslandBill",
+                        "cmd": "move_npc",
+                        "noclip": true,
+                        "path": [
+                          "left",
+                          "left",
+                          "left",
+                          "left"
+                        ]
+                      }
+                    }
+                  ]
+                }
+              }
+            ],
+            "cmd": "parallel"
+          }
+        },
+        {
+          "propertytype": "cmd-play_sound",
+          "type": "class",
+          "value": {
+            "cmd": "play_sound",
+            "key": "door"
+          }
+        },
+        {
+          "propertytype": "cmd-remove_npc",
+          "type": "class",
+          "value": {
+            "cmd": "remove_npc",
+            "name": "OneIslandBill"
+          }
+        },
+        {
+          "propertytype": "cmd-set_flag",
+          "type": "class",
+          "value": {
+            "cmd": "set_flag",
+            "key": "sevii_ship_at_cinnabar",
+            "value": true
+          }
+        },
+        {
+          "propertytype": "cmd-play_sound",
+          "type": "class",
+          "value": {
+            "cmd": "play_sound",
+            "key": "ship"
+          }
+        },
+        {
+          "propertytype": "cmd-ferry_ride",
+          "type": "class",
+          "value": {
+            "cmd": "ferry_ride",
+            "direction": "west"
+          }
+        },
+        {
+          "propertytype": "cmd-warp_player",
+          "type": "class",
+          "value": {
+            "anchor": "CinnabarFerryLanding",
+            "cmd": "warp_player",
+            "map": "KantoWorld"
+          }
+        },
+        {
+          "propertytype": "cmd-spawn_npc",
+          "type": "class",
+          "value": {
+            "anchor": "CinnabarBillLeaves",
+            "cmd": "spawn_npc",
+            "facing": "up",
+            "name": "CinnabarBillLeaving",
+            "script": [],
+            "texture": "bill"
+          }
+        },
+        {
+          "propertytype": "cmd-look-npc",
+          "type": "class",
+          "value": {
+            "cmd": "look-npc",
+            "direction": "down",
+            "target": "player"
+          }
+        },
+        {
+          "propertytype": "cmd-wait",
+          "type": "class",
+          "value": {
+            "cmd": "wait",
+            "duration": 300
+          }
+        },
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "Hey, wasn't that a long cruise?\n\nMy buddy CELIO seemed to enjoy\nyour company.\n\nI'm sure he'd welcome you if you\nwere to visit him again.\n\nIf you have a TRI-PASS, you can\nalways take a ferry there from\nVERMILION PORT.\n\nAll right, thanks for your company!"
+          }
+        },
+        {
+          "propertytype": "cmd-move_npc",
+          "type": "class",
+          "value": {
+            "character": "CinnabarBillLeaving",
+            "cmd": "move_npc",
+            "noclip": true,
+            "path": [
+              "down",
+              "down",
+              "down",
+              "down",
+              "down",
+              "down"
+            ]
+          }
+        },
+        {
+          "propertytype": "cmd-remove_npc",
+          "type": "class",
+          "value": {
+            "cmd": "remove_npc",
+            "name": "CinnabarBillLeaving"
+          }
+        },
+        {
+          "propertytype": "cmd-set_flag",
+          "type": "class",
+          "value": {
+            "cmd": "set_flag",
+            "key": "sevii_ship_at_cinnabar",
+            "value": false
+          }
+        }
+      ],
+      "key": "sevii_detour_finished",
+      "then": [],
+      "value": "true"
+    }
+  }
+]

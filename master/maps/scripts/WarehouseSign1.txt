@@ -1,0 +1,31 @@
+[
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "else": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "There are many POK{e}MON locked\naway in the pen…"
+          }
+        }
+      ],
+      "key": "rocket_warehouse_beaten",
+      "then": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "The pen door is unlocked.\nThe POK{e}MON appear to have fled."
+          }
+        }
+      ],
+      "value": "true"
+    }
+  }
+]

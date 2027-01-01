@@ -912,7 +912,7 @@
           "type": "warpLocation",
           "visible": true,
           "width": 32,
-          "x": 64,
+          "x": 32,
           "y": 192
         },
         {
@@ -935,6 +935,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "Route11EastEntranceF1W0Out"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "mat_left"
             }
           ],
           "rotation": 0,
@@ -971,35 +976,6 @@
         {
           "height": 32,
           "id": 4,
-          "name": "Route11EastEntranceF1Warp1",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "warp",
-              "type": "string",
-              "value": "KantoWorld"
-            },
-            {
-              "name": "warp-location",
-              "type": "string",
-              "value": "Route11EastEntranceF1W1Out"
-            }
-          ],
-          "rotation": 0,
-          "type": "warp",
-          "visible": true,
-          "width": 32,
-          "x": 32,
-          "y": 224
-        },
-        {
-          "height": 32,
-          "id": 5,
           "name": "Route11EastEntranceF1W2",
           "opacity": 1,
           "properties": [
@@ -1018,12 +994,12 @@
           "type": "warpLocation",
           "visible": true,
           "width": 32,
-          "x": 320,
+          "x": 352,
           "y": 192
         },
         {
           "height": 32,
-          "id": 6,
+          "id": 5,
           "name": "Route11EastEntranceF1Warp2",
           "opacity": 1,
           "properties": [
@@ -1041,6 +1017,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "Route11EastEntranceF1W2Out"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "mat_right"
             }
           ],
           "rotation": 0,
@@ -1052,7 +1033,7 @@
         },
         {
           "height": 32,
-          "id": 7,
+          "id": 6,
           "name": "Route11EastEntranceF1W3",
           "opacity": 1,
           "properties": [
@@ -1076,36 +1057,7 @@
         },
         {
           "height": 32,
-          "id": 8,
-          "name": "Route11EastEntranceF1Warp3",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "warp",
-              "type": "string",
-              "value": "KantoWorld"
-            },
-            {
-              "name": "warp-location",
-              "type": "string",
-              "value": "Route11EastEntranceF1W3Out"
-            }
-          ],
-          "rotation": 0,
-          "type": "warp",
-          "visible": true,
-          "width": 32,
-          "x": 352,
-          "y": 224
-        },
-        {
-          "height": 32,
-          "id": 9,
+          "id": 7,
           "name": "Route11EastEntranceF1W4",
           "opacity": 1,
           "properties": [
@@ -1129,7 +1081,7 @@
         },
         {
           "height": 32,
-          "id": 10,
+          "id": 8,
           "name": "Route11EastEntranceF1Warp4",
           "opacity": 1,
           "properties": [
@@ -1163,7 +1115,64 @@
         },
         {
           "height": 32,
+          "id": 9,
+          "name": "Route11EastEntranceF1Counter1",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "counter",
+          "visible": true,
+          "width": 224,
+          "x": 96,
+          "y": 96
+        },
+        {
+          "height": 32,
+          "id": 10,
+          "name": "Route11EastEntranceF1Counter2",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "counter",
+          "visible": true,
+          "width": 160,
+          "x": 64,
+          "y": 288
+        },
+        {
+          "height": 64,
           "id": 11,
+          "name": "Route11EastEntranceF1Counter3",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "counter",
+          "visible": true,
+          "width": 32,
+          "x": 224,
+          "y": 320
+        },
+        {
+          "height": 32,
+          "id": 12,
           "name": "Route11EastEntranceF1Policeman",
           "opacity": 1,
           "properties": [
@@ -1197,7 +1206,7 @@
         },
         {
           "height": 32,
-          "id": 12,
+          "id": 13,
           "name": "Route11EastEntranceF1Policeman2",
           "opacity": 1,
           "properties": [
@@ -1227,63 +1236,6 @@
           "visible": true,
           "width": 32,
           "x": 128,
-          "y": 320
-        },
-        {
-          "height": 32,
-          "id": 13,
-          "name": "Route11EastEntranceF1Counter1",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            }
-          ],
-          "rotation": 0,
-          "type": "counter",
-          "visible": true,
-          "width": 224,
-          "x": 96,
-          "y": 96
-        },
-        {
-          "height": 32,
-          "id": 14,
-          "name": "Route11EastEntranceF1Counter2",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            }
-          ],
-          "rotation": 0,
-          "type": "counter",
-          "visible": true,
-          "width": 160,
-          "x": 64,
-          "y": 288
-        },
-        {
-          "height": 64,
-          "id": 15,
-          "name": "Route11EastEntranceF1Counter3",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            }
-          ],
-          "rotation": 0,
-          "type": "counter",
-          "visible": true,
-          "width": 32,
-          "x": 224,
           "y": 320
         }
       ]
@@ -1338,7 +1290,7 @@
   "infinite": false,
   "compressionlevel": -1,
   "nextlayerid": 9,
-  "nextobjectid": 16,
+  "nextobjectid": 14,
   "properties": [
     {
       "name": "frlg-gen",

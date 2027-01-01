@@ -1014,30 +1014,6 @@
         {
           "height": 32,
           "id": 1,
-          "name": "Route22NorthEntranceW0",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "down"
-            }
-          ],
-          "rotation": 0,
-          "type": "warpLocation",
-          "visible": true,
-          "width": 32,
-          "x": 224,
-          "y": 64
-        },
-        {
-          "height": 32,
-          "id": 2,
           "name": "Route22NorthEntranceBoulderBadgeGuard",
           "opacity": 1,
           "properties": [
@@ -1059,18 +1035,29 @@
                   "propertytype": "cmd-if_flag",
                   "type": "class",
                   "value": {
+                    "cmd": "if_flag",
                     "else": [
                       {
                         "propertytype": "cmd-text",
                         "type": "class",
                         "value": {
+                          "cmd": "text",
                           "text": "Only truly skilled TRAINERS are\nallowed through.\n\nYou don't have the BOULDERBADGE\nyet!"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-play_sound",
+                        "type": "class",
+                        "value": {
+                          "cmd": "play_sound",
+                          "key": "boo"
                         }
                       },
                       {
                         "propertytype": "cmd-text",
                         "type": "class",
                         "value": {
+                          "cmd": "text",
                           "text": "Rules are rules.\nI can't let you pass."
                         }
                       }
@@ -1078,10 +1065,28 @@
                     "key": "has_boulderbadge",
                     "then": [
                       {
+                        "propertytype": "cmd-play_sound",
+                        "type": "class",
+                        "value": {
+                          "cmd": "play_sound",
+                          "key": "level_up"
+                        }
+                      },
+                      {
                         "propertytype": "cmd-text",
                         "type": "class",
                         "value": {
+                          "cmd": "text",
                           "text": "Oh! That is the BOULDERBADGE!\nGo right ahead."
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-set_flag",
+                        "type": "class",
+                        "value": {
+                          "cmd": "set_flag",
+                          "key": "shown_boulderbadge",
+                          "value": true
                         }
                       }
                     ],
@@ -1100,7 +1105,7 @@
         },
         {
           "height": 32,
-          "id": 3,
+          "id": 2,
           "name": "Route22NorthEntranceBoulderBadgeGuardTrigger0",
           "opacity": 1,
           "properties": [
@@ -1109,7 +1114,9 @@
               "propertytype": "only-if",
               "type": "class",
               "value": {
-                "key": "has_boulderbadge",
+                "comparison": "eq",
+                "key": "shown_boulderbadge",
+                "type": "flag",
                 "value": [
                   {
                     "type": "string",
@@ -1126,37 +1133,88 @@
                   "propertytype": "cmd-look-npc",
                   "type": "class",
                   "value": {
+                    "cmd": "look-npc",
                     "direction": "left",
                     "target": "Route22NorthEntranceBoulderBadgeGuard"
                   }
                 },
                 {
-                  "propertytype": "cmd-text",
+                  "propertytype": "cmd-if_flag",
                   "type": "class",
                   "value": {
-                    "text": "Only truly skilled TRAINERS are\nallowed through.\n\nYou don't have the BOULDERBADGE\nyet!"
-                  }
-                },
-                {
-                  "propertytype": "cmd-text",
-                  "type": "class",
-                  "value": {
-                    "text": "Rules are rules.\nI can't let you pass."
-                  }
-                },
-                {
-                  "propertytype": "cmd-knockback",
-                  "type": "class",
-                  "value": {
-                    "direction": "down",
-                    "target": "player",
-                    "tiles": 1
+                    "cmd": "if_flag",
+                    "else": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "Only truly skilled TRAINERS are\nallowed through.\n\nYou don't have the BOULDERBADGE\nyet!"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-play_sound",
+                        "type": "class",
+                        "value": {
+                          "cmd": "play_sound",
+                          "key": "boo"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "Rules are rules.\nI can't let you pass."
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-knockback",
+                        "type": "class",
+                        "value": {
+                          "cmd": "knockback",
+                          "direction": "down",
+                          "target": "player",
+                          "tiles": 1
+                        }
+                      }
+                    ],
+                    "key": "has_boulderbadge",
+                    "then": [
+                      {
+                        "propertytype": "cmd-play_sound",
+                        "type": "class",
+                        "value": {
+                          "cmd": "play_sound",
+                          "key": "level_up"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "Oh! That is the BOULDERBADGE!\nGo right ahead."
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-set_flag",
+                        "type": "class",
+                        "value": {
+                          "cmd": "set_flag",
+                          "key": "shown_boulderbadge",
+                          "value": true
+                        }
+                      }
+                    ],
+                    "value": "true"
                   }
                 },
                 {
                   "propertytype": "cmd-look-npc",
                   "type": "class",
                   "value": {
+                    "cmd": "look-npc",
                     "direction": "down",
                     "target": "Route22NorthEntranceBoulderBadgeGuard"
                   }
@@ -1171,6 +1229,30 @@
           ],
           "rotation": 0,
           "type": "trigger",
+          "visible": true,
+          "width": 32,
+          "x": 224,
+          "y": 64
+        },
+        {
+          "height": 32,
+          "id": 3,
+          "name": "Route22NorthEntranceW0",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "down"
+            }
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
           "visible": true,
           "width": 32,
           "x": 224,
@@ -1232,35 +1314,6 @@
         {
           "height": 32,
           "id": 6,
-          "name": "Route22NorthEntranceWarp1",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "warp",
-              "type": "string",
-              "value": "KantoWorld"
-            },
-            {
-              "name": "warp-location",
-              "type": "string",
-              "value": "Route22NorthEntranceW1Out"
-            }
-          ],
-          "rotation": 0,
-          "type": "warp",
-          "visible": true,
-          "width": 32,
-          "x": 192,
-          "y": 320
-        },
-        {
-          "height": 32,
-          "id": 7,
           "name": "Route22NorthEntranceW2",
           "opacity": 1,
           "properties": [
@@ -1280,11 +1333,11 @@
           "visible": true,
           "width": 32,
           "x": 224,
-          "y": 288
+          "y": 320
         },
         {
           "height": 32,
-          "id": 8,
+          "id": 7,
           "name": "Route22NorthEntranceWarp2",
           "opacity": 1,
           "properties": [
@@ -1302,6 +1355,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "Route22NorthEntranceW2Out"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "mat_down"
             }
           ],
           "rotation": 0,
@@ -1313,7 +1371,7 @@
         },
         {
           "height": 32,
-          "id": 9,
+          "id": 8,
           "name": "Route22NorthEntranceW3",
           "opacity": 1,
           "properties": [
@@ -1334,35 +1392,6 @@
           "width": 32,
           "x": 256,
           "y": 288
-        },
-        {
-          "height": 32,
-          "id": 10,
-          "name": "Route22NorthEntranceWarp3",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "warp",
-              "type": "string",
-              "value": "KantoWorld"
-            },
-            {
-              "name": "warp-location",
-              "type": "string",
-              "value": "Route22NorthEntranceW3Out"
-            }
-          ],
-          "rotation": 0,
-          "type": "warp",
-          "visible": true,
-          "width": 32,
-          "x": 256,
-          "y": 320
         }
       ]
     },
@@ -1416,7 +1445,7 @@
   "infinite": false,
   "compressionlevel": -1,
   "nextlayerid": 9,
-  "nextobjectid": 11,
+  "nextobjectid": 9,
   "properties": [
     {
       "name": "frlg-gen",

@@ -1,0 +1,10 @@
+[
+  {
+    "propertytype": "cmd-text",
+    "type": "class",
+    "value": {
+      "cmd": "text",
+      "text": "I hope you give it your best."
+    }
+  }
+]

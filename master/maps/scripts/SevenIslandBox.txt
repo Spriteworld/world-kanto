@@ -1,0 +1,10 @@
+[
+  {
+    "propertytype": "cmd-text",
+    "type": "class",
+    "value": {
+      "cmd": "text",
+      "text": "There is a slight breeze blowing\naround the box."
+    }
+  }
+]

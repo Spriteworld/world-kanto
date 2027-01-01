@@ -1,0 +1,31 @@
+[
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "else": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "I'm a security guard.\n\nSuspicious kids I don't allow in!"
+          }
+        }
+      ],
+      "key": "rescued_mr_fuji",
+      "then": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "…\nSnore…\n\nHah! He's taking a snooze!"
+          }
+        }
+      ],
+      "value": "true"
+    }
+  }
+]

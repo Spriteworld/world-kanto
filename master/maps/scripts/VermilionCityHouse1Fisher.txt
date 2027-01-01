@@ -1,0 +1,84 @@
+[
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "else": [
+        {
+          "propertytype": "cmd-yes_no",
+          "type": "class",
+          "value": {
+            "cmd": "yes_no",
+            "no": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "Oh…\nThat's so disappointing…"
+                }
+              }
+            ],
+            "text": "I'm the FISHING GURU!\n\nI simply looove fishing!\nI can't bear to go without.\n\nTell me, do you like to fish?",
+            "yes": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "Grand! I like your style.\nI think we can be friends.\n\nTake this and fish, young friend!"
+                }
+              },
+              {
+                "propertytype": "cmd-give_item",
+                "type": "class",
+                "value": {
+                  "cmd": "give_item",
+                  "item": "old_rod"
+                }
+              },
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "{player} received an OLD ROD from\nthe FISHING GURU."
+                }
+              },
+              {
+                "propertytype": "cmd-set_flag",
+                "type": "class",
+                "value": {
+                  "cmd": "set_flag",
+                  "key": "got_old_rod",
+                  "value": true
+                }
+              },
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "Fishing is a way of life!\nIt is like the finest poetry.\n\nFrom the seas to rivers, go out\nand land the big one, my friend."
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "key": "got_old_rod",
+      "then": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "Hello there, {player}!\n\nHow are the fish biting?"
+          }
+        }
+      ],
+      "value": "true"
+    }
+  }
+]

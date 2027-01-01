@@ -1,0 +1,256 @@
+[
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "else": [
+        {
+          "propertytype": "cmd-show_money",
+          "type": "class",
+          "value": {
+            "cmd": "show_money"
+          }
+        },
+        {
+          "propertytype": "cmd-if_flag",
+          "type": "class",
+          "value": {
+            "cmd": "if_flag",
+            "else": [
+              {
+                "propertytype": "cmd-yes_no",
+                "type": "class",
+                "value": {
+                  "cmd": "yes_no",
+                  "no": [
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "No? You say no? I'm only doing this\nas a favor to you!"
+                      }
+                    }
+                  ],
+                  "text": "MAN: Hello there, laddie!\nHave I got a deal just for you!\n\nI'll let you have a secret POK{e}MON\n- a MAGIKARP - for just ¥500!\n\nSo, you'll buy it, am I right?",
+                  "yes": [
+                    {
+                      "propertytype": "cmd-if_flag",
+                      "type": "class",
+                      "value": {
+                        "cmd": "if_flag",
+                        "else": [
+                          {
+                            "propertytype": "cmd-text",
+                            "type": "class",
+                            "value": {
+                              "cmd": "text",
+                              "text": "There's no more room for any more\nPOK{e}MON, it looks like."
+                            }
+                          }
+                        ],
+                        "key": "pokemon_room",
+                        "then": [
+                          {
+                            "propertytype": "cmd-if_money",
+                            "type": "class",
+                            "value": {
+                              "amount": 500,
+                              "cmd": "if_money",
+                              "else": [
+                                {
+                                  "propertytype": "cmd-text",
+                                  "type": "class",
+                                  "value": {
+                                    "cmd": "text",
+                                    "text": "You'll need more money than that!"
+                                  }
+                                }
+                              ],
+                              "then": [
+                                {
+                                  "propertytype": "cmd-take_money",
+                                  "type": "class",
+                                  "value": {
+                                    "amount": 500,
+                                    "cmd": "take_money"
+                                  }
+                                },
+                                {
+                                  "propertytype": "cmd-set_flag",
+                                  "type": "class",
+                                  "value": {
+                                    "cmd": "set_flag",
+                                    "key": "bought_magikarp",
+                                    "value": true
+                                  }
+                                },
+                                {
+                                  "propertytype": "cmd-text",
+                                  "type": "class",
+                                  "value": {
+                                    "cmd": "text",
+                                    "text": "{player} paid an outrageous ¥500\nand bought the MAGIKARP…"
+                                  }
+                                },
+                                {
+                                  "propertytype": "cmd-hide_money",
+                                  "type": "class",
+                                  "value": {
+                                    "cmd": "hide_money"
+                                  }
+                                },
+                                {
+                                  "propertytype": "cmd-give_pokemon",
+                                  "type": "class",
+                                  "value": {
+                                    "cmd": "give_pokemon",
+                                    "from": "SALESMAN",
+                                    "level": 5,
+                                    "species": "magikarp"
+                                  }
+                                }
+                              ]
+                            }
+                          }
+                        ],
+                        "value": "true"
+                      }
+                    }
+                  ]
+                }
+              }
+            ],
+            "key": "player_gender",
+            "then": [
+              {
+                "propertytype": "cmd-yes_no",
+                "type": "class",
+                "value": {
+                  "cmd": "yes_no",
+                  "no": [
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "No? You say no? I'm only doing this\nas a favor to you!"
+                      }
+                    }
+                  ],
+                  "text": "MAN: Hello there, sweetie pie!\nHave I got a deal just for you!\n\nI'll let you have a secret POK{e}MON\n- a MAGIKARP - for just ¥500!\n\nSo, you'll buy it, am I right?",
+                  "yes": [
+                    {
+                      "propertytype": "cmd-if_flag",
+                      "type": "class",
+                      "value": {
+                        "cmd": "if_flag",
+                        "else": [
+                          {
+                            "propertytype": "cmd-text",
+                            "type": "class",
+                            "value": {
+                              "cmd": "text",
+                              "text": "There's no more room for any more\nPOK{e}MON, it looks like."
+                            }
+                          }
+                        ],
+                        "key": "pokemon_room",
+                        "then": [
+                          {
+                            "propertytype": "cmd-if_money",
+                            "type": "class",
+                            "value": {
+                              "amount": 500,
+                              "cmd": "if_money",
+                              "else": [
+                                {
+                                  "propertytype": "cmd-text",
+                                  "type": "class",
+                                  "value": {
+                                    "cmd": "text",
+                                    "text": "You'll need more money than that!"
+                                  }
+                                }
+                              ],
+                              "then": [
+                                {
+                                  "propertytype": "cmd-take_money",
+                                  "type": "class",
+                                  "value": {
+                                    "amount": 500,
+                                    "cmd": "take_money"
+                                  }
+                                },
+                                {
+                                  "propertytype": "cmd-set_flag",
+                                  "type": "class",
+                                  "value": {
+                                    "cmd": "set_flag",
+                                    "key": "bought_magikarp",
+                                    "value": true
+                                  }
+                                },
+                                {
+                                  "propertytype": "cmd-text",
+                                  "type": "class",
+                                  "value": {
+                                    "cmd": "text",
+                                    "text": "{player} paid an outrageous ¥500\nand bought the MAGIKARP…"
+                                  }
+                                },
+                                {
+                                  "propertytype": "cmd-hide_money",
+                                  "type": "class",
+                                  "value": {
+                                    "cmd": "hide_money"
+                                  }
+                                },
+                                {
+                                  "propertytype": "cmd-give_pokemon",
+                                  "type": "class",
+                                  "value": {
+                                    "cmd": "give_pokemon",
+                                    "from": "SALESMAN",
+                                    "level": 5,
+                                    "species": "magikarp"
+                                  }
+                                }
+                              ]
+                            }
+                          }
+                        ],
+                        "value": "true"
+                      }
+                    }
+                  ]
+                }
+              }
+            ],
+            "value": "female"
+          }
+        },
+        {
+          "propertytype": "cmd-hide_money",
+          "type": "class",
+          "value": {
+            "cmd": "hide_money"
+          }
+        }
+      ],
+      "key": "bought_magikarp",
+      "then": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "MAN: Well, I don't give refunds.\nYou knew what you were getting!"
+          }
+        }
+      ],
+      "value": "true"
+    }
+  }
+]

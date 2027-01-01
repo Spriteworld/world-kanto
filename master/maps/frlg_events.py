@@ -19,29 +19,41 @@ import re
 LABEL_RE = re.compile(r'^(\w+)::?\s*$')
 STRING_RE = re.compile(r'^\s*\.string\s+"(.*)"\s*$')
 
-# FRLG sprite → project overworld texture (worlds/*/characters/sprites). A
-# sprite with no close match falls back to the nearest look-alike.
-GFX_TEXTURE = {
-    'YOUNGSTER': 'youngster', 'BOY': 'camper', 'LITTLE_BOY': 'youngster', 'LITTLE_GIRL': 'lass',
-    'BUG_CATCHER': 'bug_catcher', 'LASS': 'lass', 'WOMAN_1': 'psychic_f', 'WOMAN_2': 'psychic_f',
-    'WOMAN_3': 'lass', 'BEAUTY': 'psychic_f', 'OLD_WOMAN': 'psychic_f', 'CRUSH_GIRL': 'black_belt',
-    'BALDING_MAN': 'gentleman', 'MAN': 'gentleman', 'GENTLEMAN': 'gentleman', 'FAT_MAN': 'fat_man',
-    'OLD_MAN_1': 'old_man', 'OLD_MAN_2': 'old_man', 'MR_FUJI': 'old_man', 'GYM_GUY': 'fat_man',
-    'TUBER_M_WATER': 'swimmer2_m', 'TUBER_F': 'swimmer_f', 'SWIMMER_M_WATER': 'swimmer2_m',
-    'SWIMMER_F_WATER': 'swimmer2_f', 'SWIMMER_M_LAND': 'swimmer_m', 'SWIMMER_F_LAND': 'swimmer_f',
-    'CAMPER': 'camper', 'PICNICKER': 'picnicker', 'COOLTRAINER_M': 'ace_trainer', 'COOLTRAINER_F': 'ace_trainer',
-    'BLACK_BELT': 'black_belt', 'HIKER': 'hiker', 'SAILOR': 'sailor', 'CAPTAIN': 'sailor', 'FISHER': 'fisherman',
-    'ROCKER': 'engineer', 'BIKER': 'engineer', 'WORKER_M': 'engineer', 'WORKER_F': 'psychic_f',
-    'POKE_MANIAC': 'poke_maniac', 'SCIENTIST': 'scientist', 'BILL': 'scientist', 'CELIO': 'scientist',
-    'CHEF': 'scientist', 'CLERK': 'scientist', 'MG_DELIVERYMAN': 'scientist', 'CHANNELER': 'psychic_f',
-    'ROCKET_M': 'gentleman', 'ROCKET_F': 'lass', 'NURSE': 'nurse_joy', 'POLICEMAN': 'police_man',
-    'GBA_KID': 'poke_kid', 'PROF_OAK': 'professor_oak', 'BLUE': 'gary', 'MOM': 'mom', 'DAISY': 'gary_sister',
-    'GIOVANNI': 'giovanni', 'BROCK': 'brock', 'MISTY': 'misty', 'LT_SURGE': 'surge', 'ERIKA': 'erika',
-    'KOGA': 'koga', 'SABRINA': 'sabrina', 'BLAINE': 'blaine', 'LORELEI': 'glacia', 'BRUNO': 'black_belt',
-    'AGATHA': 'psychic_f', 'LANCE': 'drake', 'CABLE_CLUB_RECEPTIONIST': 'nurse_joy',
-    'UNION_ROOM_RECEPTIONIST': 'nurse_joy', 'TRAINER_TOWER_DUDE': 'gentleman',
+# FRLG sprite → project overworld texture (worlds/*/characters/sprites): the same person, under the decomp's name
+# (character's scripts/build-character-sprites.py) but for these.
+GFX_RENAME = {
+    'OLD_MAN_1': 'old_man', 'FISHER': 'fisherman', 'TUBER_M_LAND': 'tuber_m', 'TUBER_M_WATER': 'tuber2_m',
+    'SWIMMER_M_LAND': 'swimmer_m', 'SWIMMER_F_LAND': 'swimmer_f', 'SWIMMER_M_WATER': 'swimmer2_m',
+    'SWIMMER_F_WATER': 'swimmer2_f', 'ROCKET_M': 'rocket_grunt_m', 'ROCKET_F': 'rocket_grunt_f',
+    'NURSE': 'nurse_joy', 'POLICEMAN': 'police_man', 'PROF_OAK': 'professor_oak', 'BLUE': 'gary', 'LT_SURGE': 'surge',
 }
+GFX_TEXTURE = {**{g: g.lower() for g in '''
+    YOUNGSTER BOY LITTLE_BOY LITTLE_GIRL RICH_BOY SITTING_BOY GBA_KID BUG_CATCHER LASS WOMAN_1 WOMAN_2 WOMAN_3 BEAUTY
+    OLD_WOMAN CRUSH_GIRL BALDING_MAN MAN GENTLEMAN FAT_MAN OLD_MAN_2 OLD_MAN_LYING_DOWN MR_FUJI GYM_GUY TUBER_F CAMPER
+    PICNICKER COOLTRAINER_M COOLTRAINER_F BLACK_BELT HIKER SAILOR CAPTAIN ROCKER BIKER WORKER_M WORKER_F POKE_MANIAC
+    SCIENTIST BILL CELIO CHEF CLERK MG_DELIVERYMAN CHANNELER CAMERAMAN MOM DAISY GIOVANNI BROCK MISTY ERIKA KOGA
+    SABRINA BLAINE LORELEI BRUNO AGATHA LANCE CABLE_CLUB_RECEPTIONIST UNION_ROOM_RECEPTIONIST TRAINER_TOWER_DUDE
+'''.split()}, **GFX_RENAME}
 DEFAULT_TEXTURE = 'gentleman'
+# trainerPic → the battle art (worlds/_base/characters/trainer), where the name isn't the constant's own.
+PIC_RENAME = {
+    'RIVAL_EARLY': 'gary', 'RIVAL_LATE': 'gary_late', 'CHAMPION_RIVAL': 'gary_champion', 'POKEMANIAC': 'poke_maniac',
+    'LEADER_LT_SURGE': 'surge',
+}
+
+
+def battle_texture(pic):
+    """TRAINER_PIC_* → our battle art."""
+    s = pic.removeprefix('TRAINER_PIC_')
+    return PIC_RENAME.get(s) or re.sub(r'^(leader|elite_four)_', '', s.lower())
+
+
+def look(gfx, pic):
+    """A trainer's textures: `battle-texture` only when it isn't the overworld one's name."""
+    ow, art = GFX_TEXTURE.get(gfx, DEFAULT_TEXTURE), pic and battle_texture(pic)
+    return {'overworld-texture': ow, **({'battle-texture': art} if art and art != ow else {})}
+
+
 # Sprites that are props, not people: no object (their item / boulder / tree
 # is handled elsewhere). OLD_AMBER and the like become a sign when they talk.
 PROP_GFX = {'ITEM_BALL', 'ROCK_SMASH_ROCK', 'PUSHABLE_BOULDER', 'CUT_TREE', 'SEAGALLOP', 'SS_ANNE',
@@ -54,7 +66,9 @@ def movement(mt, rng):
     words = mt.split('_')
     dirs = [w.lower() for w in words if w in DIRS]
     if 'WANDER' in words or mt.startswith('WALK_') and 'IN_PLACE' not in mt:
-        return {'move': True, 'move-radius': max(1, *rng), 'move-rate': 1800}
+        x, y = rng                               # someone who only walks one way has 0 for the other
+        return {'move': True, 'move-radius-x': 0 if dirs and not {'left', 'right'} & set(dirs) else x,
+                'move-radius-y': 0 if dirs and not {'up', 'down'} & set(dirs) else y, 'move-rate': 1800}
     if mt == 'LOOK_AROUND' or mt.startswith('ROTATE'):
         return {'movement-behavior': 'spinner', 'spin-rate': 2000}
     if mt.startswith('FACE_') and len(dirs) > 1:

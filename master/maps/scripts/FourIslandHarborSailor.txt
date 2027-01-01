@@ -1,0 +1,686 @@
+[
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "else": [
+        {
+          "propertytype": "cmd-if_flag",
+          "type": "class",
+          "value": {
+            "cmd": "if_flag",
+            "else": [
+              {
+                "propertytype": "cmd-choose",
+                "type": "class",
+                "value": {
+                  "choices": "ONE ISLAND,TWO ISLAND,THREE ISLAND",
+                  "cmd": "choose",
+                  "key": "ferry_to",
+                  "text": "Ahoy, there!\nWhere do you want to sail?"
+                }
+              },
+              {
+                "propertytype": "cmd-if_var",
+                "type": "class",
+                "value": {
+                  "cmd": "if_var",
+                  "key": "ferry_to",
+                  "then": [
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "All right!\nAll aboard SEAGALLOP HI-SPEED 2!"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-play_sound",
+                      "type": "class",
+                      "value": {
+                        "cmd": "play_sound",
+                        "key": "ship"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-ferry_ride",
+                      "type": "class",
+                      "value": {
+                        "cmd": "ferry_ride",
+                        "direction": "west"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-warp_player",
+                      "type": "class",
+                      "value": {
+                        "anchor": "SeviiHarborFerry",
+                        "cmd": "warp_player",
+                        "map": "KantoSeviiHarbor",
+                        "variant": "one_island"
+                      }
+                    }
+                  ],
+                  "value": "ONE ISLAND"
+                }
+              },
+              {
+                "propertytype": "cmd-if_var",
+                "type": "class",
+                "value": {
+                  "cmd": "if_var",
+                  "key": "ferry_to",
+                  "then": [
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "All right!\nAll aboard SEAGALLOP HI-SPEED 2!"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-play_sound",
+                      "type": "class",
+                      "value": {
+                        "cmd": "play_sound",
+                        "key": "ship"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-ferry_ride",
+                      "type": "class",
+                      "value": {
+                        "cmd": "ferry_ride",
+                        "direction": "west"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-warp_player",
+                      "type": "class",
+                      "value": {
+                        "anchor": "SeviiHarborFerry",
+                        "cmd": "warp_player",
+                        "map": "KantoSeviiHarbor",
+                        "variant": "two_island"
+                      }
+                    }
+                  ],
+                  "value": "TWO ISLAND"
+                }
+              },
+              {
+                "propertytype": "cmd-if_var",
+                "type": "class",
+                "value": {
+                  "cmd": "if_var",
+                  "key": "ferry_to",
+                  "then": [
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "All right!\nAll aboard SEAGALLOP HI-SPEED 2!"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-play_sound",
+                      "type": "class",
+                      "value": {
+                        "cmd": "play_sound",
+                        "key": "ship"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-ferry_ride",
+                      "type": "class",
+                      "value": {
+                        "cmd": "ferry_ride",
+                        "direction": "west"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-warp_player",
+                      "type": "class",
+                      "value": {
+                        "anchor": "SeviiHarborFerry",
+                        "cmd": "warp_player",
+                        "map": "KantoSeviiHarbor",
+                        "variant": "three_island"
+                      }
+                    }
+                  ],
+                  "value": "THREE ISLAND"
+                }
+              }
+            ],
+            "key": "sevii_detour_finished",
+            "then": [
+              {
+                "propertytype": "cmd-choose",
+                "type": "class",
+                "value": {
+                  "choices": "VERMILION,ONE ISLAND,TWO ISLAND,THREE ISLAND",
+                  "cmd": "choose",
+                  "key": "ferry_to",
+                  "text": "Ahoy, there!\nWhere do you want to sail?"
+                }
+              },
+              {
+                "propertytype": "cmd-if_var",
+                "type": "class",
+                "value": {
+                  "cmd": "if_var",
+                  "key": "ferry_to",
+                  "then": [
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "All right!\nAll aboard SEAGALLOP HI-SPEED 7!"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-play_sound",
+                      "type": "class",
+                      "value": {
+                        "cmd": "play_sound",
+                        "key": "ship"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-ferry_ride",
+                      "type": "class",
+                      "value": {
+                        "cmd": "ferry_ride",
+                        "direction": "west"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-warp_player",
+                      "type": "class",
+                      "value": {
+                        "anchor": "VermilionCityFerry",
+                        "cmd": "warp_player",
+                        "map": "KantoWorld"
+                      }
+                    }
+                  ],
+                  "value": "VERMILION"
+                }
+              },
+              {
+                "propertytype": "cmd-if_var",
+                "type": "class",
+                "value": {
+                  "cmd": "if_var",
+                  "key": "ferry_to",
+                  "then": [
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "All right!\nAll aboard SEAGALLOP HI-SPEED 2!"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-play_sound",
+                      "type": "class",
+                      "value": {
+                        "cmd": "play_sound",
+                        "key": "ship"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-ferry_ride",
+                      "type": "class",
+                      "value": {
+                        "cmd": "ferry_ride",
+                        "direction": "west"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-warp_player",
+                      "type": "class",
+                      "value": {
+                        "anchor": "SeviiHarborFerry",
+                        "cmd": "warp_player",
+                        "map": "KantoSeviiHarbor",
+                        "variant": "one_island"
+                      }
+                    }
+                  ],
+                  "value": "ONE ISLAND"
+                }
+              },
+              {
+                "propertytype": "cmd-if_var",
+                "type": "class",
+                "value": {
+                  "cmd": "if_var",
+                  "key": "ferry_to",
+                  "then": [
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "All right!\nAll aboard SEAGALLOP HI-SPEED 2!"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-play_sound",
+                      "type": "class",
+                      "value": {
+                        "cmd": "play_sound",
+                        "key": "ship"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-ferry_ride",
+                      "type": "class",
+                      "value": {
+                        "cmd": "ferry_ride",
+                        "direction": "west"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-warp_player",
+                      "type": "class",
+                      "value": {
+                        "anchor": "SeviiHarborFerry",
+                        "cmd": "warp_player",
+                        "map": "KantoSeviiHarbor",
+                        "variant": "two_island"
+                      }
+                    }
+                  ],
+                  "value": "TWO ISLAND"
+                }
+              },
+              {
+                "propertytype": "cmd-if_var",
+                "type": "class",
+                "value": {
+                  "cmd": "if_var",
+                  "key": "ferry_to",
+                  "then": [
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "All right!\nAll aboard SEAGALLOP HI-SPEED 2!"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-play_sound",
+                      "type": "class",
+                      "value": {
+                        "cmd": "play_sound",
+                        "key": "ship"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-ferry_ride",
+                      "type": "class",
+                      "value": {
+                        "cmd": "ferry_ride",
+                        "direction": "west"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-warp_player",
+                      "type": "class",
+                      "value": {
+                        "anchor": "SeviiHarborFerry",
+                        "cmd": "warp_player",
+                        "map": "KantoSeviiHarbor",
+                        "variant": "three_island"
+                      }
+                    }
+                  ],
+                  "value": "THREE ISLAND"
+                }
+              }
+            ],
+            "value": "true"
+          }
+        }
+      ],
+      "key": "sevii_rainbow_pass",
+      "then": [
+        {
+          "propertytype": "cmd-choose",
+          "type": "class",
+          "value": {
+            "choices": "VERMILION,ONE ISLAND,TWO ISLAND,THREE ISLAND,FIVE ISLAND,SIX ISLAND,SEVEN ISLAND",
+            "cmd": "choose",
+            "key": "ferry_to",
+            "text": "Ahoy, there!\nWhere do you want to sail?"
+          }
+        },
+        {
+          "propertytype": "cmd-if_var",
+          "type": "class",
+          "value": {
+            "cmd": "if_var",
+            "key": "ferry_to",
+            "then": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "All right!\nAll aboard SEAGALLOP HI-SPEED 7!"
+                }
+              },
+              {
+                "propertytype": "cmd-play_sound",
+                "type": "class",
+                "value": {
+                  "cmd": "play_sound",
+                  "key": "ship"
+                }
+              },
+              {
+                "propertytype": "cmd-ferry_ride",
+                "type": "class",
+                "value": {
+                  "cmd": "ferry_ride",
+                  "direction": "west"
+                }
+              },
+              {
+                "propertytype": "cmd-warp_player",
+                "type": "class",
+                "value": {
+                  "anchor": "VermilionCityFerry",
+                  "cmd": "warp_player",
+                  "map": "KantoWorld"
+                }
+              }
+            ],
+            "value": "VERMILION"
+          }
+        },
+        {
+          "propertytype": "cmd-if_var",
+          "type": "class",
+          "value": {
+            "cmd": "if_var",
+            "key": "ferry_to",
+            "then": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "All right!\nAll aboard SEAGALLOP HI-SPEED 2!"
+                }
+              },
+              {
+                "propertytype": "cmd-play_sound",
+                "type": "class",
+                "value": {
+                  "cmd": "play_sound",
+                  "key": "ship"
+                }
+              },
+              {
+                "propertytype": "cmd-ferry_ride",
+                "type": "class",
+                "value": {
+                  "cmd": "ferry_ride",
+                  "direction": "west"
+                }
+              },
+              {
+                "propertytype": "cmd-warp_player",
+                "type": "class",
+                "value": {
+                  "anchor": "SeviiHarborFerry",
+                  "cmd": "warp_player",
+                  "map": "KantoSeviiHarbor",
+                  "variant": "one_island"
+                }
+              }
+            ],
+            "value": "ONE ISLAND"
+          }
+        },
+        {
+          "propertytype": "cmd-if_var",
+          "type": "class",
+          "value": {
+            "cmd": "if_var",
+            "key": "ferry_to",
+            "then": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "All right!\nAll aboard SEAGALLOP HI-SPEED 2!"
+                }
+              },
+              {
+                "propertytype": "cmd-play_sound",
+                "type": "class",
+                "value": {
+                  "cmd": "play_sound",
+                  "key": "ship"
+                }
+              },
+              {
+                "propertytype": "cmd-ferry_ride",
+                "type": "class",
+                "value": {
+                  "cmd": "ferry_ride",
+                  "direction": "west"
+                }
+              },
+              {
+                "propertytype": "cmd-warp_player",
+                "type": "class",
+                "value": {
+                  "anchor": "SeviiHarborFerry",
+                  "cmd": "warp_player",
+                  "map": "KantoSeviiHarbor",
+                  "variant": "two_island"
+                }
+              }
+            ],
+            "value": "TWO ISLAND"
+          }
+        },
+        {
+          "propertytype": "cmd-if_var",
+          "type": "class",
+          "value": {
+            "cmd": "if_var",
+            "key": "ferry_to",
+            "then": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "All right!\nAll aboard SEAGALLOP HI-SPEED 2!"
+                }
+              },
+              {
+                "propertytype": "cmd-play_sound",
+                "type": "class",
+                "value": {
+                  "cmd": "play_sound",
+                  "key": "ship"
+                }
+              },
+              {
+                "propertytype": "cmd-ferry_ride",
+                "type": "class",
+                "value": {
+                  "cmd": "ferry_ride",
+                  "direction": "west"
+                }
+              },
+              {
+                "propertytype": "cmd-warp_player",
+                "type": "class",
+                "value": {
+                  "anchor": "SeviiHarborFerry",
+                  "cmd": "warp_player",
+                  "map": "KantoSeviiHarbor",
+                  "variant": "three_island"
+                }
+              }
+            ],
+            "value": "THREE ISLAND"
+          }
+        },
+        {
+          "propertytype": "cmd-if_var",
+          "type": "class",
+          "value": {
+            "cmd": "if_var",
+            "key": "ferry_to",
+            "then": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "All right!\nAll aboard SEAGALLOP HI-SPEED 3!"
+                }
+              },
+              {
+                "propertytype": "cmd-play_sound",
+                "type": "class",
+                "value": {
+                  "cmd": "play_sound",
+                  "key": "ship"
+                }
+              },
+              {
+                "propertytype": "cmd-ferry_ride",
+                "type": "class",
+                "value": {
+                  "cmd": "ferry_ride",
+                  "direction": "east"
+                }
+              },
+              {
+                "propertytype": "cmd-warp_player",
+                "type": "class",
+                "value": {
+                  "anchor": "SeviiHarborFerry",
+                  "cmd": "warp_player",
+                  "map": "KantoSeviiHarbor",
+                  "variant": "five_island"
+                }
+              }
+            ],
+            "value": "FIVE ISLAND"
+          }
+        },
+        {
+          "propertytype": "cmd-if_var",
+          "type": "class",
+          "value": {
+            "cmd": "if_var",
+            "key": "ferry_to",
+            "then": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "All right!\nAll aboard SEAGALLOP HI-SPEED 6!"
+                }
+              },
+              {
+                "propertytype": "cmd-play_sound",
+                "type": "class",
+                "value": {
+                  "cmd": "play_sound",
+                  "key": "ship"
+                }
+              },
+              {
+                "propertytype": "cmd-ferry_ride",
+                "type": "class",
+                "value": {
+                  "cmd": "ferry_ride",
+                  "direction": "east"
+                }
+              },
+              {
+                "propertytype": "cmd-warp_player",
+                "type": "class",
+                "value": {
+                  "anchor": "SeviiHarborFerry",
+                  "cmd": "warp_player",
+                  "map": "KantoSeviiHarbor",
+                  "variant": "six_island"
+                }
+              }
+            ],
+            "value": "SIX ISLAND"
+          }
+        },
+        {
+          "propertytype": "cmd-if_var",
+          "type": "class",
+          "value": {
+            "cmd": "if_var",
+            "key": "ferry_to",
+            "then": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "All right!\nAll aboard SEAGALLOP HI-SPEED 6!"
+                }
+              },
+              {
+                "propertytype": "cmd-play_sound",
+                "type": "class",
+                "value": {
+                  "cmd": "play_sound",
+                  "key": "ship"
+                }
+              },
+              {
+                "propertytype": "cmd-ferry_ride",
+                "type": "class",
+                "value": {
+                  "cmd": "ferry_ride",
+                  "direction": "east"
+                }
+              },
+              {
+                "propertytype": "cmd-warp_player",
+                "type": "class",
+                "value": {
+                  "anchor": "SeviiHarborFerry",
+                  "cmd": "warp_player",
+                  "map": "KantoSeviiHarbor",
+                  "variant": "seven_island"
+                }
+              }
+            ],
+            "value": "SEVEN ISLAND"
+          }
+        }
+      ],
+      "value": "true"
+    }
+  }
+]

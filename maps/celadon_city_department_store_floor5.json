@@ -1163,15 +1163,15 @@
             {
               "name": "warp-dir",
               "type": "string",
-              "value": "down"
+              "value": "left"
             }
           ],
           "rotation": 0,
           "type": "warpLocation",
           "visible": true,
           "width": 32,
-          "x": 288,
-          "y": 96
+          "x": 256,
+          "y": 64
         },
         {
           "height": 32,
@@ -1221,15 +1221,15 @@
             {
               "name": "warp-dir",
               "type": "string",
-              "value": "down"
+              "value": "right"
             }
           ],
           "rotation": 0,
           "type": "warpLocation",
           "visible": true,
           "width": 32,
-          "x": 96,
-          "y": 96
+          "x": 128,
+          "y": 64
         },
         {
           "height": 32,
@@ -1266,8 +1266,46 @@
           "y": 64
         },
         {
-          "height": 32,
+          "height": 128,
           "id": 7,
+          "name": "CeladonCityDepartmentStoreF5Counter1",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "counter",
+          "visible": true,
+          "width": 32,
+          "x": 64,
+          "y": 160
+        },
+        {
+          "height": 32,
+          "id": 8,
+          "name": "CeladonCityDepartmentStoreF5Counter2",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "counter",
+          "visible": true,
+          "width": 64,
+          "x": 0,
+          "y": 256
+        },
+        {
+          "height": 32,
+          "id": 9,
           "name": "CeladonCityDepartmentStoreF5Gentleman",
           "opacity": 1,
           "properties": [
@@ -1282,9 +1320,14 @@
               "value": true
             },
             {
-              "name": "move-radius",
+              "name": "move-radius-x",
               "type": "int",
               "value": 1
+            },
+            {
+              "name": "move-radius-y",
+              "type": "int",
+              "value": 0
             },
             {
               "name": "move-rate",
@@ -1311,7 +1354,7 @@
         },
         {
           "height": 32,
-          "id": 8,
+          "id": 10,
           "name": "CeladonCityDepartmentStoreF5Sailor",
           "opacity": 1,
           "properties": [
@@ -1326,7 +1369,12 @@
               "value": true
             },
             {
-              "name": "move-radius",
+              "name": "move-radius-x",
+              "type": "int",
+              "value": 1
+            },
+            {
+              "name": "move-radius-y",
               "type": "int",
               "value": 1
             },
@@ -1355,7 +1403,7 @@
         },
         {
           "height": 32,
-          "id": 9,
+          "id": 11,
           "name": "CeladonCityDepartmentStoreF5Sign",
           "opacity": 1,
           "properties": [
@@ -1383,42 +1431,100 @@
           "y": 32
         },
         {
-          "height": 128,
-          "id": 10,
-          "name": "CeladonCityDepartmentStoreF5Counter1",
+          "height": 32,
+          "id": 12,
+          "name": "CeladonCityDepartmentStoreF5ClerkXItems",
           "opacity": 1,
           "properties": [
             {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "down"
+            },
+            {
               "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "clerk"
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-open_shop",
+                  "type": "class",
+                  "value": {
+                    "cmd": "open_shop",
+                    "items": "x_attack,x_defend,x_speed,x_special,x_accuracy,guard_spec,dire_hit"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
               "type": "bool",
               "value": true
             }
           ],
           "rotation": 0,
-          "type": "counter",
+          "type": "npc",
           "visible": true,
           "width": 32,
-          "x": 64,
-          "y": 160
+          "x": 32,
+          "y": 224
         },
         {
           "height": 32,
-          "id": 11,
-          "name": "CeladonCityDepartmentStoreF5Counter2",
+          "id": 13,
+          "name": "CeladonCityDepartmentStoreF5ClerkVitamins",
           "opacity": 1,
           "properties": [
             {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "right"
+            },
+            {
               "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "clerk"
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-open_shop",
+                  "type": "class",
+                  "value": {
+                    "cmd": "open_shop",
+                    "items": "hp_up,protein,iron,calcium,zinc,carbos"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
               "type": "bool",
               "value": true
             }
           ],
           "rotation": 0,
-          "type": "counter",
+          "type": "npc",
           "visible": true,
-          "width": 64,
-          "x": 0,
-          "y": 256
+          "width": 32,
+          "x": 32,
+          "y": 192
         }
       ]
     },
@@ -1472,7 +1578,7 @@
   "infinite": false,
   "compressionlevel": -1,
   "nextlayerid": 9,
-  "nextobjectid": 12,
+  "nextobjectid": 14,
   "properties": [
     {
       "name": "frlg-gen",

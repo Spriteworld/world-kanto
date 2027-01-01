@@ -1,0 +1,136 @@
+[
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "else": [
+        {
+          "propertytype": "cmd-yes_no",
+          "type": "class",
+          "value": {
+            "cmd": "yes_no",
+            "no": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "No!?\nNow don't be so cold!\n\nCome on, you gotta help a guy in\ndeep, deep trouble!\n\nWhat do you say, chief?\nPlease?\nOkay?\nAll right!"
+                }
+              }
+            ],
+            "text": "Hiya! I'm a POK{e}MON…\n…No I'm not!\n\nCall me BILL!\nI'm a true-blue POK{e}MANIAC!\n\nHey!\nWhat's with that skeptical look?\n\nI'm not joshing you, pal.\n\nI screwed up an experiment and got\ncombined with a POK{e}MON!\n\nSo, how about it?\nHelp me out here!",
+            "yes": []
+          }
+        }
+      ],
+      "key": "player_gender",
+      "then": [
+        {
+          "propertytype": "cmd-yes_no",
+          "type": "class",
+          "value": {
+            "cmd": "yes_no",
+            "no": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "No!?\nNow don't be so cold!\n\nCome on, you gotta help a guy in\ndeep, deep trouble!\n\nWhat do you say, beautiful?\nPlease?\nOkay?\nAll right!"
+                }
+              }
+            ],
+            "text": "Hiya! I'm a POK{e}MON…\n…No I'm not!\n\nCall me BILL!\nI'm a true-blue POK{e}MANIAC!\n\nHey!\nWhat's with that skeptical look?\n\nI'm not joshing you, lady.\n\nI screwed up an experiment and got\ncombined with a POK{e}MON!\n\nSo, how about it?\nHelp me out here!",
+            "yes": []
+          }
+        }
+      ],
+      "value": "female"
+    }
+  },
+  {
+    "propertytype": "cmd-quest_start",
+    "type": "class",
+    "value": {
+      "cmd": "quest_start",
+      "quest": "help_bill"
+    }
+  },
+  {
+    "propertytype": "cmd-text",
+    "type": "class",
+    "value": {
+      "cmd": "text",
+      "text": "Wait till I get inside the\nTELEPORTER.\n\nWhen I do, go to my PC and run\nthe Cell Separation System."
+    }
+  },
+  {
+    "propertytype": "cmd-if_facing",
+    "type": "class",
+    "value": {
+      "cmd": "if_facing",
+      "direction": "down",
+      "else": [
+        {
+          "propertytype": "cmd-move_npc",
+          "type": "class",
+          "value": {
+            "character": "Route25SeaCottageClefairy",
+            "cmd": "move_npc",
+            "noclip": true,
+            "path": [
+              "up",
+              "up",
+              "up"
+            ]
+          }
+        }
+      ],
+      "then": [
+        {
+          "propertytype": "cmd-move_npc",
+          "type": "class",
+          "value": {
+            "character": "Route25SeaCottageClefairy",
+            "cmd": "move_npc",
+            "noclip": true,
+            "path": [
+              "right",
+              "up",
+              "up",
+              "left",
+              "up"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  {
+    "propertytype": "cmd-remove_npc",
+    "type": "class",
+    "value": {
+      "cmd": "remove_npc",
+      "name": "Route25SeaCottageClefairy"
+    }
+  },
+  {
+    "propertytype": "cmd-play_sound",
+    "type": "class",
+    "value": {
+      "cmd": "play_sound",
+      "key": "door_slide"
+    }
+  },
+  {
+    "propertytype": "cmd-set_var",
+    "type": "class",
+    "value": {
+      "cmd": "set_var",
+      "key": "bill_in_teleporter",
+      "value": "true"
+    }
+  }
+]

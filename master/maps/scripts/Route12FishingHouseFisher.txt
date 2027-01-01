@@ -1,0 +1,84 @@
+[
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "else": [
+        {
+          "propertytype": "cmd-yes_no",
+          "type": "class",
+          "value": {
+            "cmd": "yes_no",
+            "no": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "Oh…\nThat's so disappointing…"
+                }
+              }
+            ],
+            "text": "I'm the FISHING GURU's younger\nbrother.\n\nI simply looove fishing!\nI can't bear to go without.\n\nTell me, do you like to fish?",
+            "yes": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "Grand! I like your style.\nI think we can be friends.\n\nTake this and fish, young friend!"
+                }
+              },
+              {
+                "propertytype": "cmd-give_item",
+                "type": "class",
+                "value": {
+                  "cmd": "give_item",
+                  "item": "super_rod"
+                }
+              },
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "{player} received a SUPER ROD from\nthe FISHING GURU's brother."
+                }
+              },
+              {
+                "propertytype": "cmd-set_flag",
+                "type": "class",
+                "value": {
+                  "cmd": "set_flag",
+                  "key": "got_super_rod",
+                  "value": true
+                }
+              },
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "Fishing is a way of life!\nIt is like the finest poetry.\n\nFrom the seas to rivers, go out\nand land the big one, my friend.\n\nNow, I have a request.\n\nIf you catch a big MAGIKARP \nwith that ROD, I want to see it.\n\nAs much as I love to fish, I also\nlove seeing gigantic MAGIKARP."
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "key": "got_super_rod",
+      "then": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "Hello there, {player}!\nHave you been fishing?\n\nTry fishing with the SUPER ROD in\nany body of water.\n\nYou'll find different POK{e}MON in\ndifferent places.\n\nOh, and don't forget to bring me\ngigantic MAGIKARP."
+          }
+        }
+      ],
+      "value": "true"
+    }
+  }
+]

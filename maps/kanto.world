@@ -210,7 +210,7 @@
             "x": 1856,
             "y": 2528,
             "width": 2336,
-            "height": 1408
+            "height": 1440
         },
         {
             "fileName": "route17.json",
@@ -253,6 +253,195 @@
             "y": 1216,
             "width": 2400,
             "height": 1184
+        },
+        {
+            "fileName": "one_island.json",
+            "x": 12128,
+            "y": -7264,
+            "width": 1408,
+            "height": 4864
+        },
+        {
+            "fileName": "kindle_road.json",
+            "x": 13536,
+            "y": -7264,
+            "width": 1408,
+            "height": 4864
+        },
+        {
+            "fileName": "treasure_beach.json",
+            "x": 12128,
+            "y": -2400,
+            "width": 2816,
+            "height": 1664
+        },
+        {
+            "fileName": "mt_ember.json",
+            "x": 12128,
+            "y": 2624,
+            "width": 3104,
+            "height": 2496
+        },
+        {
+            "fileName": "two_island.json",
+            "x": 21984,
+            "y": 1568,
+            "width": 2816,
+            "height": 1024
+        },
+        {
+            "fileName": "cape_brink.json",
+            "x": 21984,
+            "y": -96,
+            "width": 2816,
+            "height": 1664
+        },
+        {
+            "fileName": "three_island.json",
+            "x": 19040,
+            "y": -736,
+            "width": 2176,
+            "height": 1664
+        },
+        {
+            "fileName": "three_island_port.json",
+            "x": 18400,
+            "y": 928,
+            "width": 2816,
+            "height": 1024
+        },
+        {
+            "fileName": "bond_bridge.json",
+            "x": 15328,
+            "y": -736,
+            "width": 3712,
+            "height": 1664
+        },
+        {
+            "fileName": "four_island.json",
+            "x": 21984,
+            "y": 2592,
+            "width": 2816,
+            "height": 2048
+        },
+        {
+            "fileName": "five_island.json",
+            "x": 15328,
+            "y": 3616,
+            "width": 2944,
+            "height": 1664
+        },
+        {
+            "fileName": "water_labyrinth.json",
+            "x": 15328,
+            "y": 2976,
+            "width": 2944,
+            "height": 640
+        },
+        {
+            "fileName": "five_isle_meadow.json",
+            "x": 18272,
+            "y": 2976,
+            "width": 768,
+            "height": 3584
+        },
+        {
+            "fileName": "memorial_pillar.json",
+            "x": 19040,
+            "y": 2976,
+            "width": 1408,
+            "height": 3584
+        },
+        {
+            "fileName": "resort_gorgeous.json",
+            "x": 15328,
+            "y": 1952,
+            "width": 5120,
+            "height": 1024
+        },
+        {
+            "fileName": "six_island.json",
+            "x": 22752,
+            "y": -3040,
+            "width": 2176,
+            "height": 960
+        },
+        {
+            "fileName": "water_path.json",
+            "x": 24928,
+            "y": -4704,
+            "width": 1408,
+            "height": 4608
+        },
+        {
+            "fileName": "green_path.json",
+            "x": 21984,
+            "y": -4320,
+            "width": 2944,
+            "height": 1280
+        },
+        {
+            "fileName": "ruin_valley.json",
+            "x": 22752,
+            "y": -2080,
+            "width": 2176,
+            "height": 1984
+        },
+        {
+            "fileName": "outcast_island.json",
+            "x": 21984,
+            "y": -7264,
+            "width": 2944,
+            "height": 2944
+        },
+        {
+            "fileName": "seven_island.json",
+            "x": 15328,
+            "y": -5600,
+            "width": 5120,
+            "height": 640
+        },
+        {
+            "fileName": "trainer_tower.json",
+            "x": 15328,
+            "y": -7264,
+            "width": 5120,
+            "height": 1664
+        },
+        {
+            "fileName": "canyon_entrance.json",
+            "x": 16096,
+            "y": -4960,
+            "width": 2176,
+            "height": 3200
+        },
+        {
+            "fileName": "sevault_canyon.json",
+            "x": 18272,
+            "y": -4960,
+            "width": 3712,
+            "height": 3200
+        },
+        {
+            "fileName": "tanoby_ruins.json",
+            "x": 16096,
+            "y": -1760,
+            "width": 5888,
+            "height": 1024
+        },
+        {
+            "fileName": "navel_rock.json",
+            "x": 24224,
+            "y": 4640,
+            "width": 1920,
+            "height": 1504
+        },
+        {
+            "fileName": "birth_island.json",
+            "x": 21984,
+            "y": 4640,
+            "width": 2240,
+            "height": 1728
         }
     ]
 }

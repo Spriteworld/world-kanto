@@ -1,0 +1,22 @@
+[
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "else": [
+        {
+          "propertytype": "cmd-remove_npc",
+          "type": "class",
+          "value": {
+            "cmd": "remove_npc",
+            "name": "PokemonCenterLavenderBaldingMan"
+          }
+        }
+      ],
+      "key": "defeated_rival_champion",
+      "then": [],
+      "value": "true"
+    }
+  }
+]

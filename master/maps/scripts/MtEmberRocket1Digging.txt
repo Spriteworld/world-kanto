@@ -1,0 +1,10 @@
+[
+  {
+    "propertytype": "cmd-text",
+    "type": "class",
+    "value": {
+      "cmd": "text",
+      "text": "Over here.\nWe'll try digging here.\n\nThat treasure the ADMINS've been\ntalking about should be here."
+    }
+  }
+]

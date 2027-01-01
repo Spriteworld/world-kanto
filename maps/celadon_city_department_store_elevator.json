@@ -308,7 +308,7 @@
           "visible": true,
           "width": 32,
           "x": 64,
-          "y": 128
+          "y": 160
         },
         {
           "height": 32,
@@ -325,6 +325,11 @@
               "name": "warp",
               "type": "string",
               "value": "_elevator_"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "mat_down"
             }
           ],
           "rotation": 0,
@@ -356,35 +361,11 @@
           "visible": true,
           "width": 32,
           "x": 64,
-          "y": 128
+          "y": 160
         },
         {
           "height": 32,
           "id": 4,
-          "name": "CeladonCityDepartmentStoreElevatorWarp1",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "warp",
-              "type": "string",
-              "value": "_elevator_"
-            }
-          ],
-          "rotation": 0,
-          "type": "warp",
-          "visible": true,
-          "width": 32,
-          "x": 64,
-          "y": 192
-        },
-        {
-          "height": 32,
-          "id": 5,
           "name": "CeladonCityDepartmentStoreElevatorPanel",
           "opacity": 1,
           "properties": [
@@ -454,7 +435,7 @@
         },
         {
           "height": 32,
-          "id": 6,
+          "id": 5,
           "name": "CeladonCityDepartmentStoreElevatorPanel1",
           "opacity": 1,
           "properties": [
@@ -574,7 +555,7 @@
   "infinite": false,
   "compressionlevel": -1,
   "nextlayerid": 9,
-  "nextobjectid": 7,
+  "nextobjectid": 6,
   "properties": [
     {
       "name": "frlg-gen",

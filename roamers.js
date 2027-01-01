@@ -1,7 +1,7 @@
 /**
  * Kanto's roaming Pokémon (pokefirered src/roamer.c): the legendary beast strong against the player's starter's
- * weakness. FRLG lets it loose at One Island after the Champion is beaten; with no Sevii Islands here, the Champion
- * is enough. `locations` is sRoamerLocations: each route, and where the beast can go from there.
+ * weakness. FRLG lets it loose once Celio's machine is linked; here beating the Champion is
+ * enough. `locations` is sRoamerLocations: each route, and where the beast can go from there.
  */
 const NEXT = {
   1: [2, 21, 22], 2: [1, 3, 22], 3: [2, 4], 4: [3, 5, 9, 24], 5: [4, 6, 7, 8, 9, 24], 6: [5, 7, 8, 11], 7: [5, 6, 8, 16],

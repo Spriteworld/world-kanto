@@ -1,0 +1,68 @@
+[
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "else": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "Those miserable ROCKETS!\n\nLook what they've done to my\nhouse!\n\nThey stole a TM for teaching\nPOK{e}MON how to DIG holes!\n\nI was going to use it on a\nMANKEY or a SANDSHREW…\n\nThat cost me a bundle, it did!"
+          }
+        },
+        {
+          "propertytype": "cmd-quest_start",
+          "type": "class",
+          "value": {
+            "cmd": "quest_start",
+            "quest": "stolen_tm"
+          }
+        }
+      ],
+      "key": "got_tm28_from_rocket",
+      "then": [
+        {
+          "propertytype": "cmd-if_flag",
+          "type": "class",
+          "value": {
+            "cmd": "if_flag",
+            "else": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "Oh! You got my TM28 back from that\nROCKET?\n\nThat's kind of you, but you keep it!\nYou've earned it."
+                }
+              },
+              {
+                "propertytype": "cmd-set_flag",
+                "type": "class",
+                "value": {
+                  "cmd": "set_flag",
+                  "key": "told_to_keep_tm28",
+                  "value": true
+                }
+              }
+            ],
+            "key": "told_to_keep_tm28",
+            "then": [],
+            "value": "true"
+          }
+        },
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "I figure what's lost is lost.\n\nI decided to teach DIGLETT how to\nDIG without a TM."
+          }
+        }
+      ],
+      "value": "true"
+    }
+  }
+]

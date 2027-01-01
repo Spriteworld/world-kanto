@@ -1,0 +1,10 @@
+[
+  {
+    "propertytype": "cmd-pokemon_service",
+    "type": "class",
+    "value": {
+      "cmd": "pokemon_service",
+      "service": "move_relearner"
+    }
+  }
+]

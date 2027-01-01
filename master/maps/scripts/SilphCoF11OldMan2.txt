@@ -1,0 +1,85 @@
+[
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "else": [
+        {
+          "propertytype": "cmd-if_flag",
+          "type": "class",
+          "value": {
+            "cmd": "if_flag",
+            "else": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "PRESIDENT: Oh, dear boy!\nThank you for saving SILPH.\n\nI will never forget you saved us in\nour moment of peril.\n\nI have to thank you in some way.\n\nBecause I am rich, I can give you\nanything.\n\nHere, maybe this will do."
+                }
+              }
+            ],
+            "key": "player_gender",
+            "then": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "PRESIDENT: Oh, dear girl!\nThank you for saving SILPH.\n\nI will never forget you saved us in\nour moment of peril.\n\nI have to thank you in some way.\n\nBecause I am rich, I can give you\nanything.\n\nHere, maybe this will do."
+                }
+              }
+            ],
+            "value": "female"
+          }
+        },
+        {
+          "propertytype": "cmd-give_item",
+          "type": "class",
+          "value": {
+            "cmd": "give_item",
+            "item": "master_ball"
+          }
+        },
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "{player} obtained a MASTER BALL\nfrom the PRESIDENT!"
+          }
+        },
+        {
+          "propertytype": "cmd-set_flag",
+          "type": "class",
+          "value": {
+            "cmd": "set_flag",
+            "key": "got_master_ball_from_silph",
+            "value": true
+          }
+        },
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "PRESIDENT: You can't buy that\nanywhere.\n\nIt's our secret prototype MASTER\nBALL.\n\nIt will catch any POK{e}MON without\nfail!\n\nYou should be quiet about using it,\nthough."
+          }
+        }
+      ],
+      "key": "got_master_ball_from_silph",
+      "then": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "PRESIDENT: You can't buy that\nanywhere.\n\nIt's our secret prototype MASTER\nBALL.\n\nIt will catch any POK{e}MON without\nfail!\n\nYou should be quiet about using it,\nthough."
+          }
+        }
+      ],
+      "value": "true"
+    }
+  }
+]

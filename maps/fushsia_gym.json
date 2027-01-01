@@ -319,28 +319,13 @@
         481,
         481,
         481,
+        3680,
         481,
         481,
         481,
         481,
         481,
-        481,
-        481,
-        481,
-        481,
-        481,
-        481,
-        476,
-        481,
-        481,
-        481,
-        481,
-        481,
-        481,
-        481,
-        481,
-        481,
-        481,
+        3680,
         481,
         481,
         481,
@@ -375,6 +360,21 @@
         481,
         481,
         481,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        3646,
+        3647,
+        3648,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
         5,
         5,
         5,
@@ -708,21 +708,6 @@
         0,
         0,
         0,
-        260,
-        0,
-        0,
-        0,
-        0,
-        0,
-        260,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
         0,
         0,
         0,
@@ -755,9 +740,24 @@
         0,
         0,
         0,
-        261,
-        262,
-        263,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
         0,
         0,
         0,
@@ -1806,11 +1806,13 @@
         0,
         0,
         0,
+        678,
         0,
         0,
         0,
         0,
         0,
+        678,
         0,
         0,
         0,
@@ -1821,13 +1823,11 @@
         0,
         0,
         0,
-        256,
         0,
         0,
         0,
         0,
         0,
-        256,
         0,
         0,
         0,
@@ -1862,21 +1862,21 @@
         0,
         0,
         0,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
         0,
         0,
         0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
         0,
         0,
         0,
@@ -1928,7 +1928,7 @@
           "visible": true,
           "width": 32,
           "x": 224,
-          "y": 704
+          "y": 672
         },
         {
           "height": 32,
@@ -1940,6 +1940,11 @@
               "name": "warp",
               "type": "string",
               "value": "_lastmap_"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "mat_down"
             }
           ],
           "rotation": 0,
@@ -1947,7 +1952,7 @@
           "visible": true,
           "width": 32,
           "x": 224,
-          "y": 736
+          "y": 672
         },
         {
           "height": 32,
@@ -2125,6 +2130,17 @@
               "propertytype": "ai-list",
               "type": "string",
               "value": "gym_leader"
+            },
+            {
+              "name": "vs-banner-color",
+              "propertytype": "vs-banner-color",
+              "type": "string",
+              "value": "purple"
+            },
+            {
+              "name": "vs-screen",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -2141,6 +2157,16 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "battle-texture",
+              "type": "string",
+              "value": "juggler"
+            },
+            {
+              "name": "disguise",
+              "type": "string",
+              "value": "koga"
+            },
+            {
               "name": "encounter-music",
               "type": "string",
               "value": "boy"
@@ -2153,7 +2179,7 @@
             {
               "name": "overworld-texture",
               "type": "string",
-              "value": "psychic_m"
+              "value": "rocker"
             },
             {
               "name": "seen-radius",
@@ -2217,6 +2243,16 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "battle-texture",
+              "type": "string",
+              "value": "juggler"
+            },
+            {
+              "name": "disguise",
+              "type": "string",
+              "value": "koga"
+            },
+            {
               "name": "encounter-music",
               "type": "string",
               "value": "boy"
@@ -2234,7 +2270,7 @@
             {
               "name": "overworld-texture",
               "type": "string",
-              "value": "psychic_m"
+              "value": "rocker"
             },
             {
               "name": "seen-radius",
@@ -2295,6 +2331,16 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "battle-texture",
+              "type": "string",
+              "value": "juggler"
+            },
+            {
+              "name": "disguise",
+              "type": "string",
+              "value": "koga"
+            },
+            {
               "name": "encounter-music",
               "type": "string",
               "value": "boy"
@@ -2307,7 +2353,7 @@
             {
               "name": "overworld-texture",
               "type": "string",
-              "value": "psychic_m"
+              "value": "rocker"
             },
             {
               "name": "seen-radius",
@@ -2387,6 +2433,16 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "battle-texture",
+              "type": "string",
+              "value": "tamer"
+            },
+            {
+              "name": "disguise",
+              "type": "string",
+              "value": "koga"
+            },
+            {
               "name": "encounter-music",
               "type": "string",
               "value": "boy"
@@ -2404,7 +2460,7 @@
             {
               "name": "overworld-texture",
               "type": "string",
-              "value": "black_belt"
+              "value": "man"
             },
             {
               "name": "seen-radius",
@@ -2476,6 +2532,16 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "battle-texture",
+              "type": "string",
+              "value": "juggler"
+            },
+            {
+              "name": "disguise",
+              "type": "string",
+              "value": "koga"
+            },
+            {
               "name": "encounter-music",
               "type": "string",
               "value": "boy"
@@ -2488,7 +2554,7 @@
             {
               "name": "overworld-texture",
               "type": "string",
-              "value": "psychic_m"
+              "value": "rocker"
             },
             {
               "name": "seen-radius",
@@ -2552,6 +2618,16 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "battle-texture",
+              "type": "string",
+              "value": "tamer"
+            },
+            {
+              "name": "disguise",
+              "type": "string",
+              "value": "koga"
+            },
+            {
               "name": "encounter-music",
               "type": "string",
               "value": "boy"
@@ -2569,7 +2645,7 @@
             {
               "name": "overworld-texture",
               "type": "string",
-              "value": "black_belt"
+              "value": "man"
             },
             {
               "name": "seen-radius",
@@ -2645,7 +2721,7 @@
             {
               "name": "overworld-texture",
               "type": "string",
-              "value": "fat_man"
+              "value": "gym_guy"
             },
             {
               "name": "text",
@@ -2682,7 +2758,7 @@
           "visible": true,
           "width": 32,
           "x": 128,
-          "y": 640
+          "y": 608
         },
         {
           "height": 32,
@@ -2706,7 +2782,7 @@
           "visible": true,
           "width": 32,
           "x": 320,
-          "y": 640
+          "y": 608
         }
       ]
     }

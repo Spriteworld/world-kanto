@@ -1,0 +1,63 @@
+[
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "else": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "Are you the boss?\nGo back to KANTO right now!"
+          }
+        },
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "Hah?\n\nI just got here, pal.\n\nWhat's with the hostile attitude?\nIt's mighty cold of you!"
+          }
+        },
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "Your gang of followers have been\nraising havoc on their bikes.\n\nDo you have any idea how much\ntrouble they've caused us on the\nisland?"
+          }
+        },
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "No, man, I don't get it at all.\n\nLook at this place.\nWhat do you do for entertainment?\n\nYou ought to be thanking us for\nlivening up this sleepy village.\n\nBut hey, if you insist, you can try\nmaking us leave."
+          }
+        },
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "Grr… You cowards…\nSo tough in a pack…"
+          }
+        },
+        {
+          "propertytype": "cmd-set_flag",
+          "type": "class",
+          "value": {
+            "cmd": "set_flag",
+            "key": "three_island_boss_heard",
+            "value": true
+          }
+        }
+      ],
+      "key": "three_island_boss_heard",
+      "then": [],
+      "value": "true"
+    }
+  }
+]

@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """
 FRLG's doors that open: SILPH CO.'s, which the CARD KEY opens, the POKéMON MANSION's, which its statues' secret switch
-swaps, CINNABAR GYM's quiz doors, and the barrier before GIOVANNI in the ROCKET HIDEOUT.
+swaps, CINNABAR GYM's quiz doors, the barrier before GIOVANNI in the ROCKET HIDEOUT, and the ELITE FOUR's: the way in
+shuts behind the player, and the way on opens once that room's member is beaten in this run of the League.
 
 pokefirered draws them with `setmetatile` (data/scripts/{silphco_doors,pokemon_mansion}.inc and the maps' scripts.inc).
 Here the masters have the maps with every door open, and what a closed door looks like is laid over that on the
@@ -26,7 +27,8 @@ SILPH = tuple(f'SilphCo_{i}F' for i in range(2, 12))
 MANSION = ('PokemonMansion_1F', 'PokemonMansion_2F', 'PokemonMansion_3F', 'PokemonMansion_B1F')
 HIDEOUT = 'RocketHideout_B4F'
 GYM = 'CinnabarIsland_Gym'
-MAPS = SILPH + MANSION + (HIDEOUT, GYM)
+LEAGUE = {f'PokemonLeague_{w}sRoom': w for w in ('Lorelei', 'Bruno', 'Agatha', 'Lance')}
+MAPS = SILPH + MANSION + (HIDEOUT, GYM) + tuple(LEAGUE)
 
 MANSION_FLAG = 'pokemon_mansion_switch_state'
 HIDEOUT_GRUNTS = ('RocketHideoutBF4Grunt', 'RocketHideoutBF4Grunt2')   # placed by hand
@@ -112,6 +114,14 @@ def doors(n, fm):
             out.append((f'Door{k}', built(opened), opened,
                         _if('in', quiz_flag(k), f'trainer_defeated_{trainer}', 'has_volcanobadge')))
         return out
+    if n in LEAGUE:
+        who, lance = LEAGUE[n], LEAGUE[n] == 'Lance'
+        path = 'data/scripts/pokemon_league.inc'
+        opened = _drawn(path, 'PokemonLeague_EventScript_SetDoorOpen' + ('Lance' if lance else ''))
+        shut = _drawn(f'data/maps/{n}/scripts.inc', f'{n}_EventScript_SetEntryClosed') if lance else \
+            _drawn(path, 'PokemonLeague_EventScript_CloseEntry')
+        return [('Exit', built(opened), opened, _if('eq', beaten_flag(who))),
+                ('Entry', shut, built(shut), _if('nin', entered_flag(who)))]
     return []
 
 
@@ -121,8 +131,8 @@ def _statue(m):
 
 def _until(cond):
     """When `cond` doesn't hold."""
-    assert cond['comparison'] == 'in' or len(cond['value']) == 1, cond
-    return {**cond, 'comparison': 'nin'}
+    assert cond['comparison'] in ('in', 'nin') or len(cond['value']) == 1, cond
+    return {**cond, 'comparison': 'in' if cond['comparison'] == 'nin' else 'nin'}
 
 
 def silph_flag(n, k):
@@ -131,6 +141,25 @@ def silph_flag(n, k):
 
 def quiz_flag(k):
     return f'cinnabar_gym_quiz_{k}'
+
+
+def beaten_flag(who):
+    """Set while that member of the ELITE FOUR is beaten in this run (their `beaten-flag`)."""
+    return f'league_{who.lower()}_beaten'
+
+
+def entered_flag(who):
+    """Set once the player has walked into that member's room in this run (cleared by frlg_league_again.py `new_run`)."""
+    return f'league_{who.lower()}_entered'
+
+
+def _walk_in(n):
+    """The steps that FRLG walks the player into a League room, less those our landing has done already."""
+    if LEAGUE[n] != 'Lance':
+        return ['up'] * 3
+    label = f'{n}_Movement_WalkThroughCorridor'
+    body = _source(f'data/maps/{n}/scripts.inc').split(f'{label}::')[1].split('step_end')[0]
+    return re.findall(r'walk_(\w+)', body)[1:]
 
 
 def _layers(pair, m):
@@ -179,7 +208,8 @@ def plan(n, cat, fm):
             tag = ('Open' if swap else '') + {'ground': '', 'middle': 'Top', 'top': 'Wall'}[layer]
             for i, (x, y, w, h) in enumerate(P._rects(cells), 1):
                 out.append((f'{name}{tag}' + (f'_{i}' if i > 1 else ''), 'placeable', x, y, w, h,
-                            {'hidden_if': cond, **({'layer': layer} if layer != 'ground' else {})}))
+                            {'hidden_if': cond, **({'layer': layer} if layer != 'ground' else {}),
+                             **({'hide-sound': 'door'} if n in LEAGUE and name == 'Exit' and layer == 'ground' and i == 1 else {})}))
     return tiles, out
 
 
@@ -235,6 +265,12 @@ def triggers(n, fm, texts):
                 say(text + 'PokemonQuizRules'),
                 say(f'{text}QuizQuestion{k}', 'yes_no', yes=right if yes else wrong, no=wrong if yes else right),
             ], **{'player-facing': 'up'}))
+    if n in LEAGUE:
+        import frlg_puzzles as P
+        import frlg_script as K
+        loc, flag = P.loc_name(n), entered_flag(LEAGUE[n])
+        out.append(K.on_load('WalkIn', [K.at_landing(f'{loc}W0', [
+            K.walk('player', *_walk_in(n)), K.sound('unlock'), K.flag(flag)])], K.when('nin', flag)))
     return out
 
 
@@ -260,6 +296,10 @@ def main():
         for lname, objs in (('placeables', placed), ('interactions', triggers(n, fm, texts))):
             for name, otype, x, y, w, h, props in objs:
                 m.put(loc + name, otype, ox + x, oy + y, w, h, props, layer=lname)
+        if n in LEAGUE:   # the member is placed by hand, and FRLG's warp takes a player who walks into the shut door
+            who = LEAGUE[n]
+            m.add_props(loc + who, {'beaten-flag': beaten_flag(who)})
+            m.add_props(loc + 'Warp1', {'only_if': _if('eq', beaten_flag(who))})
         print(f'{loc}: {len(placed)} placeables')
     if extra.added:
         extra.save()

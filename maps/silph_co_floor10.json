@@ -1743,6 +1743,22 @@
               "value": "down"
             },
             {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "eq",
+                "key": "hide_saffron_rockets",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "false"
+                  }
+                ]
+              }
+            },
+            {
               "name": "overworld-texture",
               "type": "string",
               "value": "scientist"
@@ -1819,9 +1835,25 @@
               "value": "right"
             },
             {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "eq",
+                "key": "hide_saffron_rockets",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "false"
+                  }
+                ]
+              }
+            },
+            {
               "name": "overworld-texture",
               "type": "string",
-              "value": "gentleman"
+              "value": "rocket_grunt_m"
             },
             {
               "name": "seen-radius",
@@ -1884,15 +1916,15 @@
             {
               "name": "warp-dir",
               "type": "string",
-              "value": "down"
+              "value": "right"
             }
           ],
           "rotation": 0,
           "type": "warpLocation",
           "visible": true,
           "width": 32,
-          "x": 192,
-          "y": 96
+          "x": 224,
+          "y": 64
         },
         {
           "height": 32,
@@ -1950,7 +1982,7 @@
           "visible": true,
           "width": 32,
           "x": 320,
-          "y": 480
+          "y": 448
         },
         {
           "height": 32,
@@ -2008,7 +2040,7 @@
           "visible": true,
           "width": 32,
           "x": 448,
-          "y": 320
+          "y": 288
         },
         {
           "height": 32,
@@ -2058,15 +2090,15 @@
             {
               "name": "warp-dir",
               "type": "string",
-              "value": "down"
+              "value": "left"
             }
           ],
           "rotation": 0,
           "type": "warpLocation",
           "visible": true,
           "width": 32,
-          "x": 256,
-          "y": 96
+          "x": 224,
+          "y": 64
         },
         {
           "height": 32,
@@ -2124,7 +2156,7 @@
           "visible": true,
           "width": 32,
           "x": 448,
-          "y": 576
+          "y": 544
         },
         {
           "height": 32,
@@ -2312,6 +2344,11 @@
               "value": true
             },
             {
+              "name": "invisible",
+              "type": "bool",
+              "value": true
+            },
+            {
               "name": "item",
               "type": "string",
               "value": "hp_up"
@@ -2343,7 +2380,7 @@
             {
               "name": "overworld-texture",
               "type": "string",
-              "value": "psychic_f"
+              "value": "worker_f"
             },
             {
               "name": "text",

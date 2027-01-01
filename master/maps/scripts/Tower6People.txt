@@ -1,0 +1,244 @@
+[
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "key": "tower_single",
+      "then": [
+        {
+          "propertytype": "cmd-spawn_npc",
+          "type": "class",
+          "value": {
+            "cmd": "spawn_npc",
+            "facing": "left",
+            "name": "Tower6Trainer1",
+            "script": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "NICE WORK YOU! YOU'RE FABULOUS"
+                }
+              }
+            ],
+            "texture": "swimmer_m",
+            "x": 15,
+            "y": 13
+          }
+        }
+      ],
+      "value": "true"
+    }
+  },
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "key": "tower_double",
+      "then": [
+        {
+          "propertytype": "cmd-spawn_npc",
+          "type": "class",
+          "value": {
+            "cmd": "spawn_npc",
+            "facing": "down",
+            "name": "Tower6Trainer1",
+            "script": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "WHO ARE YOU?"
+                }
+              }
+            ],
+            "texture": "beauty",
+            "x": 10,
+            "y": 10
+          }
+        },
+        {
+          "propertytype": "cmd-spawn_npc",
+          "type": "class",
+          "value": {
+            "cmd": "spawn_npc",
+            "facing": "down",
+            "name": "Tower6Trainer2",
+            "script": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "WAIT… WHO ARE YOU?"
+                }
+              }
+            ],
+            "texture": "man",
+            "x": 11,
+            "y": 10
+          }
+        }
+      ],
+      "value": "true"
+    }
+  },
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "key": "tower_knockout",
+      "then": [
+        {
+          "propertytype": "cmd-spawn_npc",
+          "type": "class",
+          "value": {
+            "cmd": "spawn_npc",
+            "facing": "left",
+            "name": "Tower6Trainer1",
+            "script": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "ELECTRIC! IT'S A NATURAL POWER"
+                }
+              }
+            ],
+            "texture": "rocker",
+            "x": 15,
+            "y": 13
+          }
+        },
+        {
+          "propertytype": "cmd-spawn_npc",
+          "type": "class",
+          "value": {
+            "cmd": "spawn_npc",
+            "facing": "down",
+            "name": "Tower6Trainer2",
+            "script": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "ELECTRIC! IT'S A TREASURE!"
+                }
+              }
+            ],
+            "texture": "balding_man",
+            "x": 10,
+            "y": 10
+          }
+        },
+        {
+          "propertytype": "cmd-spawn_npc",
+          "type": "class",
+          "value": {
+            "cmd": "spawn_npc",
+            "facing": "up",
+            "name": "Tower6Trainer3",
+            "script": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "ALL TOGETHER NOW! SPARK SPARK"
+                }
+              }
+            ],
+            "texture": "scientist",
+            "x": 10,
+            "y": 16
+          }
+        }
+      ],
+      "value": "true"
+    }
+  },
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "key": "tower_mixed",
+      "then": [
+        {
+          "propertytype": "cmd-spawn_npc",
+          "type": "class",
+          "value": {
+            "cmd": "spawn_npc",
+            "facing": "left",
+            "name": "Tower6Trainer1",
+            "script": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "DON'T EVER POISON THE GREEN WORLD"
+                }
+              }
+            ],
+            "texture": "picnicker",
+            "x": 15,
+            "y": 13
+          }
+        },
+        {
+          "propertytype": "cmd-spawn_npc",
+          "type": "class",
+          "value": {
+            "cmd": "spawn_npc",
+            "facing": "down",
+            "name": "Tower6Trainer2",
+            "script": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "PROTECT AND RESUSCITATE THE GREEN WORLD"
+                }
+              }
+            ],
+            "texture": "camper",
+            "x": 10,
+            "y": 10
+          }
+        },
+        {
+          "propertytype": "cmd-spawn_npc",
+          "type": "class",
+          "value": {
+            "cmd": "spawn_npc",
+            "facing": "up",
+            "name": "Tower6Trainer3",
+            "script": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "I AM TIRED AFTER THAT EXCITING MATCH"
+                }
+              }
+            ],
+            "texture": "cooltrainer_m",
+            "x": 10,
+            "y": 16
+          }
+        }
+      ],
+      "value": "true"
+    }
+  }
+]

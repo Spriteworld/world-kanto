@@ -18,6 +18,14 @@
                   "cmd": "text",
                   "text": "…Oh. I see.\n\nWhen you get 50 kinds of POK{e}MON,\ncome back for the EXP. SHARE."
                 }
+              },
+              {
+                "propertytype": "cmd-quest_start",
+                "type": "class",
+                "value": {
+                  "cmd": "quest_start",
+                  "quest": "aide_exp_share"
+                }
               }
             ],
             "text": "Hi! Remember me?\nI'm one of PROF. OAK's AIDES.\n\nIf your POK{e}DEX has complete data\non 50 species, I'm supposed to\ngive you a reward.\n\nPROF. OAK entrusted me with the\nEXP. SHARE for you.\n\nSo, {player}, let me ask you.\n\nHave you gathered data on at least\n50 kinds of POK{e}MON?",
@@ -35,6 +43,14 @@
                       "value": {
                         "cmd": "text",
                         "text": "Let's see…\nUh-oh! You have caught only\n{flag:dex_caught} kinds of POK{e}MON!\n\nYou need 50 kinds\nif you want the EXP. SHARE."
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-quest_start",
+                      "type": "class",
+                      "value": {
+                        "cmd": "quest_start",
+                        "quest": "aide_exp_share"
                       }
                     }
                   ],

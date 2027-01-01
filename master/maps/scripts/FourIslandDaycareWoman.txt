@@ -1,0 +1,11 @@
+[
+  {
+    "propertytype": "cmd-daycare",
+    "type": "class",
+    "value": {
+      "cmd": "daycare",
+      "id": "four_island",
+      "keeper": "lady"
+    }
+  }
+]

@@ -16,6 +16,9 @@
     "gym": "/worlds/kanto/bgm/gym.ogg",
     "lavender": "/worlds/kanto/bgm/lavender.ogg",
     "mt_moon": "/worlds/kanto/bgm/mt_moon.ogg",
+    "new_game_exit": "/worlds/kanto/bgm/new_game_exit.ogg",
+    "new_game_instruct": "/worlds/kanto/bgm/new_game_instruct.ogg",
+    "new_game_intro": "/worlds/kanto/bgm/new_game_intro.ogg",
     "pewter": "/worlds/kanto/bgm/pewter.ogg",
     "poke_center": "/worlds/kanto/bgm/poke_center.ogg",
     "poke_mansion": "/worlds/kanto/bgm/poke_mansion.ogg",
@@ -36,6 +39,9 @@
     "victory_road": "/worlds/kanto/bgm/victory_road.ogg",
     "viridian_forest": "/worlds/kanto/bgm/viridian_forest.ogg"
   },
+  "se": {
+    "poke_flute": "/worlds/kanto/bgm/poke_flute.ogg"
+  },
   "bgmLoops": {
     "bicycle": 1.23441,
     "celadon": 3.21003,
@@ -50,6 +56,8 @@
     "gym": 1.01675,
     "lavender": 8.55097,
     "mt_moon": 1.01675,
+    "new_game_instruct": 1.26788,
+    "new_game_intro": 1.01675,
     "pewter": 1.48553,
     "poke_center": 1.01675,
     "poke_mansion": 15.63312,

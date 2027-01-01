@@ -1038,35 +1038,6 @@
         {
           "height": 32,
           "id": 2,
-          "name": "Route2EastBuildingWarp0",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "warp",
-              "type": "string",
-              "value": "KantoWorld"
-            },
-            {
-              "name": "warp-location",
-              "type": "string",
-              "value": "Route2EastBuildingW0Out"
-            }
-          ],
-          "rotation": 0,
-          "type": "warp",
-          "visible": true,
-          "width": 32,
-          "x": 192,
-          "y": 320
-        },
-        {
-          "height": 32,
-          "id": 3,
           "name": "Route2EastBuildingW1",
           "opacity": 1,
           "properties": [
@@ -1086,11 +1057,11 @@
           "visible": true,
           "width": 32,
           "x": 224,
-          "y": 288
+          "y": 320
         },
         {
           "height": 32,
-          "id": 4,
+          "id": 3,
           "name": "Route2EastBuildingWarp1",
           "opacity": 1,
           "properties": [
@@ -1108,6 +1079,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "Route2EastBuildingW1Out"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "mat_down"
             }
           ],
           "rotation": 0,
@@ -1119,7 +1095,7 @@
         },
         {
           "height": 32,
-          "id": 5,
+          "id": 4,
           "name": "Route2EastBuildingW2",
           "opacity": 1,
           "properties": [
@@ -1143,36 +1119,7 @@
         },
         {
           "height": 32,
-          "id": 6,
-          "name": "Route2EastBuildingWarp2",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "warp",
-              "type": "string",
-              "value": "KantoWorld"
-            },
-            {
-              "name": "warp-location",
-              "type": "string",
-              "value": "Route2EastBuildingW2Out"
-            }
-          ],
-          "rotation": 0,
-          "type": "warp",
-          "visible": true,
-          "width": 32,
-          "x": 256,
-          "y": 320
-        },
-        {
-          "height": 32,
-          "id": 7,
+          "id": 5,
           "name": "Route2EastBuildingW3",
           "opacity": 1,
           "properties": [
@@ -1196,7 +1143,7 @@
         },
         {
           "height": 32,
-          "id": 8,
+          "id": 6,
           "name": "Route2EastBuildingWarp3",
           "opacity": 1,
           "properties": [
@@ -1225,51 +1172,7 @@
         },
         {
           "height": 32,
-          "id": 9,
-          "name": "Route2EastBuildingRocker",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "move",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "move-radius",
-              "type": "int",
-              "value": 2
-            },
-            {
-              "name": "move-rate",
-              "type": "int",
-              "value": 1800
-            },
-            {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "engineer"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "Once a POK{e}MON learns FLASH, you\ncan get through ROCK TUNNEL."
-            }
-          ],
-          "rotation": 0,
-          "type": "npc",
-          "visible": true,
-          "width": 32,
-          "x": 320,
-          "y": 96
-        },
-        {
-          "height": 32,
-          "id": 10,
+          "id": 7,
           "name": "Route2EastBuildingScientist",
           "opacity": 1,
           "properties": [
@@ -1311,6 +1214,14 @@
                                 "cmd": "text",
                                 "text": "\u2026Oh. I see.\n\nWhen you get 10 kinds of POK{e}MON,\ncome back for the HM05."
                               }
+                            },
+                            {
+                              "propertytype": "cmd-quest_start",
+                              "type": "class",
+                              "value": {
+                                "cmd": "quest_start",
+                                "quest": "aide_flash"
+                              }
                             }
                           ],
                           "text": "Hi! Remember me?\nI'm one of PROF. OAK's AIDES.\n\nIf your POK{e}DEX has complete data\non ten species, I'm supposed to\ngive you a reward.\n\nPROF. OAK entrusted me with\nHM05 for you.\n\nSo, {player}, let me ask you.\n\nHave you gathered data on at least\nten kinds of POK{e}MON?",
@@ -1328,6 +1239,14 @@
                                     "value": {
                                       "cmd": "text",
                                       "text": "Let's see\u2026\nUh-oh! You have caught only\n{flag:dex_caught} kinds of POK{e}MON!\n\nYou need 10 kinds\nif you want the HM05."
+                                    }
+                                  },
+                                  {
+                                    "propertytype": "cmd-quest_start",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "quest_start",
+                                      "quest": "aide_flash"
                                     }
                                   }
                                 ],
@@ -1415,6 +1334,55 @@
           "width": 32,
           "x": 128,
           "y": 192
+        },
+        {
+          "height": 32,
+          "id": 8,
+          "name": "Route2EastBuildingRocker",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "move",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "move-radius-x",
+              "type": "int",
+              "value": 2
+            },
+            {
+              "name": "move-radius-y",
+              "type": "int",
+              "value": 0
+            },
+            {
+              "name": "move-rate",
+              "type": "int",
+              "value": 1800
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "rocker"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Once a POK{e}MON learns FLASH, you\ncan get through ROCK TUNNEL."
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 320,
+          "y": 96
         }
       ]
     },
@@ -1468,7 +1436,7 @@
   "infinite": false,
   "compressionlevel": -1,
   "nextlayerid": 9,
-  "nextobjectid": 11,
+  "nextobjectid": 9,
   "properties": [
     {
       "name": "frlg-gen",

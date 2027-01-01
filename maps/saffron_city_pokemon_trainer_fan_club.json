@@ -1068,7 +1068,7 @@
           "visible": true,
           "width": 32,
           "x": 160,
-          "y": 448
+          "y": 480
         },
         {
           "height": 32,
@@ -1090,6 +1090,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "SaffronCityPokemonTrainerFanClubW0Out"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "mat_down"
             }
           ],
           "rotation": 0,

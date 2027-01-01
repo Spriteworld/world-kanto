@@ -1,0 +1,10 @@
+[
+  {
+    "propertytype": "cmd-text",
+    "type": "class",
+    "value": {
+      "cmd": "text",
+      "text": "AGATHA's GHOST-type POK{e}MON are\nhorrifically terrifying in toughness.\n\nI took my FIGHTING-type POK{e}MON\nand raised them to the max.\n\nI went at AGATHA feeling pretty\nconfident, but she whupped us.\n\nThat old lady's also got a really\nshort fuse, too.\n\nIt doesn't take anything to get\nthat scary lady hollering."
+    }
+  }
+]

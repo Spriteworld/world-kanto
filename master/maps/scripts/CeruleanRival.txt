@@ -102,7 +102,9 @@
               }
             ],
             "type": "trainer",
-            "use-ai": "trainer"
+            "use-ai": "trainer",
+            "vs-banner-color": "yellow",
+            "vs-screen": true
           }
         }
       ],
@@ -170,7 +172,9 @@
               }
             ],
             "type": "trainer",
-            "use-ai": "trainer"
+            "use-ai": "trainer",
+            "vs-banner-color": "yellow",
+            "vs-screen": true
           }
         }
       ],
@@ -238,10 +242,59 @@
               }
             ],
             "type": "trainer",
-            "use-ai": "trainer"
+            "use-ai": "trainer",
+            "vs-banner-color": "yellow",
+            "vs-screen": true
           }
         }
       ],
+      "value": "true"
+    }
+  },
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "else": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "Oh, yeah, right.\n\nI feel sorry for you. No, really.\nYou're always plodding behind me.\n\nSo here, I'll give you a little\npresent as a favor."
+          }
+        },
+        {
+          "propertytype": "cmd-give_item",
+          "type": "class",
+          "value": {
+            "cmd": "give_item",
+            "item": {
+              "item": "fame_checker"
+            }
+          }
+        },
+        {
+          "propertytype": "cmd-set_flag",
+          "type": "class",
+          "value": {
+            "cmd": "set_flag",
+            "key": "got_fame_checker",
+            "value": true
+          }
+        },
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "A chatty gossip like you…\nThat thing's perfect.\n\nI don't need it because I don't\ngive a hoot about others.\n\nAll right, this time I really am\ngone. Smell ya!"
+          }
+        }
+      ],
+      "key": "got_fame_checker",
+      "then": [],
       "value": "true"
     }
   },

@@ -148,7 +148,7 @@
         2135,
         2134,
         2136,
-        2137,
+        3567,
         2139,
         2135,
         2134,
@@ -176,7 +176,7 @@
         2141,
         2140,
         2142,
-        2143,
+        627,
         2144,
         2141,
         2140,
@@ -1520,6 +1520,7 @@
         0,
         0,
         0,
+        2137,
         0,
         0,
         0,
@@ -1547,6 +1548,7 @@
         0,
         0,
         0,
+        2143,
         0,
         0,
         0,
@@ -1797,6 +1799,9 @@
         0,
         0,
         0,
+        2135,
+        3568,
+        2134,
         0,
         0,
         0,
@@ -1822,6 +1827,9 @@
         0,
         0,
         0,
+        2141,
+        3569,
+        2140,
         0,
         0,
         0,
@@ -1848,16 +1856,8 @@
         0,
         0,
         0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
+        1710,
+        1710,
         0,
         0,
         0,
@@ -3478,6 +3478,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "beaten-flag",
+              "type": "string",
+              "value": "league_lance_beaten"
+            },
+            {
               "name": "encounter-music",
               "type": "string",
               "value": "gym_leader"
@@ -3490,7 +3495,96 @@
             {
               "name": "overworld-texture",
               "type": "string",
-              "value": "drake"
+              "value": "lance"
+            },
+            {
+              "name": "rematch-teams",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "rematch-team",
+                  "type": "class",
+                  "value": {
+                    "only_if": {
+                      "key": "sevii_linked",
+                      "value": [
+                        {
+                          "type": "string",
+                          "value": "true"
+                        }
+                      ]
+                    },
+                    "pokemon": [
+                      {
+                        "propertytype": "trainer-pokemon",
+                        "type": "class",
+                        "value": {
+                          "level": 68,
+                          "move1": "Hyper Beam",
+                          "move2": "Dragon Dance",
+                          "move3": "Earthquake",
+                          "move4": "Thunder Wave",
+                          "species": "gyarados"
+                        }
+                      },
+                      {
+                        "propertytype": "trainer-pokemon",
+                        "type": "class",
+                        "value": {
+                          "level": 66,
+                          "move1": "Hyper Beam",
+                          "move2": "Earthquake",
+                          "move3": "Dragon Claw",
+                          "move4": "Flamethrower",
+                          "species": "dragonite"
+                        }
+                      },
+                      {
+                        "propertytype": "trainer-pokemon",
+                        "type": "class",
+                        "value": {
+                          "level": 66,
+                          "move1": "Hyper Beam",
+                          "move2": "Dragon Dance",
+                          "move3": "Surf",
+                          "move4": "Ice Beam",
+                          "species": "kingdra"
+                        }
+                      },
+                      {
+                        "propertytype": "trainer-pokemon",
+                        "type": "class",
+                        "value": {
+                          "level": 70,
+                          "move1": "Hyper Beam",
+                          "move2": "Ancient Power",
+                          "move3": "Aerial Ace",
+                          "move4": "Earthquake",
+                          "species": "aerodactyl"
+                        }
+                      },
+                      {
+                        "propertytype": "trainer-pokemon",
+                        "type": "class",
+                        "value": {
+                          "item": "persim_berry",
+                          "level": 72,
+                          "move1": "Hyper Beam",
+                          "move2": "Outrage",
+                          "move3": "Thunderbolt",
+                          "move4": "Ice Beam",
+                          "species": "dragonite"
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "name": "says-post-defeat",
+              "type": "bool",
+              "value": true
             },
             {
               "name": "seen-radius",
@@ -3511,6 +3605,11 @@
               "name": "text-post-defeat",
               "type": "string",
               "value": "I still can't believe my dragons\nlost to you, {player}.\n\nYou are now the POK{e}MON LEAGUE\nCHAMPION!\n\n\u2026Or, you would have been, but\nyou have one more challenge left.\n\nThere is one more TRAINER to face!\nHis name is\u2026\n\n{rival}!\n\nHe beat the ELITE FOUR before\nyou.\n\nHe is the real POK{e}MON LEAGUE\nCHAMPION."
+            },
+            {
+              "name": "text-rematch-intro",
+              "type": "string",
+              "value": "Ah!\nSo, you've returned, {player}!\n\nI lead the ELITE FOUR.\n\nYou can call me LANCE the dragon\nTRAINER.\n\nYou know that dragons are\nmythical POK{e}MON.\n\nThey're hard to catch and raise,\nbut their powers are superior.\n\nThey're virtually indestructible.\nThere's no being clever with them.\n\nWell, are you ready to lose?\n\nYour LEAGUE challenge ends with\nme, {player}!"
             },
             {
               "name": "trainer-items",
@@ -3602,6 +3701,17 @@
               "name": "use-ai",
               "type": "string",
               "value": "elite_four"
+            },
+            {
+              "name": "vs-banner-color",
+              "propertytype": "vs-banner-color",
+              "type": "string",
+              "value": "navy"
+            },
+            {
+              "name": "vs-screen",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -3655,6 +3765,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "PokemonLeagueAgathasRoomW1"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "mat_down"
             }
           ],
           "rotation": 0,
@@ -3700,6 +3815,21 @@
               "value": true
             },
             {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "eq",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "league_lance_beaten"
+                  }
+                ]
+              }
+            },
+            {
               "name": "warp",
               "type": "string",
               "value": "KantoPokemonLeagueChampionsRoom"
@@ -3716,6 +3846,126 @@
           "width": 32,
           "x": 192,
           "y": 160
+        },
+        {
+          "height": 32,
+          "id": 6,
+          "name": "PokemonLeagueLancesRoomWalkIn",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "nin",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "league_lance_entered"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_npc_at",
+                  "type": "class",
+                  "value": {
+                    "anchor": "PokemonLeagueLancesRoomW0",
+                    "cmd": "if_npc_at",
+                    "name": "player",
+                    "then": [
+                      {
+                        "propertytype": "cmd-move_player",
+                        "type": "class",
+                        "value": {
+                          "cmd": "move_player",
+                          "path": [
+                            "up",
+                            "left",
+                            "left",
+                            "left",
+                            "left",
+                            "left",
+                            "left",
+                            "down",
+                            "down",
+                            "down",
+                            "down",
+                            "down",
+                            "down",
+                            "down",
+                            "left",
+                            "left",
+                            "left",
+                            "left",
+                            "left",
+                            "left",
+                            "left",
+                            "left",
+                            "left",
+                            "left",
+                            "left",
+                            "up",
+                            "up",
+                            "up",
+                            "up",
+                            "up",
+                            "up",
+                            "up",
+                            "up"
+                          ]
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-play_sound",
+                        "type": "class",
+                        "value": {
+                          "cmd": "play_sound",
+                          "key": "unlock"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-set_flag",
+                        "type": "class",
+                        "value": {
+                          "cmd": "set_flag",
+                          "key": "league_lance_entered",
+                          "value": true
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "trigger",
+              "type": "string",
+              "value": "map_enter"
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
+          "visible": true,
+          "width": 32,
+          "x": 0,
+          "y": 0
         }
       ]
     },
@@ -3730,15 +3980,150 @@
       "y": 0,
       "objects": [
         {
-          "height": 32,
-          "id": 1,
-          "name": "player",
+          "height": 64,
+          "id": 7,
+          "name": "PokemonLeagueLancesRoomExit",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "hidden_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "eq",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "league_lance_beaten"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "hide-sound",
+              "type": "string",
+              "value": "door"
+            }
+          ],
           "rotation": 0,
-          "type": "playerSpawn",
+          "type": "placeable",
           "visible": true,
           "width": 32,
-          "x": 448,
-          "y": 384
+          "x": 192,
+          "y": 128
+        },
+        {
+          "height": 64,
+          "id": 8,
+          "name": "PokemonLeagueLancesRoomEntry",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "hidden_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "nin",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "league_lance_entered"
+                  }
+                ]
+              }
+            }
+          ],
+          "rotation": 0,
+          "type": "placeable",
+          "visible": true,
+          "width": 96,
+          "x": 160,
+          "y": 448
+        },
+        {
+          "height": 32,
+          "id": 9,
+          "name": "PokemonLeagueLancesRoomEntry_2",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "hidden_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "nin",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "league_lance_entered"
+                  }
+                ]
+              }
+            }
+          ],
+          "rotation": 0,
+          "type": "placeable",
+          "visible": true,
+          "width": 64,
+          "x": 192,
+          "y": 512
+        },
+        {
+          "height": 32,
+          "id": 10,
+          "name": "PokemonLeagueLancesRoomEntryOpenWall",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "hidden_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "in",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "league_lance_entered"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "layer",
+              "type": "string",
+              "value": "top"
+            }
+          ],
+          "rotation": 0,
+          "type": "placeable",
+          "visible": true,
+          "width": 32,
+          "x": 192,
+          "y": 448
         }
       ]
     },
@@ -3769,7 +4154,7 @@
   "infinite": false,
   "compressionlevel": -1,
   "nextlayerid": 9,
-  "nextobjectid": 6,
+  "nextobjectid": 11,
   "properties": [
     {
       "name": "frlg-gen",

@@ -1,0 +1,23 @@
+[
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "else": [],
+      "key": "fossil_in_lab",
+      "then": [
+        {
+          "propertytype": "cmd-set_flag",
+          "type": "class",
+          "value": {
+            "cmd": "set_flag",
+            "key": "fossil_ready",
+            "value": true
+          }
+        }
+      ],
+      "value": "true"
+    }
+  }
+]

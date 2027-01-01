@@ -4088,9 +4088,25 @@
               "value": "up"
             },
             {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "eq",
+                "key": "hide_saffron_rockets",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "false"
+                  }
+                ]
+              }
+            },
+            {
               "name": "overworld-texture",
               "type": "string",
-              "value": "gentleman"
+              "value": "rocket_grunt_m"
             },
             {
               "name": "seen-radius",
@@ -4193,6 +4209,22 @@
               "value": "spinner"
             },
             {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "eq",
+                "key": "hide_saffron_rockets",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "false"
+                  }
+                ]
+              }
+            },
+            {
               "name": "overworld-texture",
               "type": "string",
               "value": "scientist"
@@ -4287,9 +4319,25 @@
               "value": "spinner"
             },
             {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "eq",
+                "key": "hide_saffron_rockets",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "false"
+                  }
+                ]
+              }
+            },
+            {
               "name": "overworld-texture",
               "type": "string",
-              "value": "gentleman"
+              "value": "rocket_grunt_m"
             },
             {
               "name": "seen-radius",
@@ -4371,6 +4419,22 @@
               "name": "movement-behavior",
               "type": "string",
               "value": "spinner"
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "eq",
+                "key": "hide_saffron_rockets",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "false"
+                  }
+                ]
+              }
             },
             {
               "name": "overworld-texture",
@@ -4478,15 +4542,15 @@
             {
               "name": "warp-dir",
               "type": "string",
-              "value": "down"
+              "value": "right"
             }
           ],
           "rotation": 0,
           "type": "warpLocation",
           "visible": true,
           "width": 32,
-          "x": 896,
-          "y": 96
+          "x": 928,
+          "y": 64
         },
         {
           "height": 32,
@@ -4544,7 +4608,7 @@
           "visible": true,
           "width": 32,
           "x": 64,
-          "y": 224
+          "y": 192
         },
         {
           "height": 32,
@@ -4602,7 +4666,7 @@
           "visible": true,
           "width": 32,
           "x": 480,
-          "y": 224
+          "y": 192
         },
         {
           "height": 32,
@@ -4652,15 +4716,15 @@
             {
               "name": "warp-dir",
               "type": "string",
-              "value": "down"
+              "value": "left"
             }
           ],
           "rotation": 0,
           "type": "warpLocation",
           "visible": true,
           "width": 32,
-          "x": 960,
-          "y": 96
+          "x": 928,
+          "y": 64
         },
         {
           "height": 32,
@@ -4718,7 +4782,7 @@
           "visible": true,
           "width": 32,
           "x": 224,
-          "y": 640
+          "y": 608
         },
         {
           "height": 32,
@@ -4776,7 +4840,7 @@
           "visible": true,
           "width": 32,
           "x": 1056,
-          "y": 640
+          "y": 608
         },
         {
           "height": 32,
@@ -4888,6 +4952,11 @@
             },
             {
               "name": "hidden",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "invisible",
               "type": "bool",
               "value": true
             },
@@ -5719,6 +5788,147 @@
           "width": 32,
           "x": 192,
           "y": 512
+        },
+        {
+          "height": 32,
+          "id": 29,
+          "name": "SilphCoF2ThunderWaveTutor",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "up"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "woman_2"
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_flag",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_flag",
+                    "else": [
+                      {
+                        "propertytype": "cmd-yes_no",
+                        "type": "class",
+                        "value": {
+                          "cmd": "yes_no",
+                          "no": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "Oh\u2026\nBut THUNDER WAVE is convenient\u2026"
+                              }
+                            }
+                          ],
+                          "text": "Eeek!\nNo! Stop! Help!\n\nOh, you're not with TEAM ROCKET.\nI'm sorry, I thought\u2026\n\nWill you forgive me if I teach\nyou the THUNDER WAVE technique?",
+                          "yes": [
+                            {
+                              "propertytype": "cmd-yes_no",
+                              "type": "class",
+                              "value": {
+                                "cmd": "yes_no",
+                                "no": [
+                                  {
+                                    "propertytype": "cmd-text",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "text",
+                                      "text": "Oh\u2026\nBut THUNDER WAVE is convenient\u2026"
+                                    }
+                                  }
+                                ],
+                                "text": "This move can be learned only\nonce. Is that okay?",
+                                "yes": [
+                                  {
+                                    "propertytype": "cmd-pokemon_service",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "pokemon_service",
+                                      "flag": "tutor_thunder_wave",
+                                      "move": "thunder_wave",
+                                      "service": "move_tutor",
+                                      "text": "Which POK{e}MON should I teach\nTHUNDER WAVE?"
+                                    }
+                                  },
+                                  {
+                                    "propertytype": "cmd-if_flag",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "if_flag",
+                                      "else": [
+                                        {
+                                          "propertytype": "cmd-text",
+                                          "type": "class",
+                                          "value": {
+                                            "cmd": "text",
+                                            "text": "Oh\u2026\nBut THUNDER WAVE is convenient\u2026"
+                                          }
+                                        }
+                                      ],
+                                      "key": "tutor_thunder_wave",
+                                      "then": [
+                                        {
+                                          "propertytype": "cmd-text",
+                                          "type": "class",
+                                          "value": {
+                                            "cmd": "text",
+                                            "text": "THUNDER WAVE causes paralysis in\nthe target POK{e}MON.\n\nA paralyzed POK{e}MON may be unable\nto move in battle.\n\nIt's an ELECTRIC-type move, so it\nwon't work on some POK{e}MON."
+                                          }
+                                        }
+                                      ],
+                                      "value": "true"
+                                    }
+                                  }
+                                ]
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ],
+                    "key": "tutor_thunder_wave",
+                    "then": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "THUNDER WAVE causes paralysis in\nthe target POK{e}MON.\n\nA paralyzed POK{e}MON may be unable\nto move in battle.\n\nIt's an ELECTRIC-type move, so it\nwon't work on some POK{e}MON."
+                        }
+                      }
+                    ],
+                    "value": "true"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 320,
+          "y": 128
         }
       ]
     },
@@ -5734,7 +5944,7 @@
       "objects": [
         {
           "height": 64,
-          "id": 29,
+          "id": 30,
           "name": "SilphCoF2Door1",
           "opacity": 1,
           "properties": [
@@ -5768,7 +5978,7 @@
         },
         {
           "height": 32,
-          "id": 30,
+          "id": 31,
           "name": "SilphCoF2Door1_2",
           "opacity": 1,
           "properties": [
@@ -5802,7 +6012,7 @@
         },
         {
           "height": 32,
-          "id": 31,
+          "id": 32,
           "name": "SilphCoF2Door1Top",
           "opacity": 1,
           "properties": [
@@ -5841,7 +6051,7 @@
         },
         {
           "height": 64,
-          "id": 32,
+          "id": 33,
           "name": "SilphCoF2Door2",
           "opacity": 1,
           "properties": [
@@ -5875,7 +6085,7 @@
         },
         {
           "height": 32,
-          "id": 33,
+          "id": 34,
           "name": "SilphCoF2Door2_2",
           "opacity": 1,
           "properties": [
@@ -5909,7 +6119,7 @@
         },
         {
           "height": 32,
-          "id": 34,
+          "id": 35,
           "name": "SilphCoF2Door2Top",
           "opacity": 1,
           "properties": [
@@ -5975,7 +6185,7 @@
   "infinite": false,
   "compressionlevel": -1,
   "nextlayerid": 9,
-  "nextobjectid": 35,
+  "nextobjectid": 36,
   "properties": [
     {
       "name": "frlg-gen",

@@ -2535,7 +2535,7 @@
             {
               "name": "overworld-texture",
               "type": "string",
-              "value": "psychic_f"
+              "value": "channeler"
             },
             {
               "name": "seen-radius",
@@ -2603,7 +2603,7 @@
             {
               "name": "overworld-texture",
               "type": "string",
-              "value": "psychic_f"
+              "value": "channeler"
             },
             {
               "name": "seen-radius",
@@ -2671,7 +2671,7 @@
             {
               "name": "overworld-texture",
               "type": "string",
-              "value": "psychic_f"
+              "value": "channeler"
             },
             {
               "name": "seen-radius",
@@ -2744,7 +2744,7 @@
             {
               "name": "overworld-texture",
               "type": "string",
-              "value": "psychic_f"
+              "value": "channeler"
             },
             {
               "name": "seen-radius",
@@ -2974,6 +2974,11 @@
               "value": true
             },
             {
+              "name": "invisible",
+              "type": "bool",
+              "value": true
+            },
+            {
               "name": "item",
               "type": "string",
               "value": "big_mushroom"
@@ -3005,7 +3010,7 @@
             {
               "name": "overworld-texture",
               "type": "string",
-              "value": "psychic_f"
+              "value": "channeler"
             },
             {
               "name": "text",
@@ -3018,6 +3023,210 @@
           "visible": true,
           "width": 32,
           "x": 384,
+          "y": 256
+        },
+        {
+          "height": 96,
+          "id": 13,
+          "name": "PokemonTowerF5PurifiedZone",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_var",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_var",
+                    "else": [
+                      {
+                        "propertytype": "cmd-set_var",
+                        "type": "class",
+                        "value": {
+                          "cmd": "set_var",
+                          "key": "in_purified_zone",
+                          "value": "true"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-heal_party",
+                        "type": "class",
+                        "value": {
+                          "cmd": "heal_party",
+                          "style": "rest"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "Entered the purified and protected\nzone.\n\n{player}'s POK{e}MON were fully\nhealed."
+                        }
+                      }
+                    ],
+                    "key": "in_purified_zone",
+                    "then": [],
+                    "value": "true"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "trigger",
+              "type": "string",
+              "value": "enter"
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
+          "visible": true,
+          "width": 96,
+          "x": 320,
+          "y": 256
+        },
+        {
+          "height": 96,
+          "id": 14,
+          "name": "PokemonTowerF5PurifiedZoneExit1",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-set_var",
+                  "type": "class",
+                  "value": {
+                    "cmd": "set_var",
+                    "key": "in_purified_zone",
+                    "value": "false"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "trigger",
+              "type": "string",
+              "value": "enter"
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
+          "visible": true,
+          "width": 32,
+          "x": 288,
+          "y": 256
+        },
+        {
+          "height": 32,
+          "id": 15,
+          "name": "PokemonTowerF5PurifiedZoneExit2",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-set_var",
+                  "type": "class",
+                  "value": {
+                    "cmd": "set_var",
+                    "key": "in_purified_zone",
+                    "value": "false"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "trigger",
+              "type": "string",
+              "value": "enter"
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
+          "visible": true,
+          "width": 96,
+          "x": 320,
+          "y": 352
+        },
+        {
+          "height": 96,
+          "id": 16,
+          "name": "PokemonTowerF5PurifiedZoneExit3",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-set_var",
+                  "type": "class",
+                  "value": {
+                    "cmd": "set_var",
+                    "key": "in_purified_zone",
+                    "value": "false"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "trigger",
+              "type": "string",
+              "value": "enter"
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
+          "visible": true,
+          "width": 32,
+          "x": 416,
           "y": 256
         }
       ]
@@ -3072,7 +3281,7 @@
   "infinite": false,
   "compressionlevel": -1,
   "nextlayerid": 9,
-  "nextobjectid": 13,
+  "nextobjectid": 17,
   "properties": [
     {
       "name": "frlg-gen",
@@ -3132,7 +3341,8 @@
           }
         ],
         "ghosts": true,
-        "isCave": true
+        "isCave": true,
+        "weather_type": "fog"
       }
     }
   ]

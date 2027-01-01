@@ -1,0 +1,409 @@
+[
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "else": [
+        {
+          "propertytype": "cmd-if_npc_at",
+          "type": "class",
+          "value": {
+            "anchor": "HeroHouseF1Exit",
+            "cmd": "if_npc_at",
+            "name": "player",
+            "then": [
+              {
+                "propertytype": "cmd-set_flag",
+                "type": "class",
+                "value": {
+                  "cmd": "set_flag",
+                  "key": "oak_visited_pallet",
+                  "value": true
+                }
+              },
+              {
+                "propertytype": "cmd-bgm_start",
+                "type": "class",
+                "value": {
+                  "cmd": "bgm_start",
+                  "key": "prof_oak_theme"
+                }
+              },
+              {
+                "propertytype": "cmd-spawn_npc",
+                "type": "class",
+                "value": {
+                  "anchor": "PalletOakVisitsFrom",
+                  "cmd": "spawn_npc",
+                  "facing": "left",
+                  "name": "PalletOakVisits",
+                  "script": [],
+                  "texture": "professor_oak"
+                }
+              },
+              {
+                "propertytype": "cmd-move_npc",
+                "type": "class",
+                "value": {
+                  "character": "PalletOakVisits",
+                  "cmd": "move_npc",
+                  "noclip": true,
+                  "path": [
+                    "left",
+                    "left",
+                    "left",
+                    "left",
+                    "up",
+                    "up",
+                    "up",
+                    "up",
+                    "up",
+                    "left",
+                    "left",
+                    "left",
+                    "left",
+                    "left",
+                    "left"
+                  ]
+                }
+              },
+              {
+                "propertytype": "cmd-look-npc",
+                "type": "class",
+                "value": {
+                  "cmd": "look-npc",
+                  "direction": "up",
+                  "target": "PalletOakVisits"
+                }
+              },
+              {
+                "propertytype": "cmd-look-npc",
+                "type": "class",
+                "value": {
+                  "cmd": "look-npc",
+                  "direction": "down",
+                  "target": "player"
+                }
+              },
+              {
+                "propertytype": "cmd-if_flag",
+                "type": "class",
+                "value": {
+                  "cmd": "if_flag",
+                  "else": [
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "OAK: Ah, {player}!\nYou seem to be enjoying traveling.\n\nKnowing you, {player}, I can easily\nimagine you going out to even more\nexotic locales.\n\nGood for you, good for you.\nHohoho."
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-move_npc",
+                      "type": "class",
+                      "value": {
+                        "character": "PalletOakVisits",
+                        "cmd": "move_npc",
+                        "noclip": true,
+                        "path": [
+                          "right",
+                          "right",
+                          "right",
+                          "right",
+                          "right",
+                          "right",
+                          "down",
+                          "down",
+                          "down",
+                          "down",
+                          "down",
+                          "right",
+                          "right",
+                          "right",
+                          "right",
+                          "up"
+                        ]
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-remove_npc",
+                      "type": "class",
+                      "value": {
+                        "cmd": "remove_npc",
+                        "name": "PalletOakVisits"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-bgm_start",
+                      "type": "class",
+                      "value": {
+                        "cmd": "bgm_start",
+                        "key": "map"
+                      }
+                    }
+                  ],
+                  "key": "sevii_started",
+                  "then": [
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "OAK: Ah, {player}!\nYou're back, are you?\n\nHow much have you filled in your\nPOK{e}DEX?\n\nMay I see it?\n\nLet's see…"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-wait",
+                      "type": "class",
+                      "value": {
+                        "cmd": "wait",
+                        "duration": 500
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-if_flag",
+                      "type": "class",
+                      "value": {
+                        "cmd": "if_flag",
+                        "comparison": "gte",
+                        "else": [
+                          {
+                            "propertytype": "cmd-text",
+                            "type": "class",
+                            "value": {
+                              "cmd": "text",
+                              "text": "You've caught {flag:dex_kanto_caught}…\n\nHm, it looks as if you're putting\nin an honest effort.\n\nWhen you manage to fill it some\nmore, come show me, please."
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-move_npc",
+                            "type": "class",
+                            "value": {
+                              "character": "PalletOakVisits",
+                              "cmd": "move_npc",
+                              "noclip": true,
+                              "path": [
+                                "right",
+                                "right",
+                                "right",
+                                "right",
+                                "right",
+                                "right",
+                                "down",
+                                "down",
+                                "down",
+                                "down",
+                                "down",
+                                "right",
+                                "right",
+                                "right",
+                                "right",
+                                "up"
+                              ]
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-remove_npc",
+                            "type": "class",
+                            "value": {
+                              "cmd": "remove_npc",
+                              "name": "PalletOakVisits"
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-bgm_start",
+                            "type": "class",
+                            "value": {
+                              "cmd": "bgm_start",
+                              "key": "map"
+                            }
+                          }
+                        ],
+                        "key": "dex_kanto_caught",
+                        "then": [
+                          {
+                            "propertytype": "cmd-text",
+                            "type": "class",
+                            "value": {
+                              "cmd": "text",
+                              "text": "You've caught… {flag:dex_kanto_caught}!?\nNow, this is impressive!\n\nThere's something I wanted to ask\nof you, {player}.\n\nCome.\nFollow me."
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-set_flag",
+                            "type": "class",
+                            "value": {
+                              "cmd": "set_flag",
+                              "key": "oak_leads_to_lab",
+                              "value": true
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-parallel",
+                            "type": "class",
+                            "value": {
+                              "branches": [
+                                {
+                                  "propertytype": "branch",
+                                  "type": "class",
+                                  "value": {
+                                    "commands": [
+                                      {
+                                        "propertytype": "cmd-move_npc",
+                                        "type": "class",
+                                        "value": {
+                                          "character": "PalletOakVisits",
+                                          "cmd": "move_npc",
+                                          "noclip": true,
+                                          "path": [
+                                            "right",
+                                            "right",
+                                            "right",
+                                            "right",
+                                            "right",
+                                            "right",
+                                            "down",
+                                            "down",
+                                            "down",
+                                            "down",
+                                            "down",
+                                            "right",
+                                            "right",
+                                            "right",
+                                            "right"
+                                          ]
+                                        }
+                                      },
+                                      {
+                                        "propertytype": "cmd-look-npc",
+                                        "type": "class",
+                                        "value": {
+                                          "cmd": "look-npc",
+                                          "direction": "up",
+                                          "target": "PalletOakVisits"
+                                        }
+                                      }
+                                    ]
+                                  }
+                                },
+                                {
+                                  "propertytype": "branch",
+                                  "type": "class",
+                                  "value": {
+                                    "commands": [
+                                      {
+                                        "propertytype": "cmd-wait",
+                                        "type": "class",
+                                        "value": {
+                                          "cmd": "wait",
+                                          "duration": 400
+                                        }
+                                      },
+                                      {
+                                        "propertytype": "cmd-move_player",
+                                        "type": "class",
+                                        "value": {
+                                          "cmd": "move_player",
+                                          "path": [
+                                            "down",
+                                            "right",
+                                            "right",
+                                            "right",
+                                            "right",
+                                            "right",
+                                            "right",
+                                            "down",
+                                            "down",
+                                            "down",
+                                            "down",
+                                            "down",
+                                            "right",
+                                            "right",
+                                            "right"
+                                          ]
+                                        }
+                                      }
+                                    ]
+                                  }
+                                }
+                              ],
+                              "cmd": "parallel"
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-play_sound",
+                            "type": "class",
+                            "value": {
+                              "cmd": "play_sound",
+                              "key": "door"
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-move_npc",
+                            "type": "class",
+                            "value": {
+                              "character": "PalletOakVisits",
+                              "cmd": "move_npc",
+                              "noclip": true,
+                              "path": [
+                                "up"
+                              ]
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-remove_npc",
+                            "type": "class",
+                            "value": {
+                              "cmd": "remove_npc",
+                              "name": "PalletOakVisits"
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-move_player",
+                            "type": "class",
+                            "value": {
+                              "cmd": "move_player",
+                              "path": [
+                                "right"
+                              ]
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-look-npc",
+                            "type": "class",
+                            "value": {
+                              "cmd": "look-npc",
+                              "direction": "up",
+                              "target": "player"
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-warp_player",
+                            "type": "class",
+                            "value": {
+                              "anchor": "PalletTownEntry",
+                              "cmd": "warp_player",
+                              "map": "KantoProfessorLab",
+                              "variant": "oak_checks_dex"
+                            }
+                          }
+                        ],
+                        "value": "60"
+                      }
+                    }
+                  ],
+                  "value": "true"
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "key": "oak_visited_pallet",
+      "then": [],
+      "value": "true"
+    }
+  }
+]

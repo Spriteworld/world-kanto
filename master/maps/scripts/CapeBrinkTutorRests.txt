@@ -1,0 +1,11 @@
+[
+  {
+    "propertytype": "cmd-set_var",
+    "type": "class",
+    "value": {
+      "cmd": "set_var",
+      "key": "tutor_just_taught",
+      "value": ""
+    }
+  }
+]

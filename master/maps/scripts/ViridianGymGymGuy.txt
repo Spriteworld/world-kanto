@@ -1,0 +1,31 @@
+[
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "else": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "Yo!\nChamp in the making!\n\nEven I don't know the VIRIDIAN\nLEADER's identity.\n\nBut one thing's certain.\nThis will be the toughest of all\nthe GYM LEADERS.\n\nAlso, I heard that the TRAINERS\nhere like GROUND-type POK{e}MON."
+          }
+        }
+      ],
+      "key": "trainer_defeated_ViridianGymGiovanni",
+      "then": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "Blow me away! GIOVANNI was the\nGYM LEADER of VIRIDIAN?"
+          }
+        }
+      ],
+      "value": "true"
+    }
+  }
+]

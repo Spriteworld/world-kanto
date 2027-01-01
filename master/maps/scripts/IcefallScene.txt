@@ -1,0 +1,408 @@
+[
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "else": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "LORELEI: Keep your filthy hands\noff the POK{e}MON in the cave!\n\nDo as I say, or you'll have me to\nanswer to!"
+          }
+        },
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "Aww, shut it, lady, and leave\nus be.\n\nDon't let your glasses get all\nsteamed up!"
+          }
+        },
+        {
+          "propertytype": "cmd-show_exclamation",
+          "type": "class",
+          "value": {
+            "cmd": "show_exclamation",
+            "target": "IcefallLorelei"
+          }
+        },
+        {
+          "propertytype": "cmd-look-npc",
+          "type": "class",
+          "value": {
+            "cmd": "look-npc",
+            "direction": "down",
+            "target": "IcefallLorelei"
+          }
+        },
+        {
+          "propertytype": "cmd-wait",
+          "type": "class",
+          "value": {
+            "cmd": "wait",
+            "duration": 300
+          }
+        },
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "LORELEI: {player}?!\nWhat are you doing here?\n\nNo, we can catch up later.\nRight now, I need your help.\n\nHelp me kick these poachers out\nbefore they do anything else.\n\nThey've been catching POK{e}MON\nhere, then selling them off!\n\nAre you ready?\nYou take that one, please!"
+          }
+        },
+        {
+          "propertytype": "cmd-look-npc",
+          "type": "class",
+          "value": {
+            "cmd": "look-npc",
+            "direction": "right",
+            "target": "IcefallLorelei"
+          }
+        },
+        {
+          "propertytype": "cmd-wait",
+          "type": "class",
+          "value": {
+            "cmd": "wait",
+            "duration": 200
+          }
+        },
+        {
+          "propertytype": "cmd-parallel",
+          "type": "class",
+          "value": {
+            "branches": [
+              {
+                "propertytype": "branch",
+                "type": "class",
+                "value": {
+                  "commands": [
+                    {
+                      "propertytype": "cmd-look-npc",
+                      "type": "class",
+                      "value": {
+                        "cmd": "look-npc",
+                        "direction": "right",
+                        "target": "IcefallRocket3"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-move_npc",
+                      "type": "class",
+                      "value": {
+                        "character": "IcefallLorelei",
+                        "cmd": "move_npc",
+                        "noclip": true,
+                        "path": [
+                          "left",
+                          "up"
+                        ]
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "propertytype": "branch",
+                "type": "class",
+                "value": {
+                  "commands": [
+                    {
+                      "propertytype": "cmd-wait",
+                      "type": "class",
+                      "value": {
+                        "cmd": "wait",
+                        "duration": 300
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-move_player",
+                      "type": "class",
+                      "value": {
+                        "cmd": "move_player",
+                        "x": 32,
+                        "y": 27
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-look-npc",
+                      "type": "class",
+                      "value": {
+                        "cmd": "look-npc",
+                        "direction": "up",
+                        "target": "player"
+                      }
+                    }
+                  ]
+                }
+              }
+            ],
+            "cmd": "parallel"
+          }
+        },
+        {
+          "propertytype": "cmd-bgm_start",
+          "type": "class",
+          "value": {
+            "cmd": "bgm_start",
+            "key": "encounter_rocket"
+          }
+        },
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "W-what?!\n\nWho says we can't do what we want\nwith the POK{e}MON we catch?"
+          }
+        },
+        {
+          "propertytype": "cmd-start_battle",
+          "type": "class",
+          "value": {
+            "battle-texture": "rocket_grunt_m",
+            "cmd": "start_battle",
+            "name": "Grunt",
+            "post_defeat_text": "We didn't plan on this!",
+            "team": [
+              {
+                "propertytype": "trainer-pokemon",
+                "type": "class",
+                "value": {
+                  "level": 38,
+                  "species": "zubat"
+                }
+              },
+              {
+                "propertytype": "trainer-pokemon",
+                "type": "class",
+                "value": {
+                  "level": 38,
+                  "species": "zubat"
+                }
+              },
+              {
+                "propertytype": "trainer-pokemon",
+                "type": "class",
+                "value": {
+                  "level": 38,
+                  "species": "golbat"
+                }
+              }
+            ],
+            "type": "trainer"
+          }
+        },
+        {
+          "propertytype": "cmd-look-npc",
+          "type": "class",
+          "value": {
+            "cmd": "look-npc",
+            "direction": "up",
+            "target": "IcefallLorelei"
+          }
+        },
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "LORELEI: Humph.\nSo despicably weak.\n\nYou!\nTell me!\n\nWhere have you taken the captured\nPOK{e}MON?\n\nI'm smashing your ring once and\nfor all!"
+          }
+        },
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "N-no way!\nI'm not telling you that!"
+          }
+        },
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "LORELEI: If you won't confess,\nwe'll deep-freeze you.\n\nMy LAPRAS is furious for what\nyou've done to its friends.\n\nGo, LAPRAS!\nICE BEAM…"
+          }
+        },
+        {
+          "propertytype": "cmd-cry",
+          "type": "class",
+          "value": {
+            "cmd": "cry",
+            "species": "131"
+          }
+        },
+        {
+          "propertytype": "cmd-wait",
+          "type": "class",
+          "value": {
+            "cmd": "wait",
+            "duration": 600
+          }
+        },
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "Wawaah! Okay!\nI'll talk!\n\nThe POK{e}MON are in the ROCKET\nWAREHOUSE on FIVE ISLAND.\n\nThere! I said it!\nWe'll be going now!\n\n…But I doubt you'll ever make it\ninto the ROCKET WAREHOUSE!\n\nHeheheheh!"
+          }
+        },
+        {
+          "propertytype": "cmd-parallel",
+          "type": "class",
+          "value": {
+            "branches": [
+              {
+                "propertytype": "cmd-move_npc",
+                "type": "class",
+                "value": {
+                  "character": "IcefallRocket1",
+                  "cmd": "move_npc",
+                  "noclip": true,
+                  "path": [
+                    "left",
+                    "left",
+                    "down",
+                    "down",
+                    "down",
+                    "down",
+                    "down",
+                    "down",
+                    "down",
+                    "down"
+                  ]
+                }
+              },
+              {
+                "propertytype": "cmd-move_npc",
+                "type": "class",
+                "value": {
+                  "character": "IcefallRocket2",
+                  "cmd": "move_npc",
+                  "noclip": true,
+                  "path": [
+                    "right",
+                    "down",
+                    "down",
+                    "down",
+                    "down",
+                    "down",
+                    "down",
+                    "down",
+                    "down"
+                  ]
+                }
+              },
+              {
+                "propertytype": "cmd-move_npc",
+                "type": "class",
+                "value": {
+                  "character": "IcefallRocket3",
+                  "cmd": "move_npc",
+                  "noclip": true,
+                  "path": [
+                    "left",
+                    "down",
+                    "down",
+                    "down",
+                    "down",
+                    "down",
+                    "down",
+                    "down",
+                    "down"
+                  ]
+                }
+              }
+            ],
+            "cmd": "parallel"
+          }
+        },
+        {
+          "propertytype": "cmd-remove_npc",
+          "type": "class",
+          "value": {
+            "cmd": "remove_npc",
+            "name": "IcefallRocket1"
+          }
+        },
+        {
+          "propertytype": "cmd-remove_npc",
+          "type": "class",
+          "value": {
+            "cmd": "remove_npc",
+            "name": "IcefallRocket2"
+          }
+        },
+        {
+          "propertytype": "cmd-remove_npc",
+          "type": "class",
+          "value": {
+            "cmd": "remove_npc",
+            "name": "IcefallRocket3"
+          }
+        },
+        {
+          "propertytype": "cmd-bgm_start",
+          "type": "class",
+          "value": {
+            "cmd": "bgm_start",
+            "key": "map"
+          }
+        },
+        {
+          "propertytype": "cmd-wait",
+          "type": "class",
+          "value": {
+            "cmd": "wait",
+            "duration": 500
+          }
+        },
+        {
+          "propertytype": "cmd-set_flag",
+          "type": "class",
+          "value": {
+            "cmd": "set_flag",
+            "key": "icefall_rockets_gone",
+            "value": true
+          }
+        },
+        {
+          "propertytype": "cmd-face_char",
+          "type": "class",
+          "value": {
+            "character1": "IcefallLorelei",
+            "character2": "player",
+            "cmd": "face_char"
+          }
+        },
+        {
+          "propertytype": "cmd-face_char",
+          "type": "class",
+          "value": {
+            "character1": "player",
+            "character2": "IcefallLorelei",
+            "cmd": "face_char"
+          }
+        },
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "{player}, thank you.\nBut this is awful…\n\nI was born and raised here on\nthese islands.\n\nI had no idea that those horrible\ncriminals were loose here…"
+          }
+        }
+      ],
+      "key": "icefall_rockets_gone",
+      "then": [],
+      "value": "true"
+    }
+  }
+]

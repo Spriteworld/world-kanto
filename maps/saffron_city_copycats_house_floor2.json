@@ -665,15 +665,15 @@
             {
               "name": "warp-dir",
               "type": "string",
-              "value": "down"
+              "value": "right"
             }
           ],
           "rotation": 0,
           "type": "warpLocation",
           "visible": true,
           "width": 32,
-          "x": 320,
-          "y": 96
+          "x": 352,
+          "y": 64
         },
         {
           "height": 32,
@@ -726,6 +726,11 @@
               "value": true
             },
             {
+              "name": "invisible",
+              "type": "bool",
+              "value": true
+            },
+            {
               "name": "item",
               "type": "string",
               "value": "nugget"
@@ -755,7 +760,12 @@
               "value": true
             },
             {
-              "name": "move-radius",
+              "name": "move-radius-x",
+              "type": "int",
+              "value": 1
+            },
+            {
+              "name": "move-radius-y",
               "type": "int",
               "value": 1
             },
@@ -907,6 +917,253 @@
           "width": 32,
           "x": 96,
           "y": 160
+        },
+        {
+          "height": 32,
+          "id": 9,
+          "name": "SaffronCityCopycatsHouseF2Copycat",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "move",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "move-radius-x",
+              "type": "int",
+              "value": 1
+            },
+            {
+              "name": "move-radius-y",
+              "type": "int",
+              "value": 1
+            },
+            {
+              "name": "move-rate",
+              "type": "int",
+              "value": 1800
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "little_girl"
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_flag",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_flag",
+                    "else": [
+                      {
+                        "propertytype": "cmd-if_has_item",
+                        "type": "class",
+                        "value": {
+                          "cmd": "if_has_item",
+                          "else": [
+                            {
+                              "propertytype": "cmd-if_flag",
+                              "type": "class",
+                              "value": {
+                                "cmd": "if_flag",
+                                "else": [
+                                  {
+                                    "propertytype": "cmd-text",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "text",
+                                      "text": "{player}: Hi!\nDo you like POK{e}MON?\n\n{player}: Uh, no, I just asked you.\n\n{player}: Huh?\nYou're strange!\n\nCOPYCAT: Hmm? Quit mimicking?\nBut, that's my favorite hobby!"
+                                    }
+                                  }
+                                ],
+                                "key": "player_gender",
+                                "then": [
+                                  {
+                                    "propertytype": "cmd-text",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "text",
+                                      "text": "{player}: Hi.\nYou must like POK{e}MON.\n\n{player}: No, not me.\nI asked you.\n\n{player}: Pardon?\nYou're weird!\n \nCOPYCAT: Hmm? Quit mimicking?\nBut that's my favorite hobby!"
+                                    }
+                                  }
+                                ],
+                                "value": "female"
+                              }
+                            }
+                          ],
+                          "item": "poke_doll",
+                          "then": [
+                            {
+                              "propertytype": "cmd-yes_no",
+                              "type": "class",
+                              "value": {
+                                "cmd": "yes_no",
+                                "no": [
+                                  {
+                                    "propertytype": "cmd-text",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "text",
+                                      "text": "Don't you like MIMIC?"
+                                    }
+                                  }
+                                ],
+                                "text": "Oh wow!\nA POK{e} DOLL!\n\nFor me?\nThank you!\n\nYou know what?\nI can teach the move MIMIC.",
+                                "yes": [
+                                  {
+                                    "propertytype": "cmd-yes_no",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "yes_no",
+                                      "no": [
+                                        {
+                                          "propertytype": "cmd-text",
+                                          "type": "class",
+                                          "value": {
+                                            "cmd": "text",
+                                            "text": "Don't you like MIMIC?"
+                                          }
+                                        }
+                                      ],
+                                      "text": "This move can be learned only\nonce. Is that okay?",
+                                      "yes": [
+                                        {
+                                          "propertytype": "cmd-pokemon_service",
+                                          "type": "class",
+                                          "value": {
+                                            "cmd": "pokemon_service",
+                                            "flag": "tutor_mimic",
+                                            "move": "mimic",
+                                            "service": "move_tutor",
+                                            "text": "I really love MIMIC!\nWho's going to learn it?"
+                                          }
+                                        },
+                                        {
+                                          "propertytype": "cmd-if_flag",
+                                          "type": "class",
+                                          "value": {
+                                            "cmd": "if_flag",
+                                            "else": [
+                                              {
+                                                "propertytype": "cmd-text",
+                                                "type": "class",
+                                                "value": {
+                                                  "cmd": "text",
+                                                  "text": "Don't you like MIMIC?"
+                                                }
+                                              }
+                                            ],
+                                            "key": "tutor_mimic",
+                                            "then": [
+                                              {
+                                                "propertytype": "cmd-remove_item",
+                                                "type": "class",
+                                                "value": {
+                                                  "cmd": "remove_item",
+                                                  "item": "poke_doll"
+                                                }
+                                              },
+                                              {
+                                                "propertytype": "cmd-if_flag",
+                                                "type": "class",
+                                                "value": {
+                                                  "cmd": "if_flag",
+                                                  "else": [
+                                                    {
+                                                      "propertytype": "cmd-text",
+                                                      "type": "class",
+                                                      "value": {
+                                                        "cmd": "text",
+                                                        "text": "{player}: Hi!\nThanks for earlier!\n\n{player}: Pardon?\n\n{player}: Is it that fun to mimic my\nevery move?\n\nCOPYCAT: You bet!\nIt's a scream!"
+                                                      }
+                                                    }
+                                                  ],
+                                                  "key": "player_gender",
+                                                  "then": [
+                                                    {
+                                                      "propertytype": "cmd-text",
+                                                      "type": "class",
+                                                      "value": {
+                                                        "cmd": "text",
+                                                        "text": "{player}: Hi!\nThanks for what you did for us.\n\n{player}: Pardon?\n\n{player}: Is it really that fun to\ncopy what I say and do?\n\nCOPYCAT: You bet!\nIt's a scream!"
+                                                      }
+                                                    }
+                                                  ],
+                                                  "value": "female"
+                                                }
+                                              }
+                                            ],
+                                            "value": "true"
+                                          }
+                                        }
+                                      ]
+                                    }
+                                  }
+                                ]
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ],
+                    "key": "tutor_mimic",
+                    "then": [
+                      {
+                        "propertytype": "cmd-if_flag",
+                        "type": "class",
+                        "value": {
+                          "cmd": "if_flag",
+                          "else": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "{player}: Hi!\nThanks for earlier!\n\n{player}: Pardon?\n\n{player}: Is it that fun to mimic my\nevery move?\n\nCOPYCAT: You bet!\nIt's a scream!"
+                              }
+                            }
+                          ],
+                          "key": "player_gender",
+                          "then": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "{player}: Hi!\nThanks for what you did for us.\n\n{player}: Pardon?\n\n{player}: Is it really that fun to\ncopy what I say and do?\n\nCOPYCAT: You bet!\nIt's a scream!"
+                              }
+                            }
+                          ],
+                          "value": "female"
+                        }
+                      }
+                    ],
+                    "value": "true"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 288,
+          "y": 192
         }
       ]
     },
@@ -960,7 +1217,7 @@
   "infinite": false,
   "compressionlevel": -1,
   "nextlayerid": 9,
-  "nextobjectid": 9,
+  "nextobjectid": 10,
   "properties": [
     {
       "name": "frlg-gen",

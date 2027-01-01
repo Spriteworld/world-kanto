@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 FRLG's HM obstacles: ROCK SMASH's rocks, waterfalls, and the boulder puzzles, which are Victory Road's floor switches and Seafoam Islands' holes and currents,
-and the warps you fall down.
+the warps you fall down, and what Seafoam's water looks like once its currents have stopped (the `stopped_*` layers).
 
 The scripts that run them in pokefirered (data/maps/{VictoryRoad_*,SeafoamIslands_*}/scripts.inc)
 become map objects here: strengthBoulder, boulderSwitch, rockBarrier, waterCurrent, rockSmash and waterfall (see
@@ -41,6 +41,9 @@ BOULDERS = {
                            _b(12, 16, 'seafoam_b3f_boulder_2_fell'), _b(13, 16), _b(9, 16),
                            _b(6, 17, 'seafoam_b3f_boulder_1_fell')],
     'SeafoamIslands_B4F': [_b(8, 18, after='seafoam_b3f_boulder_1_fell'), _b(9, 18, after='seafoam_b3f_boulder_2_fell')],
+    'FuchsiaCity_WardensHouse': [_b(11, 6)],
+    'MtEmber_Exterior': [_b(22, 45), _b(17, 46), _b(36, 14), _b(35, 14), _b(35, 17)],
+    'MtEmber_Summit': [_b(10, 12), _b(9, 12), _b(8, 11), _b(8, 10)],
 }
 
 ROCKS = {   # OBJ_EVENT_GFX_ROCK_SMASH_ROCK
@@ -49,8 +52,15 @@ ROCKS = {   # OBJ_EVENT_GFX_ROCK_SMASH_ROCK
     'CeruleanCave_B1F': [(37, 1), (38, 2), (35, 1), (37, 4), (35, 5), (2, 2), (4, 1), (6, 1), (3, 4)],
     'RockTunnel_B1F': [(1, 20), (1, 22), (4, 23), (2, 23), (39, 26), (42, 26), (43, 28), (45, 30), (45, 33), (25, 1),
                        (27, 4), (23, 2), (26, 2), (24, 7), (27, 6)],
+    'OneIsland_KindleRoad': [(8, 104), (11, 95), (12, 96), (10, 95), (9, 105), (15, 75), (9, 84), (15, 74), (15, 73),
+                             (18, 111), (10, 86), (9, 110), (18, 112)],
+    'MtEmber_Exterior': [(29, 41), (30, 42), (34, 14), (36, 15), (18, 39), (19, 40)],
+    'MtEmber_SummitPath_2F': [(40, 7), (33, 5), (15, 19), (13, 23), (13, 21), (7, 38), (9, 35), (7, 34), (15, 26)],
 }
 WATERFALLS = ('SeafoamIslands_B3F',)
+
+# On these Sevii Islands every boulder, rock and tree is where FRLG's map.json has it, and nothing falls.
+FROM_MAP = re.compile('(Two|Three|Four|Five|Six|Seven)Island|MtEmber_RubyPath|NavelRock|BirthIsland')
 
 # (switch, top of its two-tile barrier, flag)
 SWITCHES = {
@@ -63,6 +73,9 @@ SWITCHES = {
 BARRIER_METATILES = (0x307, 0x317)
 
 STOPPED_BY = {'SeafoamIslands_B3F': B3F_STOPPED, 'SeafoamIslands_B4F': B4F_STOPPED}
+
+#: What a CURRENT_STOPPED layout changes, each on its own `stopped_` layer of the master.
+STOPPED_LAYERS = ('floor', 'water', 'top')
 
 CURRENTS = {0x50: 'right', 0x51: 'left', 0x52: 'up', 0x53: 'down'}   # MB_*WARD_CURRENT
 MB_FAST_WATER = 0x11
@@ -98,12 +111,21 @@ def _rects(cells):
     return out
 
 
+def _from_map(n, fm, gfx):
+    """Where FRLG map `n` has that sprite, unpadded."""
+    if not FROM_MAP.match(n):
+        return []
+    return [(o['x'] - fm.pad[0], o['y'] - fm.pad[1]) for o in fm.json.get('object_events', [])
+            # A clone is the neighbour's own, seen over the border: that map has it.
+            if o.get('graphics_id') == f'OBJ_EVENT_GFX_{gfx}' and o.get('type') != 'clone']
+
+
 def objects(d, n, fm):
     """[(name, type, x, y, w, h, props)] of the puzzle objects of FRLG map `n`, in `fm`'s tiles
     (build_kanto_frlg.py pads some maps)."""
     loc, out = loc_name(n), []
     px, py = fm.pad
-    for i, b in enumerate(BOULDERS.get(n, []), 1):
+    for i, b in enumerate(BOULDERS.get(n) or [_b(*at) for at in _from_map(n, fm, 'PUSHABLE_BOULDER')], 1):
         p = {}
         if b['fell']:
             p['fall-flag'] = b['fell']
@@ -111,8 +133,10 @@ def objects(d, n, fm):
             p['only_if'] = {'comparison': 'eq', 'key': b['after'], 'type': 'flag',
                             'value': [{'type': 'string', 'value': 'true'}]}
         out.append((f'{loc}Boulder{i}', 'strengthBoulder', px + b['x'], py + b['y'], 1, 1, p))
-    for i, (x, y) in enumerate(ROCKS.get(n, []), 1):
+    for i, (x, y) in enumerate(ROCKS.get(n) or _from_map(n, fm, 'ROCK_SMASH_ROCK'), 1):
         out.append((f'{loc}Rock{i}', 'rockSmash', px + x, py + y, 1, 1, {}))
+    for i, (x, y) in enumerate(_from_map(n, fm, 'CUT_TREE'), 1):
+        out.append((f'{loc}CutTree{i}', 'cutTree', px + x, py + y, 1, 1, {}))
     for i, (x, y, w, h) in enumerate(_rects(waterfall(n, fm)), 1):
         out.append((f'{loc}Waterfall{i}', 'waterfall', x, y, w, h, {}))
     for i, (sw, bar, flag) in enumerate(SWITCHES.get(n, []), 1):
@@ -142,8 +166,13 @@ def objects(d, n, fm):
                 out.append((f'{loc}Current{i}', 'waterCurrent', x, y, w, h, p))
     for (x, y), w, dest, name in EDGE_WARPS.get(n, []):
         for i in range(w):
-            out.append((f'{loc}{name}Warp{i}', 'warp', px + x + i, py + y, 1, 1,
-                        {'warp': 'Kanto' + loc_name(dest), 'warp-location': loc_name(dest) + name}))
+            # One warp per boulder that stops the current, each there until its boulder falls: with all of them down
+            # the channel is dry and goes nowhere.
+            for j, flag in enumerate(STOPPED_BY[n].split(',')):
+                out.append((f'{loc}{name}Warp{i}' + 'bcd'[j - 1] * (j > 0), 'warp', px + x + i, py + y, 1, 1,
+                            {'warp': 'Kanto' + loc_name(dest), 'warp-location': loc_name(dest) + name,
+                             'only_if': {'comparison': 'neq', 'key': flag, 'type': 'flag',
+                                         'value': [{'type': 'string', 'value': 'true'}]}}))
     for name, (x, y), face in EDGE_LANDINGS.get(n, []):
         out.append((loc + name, 'warpLocation', px + x, py + y, 1, 1, {'surf': True, 'warp-dir': face}))
     return out
@@ -151,7 +180,7 @@ def objects(d, n, fm):
 
 def waterfall(n, fm):
     """The waterfall tiles of FRLG map `n`, in `fm`'s tiles."""
-    if n not in WATERFALLS:
+    if n not in WATERFALLS and not FROM_MAP.match(n):
         return set()
     return {(x, y) for y in range(fm.h) for x in range(fm.w) if fm.behavior(x, y) == MB_WATERFALL}
 
@@ -316,6 +345,12 @@ class MasterText:
             pos = m.end()
         self.text = self.text[:m.start()] + str(gid) + self.text[m.end():]
 
+    def tiles(self, lname, data):
+        """All of a layer's tiles at once."""
+        i = self.text.index(f'\n         "name":"{lname}",\n')
+        a = self.text.rindex('"data":[', 0, i) + len('"data":[')
+        self.text = self.text[:a] + ', '.join(map(str, data)) + self.text[self.text.index(']', a):]
+
     def save(self):
         import json
         from build_kanto_frlg import tiled_json
@@ -355,6 +390,7 @@ def _script(name, commands):
 
 def _object(oid, name, otype, x, y, w, h, props, gen=True):
     """An object as Tiled writes it; `gen` marks it as the build's, to replace on a rebuild."""
+    import json
     ps = []
     for k, v in sorted({**props, **({'frlg-gen': True} if gen else {})}.items()):
         if isinstance(v, list):
@@ -377,7 +413,7 @@ def _object(oid, name, otype, x, y, w, h, props, gen=True):
                             }}
                         }}''')
         else:
-            t, s = ('bool', str(v).lower()) if isinstance(v, bool) else ('int', v) if isinstance(v, int) else ('string', f'"{v}"')
+            t, s = ('bool', str(v).lower()) if isinstance(v, bool) else ('int', v) if isinstance(v, int) else ('string', json.dumps(v, ensure_ascii=False))
             ps.append(f'''                        {{
                          "name":"{k}",
                          "type":"{t}",
@@ -399,6 +435,61 @@ def _object(oid, name, otype, x, y, w, h, props, gen=True):
                 }}'''
 
 
+def moving_tiles(B, master):
+    """{gid of a still tile: gid of the animated tile it is a frame of} in the master's tilesets."""
+    import json
+    import pathlib
+    out = {}
+    for ts in master['tilesets']:
+        j = json.loads(B.lib.resolve_tileset_json(pathlib.PurePosixPath(ts['source']).stem).read_text())
+        animated = {t['id']: t['animation'] for t in j.get('tiles', []) if t.get('animation')}
+        for tid, frames in animated.items():
+            for frame in frames:
+                if frame['tileid'] not in animated:
+                    out.setdefault(ts['firstgid'] + frame['tileid'], ts['firstgid'] + tid)
+    return out
+
+
+def stopped_tiles(B, d, cat, n, fm, moving):
+    """{layer: {(x, y): gid}} of what FRLG's CURRENT_STOPPED layout of map `n` has different. Not under the boulders
+    that stopped it: FRLG has white foam there, which looks like bare ground round ours, so the water stays."""
+    import copy
+    import struct
+    lay = d.layouts()[fm.json['layout'] + '_CURRENT_STOPPED']
+    calm = copy.copy(fm)
+    calm.blocks = list(struct.unpack(f'<{fm.w * fm.h}H', (d.root / lay['blockdata_filepath']).read_bytes()))
+    tiles = B.convert_tiles(calm, cat)
+    boulders = {(o['x'], o['y']) for o in fm.json['object_events'] if 'BOULDER' in o['graphics_id']}
+    out = {layer: {} for layer in STOPPED_LAYERS}
+    for i, (a, b) in enumerate(zip(fm.blocks, calm.blocks)):
+        if a != b and (i % fm.w, i // fm.w) not in boulders:
+            assert not tiles['subground'][i], f'{n}: the stopped layout needs a stopped_subground'
+            for layer in STOPPED_LAYERS:
+                out[layer][i % fm.w, i // fm.w] = moving.get(tiles[layer][i], tiles[layer][i])
+    return out
+
+
+def put_stopped(m, stopped):
+    """The `stopped_*` layers of a master, hidden, from {layer: {(x, y): gid}}. The game puts them in place of the
+    layers they are named after once the currents have stopped (src/utilities/stoppedWater.js)."""
+    import json
+    from build_kanto_frlg import tiled_json
+    data = json.loads(m.text)
+    w, h = data['width'], data['height']
+    for layer, cells in stopped.items():
+        name = f'stopped_{layer}'
+        l = next((l for l in data['layers'] if l['name'] == name), None)
+        if l is None:
+            l = {'data': [], 'height': h, 'id': data['nextlayerid'], 'name': name, 'opacity': 1, 'type': 'tilelayer',
+                 'visible': False, 'width': w, 'x': 0, 'y': 0}
+            data['nextlayerid'] += 1
+            data['layers'].insert(next(i for i, o in enumerate(data['layers']) if o['type'] == 'objectgroup'), l)
+        l['data'] = [0] * (w * h)
+        for (x, y), gid in cells.items():
+            l['data'][y * w + x] = gid
+    m.text = tiled_json.dumps(data, *tiled_json.file_layout(m.path)).replace('\r\n', '\n')
+
+
 def main():
     sys.path.insert(0, str(HERE))
     import build_kanto_frlg as B
@@ -408,6 +499,7 @@ def main():
     masters = [MasterText(B.DUNGEON_MASTER), MasterText(B.INSIDE_MASTER)]
     extra = B.ExtraTileset()
     down, land = falls(d, names)
+    stopped = {layer: {} for layer in STOPPED_LAYERS}
     touched = sorted({n for n, _ in down} | {n for n, _ in land} | set(BOULDERS) | set(ROCKS) | set(WATERFALLS)
                      | {n for n in names if counters(d.load_map(n))})
     for n in touched:
@@ -441,10 +533,14 @@ def main():
             for _, (x, y), _ in SWITCHES[n]:
                 for j, gid in enumerate(gids):
                     m.tile('ground', ox + x, oy + y + j, gid)
+        if n in STOPPED_BY:
+            for layer, cells in stopped_tiles(B, d, B.Catalogue(m.data, extra), n, fm, moving_tiles(B, m.data)).items():
+                stopped[layer].update({(ox + x, oy + y): gid for (x, y), gid in cells.items()})
         print(f'{loc}: done')
     if extra.added:
         extra.save()
         print(f'{extra.added} tiles added to {B.EXTRA_NAME}')
+    put_stopped(masters[0], stopped)   # Seafoam is a dungeon
     for m in masters:
         print(m.path.name, 'written' if m.save() else 'unchanged')
 

@@ -1,0 +1,66 @@
+[
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "else": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "Phew! I've hiked all the way here\nfrom MT. MOON.\n\nYou know those ledges? Once you\nhop down, there's no way back up.\n\nNot for you, at least. I've got a\nspare pair of these. Take them!"
+          }
+        },
+        {
+          "propertytype": "cmd-give_item",
+          "type": "class",
+          "value": {
+            "cmd": "give_item",
+            "item": {
+              "item": "jump_boots"
+            }
+          }
+        },
+        {
+          "propertytype": "cmd-set_flag",
+          "type": "class",
+          "value": {
+            "cmd": "set_flag",
+            "key": "got_jump_boots",
+            "value": true
+          }
+        },
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "{player} received the JUMP BOOTS\nfrom the HIKER."
+          }
+        },
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "With those in your BAG, you can\njump up ledges.\n\nJust walk into one from below!"
+          }
+        }
+      ],
+      "key": "got_jump_boots",
+      "then": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "How are the JUMP BOOTS?\n\nWith those in your BAG, no ledge\ncan keep you out!"
+          }
+        }
+      ],
+      "value": "true"
+    }
+  }
+]

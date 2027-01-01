@@ -1,0 +1,597 @@
+[
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "else": [
+        {
+          "propertytype": "cmd-if_flag",
+          "type": "class",
+          "value": {
+            "cmd": "if_flag",
+            "else": [
+              {
+                "propertytype": "cmd-if_flag",
+                "type": "class",
+                "value": {
+                  "cmd": "if_flag",
+                  "else": [
+                    {
+                      "propertytype": "cmd-if_flag",
+                      "type": "class",
+                      "value": {
+                        "cmd": "if_flag",
+                        "else": [
+                          {
+                            "propertytype": "cmd-if_flag",
+                            "type": "class",
+                            "value": {
+                              "cmd": "if_flag",
+                              "else": [
+                                {
+                                  "propertytype": "cmd-if_flag",
+                                  "type": "class",
+                                  "value": {
+                                    "cmd": "if_flag",
+                                    "else": [
+                                      {
+                                        "propertytype": "cmd-text",
+                                        "type": "class",
+                                        "value": {
+                                          "cmd": "text",
+                                          "text": "I'm sorry for taking up so much of\nBILL's time.\n\nI'm also sorry for being such a \npoor host on your visit here."
+                                        }
+                                      }
+                                    ],
+                                    "key": "sevii_detour_finished",
+                                    "then": [
+                                      {
+                                        "propertytype": "cmd-if_flag",
+                                        "type": "class",
+                                        "value": {
+                                          "cmd": "if_flag",
+                                          "else": [
+                                            {
+                                              "propertytype": "cmd-text",
+                                              "type": "class",
+                                              "value": {
+                                                "cmd": "text",
+                                                "text": "CELIO: Hello!\nYou look awfully busy as always.\n\nHow am I doing?\n\nWell, I'm modifying my Network\nMachine.\n\nWhen I get done with the machine,\nI hope you'll be first to use it,\n{player}."
+                                              }
+                                            }
+                                          ],
+                                          "key": "national_dex",
+                                          "then": [
+                                            {
+                                              "propertytype": "cmd-text",
+                                              "type": "class",
+                                              "value": {
+                                                "cmd": "text",
+                                                "text": "CELIO: {player}, how have things\nbeen for you?\n\nOh, is that right?\nYou've caught more POK{e}MON.\n\nDo you know what?\nMaybe I can be useful to you."
+                                              }
+                                            },
+                                            {
+                                              "propertytype": "cmd-look-npc",
+                                              "type": "class",
+                                              "value": {
+                                                "cmd": "look-npc",
+                                                "direction": "up",
+                                                "target": "OneIslandCelio"
+                                              }
+                                            },
+                                            {
+                                              "propertytype": "cmd-text",
+                                              "type": "class",
+                                              "value": {
+                                                "cmd": "text",
+                                                "text": "I'm modifying the Network Machine\nright now.\n\nI'm changing it so it can handle\ntrades over long distances.\n\nWhen I get finished, you'll be\ntrading for exotic POK{e}MON from\nTRAINERS far away."
+                                              }
+                                            },
+                                            {
+                                              "propertytype": "cmd-face_char",
+                                              "type": "class",
+                                              "value": {
+                                                "character1": "OneIslandCelio",
+                                                "character2": "player",
+                                                "cmd": "face_char"
+                                              }
+                                            },
+                                            {
+                                              "propertytype": "cmd-text",
+                                              "type": "class",
+                                              "value": {
+                                                "cmd": "text",
+                                                "text": "But, there is a slight catch.\n\nFor the link to work, the Machine\nneeds a special gemstone.\n\nIt's supposed to be on ONE ISLAND,\nbut I haven't found one yet.\n\nWho knows where it could be."
+                                              }
+                                            },
+                                            {
+                                              "propertytype": "cmd-set_flag",
+                                              "type": "class",
+                                              "value": {
+                                                "cmd": "set_flag",
+                                                "key": "sevii_gem_quest",
+                                                "value": true
+                                              }
+                                            },
+                                            {
+                                              "propertytype": "cmd-set_flag",
+                                              "type": "class",
+                                              "value": {
+                                                "cmd": "set_flag",
+                                                "key": "ember_rockets",
+                                                "value": true
+                                              }
+                                            }
+                                          ],
+                                          "value": "true"
+                                        }
+                                      }
+                                    ],
+                                    "value": "true"
+                                  }
+                                }
+                              ],
+                              "key": "sevii_gem_quest",
+                              "then": [
+                                {
+                                  "propertytype": "cmd-text",
+                                  "type": "class",
+                                  "value": {
+                                    "cmd": "text",
+                                    "text": "I was trying to find the gem\neven while I was studying.\n\nAs a result, I've made no headway\nin both my search and studies…\n\nIf I relied on BILL, I'm sure my\nresearch would progress.\n\nBut this time, I want to try to do\nthings by myself."
+                                  }
+                                }
+                              ],
+                              "value": "true"
+                            }
+                          }
+                        ],
+                        "key": "recovered_ruby",
+                        "then": [
+                          {
+                            "propertytype": "cmd-text",
+                            "type": "class",
+                            "value": {
+                              "cmd": "text",
+                              "text": "Oh!\nTh-that's…"
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-text",
+                            "type": "class",
+                            "value": {
+                              "cmd": "text",
+                              "text": "{player} handed the RUBY\nto CELIO."
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-look-npc",
+                            "type": "class",
+                            "value": {
+                              "cmd": "look-npc",
+                              "direction": "up",
+                              "target": "OneIslandCelio"
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-wait",
+                            "type": "class",
+                            "value": {
+                              "cmd": "wait",
+                              "duration": 500
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-play_sound",
+                            "type": "class",
+                            "value": {
+                              "cmd": "play_sound",
+                              "key": "pc_on"
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-remove_item",
+                            "type": "class",
+                            "value": {
+                              "cmd": "remove_item",
+                              "item": "ruby",
+                              "qty": 1
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-set_flag",
+                            "type": "class",
+                            "value": {
+                              "cmd": "set_flag",
+                              "key": "sevii_rainbow_pass",
+                              "value": true
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-wait",
+                            "type": "class",
+                            "value": {
+                              "cmd": "wait",
+                              "duration": 500
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-look-npc",
+                            "type": "class",
+                            "value": {
+                              "cmd": "look-npc",
+                              "direction": "left",
+                              "target": "OneIslandCelio"
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-yes_no",
+                            "type": "class",
+                            "value": {
+                              "cmd": "yes_no",
+                              "no": [
+                                {
+                                  "propertytype": "cmd-text",
+                                  "type": "class",
+                                  "value": {
+                                    "cmd": "text",
+                                    "text": "It… It's not anything weird.\nPlease, I need your help."
+                                  }
+                                }
+                              ],
+                              "text": "Thank you!\n{player}, you're simply amazing.\n\n… … …  … … …\n\nUm… May I ask one more giant favor\nof you?",
+                              "yes": []
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-text",
+                            "type": "class",
+                            "value": {
+                              "cmd": "text",
+                              "text": "While I was studying gemstones,\nI discovered something important.\n\nThere is another gem that forms\na pair with this RUBY.\n\nThat other gemstone is supposed to\nbe in the SEVII ISLANDS.\n\n{player}, please, I need you to go\nfind the other gem.\n\n{player}, may I have your ferry\nPASS and the TOWN MAP?"
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-remove_item",
+                            "type": "class",
+                            "value": {
+                              "cmd": "remove_item",
+                              "item": "tri_pass",
+                              "qty": 1
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-text",
+                            "type": "class",
+                            "value": {
+                              "cmd": "text",
+                              "text": "{player} returned the TRI-PASS and\nreceived the RAINBOW PASS."
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-give_item",
+                            "type": "class",
+                            "value": {
+                              "cmd": "give_item",
+                              "item": "rainbow_pass",
+                              "qty": 1
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-text",
+                            "type": "class",
+                            "value": {
+                              "cmd": "text",
+                              "text": "Obtained an extra page for the\nTOWN MAP!"
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-text",
+                            "type": "class",
+                            "value": {
+                              "cmd": "text",
+                              "text": "This is my own ferry PASS.\n\nIt will let you get to all the\nSEVII ISLANDS.\n\n{player}, please, I can't do\nit without your help."
+                            }
+                          }
+                        ],
+                        "value": "true"
+                      }
+                    }
+                  ],
+                  "key": "sevii_rainbow_pass",
+                  "then": [
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "This is my own ferry PASS.\n\nIt will let you get to all the\nSEVII ISLANDS.\n\n{player}, please, I can't do\nit without your help."
+                      }
+                    }
+                  ],
+                  "value": "true"
+                }
+              }
+            ],
+            "key": "recovered_sapphire",
+            "then": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "{player} handed the SAPPHIRE\nto CELIO."
+                }
+              },
+              {
+                "propertytype": "cmd-play_sound",
+                "type": "class",
+                "value": {
+                  "cmd": "play_sound",
+                  "key": "key_item_get"
+                }
+              },
+              {
+                "propertytype": "cmd-remove_item",
+                "type": "class",
+                "value": {
+                  "cmd": "remove_item",
+                  "item": "sapphire",
+                  "qty": 1
+                }
+              },
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "CELIO: So this is the gem that\nforms a pair with the RUBY…\n\n{player}, you've gone through a lot\nto get this, didn't you?\n\nYou don't have to tell me. I know\nit wasn't easy.\n\nThank you so much!\n\nNow it's my turn to work for you!\nPlease give me a little time."
+                }
+              },
+              {
+                "propertytype": "cmd-look-npc",
+                "type": "class",
+                "value": {
+                  "cmd": "look-npc",
+                  "direction": "up",
+                  "target": "OneIslandCelio"
+                }
+              },
+              {
+                "propertytype": "cmd-wait",
+                "type": "class",
+                "value": {
+                  "cmd": "wait",
+                  "duration": 500
+                }
+              },
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "Okay, this is good…"
+                }
+              },
+              {
+                "propertytype": "cmd-wait",
+                "type": "class",
+                "value": {
+                  "cmd": "wait",
+                  "duration": 1000
+                }
+              },
+              {
+                "propertytype": "cmd-look-npc",
+                "type": "class",
+                "value": {
+                  "cmd": "look-npc",
+                  "direction": "left",
+                  "target": "OneIslandCelio"
+                }
+              },
+              {
+                "propertytype": "cmd-wait",
+                "type": "class",
+                "value": {
+                  "cmd": "wait",
+                  "duration": 400
+                }
+              },
+              {
+                "propertytype": "cmd-look-npc",
+                "type": "class",
+                "value": {
+                  "cmd": "look-npc",
+                  "direction": "up",
+                  "target": "OneIslandCelio"
+                }
+              },
+              {
+                "propertytype": "cmd-wait",
+                "type": "class",
+                "value": {
+                  "cmd": "wait",
+                  "duration": 800
+                }
+              },
+              {
+                "propertytype": "cmd-play_sound",
+                "type": "class",
+                "value": {
+                  "cmd": "play_sound",
+                  "key": "pc_on"
+                }
+              },
+              {
+                "propertytype": "cmd-set_flag",
+                "type": "class",
+                "value": {
+                  "cmd": "set_flag",
+                  "key": "sevii_linked",
+                  "value": true
+                }
+              },
+              {
+                "propertytype": "cmd-set_flag",
+                "type": "class",
+                "value": {
+                  "cmd": "set_flag",
+                  "key": "hide_cerulean_cave_guard",
+                  "value": true
+                }
+              },
+              {
+                "propertytype": "cmd-wait",
+                "type": "class",
+                "value": {
+                  "cmd": "wait",
+                  "duration": 600
+                }
+              },
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "I did it!\nI linked up with LANETTE!"
+                }
+              },
+              {
+                "propertytype": "cmd-face_char",
+                "type": "class",
+                "value": {
+                  "character1": "OneIslandCelio",
+                  "character2": "player",
+                  "cmd": "face_char"
+                }
+              },
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "{player}…\n{player}, I did it!\n\nI've managed to link up with\nTRAINERS in the HOENN region!\n\nFinally, the Network Machine is\nfully operational!\n\n{player}, I owe it all to you!\n\nThanks to you, my dream came\ntrue…"
+                }
+              }
+            ],
+            "value": "true"
+          }
+        }
+      ],
+      "key": "sevii_linked",
+      "then": [
+        {
+          "propertytype": "cmd-if_flag",
+          "type": "class",
+          "value": {
+            "cmd": "if_flag",
+            "else": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "I…\nI'm not crying.\n\nThat's enough about me!\n\n{player}, you're going to keep\nlooking for exotic POK{e}MON, right?\n\nI wish you the best of luck!"
+                }
+              },
+              {
+                "propertytype": "cmd-set_flag",
+                "type": "class",
+                "value": {
+                  "cmd": "set_flag",
+                  "key": "celio_wished_luck",
+                  "value": true
+                }
+              }
+            ],
+            "key": "celio_wished_luck",
+            "then": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "CELIO: Hello!\n\n{player}, I've been hearing rumors\nabout you."
+                }
+              },
+              {
+                "propertytype": "cmd-random_var",
+                "type": "class",
+                "value": {
+                  "cmd": "random_var",
+                  "key": "celio_fact",
+                  "values": [
+                    "BillsFirstMonWasAbra",
+                    "BillsHometownInGoldenrod",
+                    "BillCantStomachMilk"
+                  ]
+                }
+              },
+              {
+                "propertytype": "cmd-if_var",
+                "type": "class",
+                "value": {
+                  "cmd": "if_var",
+                  "key": "celio_fact",
+                  "then": [
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "{player}, what's your favorite kind\nof POK{e}MON?\n\nBILL is a POK{e}MANIAC, so he loves\nevery kind.\n\nApparently, the first one he caught\nwas an ABRA."
+                      }
+                    }
+                  ],
+                  "value": "BillsFirstMonWasAbra"
+                }
+              },
+              {
+                "propertytype": "cmd-if_var",
+                "type": "class",
+                "value": {
+                  "cmd": "if_var",
+                  "key": "celio_fact",
+                  "then": [
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "By the way, {player}, you're from\nPALLET TOWN, aren't you?\n\nI've heard that it's a quiet and\npleasant place.\n\nBILL's hometown is GOLDENROD CITY,\nwhere his folks still live.\n\nI've heard that it's quite the\nfestive, bustling city.\n\nI'd like to go there one day."
+                      }
+                    }
+                  ],
+                  "value": "BillsHometownInGoldenrod"
+                }
+              },
+              {
+                "propertytype": "cmd-if_var",
+                "type": "class",
+                "value": {
+                  "cmd": "if_var",
+                  "key": "celio_fact",
+                  "then": [
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "{player}, is there anything that\nyou can't stand?\n\nApparently, BILL simply can't\nstomach milk at all."
+                      }
+                    }
+                  ],
+                  "value": "BillCantStomachMilk"
+                }
+              }
+            ],
+            "value": "true"
+          }
+        }
+      ],
+      "value": "true"
+    }
+  }
+]

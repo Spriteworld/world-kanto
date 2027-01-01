@@ -1,0 +1,90 @@
+[
+  {
+    "propertytype": "cmd-yes_no",
+    "type": "class",
+    "value": {
+      "no": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "text": "We hope to see you again!"
+          }
+        },
+        {
+          "propertytype": "cmd-look-npc",
+          "type": "class",
+          "value": {
+            "direction": "down",
+            "target": "player"
+          }
+        }
+      ],
+      "pokecenter": true,
+      "text": "Hello, and welcome to\nthe POK{e}MON CENTER.\n\nWe restore your tired POK{e}MON\nto full health.\n\nWould you like to rest your\nPOK{e}MON?",
+      "yes": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "text": "Okay, I'll take your POK{e}MON\nfor a few seconds."
+          }
+        },
+        {
+          "propertytype": "cmd-heal_party",
+          "type": "class",
+          "value": {
+            "npc": "IndigoPlateauPokemonCenterF1NurseJoy",
+            "style": "nurse"
+          }
+        },
+        {
+          "propertytype": "cmd-set_heal_location",
+          "type": "class",
+          "value": {
+            "facing": "up",
+            "x": 13,
+            "y": 12
+          }
+        },
+        {
+          "propertytype": "cmd-parallel",
+          "type": "class",
+          "value": {
+            "branches": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "text": "Thank you for waiting.\n\nWe've restored your POK{e}MON\nto full health."
+                }
+              },
+              {
+                "propertytype": "cmd-bow",
+                "type": "class",
+                "value": {
+                  "target": "IndigoPlateauPokemonCenterF1NurseJoy"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "text": "We hope to see you again!"
+          }
+        },
+        {
+          "propertytype": "cmd-look-npc",
+          "type": "class",
+          "value": {
+            "direction": "down",
+            "target": "player"
+          }
+        }
+      ]
+    }
+  }
+]

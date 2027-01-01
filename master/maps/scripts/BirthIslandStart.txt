@@ -1,0 +1,11 @@
+[
+  {
+    "propertytype": "cmd-set_var",
+    "type": "class",
+    "value": {
+      "cmd": "set_var",
+      "key": "birth_stone",
+      "value": "0"
+    }
+  }
+]

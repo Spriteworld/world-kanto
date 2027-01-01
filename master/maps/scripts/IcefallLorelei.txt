@@ -1,0 +1,10 @@
+[
+  {
+    "propertytype": "cmd-text",
+    "type": "class",
+    "value": {
+      "cmd": "text",
+      "text": "{player}, thank you.\nBut this is awful…\n\nI was born and raised here on\nthese islands.\n\nI had no idea that those horrible\ncriminals were loose here…"
+    }
+  }
+]

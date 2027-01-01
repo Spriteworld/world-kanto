@@ -1,0 +1,10 @@
+[
+  {
+    "propertytype": "cmd-fight_trainer",
+    "type": "class",
+    "value": {
+      "cmd": "fight_trainer",
+      "trainer": "SilphCoF11Giovanni"
+    }
+  }
+]

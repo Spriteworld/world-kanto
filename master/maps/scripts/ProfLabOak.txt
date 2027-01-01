@@ -1,0 +1,757 @@
+[
+  {
+    "propertytype": "cmd-text",
+    "type": "class",
+    "value": {
+      "cmd": "text",
+      "text": "OAK: Good to see you!\nHow is your POK{e}DEX coming along?\n\nHere, let me take a look."
+    }
+  },
+  {
+    "propertytype": "cmd-text",
+    "type": "class",
+    "value": {
+      "cmd": "text",
+      "text": "The amount of progress you've made\non your POK{e}DEX is:\n\n{flag:dex_kanto_seen} POK{e}MON seen and\n{flag:dex_kanto_caught} POK{e}MON owned.\n\nPROF. OAK's rating:"
+    }
+  },
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "comparison": "lt",
+      "else": [
+        {
+          "propertytype": "cmd-if_flag",
+          "type": "class",
+          "value": {
+            "cmd": "if_flag",
+            "comparison": "lt",
+            "else": [
+              {
+                "propertytype": "cmd-if_flag",
+                "type": "class",
+                "value": {
+                  "cmd": "if_flag",
+                  "comparison": "lt",
+                  "else": [
+                    {
+                      "propertytype": "cmd-if_flag",
+                      "type": "class",
+                      "value": {
+                        "cmd": "if_flag",
+                        "comparison": "lt",
+                        "else": [
+                          {
+                            "propertytype": "cmd-if_flag",
+                            "type": "class",
+                            "value": {
+                              "cmd": "if_flag",
+                              "comparison": "lt",
+                              "else": [
+                                {
+                                  "propertytype": "cmd-if_flag",
+                                  "type": "class",
+                                  "value": {
+                                    "cmd": "if_flag",
+                                    "comparison": "lt",
+                                    "else": [
+                                      {
+                                        "propertytype": "cmd-if_flag",
+                                        "type": "class",
+                                        "value": {
+                                          "cmd": "if_flag",
+                                          "comparison": "lt",
+                                          "else": [
+                                            {
+                                              "propertytype": "cmd-if_flag",
+                                              "type": "class",
+                                              "value": {
+                                                "cmd": "if_flag",
+                                                "comparison": "lt",
+                                                "else": [
+                                                  {
+                                                    "propertytype": "cmd-if_flag",
+                                                    "type": "class",
+                                                    "value": {
+                                                      "cmd": "if_flag",
+                                                      "comparison": "lt",
+                                                      "else": [
+                                                        {
+                                                          "propertytype": "cmd-if_flag",
+                                                          "type": "class",
+                                                          "value": {
+                                                            "cmd": "if_flag",
+                                                            "comparison": "lt",
+                                                            "else": [
+                                                              {
+                                                                "propertytype": "cmd-if_flag",
+                                                                "type": "class",
+                                                                "value": {
+                                                                  "cmd": "if_flag",
+                                                                  "comparison": "lt",
+                                                                  "else": [
+                                                                    {
+                                                                      "propertytype": "cmd-if_flag",
+                                                                      "type": "class",
+                                                                      "value": {
+                                                                        "cmd": "if_flag",
+                                                                        "comparison": "lt",
+                                                                        "else": [
+                                                                          {
+                                                                            "propertytype": "cmd-if_flag",
+                                                                            "type": "class",
+                                                                            "value": {
+                                                                              "cmd": "if_flag",
+                                                                              "comparison": "lt",
+                                                                              "else": [
+                                                                                {
+                                                                                  "propertytype": "cmd-if_flag",
+                                                                                  "type": "class",
+                                                                                  "value": {
+                                                                                    "cmd": "if_flag",
+                                                                                    "comparison": "lt",
+                                                                                    "else": [
+                                                                                      {
+                                                                                        "propertytype": "cmd-if_flag",
+                                                                                        "type": "class",
+                                                                                        "value": {
+                                                                                          "cmd": "if_flag",
+                                                                                          "else": [
+                                                                                            {
+                                                                                              "propertytype": "cmd-text",
+                                                                                              "type": "class",
+                                                                                              "value": {
+                                                                                                "cmd": "text",
+                                                                                                "text": "I have nothing left to say!\nYou're the POK{e}MON PROFESSOR now!"
+                                                                                              }
+                                                                                            }
+                                                                                          ],
+                                                                                          "key": "dex_kanto_complete",
+                                                                                          "then": [
+                                                                                            {
+                                                                                              "propertytype": "cmd-text",
+                                                                                              "type": "class",
+                                                                                              "value": {
+                                                                                                "cmd": "text",
+                                                                                                "text": "Your POK{e}DEX is entirely complete!\nCongratulations!!"
+                                                                                              }
+                                                                                            }
+                                                                                          ],
+                                                                                          "value": "true"
+                                                                                        }
+                                                                                      }
+                                                                                    ],
+                                                                                    "key": "dex_kanto_caught",
+                                                                                    "then": [
+                                                                                      {
+                                                                                        "propertytype": "cmd-text",
+                                                                                        "type": "class",
+                                                                                        "value": {
+                                                                                          "cmd": "text",
+                                                                                          "text": "Outstanding!\nYou've become a real pro at this!"
+                                                                                        }
+                                                                                      }
+                                                                                    ],
+                                                                                    "value": "140"
+                                                                                  }
+                                                                                }
+                                                                              ],
+                                                                              "key": "dex_kanto_caught",
+                                                                              "then": [
+                                                                                {
+                                                                                  "propertytype": "cmd-text",
+                                                                                  "type": "class",
+                                                                                  "value": {
+                                                                                    "cmd": "text",
+                                                                                    "text": "Excellent! Trade with friends to\nget some more!"
+                                                                                  }
+                                                                                }
+                                                                              ],
+                                                                              "value": "130"
+                                                                            }
+                                                                          }
+                                                                        ],
+                                                                        "key": "dex_kanto_caught",
+                                                                        "then": [
+                                                                          {
+                                                                            "propertytype": "cmd-text",
+                                                                            "type": "class",
+                                                                            "value": {
+                                                                              "cmd": "text",
+                                                                              "text": "You even have the evolved forms\nof POK{e}MON! Super!"
+                                                                            }
+                                                                          }
+                                                                        ],
+                                                                        "value": "120"
+                                                                      }
+                                                                    }
+                                                                  ],
+                                                                  "key": "dex_kanto_caught",
+                                                                  "then": [
+                                                                    {
+                                                                      "propertytype": "cmd-text",
+                                                                      "type": "class",
+                                                                      "value": {
+                                                                        "cmd": "text",
+                                                                        "text": "You've finally hit 100 species!\nI can't believe how good you are!"
+                                                                      }
+                                                                    }
+                                                                  ],
+                                                                  "value": "110"
+                                                                }
+                                                              }
+                                                            ],
+                                                            "key": "dex_kanto_caught",
+                                                            "then": [
+                                                              {
+                                                                "propertytype": "cmd-text",
+                                                                "type": "class",
+                                                                "value": {
+                                                                  "cmd": "text",
+                                                                  "text": "I'm impressed!\nIt must have been difficult to do!"
+                                                                }
+                                                              }
+                                                            ],
+                                                            "value": "100"
+                                                          }
+                                                        }
+                                                      ],
+                                                      "key": "dex_kanto_caught",
+                                                      "then": [
+                                                        {
+                                                          "propertytype": "cmd-text",
+                                                          "type": "class",
+                                                          "value": {
+                                                            "cmd": "text",
+                                                            "text": "Wonderful! Let me guess… You\nlike to collect things, don't you?"
+                                                          }
+                                                        }
+                                                      ],
+                                                      "value": "90"
+                                                    }
+                                                  }
+                                                ],
+                                                "key": "dex_kanto_caught",
+                                                "then": [
+                                                  {
+                                                    "propertytype": "cmd-text",
+                                                    "type": "class",
+                                                    "value": {
+                                                      "cmd": "text",
+                                                      "text": "Very good!\n\nI think you'll collect even more\nPOK{e}MON by going fishing!"
+                                                    }
+                                                  }
+                                                ],
+                                                "value": "80"
+                                              }
+                                            }
+                                          ],
+                                          "key": "dex_kanto_caught",
+                                          "then": [
+                                            {
+                                              "propertytype": "cmd-text",
+                                              "type": "class",
+                                              "value": {
+                                                "cmd": "text",
+                                                "text": "Hoho! This is turning into quite the\nrespectable POK{e}DEX!"
+                                              }
+                                            }
+                                          ],
+                                          "value": "70"
+                                        }
+                                      }
+                                    ],
+                                    "key": "dex_kanto_caught",
+                                    "then": [
+                                      {
+                                        "propertytype": "cmd-text",
+                                        "type": "class",
+                                        "value": {
+                                          "cmd": "text",
+                                          "text": "Ah, you've finally topped 50\nspecies!\n\nI've given one of my AIDES an EXP.\nSHARE. Be sure to go get it!"
+                                        }
+                                      }
+                                    ],
+                                    "value": "60"
+                                  }
+                                }
+                              ],
+                              "key": "dex_kanto_caught",
+                              "then": [
+                                {
+                                  "propertytype": "cmd-text",
+                                  "type": "class",
+                                  "value": {
+                                    "cmd": "text",
+                                    "text": "Your POK{e}DEX is coming along quite\nwell!\n\nI've given one of my AIDES an\nAMULET COIN. Be sure to get it!"
+                                  }
+                                }
+                              ],
+                              "value": "50"
+                            }
+                          }
+                        ],
+                        "key": "dex_kanto_caught",
+                        "then": [
+                          {
+                            "propertytype": "cmd-text",
+                            "type": "class",
+                            "value": {
+                              "cmd": "text",
+                              "text": "Good, it's apparent that you're\ntrying hard!\n\nI've given one of my AIDES an\nITEMFINDER. Be sure to collect it!"
+                            }
+                          }
+                        ],
+                        "value": "40"
+                      }
+                    }
+                  ],
+                  "key": "dex_kanto_caught",
+                  "then": [
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "Your POK{e}DEX could use a bit more\nvolume still!\n\nTry to catch other species of\nPOK{e}MON!"
+                      }
+                    }
+                  ],
+                  "value": "30"
+                }
+              }
+            ],
+            "key": "dex_kanto_caught",
+            "then": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "It looks as if you're getting on\nthe right track!\n\nI've given one of my AIDES a FLASH\nHM. Make sure you go get it!"
+                }
+              }
+            ],
+            "value": "20"
+          }
+        }
+      ],
+      "key": "dex_kanto_caught",
+      "then": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "You still have lots to do.\n\nGo into every patch of grass you\nsee and look for POK{e}MON!"
+          }
+        }
+      ],
+      "value": "10"
+    }
+  },
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "key": "national_dex",
+      "then": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "And your NATIONAL POK{e}DEX is:\n\n{flag:dex_seen} POK{e}MON seen and\n{flag:dex_caught} POK{e}MON owned."
+          }
+        },
+        {
+          "propertytype": "cmd-if_flag",
+          "type": "class",
+          "value": {
+            "cmd": "if_flag",
+            "else": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "I'll be looking forward to seeing\nyou fill the NATIONAL POK{e}DEX!"
+                }
+              }
+            ],
+            "key": "dex_national_complete",
+            "then": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "Finally…\n\nYou've finally completed the\nPOK{e}DEX!\n\nIt's magnificent!\nTruly, this is a fantastic feat!"
+                }
+              }
+            ],
+            "value": "true"
+          }
+        }
+      ],
+      "value": "true"
+    }
+  },
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "else": [
+        {
+          "propertytype": "cmd-if_flag",
+          "type": "class",
+          "value": {
+            "cmd": "if_flag",
+            "key": "sevii_started",
+            "then": [
+              {
+                "propertytype": "cmd-if_flag",
+                "type": "class",
+                "value": {
+                  "cmd": "if_flag",
+                  "comparison": "gte",
+                  "key": "dex_kanto_caught",
+                  "then": [
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "Ah, now this is excellent!\n\n{player}, I have another important\nfavor to ask of you.\n\nI need you to listen closely."
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-move_player",
+                      "type": "class",
+                      "value": {
+                        "anchor": "playerAnchor",
+                        "cmd": "move_player"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-look-npc",
+                      "type": "class",
+                      "value": {
+                        "cmd": "look-npc",
+                        "direction": "up",
+                        "target": "player"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-look-npc",
+                      "type": "class",
+                      "value": {
+                        "cmd": "look-npc",
+                        "direction": "down",
+                        "target": "ProfLabOak"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "Recently, there have been sightings\nof many rare POK{e}MON species.\n\nI'm talking about POK{e}MON that\nhave never been seen in KANTO.\n\nI would love to go see things for\nmyself, but I'm much too old.\n\nSince I can't do it, {player}, I'd\nlike you to go in my place."
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-spawn_npc",
+                      "type": "class",
+                      "value": {
+                        "anchor": "PalletTownEntry",
+                        "cmd": "spawn_npc",
+                        "facing": "up",
+                        "name": "DexRival",
+                        "script": [],
+                        "texture": "gary"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-bgm_start",
+                      "type": "class",
+                      "value": {
+                        "cmd": "bgm_start",
+                        "key": "encounter_rival"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-move_npc",
+                      "type": "class",
+                      "value": {
+                        "character": "DexRival",
+                        "cmd": "move_npc",
+                        "noclip": true,
+                        "path": [
+                          "up",
+                          "up",
+                          "left",
+                          "up",
+                          "up",
+                          "up",
+                          "up",
+                          "up",
+                          "up"
+                        ]
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-look-npc",
+                      "type": "class",
+                      "value": {
+                        "cmd": "look-npc",
+                        "direction": "right",
+                        "target": "DexRival"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-look-npc",
+                      "type": "class",
+                      "value": {
+                        "cmd": "look-npc",
+                        "direction": "left",
+                        "target": "player"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "{rival}: Hey, I heard that!\n\nGramps, what's with favoring\n{player} over me all the time?\n\nI went and collected more POK{e}MON,\nand faster, too.\n\nYou should just let me handle\neverything."
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-look-npc",
+                      "type": "class",
+                      "value": {
+                        "cmd": "look-npc",
+                        "direction": "up",
+                        "target": "DexRival"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "OAK: I know, I know.\nOf course I need your help, too.\n\nNow, I need to see both your\nPOK{e}DEXES."
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-look-npc",
+                      "type": "class",
+                      "value": {
+                        "cmd": "look-npc",
+                        "direction": "up",
+                        "target": "player"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "PROF. OAK took both POK{e}DEX\nunits."
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-move_npc",
+                      "type": "class",
+                      "value": {
+                        "character": "ProfLabOak",
+                        "cmd": "move_npc",
+                        "noclip": true,
+                        "path": [
+                          "left",
+                          "up"
+                        ]
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-look-npc",
+                      "type": "class",
+                      "value": {
+                        "cmd": "look-npc",
+                        "direction": "up",
+                        "target": "ProfLabOak"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-show_placeable",
+                      "type": "class",
+                      "value": {
+                        "cmd": "show_placeable",
+                        "name": "pokedex1"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-show_placeable",
+                      "type": "class",
+                      "value": {
+                        "cmd": "show_placeable",
+                        "name": "pokedex2"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-wait",
+                      "type": "class",
+                      "value": {
+                        "cmd": "wait",
+                        "duration": 1000
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "… … …  … … …\n\n… … …  … … …\n\n…And that's done!\n\nNow these units can record data on\na lot more POK{e}MON."
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-hide_placeable",
+                      "type": "class",
+                      "value": {
+                        "cmd": "hide_placeable",
+                        "name": "pokedex1"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-hide_placeable",
+                      "type": "class",
+                      "value": {
+                        "cmd": "hide_placeable",
+                        "name": "pokedex2"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-move_npc",
+                      "type": "class",
+                      "value": {
+                        "character": "ProfLabOak",
+                        "cmd": "move_npc",
+                        "noclip": true,
+                        "path": [
+                          "down",
+                          "right"
+                        ]
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-look-npc",
+                      "type": "class",
+                      "value": {
+                        "cmd": "look-npc",
+                        "direction": "down",
+                        "target": "ProfLabOak"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-play_sound",
+                      "type": "class",
+                      "value": {
+                        "cmd": "play_sound",
+                        "key": "key_item_get"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "{player}'s POK{e}DEX was upgraded!"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-set_flag",
+                      "type": "class",
+                      "value": {
+                        "cmd": "set_flag",
+                        "key": "national_dex",
+                        "value": true
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "Now, {player} and {rival}!\n\nThis time, you really must work\ntowards filling your POK{e}DEXES.\n\nI urge you to make them the best\nand the most complete of all time!\n\nTruly, this is a monumentally great\nundertaking in POK{e}MON history!"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "{rival}: Gramps, calm down.\nDon't get so excited.\n\nI'll get the POK{e}DEX completed,\ndon't you worry about a thing.\n\nI think I'll try looking around\nONE ISLAND first…\n\nAnyways, I'm outta here!"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-bgm_start",
+                      "type": "class",
+                      "value": {
+                        "cmd": "bgm_start",
+                        "key": "rival_exit"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-move_npc",
+                      "type": "class",
+                      "value": {
+                        "character": "DexRival",
+                        "cmd": "move_npc",
+                        "noclip": true,
+                        "path": [
+                          "down",
+                          "down",
+                          "down",
+                          "down",
+                          "down",
+                          "down",
+                          "right",
+                          "down",
+                          "down"
+                        ]
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-remove_npc",
+                      "type": "class",
+                      "value": {
+                        "cmd": "remove_npc",
+                        "name": "DexRival"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-bgm_start",
+                      "type": "class",
+                      "value": {
+                        "cmd": "bgm_start",
+                        "key": "map"
+                      }
+                    }
+                  ],
+                  "value": "60"
+                }
+              }
+            ],
+            "value": "true"
+          }
+        }
+      ],
+      "key": "national_dex",
+      "then": [],
+      "value": "true"
+    }
+  }
+]

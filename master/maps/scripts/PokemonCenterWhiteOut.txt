@@ -27,5 +27,13 @@
     "value": {
       "text": "We hope to see you again!"
     }
+  },
+  {
+    "propertytype": "cmd-look-npc",
+    "type": "class",
+    "value": {
+      "direction": "down",
+      "target": "player"
+    }
   }
 ]

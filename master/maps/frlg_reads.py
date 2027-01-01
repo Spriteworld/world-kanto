@@ -2,8 +2,11 @@
 """What A reads off the scenery: FireRed's shelves, machines, TVs, town maps and shop signs.
 
 FRLG gives a line to a metatile behaviour (GetInteractedMetatileScript, field_control_avatar.c); here it's `sw_read` on
-the tiles drawn there, whose value is the line's key in character's src/data/tileText.js. A tile gets the behaviour most
-of its cells have. The cells that leaves without their line get a `sign` with it (`<Location>Read<n>`).
+the tiles drawn there, whose value is the line's key in character's src/data/tileText.js or Kanto's tileText.js. A tile
+gets the behaviour most of its cells have. The cells that leaves without their line get a `sign` with it
+(`<Location>Read<n>`).
+
+The PCs of FRLG's own (MB_PC) that no computer of ours stands on get one: `<Location>PC`, the storage system.
 
 It also gives the masters' `sign` objects FRLG's `player-facing`, the way the player must face to read them, and
 `walk-into` where they are signposts (MB_SIGNPOST), which walking into reads: outdoors, by the signposts' tiles.
@@ -41,6 +44,7 @@ OUTDOOR = {704: 'mart_sign', 705: 'mart_sign', 784: 'center_sign', 785: 'center_
 
 
 MB_SIGNPOST = 0x84
+MB_PC = 0x83
 # The outdoor tilesets' signposts: towns', wooden, gyms', TRAINER TIPS', and the two of outside.
 SIGNPOSTS = {('gen3_outside', t) for t in (52, 549, 2065, 6070)} | {('outside', t) for t in (682, 683)}
 
@@ -75,7 +79,7 @@ def texts(d):
     for key, label in READS.values():
         block = re.search(rf'^Text_{label}::\n((?:\s*\.string ".*"\n)+)', src, re.M)[1]
         t = ''.join(re.findall(r'"(.*)"', block)).rstrip('$')
-        out[key] = t.replace('\\p', '\\n\\n').replace('é', '{e}').replace('…', '...')
+        out[key] = t.replace('\\p', '\n\n').replace('\\n', '\n').replace('é', '{e}').replace('…', '...')
     return out
 
 
@@ -109,6 +113,11 @@ def main():
         ts = sorted((t['firstgid'], pathlib.Path(t['source']).stem) for t in m.data['tilesets'])
         for y in range(fm.h):
             for x in range(fm.w):
+                if fm.behavior(x, y) == MB_PC and not any(
+                        o['type'] != 'location' and (o['x'] // TS, o['y'] // TS) == (ox + x, oy + y)
+                        for l in m.data['layers'] for o in l.get('objects', [])):
+                    m.put(f'{loc}PC', 'pokecenterComputer', ox + x, oy + y, 1, 1, {})
+                    print(f'{loc}PC added')
                 key = READS.get(fm.behavior(x, y), (None,))[0]
                 tiles = list(tiles_at(m, ts, ox + x, oy + y))
                 for t in tiles:

@@ -1,0 +1,103 @@
+[
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "else": [
+        {
+          "propertytype": "cmd-yes_no",
+          "type": "class",
+          "value": {
+            "cmd": "yes_no",
+            "no": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "Oh, so you are scared after all."
+                }
+              }
+            ],
+            "text": "When you're up on a rocky mountain\nlike this, rockslides are a threat.\n\nCan you imagine?\nBoulders tumbling down on you?\n\nThat'd be, like, waaaaaaaaaaah!\nTotal terror!\n\nYou don't seem to be scared.\nWant to try using ROCK SLIDE?",
+            "yes": [
+              {
+                "propertytype": "cmd-yes_no",
+                "type": "class",
+                "value": {
+                  "cmd": "yes_no",
+                  "no": [
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "Oh, so you are scared after all."
+                      }
+                    }
+                  ],
+                  "text": "This move can be learned only\nonce. Is that okay?",
+                  "yes": [
+                    {
+                      "propertytype": "cmd-pokemon_service",
+                      "type": "class",
+                      "value": {
+                        "cmd": "pokemon_service",
+                        "flag": "tutor_rock_slide",
+                        "move": "rock_slide",
+                        "service": "move_tutor",
+                        "text": "Which POK{e}MON should I teach\nROCK SLIDE?"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-if_flag",
+                      "type": "class",
+                      "value": {
+                        "cmd": "if_flag",
+                        "else": [
+                          {
+                            "propertytype": "cmd-text",
+                            "type": "class",
+                            "value": {
+                              "cmd": "text",
+                              "text": "Oh, so you are scared after all."
+                            }
+                          }
+                        ],
+                        "key": "tutor_rock_slide",
+                        "then": [
+                          {
+                            "propertytype": "cmd-text",
+                            "type": "class",
+                            "value": {
+                              "cmd": "text",
+                              "text": "It might be scary to use it in this\ntunnel…"
+                            }
+                          }
+                        ],
+                        "value": "true"
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "key": "tutor_rock_slide",
+      "then": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "It might be scary to use it in this\ntunnel…"
+          }
+        }
+      ],
+      "value": "true"
+    }
+  }
+]

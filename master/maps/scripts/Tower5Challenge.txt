@@ -1,0 +1,825 @@
+[
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "else": [
+        {
+          "propertytype": "cmd-if_flag",
+          "type": "class",
+          "value": {
+            "cmd": "if_flag",
+            "key": "tower_single",
+            "then": [
+              {
+                "propertytype": "cmd-show_exclamation",
+                "type": "class",
+                "value": {
+                  "cmd": "show_exclamation",
+                  "target": "Tower5Trainer1"
+                }
+              },
+              {
+                "propertytype": "cmd-walk_to_char",
+                "type": "class",
+                "value": {
+                  "character1": "Tower5Trainer1",
+                  "character2": "player",
+                  "cmd": "walk_to_char"
+                }
+              },
+              {
+                "propertytype": "cmd-face_char",
+                "type": "class",
+                "value": {
+                  "character1": "player",
+                  "character2": "Tower5Trainer1",
+                  "cmd": "face_char"
+                }
+              },
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "MY POKéMON ARE SCARY STRONG!"
+                }
+              },
+              {
+                "propertytype": "cmd-start_battle",
+                "type": "class",
+                "value": {
+                  "battle-texture": "camper",
+                  "can_lose": true,
+                  "cmd": "start_battle",
+                  "double": false,
+                  "name": "JOEY",
+                  "party_level": true,
+                  "post_defeat_text": "YOUR POKéMON ARE WAY TOO STRONG!",
+                  "team": [
+                    {
+                      "propertytype": "trainer-pokemon",
+                      "type": "class",
+                      "value": {
+                        "item": "soft_sand",
+                        "level": 50,
+                        "move1": "Earthquake",
+                        "move2": "Megahorn",
+                        "move3": "Sludge Bomb",
+                        "move4": "Rock Slide",
+                        "species": "nidoking"
+                      }
+                    },
+                    {
+                      "propertytype": "trainer-pokemon",
+                      "type": "class",
+                      "value": {
+                        "item": "silk_scarf",
+                        "level": 50,
+                        "move1": "Earthquake",
+                        "move2": "Body Slam",
+                        "move3": "Rock Tomb",
+                        "move4": "Pursuit",
+                        "species": "tauros"
+                      }
+                    }
+                  ],
+                  "type": "trainer",
+                  "won_fight_text": "WERE MY POKéMON TOO MUCH?"
+                }
+              },
+              {
+                "propertytype": "cmd-if_var",
+                "type": "class",
+                "value": {
+                  "cmd": "if_var",
+                  "else": [
+                    {
+                      "propertytype": "cmd-heal_party",
+                      "type": "class",
+                      "value": {
+                        "cmd": "heal_party",
+                        "style": "instant"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-warp_player",
+                      "type": "class",
+                      "value": {
+                        "anchor": "TrainerTowerLobbyW0",
+                        "cmd": "warp_player",
+                        "map": "KantoTrainerTowerLobby"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "That was too bad.\n\nI think you put in a tremendous\neffort in your battling.\n\nPlease come back and try again!"
+                      }
+                    }
+                  ],
+                  "key": "battle_result",
+                  "then": [
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "THE WAY POKéMON MATCH UP IS IMPORTANT"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-set_flag",
+                      "type": "class",
+                      "value": {
+                        "cmd": "set_flag",
+                        "key": "tower_floor_5",
+                        "value": true
+                      }
+                    }
+                  ],
+                  "value": "won"
+                }
+              }
+            ],
+            "value": "true"
+          }
+        },
+        {
+          "propertytype": "cmd-if_flag",
+          "type": "class",
+          "value": {
+            "cmd": "if_flag",
+            "key": "tower_double",
+            "then": [
+              {
+                "propertytype": "cmd-show_exclamation",
+                "type": "class",
+                "value": {
+                  "cmd": "show_exclamation",
+                  "target": "Tower5Trainer1"
+                }
+              },
+              {
+                "propertytype": "cmd-walk_to_char",
+                "type": "class",
+                "value": {
+                  "character1": "Tower5Trainer1",
+                  "character2": "player",
+                  "cmd": "walk_to_char"
+                }
+              },
+              {
+                "propertytype": "cmd-face_char",
+                "type": "class",
+                "value": {
+                  "character1": "player",
+                  "character2": "Tower5Trainer1",
+                  "cmd": "face_char"
+                }
+              },
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "I CAN'T LOSE TO YOU HERE"
+                }
+              },
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "HERE GOES!! GET READY TO LOSE"
+                }
+              },
+              {
+                "propertytype": "cmd-start_battle",
+                "type": "class",
+                "value": {
+                  "battle-texture": "cool_couple",
+                  "can_lose": true,
+                  "cmd": "start_battle",
+                  "double": true,
+                  "name": "JOS & ANNE",
+                  "party_level": true,
+                  "post_defeat_text": "UNBELIEVABLE…\n\nLOST?! YOU MUST BE JOKING!",
+                  "team": [
+                    {
+                      "propertytype": "trainer-pokemon",
+                      "type": "class",
+                      "value": {
+                        "item": "leftovers",
+                        "level": 50,
+                        "move1": "Light Screen",
+                        "move2": "Attract",
+                        "move3": "Return",
+                        "move4": "Psychic",
+                        "species": "blissey"
+                      }
+                    },
+                    {
+                      "propertytype": "trainer-pokemon",
+                      "type": "class",
+                      "value": {
+                        "item": "charcoal",
+                        "level": 50,
+                        "move1": "Heat Wave",
+                        "move2": "Extreme Speed",
+                        "move3": "Roar",
+                        "move4": "Dig",
+                        "species": "arcanine"
+                      }
+                    }
+                  ],
+                  "type": "trainer",
+                  "won_fight_text": "VERY WELL DONE! GOOD BATTLE"
+                }
+              },
+              {
+                "propertytype": "cmd-if_var",
+                "type": "class",
+                "value": {
+                  "cmd": "if_var",
+                  "else": [
+                    {
+                      "propertytype": "cmd-heal_party",
+                      "type": "class",
+                      "value": {
+                        "cmd": "heal_party",
+                        "style": "instant"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-warp_player",
+                      "type": "class",
+                      "value": {
+                        "anchor": "TrainerTowerLobbyW0",
+                        "cmd": "warp_player",
+                        "map": "KantoTrainerTowerLobby"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "That was too bad.\n\nI think you put in a tremendous\neffort in your battling.\n\nPlease come back and try again!"
+                      }
+                    }
+                  ],
+                  "key": "battle_result",
+                  "then": [
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "I AM DISAPPOINTED BUT YOU WIN…"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "HOW COULD I LOSE THIS?"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-set_flag",
+                      "type": "class",
+                      "value": {
+                        "cmd": "set_flag",
+                        "key": "tower_floor_5",
+                        "value": true
+                      }
+                    }
+                  ],
+                  "value": "won"
+                }
+              }
+            ],
+            "value": "true"
+          }
+        },
+        {
+          "propertytype": "cmd-if_flag",
+          "type": "class",
+          "value": {
+            "cmd": "if_flag",
+            "key": "tower_knockout",
+            "then": [
+              {
+                "propertytype": "cmd-show_exclamation",
+                "type": "class",
+                "value": {
+                  "cmd": "show_exclamation",
+                  "target": "Tower5Trainer1"
+                }
+              },
+              {
+                "propertytype": "cmd-walk_to_char",
+                "type": "class",
+                "value": {
+                  "character1": "Tower5Trainer1",
+                  "character2": "player",
+                  "cmd": "walk_to_char"
+                }
+              },
+              {
+                "propertytype": "cmd-face_char",
+                "type": "class",
+                "value": {
+                  "character1": "player",
+                  "character2": "Tower5Trainer1",
+                  "cmd": "face_char"
+                }
+              },
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "I AM THE GROUP LEADER!"
+                }
+              },
+              {
+                "propertytype": "cmd-start_battle",
+                "type": "class",
+                "value": {
+                  "battle-texture": "beauty",
+                  "can_lose": true,
+                  "cmd": "start_battle",
+                  "double": false,
+                  "name": "MAURA",
+                  "party_level": true,
+                  "post_defeat_text": "I AM NO LEADER IT'S A LITTLE LIE",
+                  "team": [
+                    {
+                      "propertytype": "trainer-pokemon",
+                      "type": "class",
+                      "value": {
+                        "item": "sitrus_berry",
+                        "level": 50,
+                        "move1": "Crunch",
+                        "move2": "Dig",
+                        "move3": "Flatter",
+                        "move4": "Attract",
+                        "species": "nidoran_f"
+                      }
+                    }
+                  ],
+                  "type": "trainer",
+                  "won_fight_text": "WHAT AM I LEADER OF?"
+                }
+              },
+              {
+                "propertytype": "cmd-if_var",
+                "type": "class",
+                "value": {
+                  "cmd": "if_var",
+                  "else": [
+                    {
+                      "propertytype": "cmd-heal_party",
+                      "type": "class",
+                      "value": {
+                        "cmd": "heal_party",
+                        "style": "instant"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-warp_player",
+                      "type": "class",
+                      "value": {
+                        "anchor": "TrainerTowerLobbyW0",
+                        "cmd": "warp_player",
+                        "map": "KantoTrainerTowerLobby"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "That was too bad.\n\nI think you put in a tremendous\neffort in your battling.\n\nPlease come back and try again!"
+                      }
+                    }
+                  ],
+                  "key": "battle_result",
+                  "then": [
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "HEY! THE GROUND IS SLIMY"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-show_exclamation",
+                      "type": "class",
+                      "value": {
+                        "cmd": "show_exclamation",
+                        "target": "Tower5Trainer2"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-walk_to_char",
+                      "type": "class",
+                      "value": {
+                        "character1": "Tower5Trainer2",
+                        "character2": "player",
+                        "cmd": "walk_to_char"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-face_char",
+                      "type": "class",
+                      "value": {
+                        "character1": "player",
+                        "character2": "Tower5Trainer2",
+                        "cmd": "face_char"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "I AM REALLY THE NO. 1 TRAINER HERE"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-start_battle",
+                      "type": "class",
+                      "value": {
+                        "battle-texture": "lass",
+                        "can_lose": true,
+                        "cmd": "start_battle",
+                        "double": false,
+                        "name": "MIKAELA",
+                        "party_level": true,
+                        "post_defeat_text": "NEXT TIME I WILL BE OVERWHELMING",
+                        "team": [
+                          {
+                            "propertytype": "trainer-pokemon",
+                            "type": "class",
+                            "value": {
+                              "item": "choice_band",
+                              "level": 50,
+                              "move1": "Shock Wave",
+                              "move2": "Crunch",
+                              "move3": "Body Slam",
+                              "move4": "Counter",
+                              "species": "nidorina"
+                            }
+                          }
+                        ],
+                        "type": "trainer",
+                        "won_fight_text": "NEVER SAID WHAT I AM NO. 1 AT"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-if_var",
+                      "type": "class",
+                      "value": {
+                        "cmd": "if_var",
+                        "else": [
+                          {
+                            "propertytype": "cmd-heal_party",
+                            "type": "class",
+                            "value": {
+                              "cmd": "heal_party",
+                              "style": "instant"
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-warp_player",
+                            "type": "class",
+                            "value": {
+                              "anchor": "TrainerTowerLobbyW0",
+                              "cmd": "warp_player",
+                              "map": "KantoTrainerTowerLobby"
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-text",
+                            "type": "class",
+                            "value": {
+                              "cmd": "text",
+                              "text": "That was too bad.\n\nI think you put in a tremendous\neffort in your battling.\n\nPlease come back and try again!"
+                            }
+                          }
+                        ],
+                        "key": "battle_result",
+                        "then": [
+                          {
+                            "propertytype": "cmd-text",
+                            "type": "class",
+                            "value": {
+                              "cmd": "text",
+                              "text": "YOU SPIT UP ME AS IF I AM NOTHING"
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-show_exclamation",
+                            "type": "class",
+                            "value": {
+                              "cmd": "show_exclamation",
+                              "target": "Tower5Trainer3"
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-walk_to_char",
+                            "type": "class",
+                            "value": {
+                              "character1": "Tower5Trainer3",
+                              "character2": "player",
+                              "cmd": "walk_to_char"
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-face_char",
+                            "type": "class",
+                            "value": {
+                              "character1": "player",
+                              "character2": "Tower5Trainer3",
+                              "cmd": "face_char"
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-text",
+                            "type": "class",
+                            "value": {
+                              "cmd": "text",
+                              "text": "I AM THE MILK DRINK WORLD LEADER!"
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-start_battle",
+                            "type": "class",
+                            "value": {
+                              "battle-texture": "engineer",
+                              "can_lose": true,
+                              "cmd": "start_battle",
+                              "double": false,
+                              "name": "FLINT",
+                              "party_level": true,
+                              "post_defeat_text": "I CAN'T DRINK ANY MORE DRINKS",
+                              "team": [
+                                {
+                                  "propertytype": "trainer-pokemon",
+                                  "type": "class",
+                                  "value": {
+                                    "item": "choice_band",
+                                    "level": 50,
+                                    "move1": "Thunderbolt",
+                                    "move2": "Crunch",
+                                    "move3": "Superpower",
+                                    "move4": "Surf",
+                                    "species": "nidoqueen"
+                                  }
+                                }
+                              ],
+                              "type": "trainer",
+                              "won_fight_text": "I'VE WON THIS MILK DRINK MATCH!"
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-if_var",
+                            "type": "class",
+                            "value": {
+                              "cmd": "if_var",
+                              "else": [
+                                {
+                                  "propertytype": "cmd-heal_party",
+                                  "type": "class",
+                                  "value": {
+                                    "cmd": "heal_party",
+                                    "style": "instant"
+                                  }
+                                },
+                                {
+                                  "propertytype": "cmd-warp_player",
+                                  "type": "class",
+                                  "value": {
+                                    "anchor": "TrainerTowerLobbyW0",
+                                    "cmd": "warp_player",
+                                    "map": "KantoTrainerTowerLobby"
+                                  }
+                                },
+                                {
+                                  "propertytype": "cmd-text",
+                                  "type": "class",
+                                  "value": {
+                                    "cmd": "text",
+                                    "text": "That was too bad.\n\nI think you put in a tremendous\neffort in your battling.\n\nPlease come back and try again!"
+                                  }
+                                }
+                              ],
+                              "key": "battle_result",
+                              "then": [
+                                {
+                                  "propertytype": "cmd-text",
+                                  "type": "class",
+                                  "value": {
+                                    "cmd": "text",
+                                    "text": "WHOAH! I AM DROOLING ALL OVER"
+                                  }
+                                },
+                                {
+                                  "propertytype": "cmd-set_flag",
+                                  "type": "class",
+                                  "value": {
+                                    "cmd": "set_flag",
+                                    "key": "tower_floor_5",
+                                    "value": true
+                                  }
+                                }
+                              ],
+                              "value": "won"
+                            }
+                          }
+                        ],
+                        "value": "won"
+                      }
+                    }
+                  ],
+                  "value": "won"
+                }
+              }
+            ],
+            "value": "true"
+          }
+        },
+        {
+          "propertytype": "cmd-if_flag",
+          "type": "class",
+          "value": {
+            "cmd": "if_flag",
+            "key": "tower_mixed",
+            "then": [
+              {
+                "propertytype": "cmd-show_exclamation",
+                "type": "class",
+                "value": {
+                  "cmd": "show_exclamation",
+                  "target": "Tower5Trainer1"
+                }
+              },
+              {
+                "propertytype": "cmd-walk_to_char",
+                "type": "class",
+                "value": {
+                  "character1": "Tower5Trainer1",
+                  "character2": "player",
+                  "cmd": "walk_to_char"
+                }
+              },
+              {
+                "propertytype": "cmd-face_char",
+                "type": "class",
+                "value": {
+                  "character1": "player",
+                  "character2": "Tower5Trainer1",
+                  "cmd": "face_char"
+                }
+              },
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "I AM GOING TO TRY MY BEST"
+                }
+              },
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "FUFUFU… WE NEVER LOSE!"
+                }
+              },
+              {
+                "propertytype": "cmd-start_battle",
+                "type": "class",
+                "value": {
+                  "battle-texture": "sis_and_bro",
+                  "can_lose": true,
+                  "cmd": "start_battle",
+                  "double": true,
+                  "name": "KAT & KIPP",
+                  "party_level": true,
+                  "post_defeat_text": "SIGH… THAT'S HOW IT GOES\n\nWHAT HUH? ARE YOU JOKING?",
+                  "team": [
+                    {
+                      "propertytype": "trainer-pokemon",
+                      "type": "class",
+                      "value": {
+                        "item": "quick_claw",
+                        "level": 50,
+                        "move1": "Dig",
+                        "move2": "Mirror Coat",
+                        "move3": "Recover",
+                        "move4": "Confuse Ray",
+                        "species": "corsola"
+                      }
+                    },
+                    {
+                      "propertytype": "trainer-pokemon",
+                      "type": "class",
+                      "value": {
+                        "item": "quick_claw",
+                        "level": 50,
+                        "move1": "Dive",
+                        "move2": "Harden",
+                        "move3": "Leer",
+                        "move4": "Amnesia",
+                        "species": "kingler"
+                      }
+                    }
+                  ],
+                  "type": "trainer",
+                  "won_fight_text": "WAY TO GO MY AWESOME BROTHER"
+                }
+              },
+              {
+                "propertytype": "cmd-if_var",
+                "type": "class",
+                "value": {
+                  "cmd": "if_var",
+                  "else": [
+                    {
+                      "propertytype": "cmd-heal_party",
+                      "type": "class",
+                      "value": {
+                        "cmd": "heal_party",
+                        "style": "instant"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-warp_player",
+                      "type": "class",
+                      "value": {
+                        "anchor": "TrainerTowerLobbyW0",
+                        "cmd": "warp_player",
+                        "map": "KantoTrainerTowerLobby"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "That was too bad.\n\nI think you put in a tremendous\neffort in your battling.\n\nPlease come back and try again!"
+                      }
+                    }
+                  ],
+                  "key": "battle_result",
+                  "then": [
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "OKAY MY AWESOME BROTHER FIGHT FIGHT"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "WAAAH WAAAH OH BIG SISTER!"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-set_flag",
+                      "type": "class",
+                      "value": {
+                        "cmd": "set_flag",
+                        "key": "tower_floor_5",
+                        "value": true
+                      }
+                    }
+                  ],
+                  "value": "won"
+                }
+              }
+            ],
+            "value": "true"
+          }
+        }
+      ],
+      "key": "tower_floor_5",
+      "then": [],
+      "value": "true"
+    }
+  }
+]

@@ -723,35 +723,6 @@
         {
           "height": 32,
           "id": 2,
-          "name": "Route8WestEntranceWarp0",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "warp",
-              "type": "string",
-              "value": "KantoWorld"
-            },
-            {
-              "name": "warp-location",
-              "type": "string",
-              "value": "Route8WestEntranceW0Out"
-            }
-          ],
-          "rotation": 0,
-          "type": "warp",
-          "visible": true,
-          "width": 32,
-          "x": 32,
-          "y": 128
-        },
-        {
-          "height": 32,
-          "id": 3,
           "name": "Route8WestEntranceW1",
           "opacity": 1,
           "properties": [
@@ -770,12 +741,12 @@
           "type": "warpLocation",
           "visible": true,
           "width": 32,
-          "x": 64,
+          "x": 32,
           "y": 160
         },
         {
           "height": 32,
-          "id": 4,
+          "id": 3,
           "name": "Route8WestEntranceWarp1",
           "opacity": 1,
           "properties": [
@@ -793,6 +764,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "Route8WestEntranceW1Out"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "mat_left"
             }
           ],
           "rotation": 0,
@@ -804,7 +780,7 @@
         },
         {
           "height": 32,
-          "id": 5,
+          "id": 4,
           "name": "Route8WestEntranceW2",
           "opacity": 1,
           "properties": [
@@ -823,12 +799,12 @@
           "type": "warpLocation",
           "visible": true,
           "width": 32,
-          "x": 320,
+          "x": 352,
           "y": 160
         },
         {
           "height": 32,
-          "id": 6,
+          "id": 5,
           "name": "Route8WestEntranceWarp2",
           "opacity": 1,
           "properties": [
@@ -846,6 +822,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "Route8WestEntranceW2Out"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "mat_right"
             }
           ],
           "rotation": 0,
@@ -857,7 +838,7 @@
         },
         {
           "height": 32,
-          "id": 7,
+          "id": 6,
           "name": "Route8WestEntranceW3",
           "opacity": 1,
           "properties": [
@@ -881,8 +862,46 @@
         },
         {
           "height": 32,
+          "id": 7,
+          "name": "Route8WestEntranceCounter1",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "counter",
+          "visible": true,
+          "width": 224,
+          "x": 96,
+          "y": 96
+        },
+        {
+          "height": 32,
           "id": 8,
-          "name": "Route8WestEntranceWarp3",
+          "name": "Route8WestEntranceCounter2",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "counter",
+          "visible": true,
+          "width": 224,
+          "x": 96,
+          "y": 224
+        },
+        {
+          "height": 32,
+          "id": 9,
+          "name": "Route8WestEntranceGuard1",
           "opacity": 1,
           "properties": [
             {
@@ -891,26 +910,420 @@
               "value": true
             },
             {
-              "name": "warp",
-              "type": "string",
-              "value": "KantoWorld"
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "eq",
+                "key": "guards_got_tea",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "false"
+                  }
+                ]
+              }
             },
             {
-              "name": "warp-location",
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_flag",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_flag",
+                    "else": [],
+                    "key": "doors_shuffled",
+                    "then": [
+                      {
+                        "propertytype": "cmd-look-npc",
+                        "type": "class",
+                        "value": {
+                          "cmd": "look-npc",
+                          "direction": "up"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-if_has_item",
+                        "type": "class",
+                        "value": {
+                          "cmd": "if_has_item",
+                          "else": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "I'm on guard duty.\nGee, I'm thirsty, though!\n\nOh, wait there, the road's closed."
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-move_player",
+                              "type": "class",
+                              "value": {
+                                "cmd": "move_player",
+                                "path": [
+                                  "right"
+                                ]
+                              }
+                            }
+                          ],
+                          "item": "tea",
+                          "then": [
+                            {
+                              "propertytype": "cmd-remove_item",
+                              "type": "class",
+                              "value": {
+                                "cmd": "remove_item",
+                                "item": "tea"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "Oh, that TEA\u2026\nIt looks awfully tasty\u2026"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "Huh? I can have this drink?\nGee, thanks!\n\u2026 \u2026\nGlug, glug\u2026\n\u2026 \u2026\nGulp\u2026\nIf you want to go to SAFFRON\nCITY\u2026\n\u2026 \u2026\nYou can go on through.\n\nI'll share this TEA with the other\nguards!"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-set_flag",
+                              "type": "class",
+                              "value": {
+                                "cmd": "set_flag",
+                                "key": "guards_got_tea",
+                                "value": true
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ],
+                    "value": "false"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "trigger",
               "type": "string",
-              "value": "Route8WestEntranceW3Out"
+              "value": "enter"
             }
           ],
           "rotation": 0,
-          "type": "warp",
+          "type": "trigger",
           "visible": true,
           "width": 32,
-          "x": 352,
+          "x": 192,
+          "y": 128
+        },
+        {
+          "height": 32,
+          "id": 10,
+          "name": "Route8WestEntranceGuard2",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "eq",
+                "key": "guards_got_tea",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "false"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_flag",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_flag",
+                    "else": [],
+                    "key": "doors_shuffled",
+                    "then": [
+                      {
+                        "propertytype": "cmd-look-npc",
+                        "type": "class",
+                        "value": {
+                          "cmd": "look-npc",
+                          "direction": "up"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-if_has_item",
+                        "type": "class",
+                        "value": {
+                          "cmd": "if_has_item",
+                          "else": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "I'm on guard duty.\nGee, I'm thirsty, though!\n\nOh, wait there, the road's closed."
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-move_player",
+                              "type": "class",
+                              "value": {
+                                "cmd": "move_player",
+                                "path": [
+                                  "right"
+                                ]
+                              }
+                            }
+                          ],
+                          "item": "tea",
+                          "then": [
+                            {
+                              "propertytype": "cmd-remove_item",
+                              "type": "class",
+                              "value": {
+                                "cmd": "remove_item",
+                                "item": "tea"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "Oh, that TEA\u2026\nIt looks awfully tasty\u2026"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-move_player",
+                              "type": "class",
+                              "value": {
+                                "cmd": "move_player",
+                                "path": [
+                                  "up"
+                                ]
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "Huh? I can have this drink?\nGee, thanks!\n\u2026 \u2026\nGlug, glug\u2026\n\u2026 \u2026\nGulp\u2026\nIf you want to go to SAFFRON\nCITY\u2026\n\u2026 \u2026\nYou can go on through.\n\nI'll share this TEA with the other\nguards!"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-set_flag",
+                              "type": "class",
+                              "value": {
+                                "cmd": "set_flag",
+                                "key": "guards_got_tea",
+                                "value": true
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ],
+                    "value": "false"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "trigger",
+              "type": "string",
+              "value": "enter"
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
+          "visible": true,
+          "width": 32,
+          "x": 192,
+          "y": 160
+        },
+        {
+          "height": 32,
+          "id": 11,
+          "name": "Route8WestEntranceGuard3",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "eq",
+                "key": "guards_got_tea",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "false"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_flag",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_flag",
+                    "else": [],
+                    "key": "doors_shuffled",
+                    "then": [
+                      {
+                        "propertytype": "cmd-look-npc",
+                        "type": "class",
+                        "value": {
+                          "cmd": "look-npc",
+                          "direction": "up"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-if_has_item",
+                        "type": "class",
+                        "value": {
+                          "cmd": "if_has_item",
+                          "else": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "I'm on guard duty.\nGee, I'm thirsty, though!\n\nOh, wait there, the road's closed."
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-move_player",
+                              "type": "class",
+                              "value": {
+                                "cmd": "move_player",
+                                "path": [
+                                  "right"
+                                ]
+                              }
+                            }
+                          ],
+                          "item": "tea",
+                          "then": [
+                            {
+                              "propertytype": "cmd-remove_item",
+                              "type": "class",
+                              "value": {
+                                "cmd": "remove_item",
+                                "item": "tea"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "Oh, that TEA\u2026\nIt looks awfully tasty\u2026"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-move_player",
+                              "type": "class",
+                              "value": {
+                                "cmd": "move_player",
+                                "path": [
+                                  "up",
+                                  "up"
+                                ]
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "Huh? I can have this drink?\nGee, thanks!\n\u2026 \u2026\nGlug, glug\u2026\n\u2026 \u2026\nGulp\u2026\nIf you want to go to SAFFRON\nCITY\u2026\n\u2026 \u2026\nYou can go on through.\n\nI'll share this TEA with the other\nguards!"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-set_flag",
+                              "type": "class",
+                              "value": {
+                                "cmd": "set_flag",
+                                "key": "guards_got_tea",
+                                "value": true
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ],
+                    "value": "false"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "trigger",
+              "type": "string",
+              "value": "enter"
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
+          "visible": true,
+          "width": 32,
+          "x": 192,
           "y": 192
         },
         {
           "height": 32,
-          "id": 9,
+          "id": 12,
           "name": "Route8WestEntrancePoliceman",
           "opacity": 1,
           "properties": [
@@ -941,44 +1354,6 @@
           "width": 32,
           "x": 192,
           "y": 64
-        },
-        {
-          "height": 32,
-          "id": 10,
-          "name": "Route8WestEntranceCounter1",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            }
-          ],
-          "rotation": 0,
-          "type": "counter",
-          "visible": true,
-          "width": 224,
-          "x": 96,
-          "y": 96
-        },
-        {
-          "height": 32,
-          "id": 11,
-          "name": "Route8WestEntranceCounter2",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            }
-          ],
-          "rotation": 0,
-          "type": "counter",
-          "visible": true,
-          "width": 224,
-          "x": 96,
-          "y": 224
         }
       ]
     },
@@ -1032,7 +1407,7 @@
   "infinite": false,
   "compressionlevel": -1,
   "nextlayerid": 9,
-  "nextobjectid": 12,
+  "nextobjectid": 13,
   "properties": [
     {
       "name": "frlg-gen",

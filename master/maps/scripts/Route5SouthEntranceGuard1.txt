@@ -1,0 +1,85 @@
+[
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "else": [],
+      "key": "doors_shuffled",
+      "then": [
+        {
+          "propertytype": "cmd-look-npc",
+          "type": "class",
+          "value": {
+            "cmd": "look-npc",
+            "direction": "left"
+          }
+        },
+        {
+          "propertytype": "cmd-if_has_item",
+          "type": "class",
+          "value": {
+            "cmd": "if_has_item",
+            "else": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "I'm on guard duty.\nGee, I'm thirsty, though!\n\nOh, wait there, the road's closed."
+                }
+              },
+              {
+                "propertytype": "cmd-move_player",
+                "type": "class",
+                "value": {
+                  "cmd": "move_player",
+                  "path": [
+                    "up"
+                  ]
+                }
+              }
+            ],
+            "item": "tea",
+            "then": [
+              {
+                "propertytype": "cmd-remove_item",
+                "type": "class",
+                "value": {
+                  "cmd": "remove_item",
+                  "item": "tea"
+                }
+              },
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "Oh, that TEA…\nIt looks awfully tasty…"
+                }
+              },
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "Huh? I can have this drink?\nGee, thanks!\n… …\nGlug, glug…\n… …\nGulp…\nIf you want to go to SAFFRON\nCITY…\n… …\nYou can go on through.\n\nI'll share this TEA with the other\nguards!"
+                }
+              },
+              {
+                "propertytype": "cmd-set_flag",
+                "type": "class",
+                "value": {
+                  "cmd": "set_flag",
+                  "key": "guards_got_tea",
+                  "value": true
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "value": "false"
+    }
+  }
+]

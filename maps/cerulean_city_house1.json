@@ -638,35 +638,6 @@
         {
           "height": 32,
           "id": 2,
-          "name": "CeruleanCityHouse1Warp0",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "warp",
-              "type": "string",
-              "value": "KantoWorld"
-            },
-            {
-              "name": "warp-location",
-              "type": "string",
-              "value": "CeruleanCityHouse1W0Out"
-            }
-          ],
-          "rotation": 0,
-          "type": "warp",
-          "visible": true,
-          "width": 32,
-          "x": 64,
-          "y": 288
-        },
-        {
-          "height": 32,
-          "id": 3,
           "name": "CeruleanCityHouse1W1",
           "opacity": 1,
           "properties": [
@@ -686,11 +657,11 @@
           "visible": true,
           "width": 32,
           "x": 96,
-          "y": 224
+          "y": 256
         },
         {
           "height": 32,
-          "id": 4,
+          "id": 3,
           "name": "CeruleanCityHouse1Warp1",
           "opacity": 1,
           "properties": [
@@ -708,6 +679,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "CeruleanCityHouse1W1Out"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "mat_down"
             }
           ],
           "rotation": 0,
@@ -719,7 +695,7 @@
         },
         {
           "height": 32,
-          "id": 5,
+          "id": 4,
           "name": "CeruleanCityHouse1W2",
           "opacity": 1,
           "properties": [
@@ -743,36 +719,7 @@
         },
         {
           "height": 32,
-          "id": 6,
-          "name": "CeruleanCityHouse1Warp2",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "warp",
-              "type": "string",
-              "value": "KantoWorld"
-            },
-            {
-              "name": "warp-location",
-              "type": "string",
-              "value": "CeruleanCityHouse1W2Out"
-            }
-          ],
-          "rotation": 0,
-          "type": "warp",
-          "visible": true,
-          "width": 32,
-          "x": 128,
-          "y": 288
-        },
-        {
-          "height": 32,
-          "id": 7,
+          "id": 5,
           "name": "CeruleanCityHouse1W3",
           "opacity": 1,
           "properties": [
@@ -796,7 +743,7 @@
         },
         {
           "height": 32,
-          "id": 8,
+          "id": 6,
           "name": "CeruleanCityHouse1Warp3",
           "opacity": 1,
           "properties": [
@@ -875,7 +822,7 @@
   "infinite": false,
   "compressionlevel": -1,
   "nextlayerid": 9,
-  "nextobjectid": 9,
+  "nextobjectid": 7,
   "properties": [
     {
       "name": "frlg-gen",

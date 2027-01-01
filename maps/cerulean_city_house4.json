@@ -628,7 +628,7 @@
           "visible": true,
           "width": 32,
           "x": 128,
-          "y": 192
+          "y": 224
         },
         {
           "height": 32,
@@ -650,6 +650,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "CeruleanCityHouse4W0Out"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "mat_down"
             }
           ],
           "rotation": 0,

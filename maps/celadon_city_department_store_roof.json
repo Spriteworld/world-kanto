@@ -11342,11 +11342,11 @@
           "type": "warpLocation",
           "visible": true,
           "width": 32,
-          "x": 1088,
+          "x": 1120,
           "y": 576
         },
         {
-          "height": 32,
+          "height": 64,
           "id": 2,
           "name": "CeladonCityDepartmentStoreRoofWarp0",
           "opacity": 1,
@@ -11365,6 +11365,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "CeladonCityDepartmentStoreF5W2"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "mat_right"
             }
           ],
           "rotation": 0,
@@ -11372,11 +11377,740 @@
           "visible": true,
           "width": 32,
           "x": 1120,
-          "y": 576
+          "y": 544
         },
         {
           "height": 32,
           "id": 3,
+          "name": "CeladonCityDepartmentStoreRoofVendingMachine1",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-show_money",
+                  "type": "class",
+                  "value": {
+                    "cmd": "show_money"
+                  }
+                },
+                {
+                  "propertytype": "cmd-choose_item",
+                  "type": "class",
+                  "value": {
+                    "cmd": "choose_item",
+                    "items": "fresh_water,soda_pop,lemonade",
+                    "key": "can",
+                    "prices": "200,300,350",
+                    "text": "A vending machine!\nWhat does it have?"
+                  }
+                },
+                {
+                  "propertytype": "cmd-if_var",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_var",
+                    "else": [],
+                    "key": "can",
+                    "then": [
+                      {
+                        "propertytype": "cmd-if_money",
+                        "type": "class",
+                        "value": {
+                          "amount": 200,
+                          "cmd": "if_money",
+                          "else": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "Oops, not enough money!"
+                              }
+                            }
+                          ],
+                          "then": [
+                            {
+                              "propertytype": "cmd-take_money",
+                              "type": "class",
+                              "value": {
+                                "amount": 200,
+                                "cmd": "take_money"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "A can of FRESH WATER popped out!"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-give_item",
+                              "type": "class",
+                              "value": {
+                                "cmd": "give_item",
+                                "item": "fresh_water"
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ],
+                    "value": "fresh_water"
+                  }
+                },
+                {
+                  "propertytype": "cmd-if_var",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_var",
+                    "else": [],
+                    "key": "can",
+                    "then": [
+                      {
+                        "propertytype": "cmd-if_money",
+                        "type": "class",
+                        "value": {
+                          "amount": 300,
+                          "cmd": "if_money",
+                          "else": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "Oops, not enough money!"
+                              }
+                            }
+                          ],
+                          "then": [
+                            {
+                              "propertytype": "cmd-take_money",
+                              "type": "class",
+                              "value": {
+                                "amount": 300,
+                                "cmd": "take_money"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "A can of SODA POP popped out!"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-give_item",
+                              "type": "class",
+                              "value": {
+                                "cmd": "give_item",
+                                "item": "soda_pop"
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ],
+                    "value": "soda_pop"
+                  }
+                },
+                {
+                  "propertytype": "cmd-if_var",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_var",
+                    "else": [],
+                    "key": "can",
+                    "then": [
+                      {
+                        "propertytype": "cmd-if_money",
+                        "type": "class",
+                        "value": {
+                          "amount": 350,
+                          "cmd": "if_money",
+                          "else": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "Oops, not enough money!"
+                              }
+                            }
+                          ],
+                          "then": [
+                            {
+                              "propertytype": "cmd-take_money",
+                              "type": "class",
+                              "value": {
+                                "amount": 350,
+                                "cmd": "take_money"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "A can of LEMONADE popped out!"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-give_item",
+                              "type": "class",
+                              "value": {
+                                "cmd": "give_item",
+                                "item": "lemonade"
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ],
+                    "value": "lemonade"
+                  }
+                },
+                {
+                  "propertytype": "cmd-if_var",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_var",
+                    "else": [],
+                    "key": "can",
+                    "then": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "Not thirsty!"
+                        }
+                      }
+                    ],
+                    "value": "none"
+                  }
+                },
+                {
+                  "propertytype": "cmd-hide_money",
+                  "type": "class",
+                  "value": {
+                    "cmd": "hide_money"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
+          "visible": true,
+          "width": 32,
+          "x": 960,
+          "y": 480
+        },
+        {
+          "height": 32,
+          "id": 4,
+          "name": "CeladonCityDepartmentStoreRoofVendingMachine2",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-show_money",
+                  "type": "class",
+                  "value": {
+                    "cmd": "show_money"
+                  }
+                },
+                {
+                  "propertytype": "cmd-choose_item",
+                  "type": "class",
+                  "value": {
+                    "cmd": "choose_item",
+                    "items": "fresh_water,soda_pop,lemonade",
+                    "key": "can",
+                    "prices": "200,300,350",
+                    "text": "A vending machine!\nWhat does it have?"
+                  }
+                },
+                {
+                  "propertytype": "cmd-if_var",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_var",
+                    "else": [],
+                    "key": "can",
+                    "then": [
+                      {
+                        "propertytype": "cmd-if_money",
+                        "type": "class",
+                        "value": {
+                          "amount": 200,
+                          "cmd": "if_money",
+                          "else": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "Oops, not enough money!"
+                              }
+                            }
+                          ],
+                          "then": [
+                            {
+                              "propertytype": "cmd-take_money",
+                              "type": "class",
+                              "value": {
+                                "amount": 200,
+                                "cmd": "take_money"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "A can of FRESH WATER popped out!"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-give_item",
+                              "type": "class",
+                              "value": {
+                                "cmd": "give_item",
+                                "item": "fresh_water"
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ],
+                    "value": "fresh_water"
+                  }
+                },
+                {
+                  "propertytype": "cmd-if_var",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_var",
+                    "else": [],
+                    "key": "can",
+                    "then": [
+                      {
+                        "propertytype": "cmd-if_money",
+                        "type": "class",
+                        "value": {
+                          "amount": 300,
+                          "cmd": "if_money",
+                          "else": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "Oops, not enough money!"
+                              }
+                            }
+                          ],
+                          "then": [
+                            {
+                              "propertytype": "cmd-take_money",
+                              "type": "class",
+                              "value": {
+                                "amount": 300,
+                                "cmd": "take_money"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "A can of SODA POP popped out!"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-give_item",
+                              "type": "class",
+                              "value": {
+                                "cmd": "give_item",
+                                "item": "soda_pop"
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ],
+                    "value": "soda_pop"
+                  }
+                },
+                {
+                  "propertytype": "cmd-if_var",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_var",
+                    "else": [],
+                    "key": "can",
+                    "then": [
+                      {
+                        "propertytype": "cmd-if_money",
+                        "type": "class",
+                        "value": {
+                          "amount": 350,
+                          "cmd": "if_money",
+                          "else": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "Oops, not enough money!"
+                              }
+                            }
+                          ],
+                          "then": [
+                            {
+                              "propertytype": "cmd-take_money",
+                              "type": "class",
+                              "value": {
+                                "amount": 350,
+                                "cmd": "take_money"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "A can of LEMONADE popped out!"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-give_item",
+                              "type": "class",
+                              "value": {
+                                "cmd": "give_item",
+                                "item": "lemonade"
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ],
+                    "value": "lemonade"
+                  }
+                },
+                {
+                  "propertytype": "cmd-if_var",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_var",
+                    "else": [],
+                    "key": "can",
+                    "then": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "Not thirsty!"
+                        }
+                      }
+                    ],
+                    "value": "none"
+                  }
+                },
+                {
+                  "propertytype": "cmd-hide_money",
+                  "type": "class",
+                  "value": {
+                    "cmd": "hide_money"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
+          "visible": true,
+          "width": 32,
+          "x": 992,
+          "y": 480
+        },
+        {
+          "height": 32,
+          "id": 5,
+          "name": "CeladonCityDepartmentStoreRoofVendingMachine3",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-show_money",
+                  "type": "class",
+                  "value": {
+                    "cmd": "show_money"
+                  }
+                },
+                {
+                  "propertytype": "cmd-choose_item",
+                  "type": "class",
+                  "value": {
+                    "cmd": "choose_item",
+                    "items": "fresh_water,soda_pop,lemonade",
+                    "key": "can",
+                    "prices": "200,300,350",
+                    "text": "A vending machine!\nWhat does it have?"
+                  }
+                },
+                {
+                  "propertytype": "cmd-if_var",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_var",
+                    "else": [],
+                    "key": "can",
+                    "then": [
+                      {
+                        "propertytype": "cmd-if_money",
+                        "type": "class",
+                        "value": {
+                          "amount": 200,
+                          "cmd": "if_money",
+                          "else": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "Oops, not enough money!"
+                              }
+                            }
+                          ],
+                          "then": [
+                            {
+                              "propertytype": "cmd-take_money",
+                              "type": "class",
+                              "value": {
+                                "amount": 200,
+                                "cmd": "take_money"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "A can of FRESH WATER popped out!"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-give_item",
+                              "type": "class",
+                              "value": {
+                                "cmd": "give_item",
+                                "item": "fresh_water"
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ],
+                    "value": "fresh_water"
+                  }
+                },
+                {
+                  "propertytype": "cmd-if_var",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_var",
+                    "else": [],
+                    "key": "can",
+                    "then": [
+                      {
+                        "propertytype": "cmd-if_money",
+                        "type": "class",
+                        "value": {
+                          "amount": 300,
+                          "cmd": "if_money",
+                          "else": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "Oops, not enough money!"
+                              }
+                            }
+                          ],
+                          "then": [
+                            {
+                              "propertytype": "cmd-take_money",
+                              "type": "class",
+                              "value": {
+                                "amount": 300,
+                                "cmd": "take_money"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "A can of SODA POP popped out!"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-give_item",
+                              "type": "class",
+                              "value": {
+                                "cmd": "give_item",
+                                "item": "soda_pop"
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ],
+                    "value": "soda_pop"
+                  }
+                },
+                {
+                  "propertytype": "cmd-if_var",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_var",
+                    "else": [],
+                    "key": "can",
+                    "then": [
+                      {
+                        "propertytype": "cmd-if_money",
+                        "type": "class",
+                        "value": {
+                          "amount": 350,
+                          "cmd": "if_money",
+                          "else": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "Oops, not enough money!"
+                              }
+                            }
+                          ],
+                          "then": [
+                            {
+                              "propertytype": "cmd-take_money",
+                              "type": "class",
+                              "value": {
+                                "amount": 350,
+                                "cmd": "take_money"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "A can of LEMONADE popped out!"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-give_item",
+                              "type": "class",
+                              "value": {
+                                "cmd": "give_item",
+                                "item": "lemonade"
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ],
+                    "value": "lemonade"
+                  }
+                },
+                {
+                  "propertytype": "cmd-if_var",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_var",
+                    "else": [],
+                    "key": "can",
+                    "then": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "Not thirsty!"
+                        }
+                      }
+                    ],
+                    "value": "none"
+                  }
+                },
+                {
+                  "propertytype": "cmd-hide_money",
+                  "type": "class",
+                  "value": {
+                    "cmd": "hide_money"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
+          "visible": true,
+          "width": 32,
+          "x": 1024,
+          "y": 480
+        },
+        {
+          "height": 32,
+          "id": 6,
           "name": "CeladonCityDepartmentStoreRoofCooltrainerM",
           "opacity": 1,
           "properties": [
@@ -11393,7 +12127,7 @@
             {
               "name": "overworld-texture",
               "type": "string",
-              "value": "ace_trainer"
+              "value": "cooltrainer_m"
             },
             {
               "name": "text",
@@ -11410,7 +12144,419 @@
         },
         {
           "height": 32,
-          "id": 4,
+          "id": 7,
+          "name": "CeladonCityDepartmentStoreRoofLittleGirl",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "move",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "move-radius-x",
+              "type": "int",
+              "value": 2
+            },
+            {
+              "name": "move-radius-y",
+              "type": "int",
+              "value": 1
+            },
+            {
+              "name": "move-rate",
+              "type": "int",
+              "value": 1800
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "little_girl"
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-set_var",
+                  "type": "class",
+                  "value": {
+                    "cmd": "set_var",
+                    "key": "holds_any",
+                    "value": "false"
+                  }
+                },
+                {
+                  "propertytype": "cmd-if_has_item",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_has_item",
+                    "else": [],
+                    "item": "fresh_water",
+                    "then": [
+                      {
+                        "propertytype": "cmd-set_var",
+                        "type": "class",
+                        "value": {
+                          "cmd": "set_var",
+                          "key": "holds_any",
+                          "value": "true"
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "propertytype": "cmd-if_has_item",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_has_item",
+                    "else": [],
+                    "item": "soda_pop",
+                    "then": [
+                      {
+                        "propertytype": "cmd-set_var",
+                        "type": "class",
+                        "value": {
+                          "cmd": "set_var",
+                          "key": "holds_any",
+                          "value": "true"
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "propertytype": "cmd-if_has_item",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_has_item",
+                    "else": [],
+                    "item": "lemonade",
+                    "then": [
+                      {
+                        "propertytype": "cmd-set_var",
+                        "type": "class",
+                        "value": {
+                          "cmd": "set_var",
+                          "key": "holds_any",
+                          "value": "true"
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "propertytype": "cmd-if_var",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_var",
+                    "else": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "I'm thirsty!\nI want something to drink!"
+                        }
+                      }
+                    ],
+                    "key": "holds_any",
+                    "then": [
+                      {
+                        "propertytype": "cmd-yes_no",
+                        "type": "class",
+                        "value": {
+                          "cmd": "yes_no",
+                          "no": [],
+                          "text": "I'm thirsty!\nI want something to drink!\n\nGive her a drink?",
+                          "yes": [
+                            {
+                              "propertytype": "cmd-choose_item",
+                              "type": "class",
+                              "value": {
+                                "cmd": "choose_item",
+                                "items": "fresh_water,soda_pop,lemonade",
+                                "key": "drink",
+                                "text": "Give her which drink?"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-if_var",
+                              "type": "class",
+                              "value": {
+                                "cmd": "if_var",
+                                "else": [],
+                                "key": "drink",
+                                "then": [
+                                  {
+                                    "propertytype": "cmd-if_flag",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "if_flag",
+                                      "else": [
+                                        {
+                                          "propertytype": "cmd-text",
+                                          "type": "class",
+                                          "value": {
+                                            "cmd": "text",
+                                            "text": "Yay!\n\nFRESH WATER!\n\nThank you!\nYou can have this from me!"
+                                          }
+                                        },
+                                        {
+                                          "propertytype": "cmd-remove_item",
+                                          "type": "class",
+                                          "value": {
+                                            "cmd": "remove_item",
+                                            "item": "fresh_water"
+                                          }
+                                        },
+                                        {
+                                          "propertytype": "cmd-give_item",
+                                          "type": "class",
+                                          "value": {
+                                            "cmd": "give_item",
+                                            "item": "tm16_light_screen"
+                                          }
+                                        },
+                                        {
+                                          "propertytype": "cmd-text",
+                                          "type": "class",
+                                          "value": {
+                                            "cmd": "text",
+                                            "text": "{player} received a TM16\nfrom the little girl."
+                                          }
+                                        },
+                                        {
+                                          "propertytype": "cmd-set_flag",
+                                          "type": "class",
+                                          "value": {
+                                            "cmd": "set_flag",
+                                            "key": "got_tm16_from_thirsty_girl",
+                                            "value": true
+                                          }
+                                        },
+                                        {
+                                          "propertytype": "cmd-text",
+                                          "type": "class",
+                                          "value": {
+                                            "cmd": "text",
+                                            "text": "TM16 contains LIGHT SCREEN.\n\nIt's a move that weakens the power\nof special attacks by your foe."
+                                          }
+                                        }
+                                      ],
+                                      "key": "got_tm16_from_thirsty_girl",
+                                      "then": [
+                                        {
+                                          "propertytype": "cmd-text",
+                                          "type": "class",
+                                          "value": {
+                                            "cmd": "text",
+                                            "text": "No, thank you!\nI'm not thirsty after all!"
+                                          }
+                                        }
+                                      ],
+                                      "value": "true"
+                                    }
+                                  }
+                                ],
+                                "value": "fresh_water"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-if_var",
+                              "type": "class",
+                              "value": {
+                                "cmd": "if_var",
+                                "else": [],
+                                "key": "drink",
+                                "then": [
+                                  {
+                                    "propertytype": "cmd-if_flag",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "if_flag",
+                                      "else": [
+                                        {
+                                          "propertytype": "cmd-text",
+                                          "type": "class",
+                                          "value": {
+                                            "cmd": "text",
+                                            "text": "Yay!\n\nSODA POP!\n\nThank you!\nYou can have this from me!"
+                                          }
+                                        },
+                                        {
+                                          "propertytype": "cmd-remove_item",
+                                          "type": "class",
+                                          "value": {
+                                            "cmd": "remove_item",
+                                            "item": "soda_pop"
+                                          }
+                                        },
+                                        {
+                                          "propertytype": "cmd-give_item",
+                                          "type": "class",
+                                          "value": {
+                                            "cmd": "give_item",
+                                            "item": "tm20_safeguard"
+                                          }
+                                        },
+                                        {
+                                          "propertytype": "cmd-text",
+                                          "type": "class",
+                                          "value": {
+                                            "cmd": "text",
+                                            "text": "{player} received a TM20\nfrom the little girl."
+                                          }
+                                        },
+                                        {
+                                          "propertytype": "cmd-set_flag",
+                                          "type": "class",
+                                          "value": {
+                                            "cmd": "set_flag",
+                                            "key": "got_tm20_from_thirsty_girl",
+                                            "value": true
+                                          }
+                                        },
+                                        {
+                                          "propertytype": "cmd-text",
+                                          "type": "class",
+                                          "value": {
+                                            "cmd": "text",
+                                            "text": "TM20 contains SAFEGUARD.\n\nIt's a move that prevents status\nproblems among your POK{e}MON."
+                                          }
+                                        }
+                                      ],
+                                      "key": "got_tm20_from_thirsty_girl",
+                                      "then": [
+                                        {
+                                          "propertytype": "cmd-text",
+                                          "type": "class",
+                                          "value": {
+                                            "cmd": "text",
+                                            "text": "No, thank you!\nI'm not thirsty after all!"
+                                          }
+                                        }
+                                      ],
+                                      "value": "true"
+                                    }
+                                  }
+                                ],
+                                "value": "soda_pop"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-if_var",
+                              "type": "class",
+                              "value": {
+                                "cmd": "if_var",
+                                "else": [],
+                                "key": "drink",
+                                "then": [
+                                  {
+                                    "propertytype": "cmd-if_flag",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "if_flag",
+                                      "else": [
+                                        {
+                                          "propertytype": "cmd-text",
+                                          "type": "class",
+                                          "value": {
+                                            "cmd": "text",
+                                            "text": "Yay!\n\nLEMONADE!\n\nThank you!\nYou can have this from me!"
+                                          }
+                                        },
+                                        {
+                                          "propertytype": "cmd-remove_item",
+                                          "type": "class",
+                                          "value": {
+                                            "cmd": "remove_item",
+                                            "item": "lemonade"
+                                          }
+                                        },
+                                        {
+                                          "propertytype": "cmd-give_item",
+                                          "type": "class",
+                                          "value": {
+                                            "cmd": "give_item",
+                                            "item": "tm33_reflect"
+                                          }
+                                        },
+                                        {
+                                          "propertytype": "cmd-text",
+                                          "type": "class",
+                                          "value": {
+                                            "cmd": "text",
+                                            "text": "{player} received a TM33\nfrom the little girl."
+                                          }
+                                        },
+                                        {
+                                          "propertytype": "cmd-set_flag",
+                                          "type": "class",
+                                          "value": {
+                                            "cmd": "set_flag",
+                                            "key": "got_tm33_from_thirsty_girl",
+                                            "value": true
+                                          }
+                                        },
+                                        {
+                                          "propertytype": "cmd-text",
+                                          "type": "class",
+                                          "value": {
+                                            "cmd": "text",
+                                            "text": "TM33 contains REFLECT.\n\nIt's a move that weakens the power\nof physical attacks by your foe."
+                                          }
+                                        }
+                                      ],
+                                      "key": "got_tm33_from_thirsty_girl",
+                                      "then": [
+                                        {
+                                          "propertytype": "cmd-text",
+                                          "type": "class",
+                                          "value": {
+                                            "cmd": "text",
+                                            "text": "No, thank you!\nI'm not thirsty after all!"
+                                          }
+                                        }
+                                      ],
+                                      "value": "true"
+                                    }
+                                  }
+                                ],
+                                "value": "lemonade"
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ],
+                    "value": "true"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 800,
+          "y": 512
+        },
+        {
+          "height": 32,
+          "id": 8,
           "name": "CeladonCityDepartmentStoreRoofSign",
           "opacity": 1,
           "properties": [
@@ -11489,7 +12635,7 @@
   "infinite": false,
   "compressionlevel": -1,
   "nextlayerid": 9,
-  "nextobjectid": 5,
+  "nextobjectid": 9,
   "properties": [
     {
       "name": "frlg-gen",

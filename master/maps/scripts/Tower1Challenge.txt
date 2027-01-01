@@ -1,0 +1,809 @@
+[
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "else": [
+        {
+          "propertytype": "cmd-if_flag",
+          "type": "class",
+          "value": {
+            "cmd": "if_flag",
+            "key": "tower_single",
+            "then": [
+              {
+                "propertytype": "cmd-show_exclamation",
+                "type": "class",
+                "value": {
+                  "cmd": "show_exclamation",
+                  "target": "Tower1Trainer1"
+                }
+              },
+              {
+                "propertytype": "cmd-walk_to_char",
+                "type": "class",
+                "value": {
+                  "character1": "Tower1Trainer1",
+                  "character2": "player",
+                  "cmd": "walk_to_char"
+                }
+              },
+              {
+                "propertytype": "cmd-face_char",
+                "type": "class",
+                "value": {
+                  "character1": "player",
+                  "character2": "Tower1Trainer1",
+                  "cmd": "face_char"
+                }
+              },
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "LET'S GET WITH IT RIGHT AWAY"
+                }
+              },
+              {
+                "propertytype": "cmd-start_battle",
+                "type": "class",
+                "value": {
+                  "battle-texture": "sailor",
+                  "can_lose": true,
+                  "cmd": "start_battle",
+                  "double": false,
+                  "name": "ALBERTO",
+                  "party_level": true,
+                  "post_defeat_text": "IT'S ALL OVER… I SURRENDER",
+                  "team": [
+                    {
+                      "propertytype": "trainer-pokemon",
+                      "type": "class",
+                      "value": {
+                        "item": "focus_band",
+                        "level": 50,
+                        "move1": "Surf",
+                        "move2": "Earthquake",
+                        "move3": "Crunch",
+                        "move4": "Dragon Claw",
+                        "species": "feraligatr"
+                      }
+                    },
+                    {
+                      "propertytype": "trainer-pokemon",
+                      "type": "class",
+                      "value": {
+                        "item": "quick_claw",
+                        "level": 50,
+                        "move1": "Crush Claw",
+                        "move2": "Earthquake",
+                        "move3": "Rock Tomb",
+                        "move4": "Aerial Ace",
+                        "species": "kangaskhan"
+                      }
+                    }
+                  ],
+                  "type": "trainer",
+                  "won_fight_text": "YO!! YOU GIVE UP NOW EH?"
+                }
+              },
+              {
+                "propertytype": "cmd-if_var",
+                "type": "class",
+                "value": {
+                  "cmd": "if_var",
+                  "else": [
+                    {
+                      "propertytype": "cmd-heal_party",
+                      "type": "class",
+                      "value": {
+                        "cmd": "heal_party",
+                        "style": "instant"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-warp_player",
+                      "type": "class",
+                      "value": {
+                        "anchor": "TrainerTowerLobbyW0",
+                        "cmd": "warp_player",
+                        "map": "KantoTrainerTowerLobby"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "That was too bad.\n\nI think you put in a tremendous\neffort in your battling.\n\nPlease come back and try again!"
+                      }
+                    }
+                  ],
+                  "key": "battle_result",
+                  "then": [
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "OKAY I CONCEDE… I LOST"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-set_flag",
+                      "type": "class",
+                      "value": {
+                        "cmd": "set_flag",
+                        "key": "tower_floor_1",
+                        "value": true
+                      }
+                    }
+                  ],
+                  "value": "won"
+                }
+              }
+            ],
+            "value": "true"
+          }
+        },
+        {
+          "propertytype": "cmd-if_flag",
+          "type": "class",
+          "value": {
+            "cmd": "if_flag",
+            "key": "tower_double",
+            "then": [
+              {
+                "propertytype": "cmd-show_exclamation",
+                "type": "class",
+                "value": {
+                  "cmd": "show_exclamation",
+                  "target": "Tower1Trainer1"
+                }
+              },
+              {
+                "propertytype": "cmd-walk_to_char",
+                "type": "class",
+                "value": {
+                  "character1": "Tower1Trainer1",
+                  "character2": "player",
+                  "cmd": "walk_to_char"
+                }
+              },
+              {
+                "propertytype": "cmd-face_char",
+                "type": "class",
+                "value": {
+                  "character1": "player",
+                  "character2": "Tower1Trainer1",
+                  "cmd": "face_char"
+                }
+              },
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "I AM GOING TO TRY HARD!"
+                }
+              },
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "LET'S TRY HARD!"
+                }
+              },
+              {
+                "propertytype": "cmd-start_battle",
+                "type": "class",
+                "value": {
+                  "battle-texture": "twins",
+                  "can_lose": true,
+                  "cmd": "start_battle",
+                  "double": true,
+                  "name": "JEN & KIRA",
+                  "party_level": true,
+                  "post_defeat_text": "WAAAH!\n\nWAAAH!",
+                  "team": [
+                    {
+                      "propertytype": "trainer-pokemon",
+                      "type": "class",
+                      "value": {
+                        "item": "quick_claw",
+                        "level": 50,
+                        "move1": "Quick Attack",
+                        "move2": "Thunderbolt",
+                        "move3": "Double Kick",
+                        "move4": "Pin Missile",
+                        "species": "jolteon"
+                      }
+                    },
+                    {
+                      "propertytype": "trainer-pokemon",
+                      "type": "class",
+                      "value": {
+                        "item": "bright_powder",
+                        "level": 50,
+                        "move1": "Light Screen",
+                        "move2": "Reflect",
+                        "move3": "Helping Hand",
+                        "move4": "Psychic",
+                        "species": "espeon"
+                      }
+                    }
+                  ],
+                  "type": "trainer",
+                  "won_fight_text": "EHEHE YAY"
+                }
+              },
+              {
+                "propertytype": "cmd-if_var",
+                "type": "class",
+                "value": {
+                  "cmd": "if_var",
+                  "else": [
+                    {
+                      "propertytype": "cmd-heal_party",
+                      "type": "class",
+                      "value": {
+                        "cmd": "heal_party",
+                        "style": "instant"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-warp_player",
+                      "type": "class",
+                      "value": {
+                        "anchor": "TrainerTowerLobbyW0",
+                        "cmd": "warp_player",
+                        "map": "KantoTrainerTowerLobby"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "That was too bad.\n\nI think you put in a tremendous\neffort in your battling.\n\nPlease come back and try again!"
+                      }
+                    }
+                  ],
+                  "key": "battle_result",
+                  "then": [
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "I WILL TRY TO GET BETTER"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "WE HAVE TO WORK BETTER"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-set_flag",
+                      "type": "class",
+                      "value": {
+                        "cmd": "set_flag",
+                        "key": "tower_floor_1",
+                        "value": true
+                      }
+                    }
+                  ],
+                  "value": "won"
+                }
+              }
+            ],
+            "value": "true"
+          }
+        },
+        {
+          "propertytype": "cmd-if_flag",
+          "type": "class",
+          "value": {
+            "cmd": "if_flag",
+            "key": "tower_knockout",
+            "then": [
+              {
+                "propertytype": "cmd-show_exclamation",
+                "type": "class",
+                "value": {
+                  "cmd": "show_exclamation",
+                  "target": "Tower1Trainer1"
+                }
+              },
+              {
+                "propertytype": "cmd-walk_to_char",
+                "type": "class",
+                "value": {
+                  "character1": "Tower1Trainer1",
+                  "character2": "player",
+                  "cmd": "walk_to_char"
+                }
+              },
+              {
+                "propertytype": "cmd-face_char",
+                "type": "class",
+                "value": {
+                  "character1": "player",
+                  "character2": "Tower1Trainer1",
+                  "cmd": "face_char"
+                }
+              },
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "DON'T MAKE ME GIGGLE YOU PUSHOVER"
+                }
+              },
+              {
+                "propertytype": "cmd-start_battle",
+                "type": "class",
+                "value": {
+                  "battle-texture": "biker",
+                  "can_lose": true,
+                  "cmd": "start_battle",
+                  "double": false,
+                  "name": "JORDY",
+                  "party_level": true,
+                  "post_defeat_text": "YOU WERE READY TO ROCK!",
+                  "team": [
+                    {
+                      "propertytype": "trainer-pokemon",
+                      "type": "class",
+                      "value": {
+                        "item": "lax_incense",
+                        "level": 50,
+                        "move1": "Smokescreen",
+                        "move2": "Confuse Ray",
+                        "move3": "Flamethrower",
+                        "move4": "Screech",
+                        "species": "magby"
+                      }
+                    }
+                  ],
+                  "type": "trainer",
+                  "won_fight_text": "WHAT A LITTLE PUSHOVER YOU ARE!"
+                }
+              },
+              {
+                "propertytype": "cmd-if_var",
+                "type": "class",
+                "value": {
+                  "cmd": "if_var",
+                  "else": [
+                    {
+                      "propertytype": "cmd-heal_party",
+                      "type": "class",
+                      "value": {
+                        "cmd": "heal_party",
+                        "style": "instant"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-warp_player",
+                      "type": "class",
+                      "value": {
+                        "anchor": "TrainerTowerLobbyW0",
+                        "cmd": "warp_player",
+                        "map": "KantoTrainerTowerLobby"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "That was too bad.\n\nI think you put in a tremendous\neffort in your battling.\n\nPlease come back and try again!"
+                      }
+                    }
+                  ],
+                  "key": "battle_result",
+                  "then": [
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "DARN! I DON'T GET IT"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-show_exclamation",
+                      "type": "class",
+                      "value": {
+                        "cmd": "show_exclamation",
+                        "target": "Tower1Trainer2"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-walk_to_char",
+                      "type": "class",
+                      "value": {
+                        "character1": "Tower1Trainer2",
+                        "character2": "player",
+                        "cmd": "walk_to_char"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-face_char",
+                      "type": "class",
+                      "value": {
+                        "character1": "player",
+                        "character2": "Tower1Trainer2",
+                        "cmd": "face_char"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "IT'S SLEEP TIME FOR CHILDREN!"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-start_battle",
+                      "type": "class",
+                      "value": {
+                        "battle-texture": "biker",
+                        "can_lose": true,
+                        "cmd": "start_battle",
+                        "double": false,
+                        "name": "ERNEST",
+                        "party_level": true,
+                        "post_defeat_text": "WHY DID YOU CRUSH ME?",
+                        "team": [
+                          {
+                            "propertytype": "trainer-pokemon",
+                            "type": "class",
+                            "value": {
+                              "item": "quick_claw",
+                              "level": 50,
+                              "move1": "Frustration",
+                              "move2": "Double Team",
+                              "move3": "Toxic",
+                              "move4": "Sweet Kiss",
+                              "species": "togepi"
+                            }
+                          }
+                        ],
+                        "type": "trainer",
+                        "won_fight_text": "NOT GUTSY ENOUGH"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-if_var",
+                      "type": "class",
+                      "value": {
+                        "cmd": "if_var",
+                        "else": [
+                          {
+                            "propertytype": "cmd-heal_party",
+                            "type": "class",
+                            "value": {
+                              "cmd": "heal_party",
+                              "style": "instant"
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-warp_player",
+                            "type": "class",
+                            "value": {
+                              "anchor": "TrainerTowerLobbyW0",
+                              "cmd": "warp_player",
+                              "map": "KantoTrainerTowerLobby"
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-text",
+                            "type": "class",
+                            "value": {
+                              "cmd": "text",
+                              "text": "That was too bad.\n\nI think you put in a tremendous\neffort in your battling.\n\nPlease come back and try again!"
+                            }
+                          }
+                        ],
+                        "key": "battle_result",
+                        "then": [
+                          {
+                            "propertytype": "cmd-text",
+                            "type": "class",
+                            "value": {
+                              "cmd": "text",
+                              "text": "I AM BEAT I NEED A NAP"
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-show_exclamation",
+                            "type": "class",
+                            "value": {
+                              "cmd": "show_exclamation",
+                              "target": "Tower1Trainer3"
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-walk_to_char",
+                            "type": "class",
+                            "value": {
+                              "character1": "Tower1Trainer3",
+                              "character2": "player",
+                              "cmd": "walk_to_char"
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-face_char",
+                            "type": "class",
+                            "value": {
+                              "character1": "player",
+                              "character2": "Tower1Trainer3",
+                              "cmd": "face_char"
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-text",
+                            "type": "class",
+                            "value": {
+                              "cmd": "text",
+                              "text": "YAHOO! HERE I COME TO SWARM YOU"
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-start_battle",
+                            "type": "class",
+                            "value": {
+                              "battle-texture": "cue_ball",
+                              "can_lose": true,
+                              "cmd": "start_battle",
+                              "double": false,
+                              "name": "GABRIEL",
+                              "party_level": true,
+                              "post_defeat_text": "WHAT WAS THAT?",
+                              "team": [
+                                {
+                                  "propertytype": "trainer-pokemon",
+                                  "type": "class",
+                                  "value": {
+                                    "item": "bright_powder",
+                                    "level": 50,
+                                    "move1": "Sweet Kiss",
+                                    "move2": "Perish Song",
+                                    "move3": "Toxic",
+                                    "move4": "Attract",
+                                    "species": "smoochum"
+                                  }
+                                }
+                              ],
+                              "type": "trainer",
+                              "won_fight_text": "I AM INVINCIBLE YOU GOT THAT?"
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-if_var",
+                            "type": "class",
+                            "value": {
+                              "cmd": "if_var",
+                              "else": [
+                                {
+                                  "propertytype": "cmd-heal_party",
+                                  "type": "class",
+                                  "value": {
+                                    "cmd": "heal_party",
+                                    "style": "instant"
+                                  }
+                                },
+                                {
+                                  "propertytype": "cmd-warp_player",
+                                  "type": "class",
+                                  "value": {
+                                    "anchor": "TrainerTowerLobbyW0",
+                                    "cmd": "warp_player",
+                                    "map": "KantoTrainerTowerLobby"
+                                  }
+                                },
+                                {
+                                  "propertytype": "cmd-text",
+                                  "type": "class",
+                                  "value": {
+                                    "cmd": "text",
+                                    "text": "That was too bad.\n\nI think you put in a tremendous\neffort in your battling.\n\nPlease come back and try again!"
+                                  }
+                                }
+                              ],
+                              "key": "battle_result",
+                              "then": [
+                                {
+                                  "propertytype": "cmd-text",
+                                  "type": "class",
+                                  "value": {
+                                    "cmd": "text",
+                                    "text": "I AM GOING TO WIN NEXT TIME"
+                                  }
+                                },
+                                {
+                                  "propertytype": "cmd-set_flag",
+                                  "type": "class",
+                                  "value": {
+                                    "cmd": "set_flag",
+                                    "key": "tower_floor_1",
+                                    "value": true
+                                  }
+                                }
+                              ],
+                              "value": "won"
+                            }
+                          }
+                        ],
+                        "value": "won"
+                      }
+                    }
+                  ],
+                  "value": "won"
+                }
+              }
+            ],
+            "value": "true"
+          }
+        },
+        {
+          "propertytype": "cmd-if_flag",
+          "type": "class",
+          "value": {
+            "cmd": "if_flag",
+            "key": "tower_mixed",
+            "then": [
+              {
+                "propertytype": "cmd-show_exclamation",
+                "type": "class",
+                "value": {
+                  "cmd": "show_exclamation",
+                  "target": "Tower1Trainer1"
+                }
+              },
+              {
+                "propertytype": "cmd-walk_to_char",
+                "type": "class",
+                "value": {
+                  "character1": "Tower1Trainer1",
+                  "character2": "player",
+                  "cmd": "walk_to_char"
+                }
+              },
+              {
+                "propertytype": "cmd-face_char",
+                "type": "class",
+                "value": {
+                  "character1": "player",
+                  "character2": "Tower1Trainer1",
+                  "cmd": "face_char"
+                }
+              },
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "I AM NOT ABOUT TO LOSE TODAY"
+                }
+              },
+              {
+                "propertytype": "cmd-start_battle",
+                "type": "class",
+                "value": {
+                  "battle-texture": "cooltrainer_f",
+                  "can_lose": true,
+                  "cmd": "start_battle",
+                  "double": false,
+                  "name": "ALLYSON",
+                  "party_level": true,
+                  "post_defeat_text": "I WAS CONFUSED ABOUT THINGS I THINK",
+                  "team": [
+                    {
+                      "propertytype": "trainer-pokemon",
+                      "type": "class",
+                      "value": {
+                        "item": "lum_berry",
+                        "level": 50,
+                        "move1": "Surf",
+                        "move2": "Psychic",
+                        "move3": "Thunder Wave",
+                        "move4": "Recover",
+                        "species": "starmie"
+                      }
+                    },
+                    {
+                      "propertytype": "trainer-pokemon",
+                      "type": "class",
+                      "value": {
+                        "item": "chesto_berry",
+                        "level": 50,
+                        "move1": "Surf",
+                        "move2": "Ice Beam",
+                        "move3": "Dragon Breath",
+                        "move4": "Rest",
+                        "species": "kingdra"
+                      }
+                    }
+                  ],
+                  "type": "trainer",
+                  "won_fight_text": "YES!! I ADORE MYSELF TODAY"
+                }
+              },
+              {
+                "propertytype": "cmd-if_var",
+                "type": "class",
+                "value": {
+                  "cmd": "if_var",
+                  "else": [
+                    {
+                      "propertytype": "cmd-heal_party",
+                      "type": "class",
+                      "value": {
+                        "cmd": "heal_party",
+                        "style": "instant"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-warp_player",
+                      "type": "class",
+                      "value": {
+                        "anchor": "TrainerTowerLobbyW0",
+                        "cmd": "warp_player",
+                        "map": "KantoTrainerTowerLobby"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "That was too bad.\n\nI think you put in a tremendous\neffort in your battling.\n\nPlease come back and try again!"
+                      }
+                    }
+                  ],
+                  "key": "battle_result",
+                  "then": [
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "YOU'RE TOO STRONG TODAY THAT'S ALL"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-set_flag",
+                      "type": "class",
+                      "value": {
+                        "cmd": "set_flag",
+                        "key": "tower_floor_1",
+                        "value": true
+                      }
+                    }
+                  ],
+                  "value": "won"
+                }
+              }
+            ],
+            "value": "true"
+          }
+        }
+      ],
+      "key": "tower_floor_1",
+      "then": [],
+      "value": "true"
+    }
+  }
+]

@@ -1,0 +1,103 @@
+[
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "else": [
+        {
+          "propertytype": "cmd-yes_no",
+          "type": "class",
+          "value": {
+            "cmd": "yes_no",
+            "no": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "I tell you, it's a lot of fun!"
+                }
+              }
+            ],
+            "text": "Tch-tch-tch!\nI'll teach you a nifty move.\n\nTeach it to a POK{e}MON, and watch\nthe fun unfold!\n\nIt's a move called METRONOME.\nDoes it strike your fancy?",
+            "yes": [
+              {
+                "propertytype": "cmd-yes_no",
+                "type": "class",
+                "value": {
+                  "cmd": "yes_no",
+                  "no": [
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "I tell you, it's a lot of fun!"
+                      }
+                    }
+                  ],
+                  "text": "This move can be learned only\nonce. Is that okay?",
+                  "yes": [
+                    {
+                      "propertytype": "cmd-pokemon_service",
+                      "type": "class",
+                      "value": {
+                        "cmd": "pokemon_service",
+                        "flag": "tutor_metronome",
+                        "move": "metronome",
+                        "service": "move_tutor",
+                        "text": "Okay!\nWhich POK{e}MON should I teach?"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-if_flag",
+                      "type": "class",
+                      "value": {
+                        "cmd": "if_flag",
+                        "else": [
+                          {
+                            "propertytype": "cmd-text",
+                            "type": "class",
+                            "value": {
+                              "cmd": "text",
+                              "text": "I tell you, it's a lot of fun!"
+                            }
+                          }
+                        ],
+                        "key": "tutor_metronome",
+                        "then": [
+                          {
+                            "propertytype": "cmd-text",
+                            "type": "class",
+                            "value": {
+                              "cmd": "text",
+                              "text": "Tch-tch-tch!\nThat's the sound of a METRONOME.\n\nIt tweaks your POK{e}MON's brain into\nusing moves it doesn't even know."
+                            }
+                          }
+                        ],
+                        "value": "true"
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "key": "tutor_metronome",
+      "then": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "Tch-tch-tch!\nThat's the sound of a METRONOME.\n\nIt tweaks your POK{e}MON's brain into\nusing moves it doesn't even know."
+          }
+        }
+      ],
+      "value": "true"
+    }
+  }
+]

@@ -588,35 +588,6 @@
         {
           "height": 32,
           "id": 2,
-          "name": "CeladonCityGameCornerPrizeRoomWarp0",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "warp",
-              "type": "string",
-              "value": "KantoWorld"
-            },
-            {
-              "name": "warp-location",
-              "type": "string",
-              "value": "CeladonCityGameCornerPrizeRoomW0Out"
-            }
-          ],
-          "rotation": 0,
-          "type": "warp",
-          "visible": true,
-          "width": 32,
-          "x": 96,
-          "y": 288
-        },
-        {
-          "height": 32,
-          "id": 3,
           "name": "CeladonCityGameCornerPrizeRoomW1",
           "opacity": 1,
           "properties": [
@@ -636,11 +607,11 @@
           "visible": true,
           "width": 32,
           "x": 128,
-          "y": 224
+          "y": 256
         },
         {
           "height": 32,
-          "id": 4,
+          "id": 3,
           "name": "CeladonCityGameCornerPrizeRoomWarp1",
           "opacity": 1,
           "properties": [
@@ -658,6 +629,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "CeladonCityGameCornerPrizeRoomW1Out"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "mat_down"
             }
           ],
           "rotation": 0,
@@ -669,7 +645,7 @@
         },
         {
           "height": 32,
-          "id": 5,
+          "id": 4,
           "name": "CeladonCityGameCornerPrizeRoomW2",
           "opacity": 1,
           "properties": [
@@ -692,37 +668,65 @@
           "y": 256
         },
         {
-          "height": 32,
-          "id": 6,
-          "name": "CeladonCityGameCornerPrizeRoomWarp2",
+          "height": 64,
+          "id": 5,
+          "name": "CeladonCityGameCornerPrizeRoomCounter1",
           "opacity": 1,
           "properties": [
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
-            },
-            {
-              "name": "warp",
-              "type": "string",
-              "value": "KantoWorld"
-            },
-            {
-              "name": "warp-location",
-              "type": "string",
-              "value": "CeladonCityGameCornerPrizeRoomW2Out"
             }
           ],
           "rotation": 0,
-          "type": "warp",
+          "type": "counter",
           "visible": true,
           "width": 32,
-          "x": 160,
-          "y": 288
+          "x": 0,
+          "y": 32
+        },
+        {
+          "height": 64,
+          "id": 6,
+          "name": "CeladonCityGameCornerPrizeRoomCounter2",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "counter",
+          "visible": true,
+          "width": 32,
+          "x": 256,
+          "y": 32
         },
         {
           "height": 32,
           "id": 7,
+          "name": "CeladonCityGameCornerPrizeRoomCounter3",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "counter",
+          "visible": true,
+          "width": 224,
+          "x": 32,
+          "y": 96
+        },
+        {
+          "height": 32,
+          "id": 8,
           "name": "CeladonCityGameCornerPrizeRoomBaldingMan",
           "opacity": 1,
           "properties": [
@@ -737,7 +741,12 @@
               "value": true
             },
             {
-              "name": "move-radius",
+              "name": "move-radius-x",
+              "type": "int",
+              "value": 1
+            },
+            {
+              "name": "move-radius-y",
               "type": "int",
               "value": 1
             },
@@ -749,7 +758,7 @@
             {
               "name": "overworld-texture",
               "type": "string",
-              "value": "gentleman"
+              "value": "balding_man"
             },
             {
               "name": "text",
@@ -766,7 +775,7 @@
         },
         {
           "height": 32,
-          "id": 8,
+          "id": 9,
           "name": "CeladonCityGameCornerPrizeRoomOldMan2",
           "opacity": 1,
           "properties": [
@@ -783,7 +792,7 @@
             {
               "name": "overworld-texture",
               "type": "string",
-              "value": "old_man"
+              "value": "old_man_2"
             },
             {
               "name": "spin-rate",
@@ -805,7 +814,7 @@
         },
         {
           "height": 32,
-          "id": 9,
+          "id": 10,
           "name": "CeladonCityGameCornerPrizeRoomWorkerM",
           "opacity": 1,
           "properties": [
@@ -822,7 +831,7 @@
             {
               "name": "overworld-texture",
               "type": "string",
-              "value": "engineer"
+              "value": "worker_m"
             },
             {
               "name": "script",
@@ -853,7 +862,7 @@
         },
         {
           "height": 32,
-          "id": 10,
+          "id": 11,
           "name": "CeladonCityGameCornerPrizeRoomWorkerM2",
           "opacity": 1,
           "properties": [
@@ -870,7 +879,7 @@
             {
               "name": "overworld-texture",
               "type": "string",
-              "value": "engineer"
+              "value": "worker_m"
             },
             {
               "name": "script",
@@ -901,7 +910,7 @@
         },
         {
           "height": 32,
-          "id": 11,
+          "id": 12,
           "name": "CeladonCityGameCornerPrizeRoomWorkerM3",
           "opacity": 1,
           "properties": [
@@ -918,7 +927,7 @@
             {
               "name": "overworld-texture",
               "type": "string",
-              "value": "engineer"
+              "value": "worker_m"
             },
             {
               "name": "script",
@@ -946,63 +955,6 @@
           "width": 32,
           "x": 64,
           "y": 64
-        },
-        {
-          "height": 64,
-          "id": 12,
-          "name": "CeladonCityGameCornerPrizeRoomCounter1",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            }
-          ],
-          "rotation": 0,
-          "type": "counter",
-          "visible": true,
-          "width": 32,
-          "x": 0,
-          "y": 32
-        },
-        {
-          "height": 64,
-          "id": 13,
-          "name": "CeladonCityGameCornerPrizeRoomCounter2",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            }
-          ],
-          "rotation": 0,
-          "type": "counter",
-          "visible": true,
-          "width": 32,
-          "x": 256,
-          "y": 32
-        },
-        {
-          "height": 32,
-          "id": 14,
-          "name": "CeladonCityGameCornerPrizeRoomCounter3",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            }
-          ],
-          "rotation": 0,
-          "type": "counter",
-          "visible": true,
-          "width": 224,
-          "x": 32,
-          "y": 96
         }
       ]
     },
@@ -1056,7 +1008,7 @@
   "infinite": false,
   "compressionlevel": -1,
   "nextlayerid": 9,
-  "nextobjectid": 15,
+  "nextobjectid": 13,
   "properties": [
     {
       "name": "frlg-gen",

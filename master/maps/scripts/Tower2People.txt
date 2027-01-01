@@ -1,0 +1,200 @@
+[
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "key": "tower_single",
+      "then": [
+        {
+          "propertytype": "cmd-spawn_npc",
+          "type": "class",
+          "value": {
+            "cmd": "spawn_npc",
+            "facing": "left",
+            "name": "Tower2Trainer1",
+            "script": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "POISON IS A TERRIBLE TORMENT ISN'T IT?"
+                }
+              }
+            ],
+            "texture": "bug_catcher",
+            "x": 15,
+            "y": 13
+          }
+        }
+      ],
+      "value": "true"
+    }
+  },
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "key": "tower_double",
+      "then": [
+        {
+          "propertytype": "cmd-spawn_npc",
+          "type": "class",
+          "value": {
+            "cmd": "spawn_npc",
+            "facing": "down",
+            "name": "Tower2Trainer1",
+            "script": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "ALL I DO IS LOSE…"
+                }
+              }
+            ],
+            "texture": "crush_girl",
+            "x": 10,
+            "y": 10
+          }
+        },
+        {
+          "propertytype": "cmd-spawn_npc",
+          "type": "class",
+          "value": {
+            "cmd": "spawn_npc",
+            "facing": "down",
+            "name": "Tower2Trainer2",
+            "script": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "HAHAHA… WE'RE TOTALLY USELESS…"
+                }
+              }
+            ],
+            "texture": "black_belt",
+            "x": 11,
+            "y": 10
+          }
+        }
+      ],
+      "value": "true"
+    }
+  },
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "key": "tower_knockout",
+      "then": [
+        {
+          "propertytype": "cmd-spawn_npc",
+          "type": "class",
+          "value": {
+            "cmd": "spawn_npc",
+            "facing": "left",
+            "name": "Tower2Trainer1",
+            "script": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "OH, YEAH! THAT'S PRETTY EXCELLENT!"
+                }
+              }
+            ],
+            "texture": "hiker",
+            "x": 15,
+            "y": 13
+          }
+        },
+        {
+          "propertytype": "cmd-spawn_npc",
+          "type": "class",
+          "value": {
+            "cmd": "spawn_npc",
+            "facing": "down",
+            "name": "Tower2Trainer2",
+            "script": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "YOU ANGER ME BUT YOU'RE TOUGH"
+                }
+              }
+            ],
+            "texture": "crush_girl",
+            "x": 10,
+            "y": 10
+          }
+        },
+        {
+          "propertytype": "cmd-spawn_npc",
+          "type": "class",
+          "value": {
+            "cmd": "spawn_npc",
+            "facing": "up",
+            "name": "Tower2Trainer3",
+            "script": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "I HAVE TO TRAIN SOME MORE"
+                }
+              }
+            ],
+            "texture": "black_belt",
+            "x": 10,
+            "y": 16
+          }
+        }
+      ],
+      "value": "true"
+    }
+  },
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "key": "tower_mixed",
+      "then": [
+        {
+          "propertytype": "cmd-spawn_npc",
+          "type": "class",
+          "value": {
+            "cmd": "spawn_npc",
+            "facing": "left",
+            "name": "Tower2Trainer1",
+            "script": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "I WILL MAKE THE KINESIS HALL OF FAME"
+                }
+              }
+            ],
+            "texture": "boy",
+            "x": 15,
+            "y": 13
+          }
+        }
+      ],
+      "value": "true"
+    }
+  }
+]

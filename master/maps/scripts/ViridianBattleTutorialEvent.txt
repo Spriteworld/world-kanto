@@ -46,14 +46,14 @@
                       "inventory": [
                         {
                           "type": "",
-                          "value": null
+                          "value": ""
                         }
                       ],
                       "name": "Old Man",
                       "team": [
                         {
                           "type": "",
-                          "value": null
+                          "value": ""
                         }
                       ]
                     }
@@ -69,6 +69,53 @@
                   ],
                   "tutorial": true,
                   "type": "wild"
+                }
+              },
+              {
+                "propertytype": "cmd-if_flag",
+                "type": "class",
+                "value": {
+                  "cmd": "if_flag",
+                  "else": [
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "There! Now tell me, that was\neducational, was it not?\n\nAnd here, take this, too."
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-give_item",
+                      "type": "class",
+                      "value": {
+                        "cmd": "give_item",
+                        "item": {
+                          "item": "teachy_tv"
+                        }
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-set_flag",
+                      "type": "class",
+                      "value": {
+                        "cmd": "set_flag",
+                        "key": "got_teachy_tv",
+                        "value": true
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "If there's something you don't\nunderstand, watch that.\n\nIt will teach you about the basics\nof being a POK{e}MON TRAINER."
+                      }
+                    }
+                  ],
+                  "key": "got_teachy_tv",
+                  "then": [],
+                  "value": "true"
                 }
               },
               {

@@ -355,8 +355,8 @@
         134,
         134,
         134,
-        666,
-        2960,
+        139,
+        134,
         134,
         134,
         134,
@@ -380,8 +380,8 @@
         2956,
         2957,
         134,
-        671,
-        2961,
+        139,
+        134,
         134,
         134,
         134,
@@ -405,8 +405,8 @@
         2959,
         2954,
         134,
-        2962,
-        2963,
+        139,
+        134,
         134,
         134,
         134,
@@ -2217,8 +2217,8 @@
         0,
         0,
         0,
-        669,
-        670,
+        0,
+        0,
         0,
         0,
         0,
@@ -2395,7 +2395,7 @@
           "visible": true,
           "width": 32,
           "x": 352,
-          "y": 480
+          "y": 512
         },
         {
           "height": 32,
@@ -2417,6 +2417,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "IndigoPlateauPokemonCenterF1W0Out"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "mat_down"
             }
           ],
           "rotation": 0,
@@ -2482,83 +2487,6 @@
         {
           "height": 32,
           "id": 6,
-          "name": "IndigoPlateauPokemonCenterF1W2",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "warp-dir",
-              "type": "string",
-              "value": "right"
-            }
-          ],
-          "rotation": 0,
-          "type": "warpLocation",
-          "visible": true,
-          "width": 32,
-          "x": 64,
-          "y": 448
-        },
-        {
-          "height": 32,
-          "id": 7,
-          "name": "IndigoPlateauPokemonCenterF1Warp2",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            }
-          ],
-          "rotation": 0,
-          "type": "warp",
-          "visible": true,
-          "width": 32,
-          "x": 32,
-          "y": 448
-        },
-        {
-          "height": 32,
-          "id": 8,
-          "name": "IndigoPlateauPokemonCenterF1GymGuy",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "facing-direction",
-              "type": "string",
-              "value": "right"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "fat_man"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "Yo!\nChamp in the making!\n\nAt the POK{e}MON LEAGUE, you will\nface the ELITE FOUR all in a row.\n\nIf you lose, you have to start all\nover again!\n\nThis is it!\nGo for it!"
-            }
-          ],
-          "rotation": 0,
-          "type": "npc",
-          "visible": true,
-          "width": 32,
-          "x": 224,
-          "y": 448
-        },
-        {
-          "height": 32,
-          "id": 9,
           "name": "IndigoPlateauPokemonCenterF1Counter1",
           "opacity": 1,
           "properties": [
@@ -2577,7 +2505,7 @@
         },
         {
           "height": 32,
-          "id": 10,
+          "id": 7,
           "name": "IndigoPlateauPokemonCenterF1Counter2",
           "opacity": 1,
           "properties": [
@@ -2596,7 +2524,7 @@
         },
         {
           "height": 32,
-          "id": 11,
+          "id": 8,
           "name": "IndigoPlateauPokemonCenterF1Counter3",
           "opacity": 1,
           "properties": [
@@ -2615,7 +2543,7 @@
         },
         {
           "height": 32,
-          "id": 12,
+          "id": 9,
           "name": "IndigoPlateauPokemonCenterF1Counter4",
           "opacity": 1,
           "properties": [
@@ -2634,7 +2562,7 @@
         },
         {
           "height": 32,
-          "id": 13,
+          "id": 10,
           "name": "IndigoPlateauPokemonCenterF1Counter5",
           "opacity": 1,
           "properties": [
@@ -2653,7 +2581,7 @@
         },
         {
           "height": 32,
-          "id": 14,
+          "id": 11,
           "name": "IndigoPlateauPokemonCenterF1Counter6",
           "opacity": 1,
           "properties": [
@@ -2672,7 +2600,878 @@
         },
         {
           "height": 32,
+          "id": 12,
+          "name": "IndigoPlateauPokemonCenterF1Guard",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "down"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "cooltrainer_f"
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_flag",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_flag",
+                    "else": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "From here on, you face the\nELITE FOUR one by one.\n\nIf you win, a door opens to the\nnext TRAINER. Good luck!"
+                        }
+                      }
+                    ],
+                    "key": "national_dex",
+                    "then": [
+                      {
+                        "propertytype": "cmd-if_flag",
+                        "type": "class",
+                        "value": {
+                          "cmd": "if_flag",
+                          "else": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "I am so sorry, but you've wasted\nyour time coming here.\n\nLORELEI of the ELITE FOUR is\nabsent, you see.\n\nAs a result, the POK{e}MON LEAGUE is\nclosed for the time being."
+                              }
+                            }
+                          ],
+                          "key": "sevii_linked",
+                          "then": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "From here on, you face the\nELITE FOUR one by one.\n\nIf you win, a door opens to the\nnext TRAINER. Good luck!"
+                              }
+                            }
+                          ],
+                          "value": "true"
+                        }
+                      }
+                    ],
+                    "value": "true"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 160,
+          "y": 96
+        },
+        {
+          "height": 32,
+          "id": 13,
+          "name": "IndigoPlateauPokemonCenterF1GuardAtDoor",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "eq",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "national_dex"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_flag",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_flag",
+                    "else": [
+                      {
+                        "propertytype": "cmd-warp_npc",
+                        "type": "class",
+                        "value": {
+                          "character": "IndigoPlateauPokemonCenterF1Guard",
+                          "cmd": "warp_npc",
+                          "x": 4,
+                          "y": 2
+                        }
+                      }
+                    ],
+                    "key": "sevii_linked",
+                    "then": [],
+                    "value": "true"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "trigger",
+              "type": "string",
+              "value": "map_enter"
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
+          "visible": true,
+          "width": 32,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "height": 32,
+          "id": 14,
+          "name": "IndigoPlateauPokemonCenterF1BlackBelt",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "right"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "eq",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "sevii_linked"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "black_belt"
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-text",
+                  "type": "class",
+                  "value": {
+                    "cmd": "text",
+                    "text": "AGATHA's GHOST-type POK{e}MON are\nhorrifically terrifying in toughness.\n\nI took my FIGHTING-type POK{e}MON\nand raised them to the max.\n\nI went at AGATHA feeling pretty\nconfident, but she whupped us.\n\nThat old lady's also got a really\nshort fuse, too.\n\nIt doesn't take anything to get\nthat scary lady hollering."
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 736,
+          "y": 416
+        },
+        {
+          "height": 32,
           "id": 15,
+          "name": "IndigoPlateauPokemonCenterF1CooltrainerM",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "move",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "move-radius-x",
+              "type": "int",
+              "value": 1
+            },
+            {
+              "name": "move-radius-y",
+              "type": "int",
+              "value": 1
+            },
+            {
+              "name": "move-rate",
+              "type": "int",
+              "value": 1800
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "eq",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "sevii_linked"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "cooltrainer_m"
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-text",
+                  "type": "class",
+                  "value": {
+                    "cmd": "text",
+                    "text": "Maybe becoming an ELITE FOUR\nmember is in the blood.\n\nFrom what I've heard, LANCE has\na cousin who's a GYM LEADER\nsomewhere far away."
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 512,
+          "y": 480
+        },
+        {
+          "height": 32,
+          "id": 16,
+          "name": "IndigoPlateauPokemonCenterF1Journal1",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "eq",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "sevii_linked"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-text",
+                  "type": "class",
+                  "value": {
+                    "cmd": "text",
+                    "text": "POK{e}MON JOURNAL\n\nSpecial Feature:\nELITE FOUR's LANCE!\n\nLANCE's grandfather is thought to\nbe the elder of a famous clan of\ndragon masters."
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
+          "visible": true,
+          "width": 32,
+          "x": 704,
+          "y": 288
+        },
+        {
+          "height": 32,
+          "id": 17,
+          "name": "IndigoPlateauPokemonCenterF1Journal2",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "eq",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "sevii_linked"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-text",
+                  "type": "class",
+                  "value": {
+                    "cmd": "text",
+                    "text": "POK{e}MON JOURNAL\n\nSpecial Feature:\nELITE FOUR's LANCE!\n\nLANCE's grandfather is thought to\nbe the elder of a famous clan of\ndragon masters."
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
+          "visible": true,
+          "width": 32,
+          "x": 736,
+          "y": 288
+        },
+        {
+          "height": 32,
+          "id": 18,
+          "name": "IndigoPlateauPokemonCenterF1NewLeagueRun",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "background",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-set_flag",
+                  "type": "class",
+                  "value": {
+                    "cmd": "set_flag",
+                    "key": "league_champion_beaten",
+                    "value": false
+                  }
+                },
+                {
+                  "propertytype": "cmd-set_flag",
+                  "type": "class",
+                  "value": {
+                    "cmd": "set_flag",
+                    "key": "league_lorelei_entered",
+                    "value": false
+                  }
+                },
+                {
+                  "propertytype": "cmd-set_flag",
+                  "type": "class",
+                  "value": {
+                    "cmd": "set_flag",
+                    "key": "league_bruno_entered",
+                    "value": false
+                  }
+                },
+                {
+                  "propertytype": "cmd-set_flag",
+                  "type": "class",
+                  "value": {
+                    "cmd": "set_flag",
+                    "key": "league_agatha_entered",
+                    "value": false
+                  }
+                },
+                {
+                  "propertytype": "cmd-set_flag",
+                  "type": "class",
+                  "value": {
+                    "cmd": "set_flag",
+                    "key": "league_lance_entered",
+                    "value": false
+                  }
+                },
+                {
+                  "propertytype": "cmd-if_flag",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_flag",
+                    "key": "trainer_defeated_PokemonLeagueLoreleisRoomLorelei",
+                    "then": [
+                      {
+                        "propertytype": "cmd-rearm_trainer",
+                        "type": "class",
+                        "value": {
+                          "cmd": "rearm_trainer",
+                          "trainer": "PokemonLeagueLoreleisRoomLorelei"
+                        }
+                      }
+                    ],
+                    "value": "true"
+                  }
+                },
+                {
+                  "propertytype": "cmd-if_flag",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_flag",
+                    "key": "trainer_defeated_PokemonLeagueBrunosRoomBruno",
+                    "then": [
+                      {
+                        "propertytype": "cmd-rearm_trainer",
+                        "type": "class",
+                        "value": {
+                          "cmd": "rearm_trainer",
+                          "trainer": "PokemonLeagueBrunosRoomBruno"
+                        }
+                      }
+                    ],
+                    "value": "true"
+                  }
+                },
+                {
+                  "propertytype": "cmd-if_flag",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_flag",
+                    "key": "trainer_defeated_PokemonLeagueAgathasRoomAgatha",
+                    "then": [
+                      {
+                        "propertytype": "cmd-rearm_trainer",
+                        "type": "class",
+                        "value": {
+                          "cmd": "rearm_trainer",
+                          "trainer": "PokemonLeagueAgathasRoomAgatha"
+                        }
+                      }
+                    ],
+                    "value": "true"
+                  }
+                },
+                {
+                  "propertytype": "cmd-if_flag",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_flag",
+                    "key": "trainer_defeated_PokemonLeagueLancesRoomLance",
+                    "then": [
+                      {
+                        "propertytype": "cmd-rearm_trainer",
+                        "type": "class",
+                        "value": {
+                          "cmd": "rearm_trainer",
+                          "trainer": "PokemonLeagueLancesRoomLance"
+                        }
+                      }
+                    ],
+                    "value": "true"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "trigger",
+              "type": "string",
+              "value": "map_enter"
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
+          "visible": true,
+          "width": 32,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "height": 32,
+          "id": 19,
+          "name": "IndigoPlateauPokemonCenterF1NurseJoy",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "down"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "nurse_joy"
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 416,
+          "y": 320
+        },
+        {
+          "height": 32,
+          "id": 20,
+          "name": "IndigoPlateauPokemonCenterF1Heal",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-yes_no",
+                  "type": "class",
+                  "value": {
+                    "no": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "text": "We hope to see you again!"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-look-npc",
+                        "type": "class",
+                        "value": {
+                          "direction": "down",
+                          "target": "player"
+                        }
+                      }
+                    ],
+                    "pokecenter": true,
+                    "text": "Hello, and welcome to\nthe POK{e}MON CENTER.\n\nWe restore your tired POK{e}MON\nto full health.\n\nWould you like to rest your\nPOK{e}MON?",
+                    "yes": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "text": "Okay, I'll take your POK{e}MON\nfor a few seconds."
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-heal_party",
+                        "type": "class",
+                        "value": {
+                          "npc": "IndigoPlateauPokemonCenterF1NurseJoy",
+                          "style": "nurse"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-set_heal_location",
+                        "type": "class",
+                        "value": {
+                          "facing": "up",
+                          "x": 13,
+                          "y": 12
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-parallel",
+                        "type": "class",
+                        "value": {
+                          "branches": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "text": "Thank you for waiting.\n\nWe've restored your POK{e}MON\nto full health."
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-bow",
+                              "type": "class",
+                              "value": {
+                                "target": "IndigoPlateauPokemonCenterF1NurseJoy"
+                              }
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "text": "We hope to see you again!"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-look-npc",
+                        "type": "class",
+                        "value": {
+                          "direction": "down",
+                          "target": "player"
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
+          "visible": true,
+          "width": 32,
+          "x": 416,
+          "y": 352
+        },
+        {
+          "height": 32,
+          "id": 21,
+          "name": "IndigoPlateauPokemonCenterF1WhiteOut",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-text",
+                  "type": "class",
+                  "value": {
+                    "text": "First, you should restore your\nPOK{e}MON to full health."
+                  }
+                },
+                {
+                  "propertytype": "cmd-heal_party",
+                  "type": "class",
+                  "value": {
+                    "npc": "IndigoPlateauPokemonCenterF1NurseJoy",
+                    "style": "nurse"
+                  }
+                },
+                {
+                  "propertytype": "cmd-text",
+                  "type": "class",
+                  "value": {
+                    "text": "Your POK{e}MON have been healed\nto perfect health."
+                  }
+                },
+                {
+                  "propertytype": "cmd-text",
+                  "type": "class",
+                  "value": {
+                    "text": "We hope to see you again!"
+                  }
+                },
+                {
+                  "propertytype": "cmd-look-npc",
+                  "type": "class",
+                  "value": {
+                    "direction": "down",
+                    "target": "player"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "trigger",
+              "type": "string",
+              "value": "white_out"
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
+          "visible": true,
+          "width": 32,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "height": 32,
+          "id": 22,
+          "name": "IndigoPlateauPokemonCenterF1Clerk",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "right"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "clerk"
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-open_shop",
+                  "type": "class",
+                  "value": {
+                    "cmd": "open_shop",
+                    "items": "ultra_ball,great_ball,poke_ball,full_restore,max_potion,hyper_potion,super_potion,potion,revive,full_heal,antidote,parlyz_heal,awakening,burn_heal,ice_heal,escape_rope,max_repel,super_repel,repel"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 0,
+          "y": 224
+        },
+        {
+          "height": 32,
+          "id": 23,
+          "name": "IndigoPlateauPokemonCenterF1GymGuy",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "right"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "gym_guy"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Yo!\nChamp in the making!\n\nAt the POK{e}MON LEAGUE, you will\nface the ELITE FOUR all in a row.\n\nIf you lose, you have to start all\nover again!\n\nThis is it!\nGo for it!"
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 224,
+          "y": 448
+        },
+        {
+          "height": 32,
+          "id": 24,
           "name": "IndigoPlateauPokemonCenterF1Read1",
           "opacity": 1,
           "properties": [
@@ -2746,7 +3545,7 @@
   "infinite": false,
   "compressionlevel": -1,
   "nextlayerid": 9,
-  "nextobjectid": 16,
+  "nextobjectid": 25,
   "properties": [
     {
       "name": "frlg-gen",

@@ -2538,35 +2538,6 @@
         {
           "height": 32,
           "id": 2,
-          "name": "PokemonTowerF1Warp0",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "warp",
-              "type": "string",
-              "value": "KantoWorld"
-            },
-            {
-              "name": "warp-location",
-              "type": "string",
-              "value": "PokemonTowerF1W0Out"
-            }
-          ],
-          "rotation": 0,
-          "type": "warp",
-          "visible": true,
-          "width": 32,
-          "x": 320,
-          "y": 608
-        },
-        {
-          "height": 32,
-          "id": 3,
           "name": "PokemonTowerF1W1",
           "opacity": 1,
           "properties": [
@@ -2586,11 +2557,11 @@
           "visible": true,
           "width": 32,
           "x": 352,
-          "y": 544
+          "y": 576
         },
         {
           "height": 32,
-          "id": 4,
+          "id": 3,
           "name": "PokemonTowerF1Warp1",
           "opacity": 1,
           "properties": [
@@ -2608,6 +2579,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "PokemonTowerF1W1Out"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "mat_down"
             }
           ],
           "rotation": 0,
@@ -2619,7 +2595,7 @@
         },
         {
           "height": 32,
-          "id": 5,
+          "id": 4,
           "name": "PokemonTowerF1W2",
           "opacity": 1,
           "properties": [
@@ -2643,36 +2619,7 @@
         },
         {
           "height": 32,
-          "id": 6,
-          "name": "PokemonTowerF1Warp2",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "warp",
-              "type": "string",
-              "value": "KantoWorld"
-            },
-            {
-              "name": "warp-location",
-              "type": "string",
-              "value": "PokemonTowerF1W2Out"
-            }
-          ],
-          "rotation": 0,
-          "type": "warp",
-          "visible": true,
-          "width": 32,
-          "x": 384,
-          "y": 608
-        },
-        {
-          "height": 32,
-          "id": 7,
+          "id": 5,
           "name": "PokemonTowerF1W3",
           "opacity": 1,
           "properties": [
@@ -2696,7 +2643,7 @@
         },
         {
           "height": 32,
-          "id": 8,
+          "id": 6,
           "name": "PokemonTowerF1Warp3",
           "opacity": 1,
           "properties": [
@@ -2730,6 +2677,44 @@
         },
         {
           "height": 32,
+          "id": 7,
+          "name": "PokemonTowerF1Counter1",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "counter",
+          "visible": true,
+          "width": 192,
+          "x": 480,
+          "y": 384
+        },
+        {
+          "height": 128,
+          "id": 8,
+          "name": "PokemonTowerF1Counter2",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "counter",
+          "visible": true,
+          "width": 32,
+          "x": 480,
+          "y": 416
+        },
+        {
+          "height": 32,
           "id": 9,
           "name": "PokemonTowerF1WorkerF",
           "opacity": 1,
@@ -2747,7 +2732,7 @@
             {
               "name": "overworld-texture",
               "type": "string",
-              "value": "psychic_f"
+              "value": "worker_f"
             },
             {
               "name": "text",
@@ -2781,7 +2766,7 @@
             {
               "name": "overworld-texture",
               "type": "string",
-              "value": "psychic_f"
+              "value": "channeler"
             },
             {
               "name": "text",
@@ -2815,7 +2800,7 @@
             {
               "name": "overworld-texture",
               "type": "string",
-              "value": "psychic_f"
+              "value": "woman_2"
             },
             {
               "name": "text",
@@ -2847,7 +2832,12 @@
               "value": true
             },
             {
-              "name": "move-radius",
+              "name": "move-radius-x",
+              "type": "int",
+              "value": 1
+            },
+            {
+              "name": "move-radius-y",
               "type": "int",
               "value": 1
             },
@@ -2859,7 +2849,7 @@
             {
               "name": "overworld-texture",
               "type": "string",
-              "value": "lass"
+              "value": "woman_3"
             },
             {
               "name": "text",
@@ -2891,7 +2881,12 @@
               "value": true
             },
             {
-              "name": "move-radius",
+              "name": "move-radius-x",
+              "type": "int",
+              "value": 2
+            },
+            {
+              "name": "move-radius-y",
               "type": "int",
               "value": 2
             },
@@ -2903,7 +2898,7 @@
             {
               "name": "overworld-texture",
               "type": "string",
-              "value": "gentleman"
+              "value": "balding_man"
             },
             {
               "name": "text",
@@ -2917,44 +2912,6 @@
           "width": 32,
           "x": 256,
           "y": 384
-        },
-        {
-          "height": 32,
-          "id": 14,
-          "name": "PokemonTowerF1Counter1",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            }
-          ],
-          "rotation": 0,
-          "type": "counter",
-          "visible": true,
-          "width": 192,
-          "x": 480,
-          "y": 384
-        },
-        {
-          "height": 128,
-          "id": 15,
-          "name": "PokemonTowerF1Counter2",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            }
-          ],
-          "rotation": 0,
-          "type": "counter",
-          "visible": true,
-          "width": 32,
-          "x": 480,
-          "y": 416
         }
       ]
     },
@@ -3008,7 +2965,7 @@
   "infinite": false,
   "compressionlevel": -1,
   "nextlayerid": 9,
-  "nextobjectid": 16,
+  "nextobjectid": 14,
   "properties": [
     {
       "name": "frlg-gen",

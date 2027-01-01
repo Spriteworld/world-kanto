@@ -1,0 +1,18 @@
+[
+  {
+    "propertytype": "cmd-heal_party",
+    "type": "class",
+    "value": {
+      "cmd": "heal_party",
+      "style": "rest"
+    }
+  },
+  {
+    "propertytype": "cmd-text",
+    "type": "class",
+    "value": {
+      "cmd": "text",
+      "text": "The water is perfectly warm.\nIt feels exquisite…\n\n{player} and the POK{e}MON were\nfully refreshed!"
+    }
+  }
+]

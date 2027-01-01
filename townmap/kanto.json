@@ -3318,7 +3318,7 @@
         139,
         317,
         73,
-        44
+        45
       ],
       "squares": [
         [
@@ -9356,7 +9356,306 @@
       "scene": "KantoSeafoamIslandsF1"
     }
   ],
+  "away": [
+    {
+      "name": "OneIsland",
+      "label": "One Island",
+      "scene": "KantoOneIsland",
+      "cell": [
+        460,
+        11,
+        44,
+        152
+      ]
+    },
+    {
+      "name": "KindleRoad",
+      "label": "Kindle Road",
+      "scene": "KantoKindleRoad",
+      "cell": [
+        504,
+        11,
+        44,
+        152
+      ]
+    },
+    {
+      "name": "TreasureBeach",
+      "label": "Treasure Beach",
+      "scene": "KantoTreasureBeach",
+      "cell": [
+        460,
+        163,
+        88,
+        52
+      ]
+    },
+    {
+      "name": "MtEmber",
+      "label": "Mt Ember",
+      "scene": "KantoMtEmber",
+      "cell": [
+        460,
+        320,
+        97,
+        78
+      ]
+    },
+    {
+      "name": "TwoIsland",
+      "label": "Two Island",
+      "scene": "KantoTwoIsland",
+      "cell": [
+        768,
+        287,
+        88,
+        32
+      ]
+    },
+    {
+      "name": "CapeBrink",
+      "label": "Cape Brink",
+      "scene": "KantoCapeBrink",
+      "cell": [
+        768,
+        235,
+        88,
+        52
+      ]
+    },
+    {
+      "name": "ThreeIsland",
+      "label": "Three Island",
+      "scene": "KantoThreeIsland",
+      "cell": [
+        676,
+        215,
+        68,
+        52
+      ]
+    },
+    {
+      "name": "ThreeIslandPort",
+      "label": "Three Island Port",
+      "scene": "KantoThreeIslandPort",
+      "cell": [
+        656,
+        267,
+        88,
+        32
+      ]
+    },
+    {
+      "name": "BondBridge",
+      "label": "Bond Bridge",
+      "scene": "KantoBondBridge",
+      "cell": [
+        560,
+        215,
+        116,
+        52
+      ]
+    },
+    {
+      "name": "FourIsland",
+      "label": "Four Island",
+      "scene": "KantoFourIsland",
+      "cell": [
+        768,
+        319,
+        88,
+        64
+      ]
+    },
+    {
+      "name": "FiveIsland",
+      "label": "Five Island",
+      "scene": "KantoFiveIsland",
+      "cell": [
+        560,
+        351,
+        92,
+        52
+      ]
+    },
+    {
+      "name": "WaterLabyrinth",
+      "label": "Water Labyrinth",
+      "scene": "KantoWaterLabyrinth",
+      "cell": [
+        560,
+        331,
+        92,
+        20
+      ]
+    },
+    {
+      "name": "FiveIsleMeadow",
+      "label": "Five Isle Meadow",
+      "scene": "KantoFiveIsleMeadow",
+      "cell": [
+        652,
+        331,
+        24,
+        112
+      ]
+    },
+    {
+      "name": "MemorialPillar",
+      "label": "Memorial Pillar",
+      "scene": "KantoMemorialPillar",
+      "cell": [
+        676,
+        331,
+        44,
+        112
+      ]
+    },
+    {
+      "name": "ResortGorgeous",
+      "label": "Resort Gorgeous",
+      "scene": "KantoResortGorgeous",
+      "cell": [
+        560,
+        299,
+        160,
+        32
+      ]
+    },
+    {
+      "name": "SixIsland",
+      "label": "Six Island",
+      "scene": "KantoSixIsland",
+      "cell": [
+        792,
+        143,
+        68,
+        30
+      ]
+    },
+    {
+      "name": "WaterPath",
+      "label": "Water Path",
+      "scene": "KantoWaterPath",
+      "cell": [
+        860,
+        91,
+        44,
+        144
+      ]
+    },
+    {
+      "name": "GreenPath",
+      "label": "Green Path",
+      "scene": "KantoGreenPath",
+      "cell": [
+        768,
+        103,
+        92,
+        40
+      ]
+    },
+    {
+      "name": "RuinValley",
+      "label": "Ruin Valley",
+      "scene": "KantoRuinValley",
+      "cell": [
+        792,
+        173,
+        68,
+        62
+      ]
+    },
+    {
+      "name": "OutcastIsland",
+      "label": "Outcast Island",
+      "scene": "KantoOutcastIsland",
+      "cell": [
+        768,
+        11,
+        92,
+        92
+      ]
+    },
+    {
+      "name": "SevenIsland",
+      "label": "Seven Island",
+      "scene": "KantoSevenIsland",
+      "cell": [
+        560,
+        63,
+        160,
+        20
+      ]
+    },
+    {
+      "name": "TrainerTower",
+      "label": "Trainer Tower",
+      "scene": "KantoTrainerTower",
+      "cell": [
+        560,
+        11,
+        160,
+        52
+      ]
+    },
+    {
+      "name": "CanyonEntrance",
+      "label": "Canyon Entrance",
+      "scene": "KantoCanyonEntrance",
+      "cell": [
+        584,
+        83,
+        68,
+        100
+      ]
+    },
+    {
+      "name": "SevaultCanyon",
+      "label": "Sevault Canyon",
+      "scene": "KantoSevaultCanyon",
+      "cell": [
+        652,
+        83,
+        116,
+        100
+      ]
+    },
+    {
+      "name": "TanobyRuins",
+      "label": "Tanoby Ruins",
+      "scene": "KantoTanobyRuins",
+      "cell": [
+        584,
+        183,
+        184,
+        32
+      ]
+    },
+    {
+      "name": "NavelRock",
+      "label": "Navel Rock",
+      "scene": "KantoNavelRock",
+      "cell": [
+        838,
+        383,
+        60,
+        47
+      ]
+    },
+    {
+      "name": "BirthIsland",
+      "label": "Birth Island",
+      "scene": "KantoBirthIsland",
+      "cell": [
+        768,
+        383,
+        70,
+        54
+      ]
+    }
+  ],
   "image": "kanto.png",
   "source": "kanto.json",
-  "sourceHash": "dc943df4eb042dd39adf8295c838783107cc59e1d1113207d53587de27c99c17"
+  "sourceHash": "f45e0a7527422dc6d31c02adfff69c70555a9e6e5577217f25e5afc7901b3f9c"
 }

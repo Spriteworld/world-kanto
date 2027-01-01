@@ -1073,35 +1073,6 @@
         {
           "height": 32,
           "id": 2,
-          "name": "CeladonCityHotelWarp0",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "warp",
-              "type": "string",
-              "value": "KantoWorld"
-            },
-            {
-              "name": "warp-location",
-              "type": "string",
-              "value": "CeladonCityHotelW0Out"
-            }
-          ],
-          "rotation": 0,
-          "type": "warp",
-          "visible": true,
-          "width": 32,
-          "x": 96,
-          "y": 320
-        },
-        {
-          "height": 32,
-          "id": 3,
           "name": "CeladonCityHotelW1",
           "opacity": 1,
           "properties": [
@@ -1121,11 +1092,11 @@
           "visible": true,
           "width": 32,
           "x": 128,
-          "y": 256
+          "y": 288
         },
         {
           "height": 32,
-          "id": 4,
+          "id": 3,
           "name": "CeladonCityHotelWarp1",
           "opacity": 1,
           "properties": [
@@ -1143,6 +1114,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "CeladonCityHotelW1Out"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "mat_down"
             }
           ],
           "rotation": 0,
@@ -1154,7 +1130,7 @@
         },
         {
           "height": 32,
-          "id": 5,
+          "id": 4,
           "name": "CeladonCityHotelW2",
           "opacity": 1,
           "properties": [
@@ -1178,36 +1154,26 @@
         },
         {
           "height": 32,
-          "id": 6,
-          "name": "CeladonCityHotelWarp2",
+          "id": 5,
+          "name": "CeladonCityHotelCounter1",
           "opacity": 1,
           "properties": [
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
-            },
-            {
-              "name": "warp",
-              "type": "string",
-              "value": "KantoWorld"
-            },
-            {
-              "name": "warp-location",
-              "type": "string",
-              "value": "CeladonCityHotelW2Out"
             }
           ],
           "rotation": 0,
-          "type": "warp",
+          "type": "counter",
           "visible": true,
-          "width": 32,
-          "x": 160,
-          "y": 320
+          "width": 256,
+          "x": 0,
+          "y": 160
         },
         {
           "height": 32,
-          "id": 7,
+          "id": 6,
           "name": "CeladonCityHotelOldWoman",
           "opacity": 1,
           "properties": [
@@ -1224,7 +1190,7 @@
             {
               "name": "overworld-texture",
               "type": "string",
-              "value": "psychic_f"
+              "value": "old_woman"
             },
             {
               "name": "text",
@@ -1241,7 +1207,7 @@
         },
         {
           "height": 32,
-          "id": 8,
+          "id": 7,
           "name": "CeladonCityHotelBeauty",
           "opacity": 1,
           "properties": [
@@ -1258,7 +1224,7 @@
             {
               "name": "overworld-texture",
               "type": "string",
-              "value": "psychic_f"
+              "value": "beauty"
             },
             {
               "name": "spin-rate",
@@ -1280,7 +1246,7 @@
         },
         {
           "height": 32,
-          "id": 9,
+          "id": 8,
           "name": "CeladonCityHotelMan",
           "opacity": 1,
           "properties": [
@@ -1295,9 +1261,14 @@
               "value": true
             },
             {
-              "name": "move-radius",
+              "name": "move-radius-x",
               "type": "int",
               "value": 1
+            },
+            {
+              "name": "move-radius-y",
+              "type": "int",
+              "value": 0
             },
             {
               "name": "move-rate",
@@ -1307,7 +1278,7 @@
             {
               "name": "overworld-texture",
               "type": "string",
-              "value": "gentleman"
+              "value": "man"
             },
             {
               "name": "text",
@@ -1324,7 +1295,7 @@
         },
         {
           "height": 32,
-          "id": 10,
+          "id": 9,
           "name": "CeladonCityHotelLittleBoy",
           "opacity": 1,
           "properties": [
@@ -1341,7 +1312,7 @@
             {
               "name": "overworld-texture",
               "type": "string",
-              "value": "youngster"
+              "value": "little_boy"
             },
             {
               "name": "text",
@@ -1355,25 +1326,6 @@
           "width": 32,
           "x": 64,
           "y": 192
-        },
-        {
-          "height": 32,
-          "id": 11,
-          "name": "CeladonCityHotelCounter1",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            }
-          ],
-          "rotation": 0,
-          "type": "counter",
-          "visible": true,
-          "width": 256,
-          "x": 0,
-          "y": 160
         }
       ]
     },
@@ -1427,7 +1379,7 @@
   "infinite": false,
   "compressionlevel": -1,
   "nextlayerid": 9,
-  "nextobjectid": 12,
+  "nextobjectid": 10,
   "properties": [
     {
       "name": "frlg-gen",

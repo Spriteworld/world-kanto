@@ -1,0 +1,28 @@
+[
+  {
+    "propertytype": "cmd-give_item",
+    "type": "class",
+    "value": {
+      "cmd": "give_item",
+      "item": "ruby",
+      "qty": 1
+    }
+  },
+  {
+    "propertytype": "cmd-set_flag",
+    "type": "class",
+    "value": {
+      "cmd": "set_flag",
+      "key": "recovered_ruby",
+      "value": true
+    }
+  },
+  {
+    "propertytype": "cmd-remove_npc",
+    "type": "class",
+    "value": {
+      "cmd": "remove_npc",
+      "name": "RubyPathRuby"
+    }
+  }
+]

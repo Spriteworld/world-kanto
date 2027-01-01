@@ -1,0 +1,49 @@
+[
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "else": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "Hey, there! How's it going?\nDid you hear? I've struck gold!\n\nYou remembered that I was\nprospecting, didn't you?\n\nYou can't begin to imagine just\nhow happy I am.\n\nSo, I'll show you!\nThis is for you!"
+          }
+        },
+        {
+          "propertytype": "cmd-give_item",
+          "type": "class",
+          "value": {
+            "cmd": "give_item",
+            "item": "nugget",
+            "qty": 1
+          }
+        },
+        {
+          "propertytype": "cmd-set_flag",
+          "type": "class",
+          "value": {
+            "cmd": "set_flag",
+            "key": "dunsparce_nugget",
+            "value": true
+          }
+        }
+      ],
+      "key": "dunsparce_nugget",
+      "then": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "That's a NUGGET!\n\nI can't give you any nuggets of\nwisdom, so that'll have to do!"
+          }
+        }
+      ],
+      "value": "true"
+    }
+  }
+]

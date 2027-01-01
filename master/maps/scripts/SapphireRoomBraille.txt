@@ -1,0 +1,10 @@
+[
+  {
+    "propertytype": "cmd-braille",
+    "type": "class",
+    "value": {
+      "cmd": "braille",
+      "text": "LET THE TWO\nGLITTERING\nSTONES\nONE IN RED\nONE IN BLUE\nCONNECT THE\nPAST.\nTWO FRIENDS\nSHARING\nPOWER OPEN\nA WINDOW TO\nA NEW WORLD\nTHAT GLOWS.\nTHE NEXT\nWORLD WAITS\nFOR YOU."
+    }
+  }
+]

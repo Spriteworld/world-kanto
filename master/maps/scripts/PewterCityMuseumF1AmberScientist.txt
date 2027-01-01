@@ -1,0 +1,64 @@
+[
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "else": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "Ssh! Listen, I need to share a\nsecret with someone.\n\nI think that this chunk of AMBER\ncontains POK{e}MON DNA!\n\nIt would be a shattering scientific\nbreakthrough if POK{e}MON could be\nresurrected from it.\n\nBut, my colleagues just ignore\nwhat I have to say.\n\nSo, I have a favor to ask!\n\nI want you to get this examined at\na POK{e}MON LAB somewhere."
+          }
+        },
+        {
+          "propertytype": "cmd-set_flag",
+          "type": "class",
+          "value": {
+            "cmd": "set_flag",
+            "key": "got_old_amber",
+            "value": true
+          }
+        },
+        {
+          "propertytype": "cmd-remove_npc",
+          "type": "class",
+          "value": {
+            "cmd": "remove_npc",
+            "name": "PewterCityMuseumF1OldAmber"
+          }
+        },
+        {
+          "propertytype": "cmd-give_item",
+          "type": "class",
+          "value": {
+            "cmd": "give_item",
+            "item": "old_amber"
+          }
+        },
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "Ssh!\nGet the OLD AMBER checked!"
+          }
+        }
+      ],
+      "key": "got_old_amber",
+      "then": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "Ssh!\nGet the OLD AMBER checked!"
+          }
+        }
+      ],
+      "value": "true"
+    }
+  }
+]

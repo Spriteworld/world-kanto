@@ -1,0 +1,10 @@
+[
+  {
+    "propertytype": "cmd-text",
+    "type": "class",
+    "value": {
+      "cmd": "text",
+      "text": "There is a beautiful piece of\nAMBER in a clear gold color."
+    }
+  }
+]

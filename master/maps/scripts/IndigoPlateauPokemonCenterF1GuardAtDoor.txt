@@ -1,0 +1,24 @@
+[
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "else": [
+        {
+          "propertytype": "cmd-warp_npc",
+          "type": "class",
+          "value": {
+            "character": "IndigoPlateauPokemonCenterF1Guard",
+            "cmd": "warp_npc",
+            "x": 4,
+            "y": 2
+          }
+        }
+      ],
+      "key": "sevii_linked",
+      "then": [],
+      "value": "true"
+    }
+  }
+]

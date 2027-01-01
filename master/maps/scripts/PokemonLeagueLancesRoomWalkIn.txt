@@ -1,0 +1,72 @@
+[
+  {
+    "propertytype": "cmd-if_npc_at",
+    "type": "class",
+    "value": {
+      "anchor": "PokemonLeagueLancesRoomW0",
+      "cmd": "if_npc_at",
+      "name": "player",
+      "then": [
+        {
+          "propertytype": "cmd-move_player",
+          "type": "class",
+          "value": {
+            "cmd": "move_player",
+            "path": [
+              "up",
+              "left",
+              "left",
+              "left",
+              "left",
+              "left",
+              "left",
+              "down",
+              "down",
+              "down",
+              "down",
+              "down",
+              "down",
+              "down",
+              "left",
+              "left",
+              "left",
+              "left",
+              "left",
+              "left",
+              "left",
+              "left",
+              "left",
+              "left",
+              "left",
+              "up",
+              "up",
+              "up",
+              "up",
+              "up",
+              "up",
+              "up",
+              "up"
+            ]
+          }
+        },
+        {
+          "propertytype": "cmd-play_sound",
+          "type": "class",
+          "value": {
+            "cmd": "play_sound",
+            "key": "unlock"
+          }
+        },
+        {
+          "propertytype": "cmd-set_flag",
+          "type": "class",
+          "value": {
+            "cmd": "set_flag",
+            "key": "league_lance_entered",
+            "value": true
+          }
+        }
+      ]
+    }
+  }
+]

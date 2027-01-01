@@ -588,35 +588,6 @@
         {
           "height": 32,
           "id": 2,
-          "name": "CeruleanCityHouse2Warp0",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "warp",
-              "type": "string",
-              "value": "KantoWorld"
-            },
-            {
-              "name": "warp-location",
-              "type": "string",
-              "value": "CeruleanCityHouse2W0Out"
-            }
-          ],
-          "rotation": 0,
-          "type": "warp",
-          "visible": true,
-          "width": 32,
-          "x": 64,
-          "y": 224
-        },
-        {
-          "height": 32,
-          "id": 3,
           "name": "CeruleanCityHouse2W1",
           "opacity": 1,
           "properties": [
@@ -636,11 +607,11 @@
           "visible": true,
           "width": 32,
           "x": 96,
-          "y": 192
+          "y": 224
         },
         {
           "height": 32,
-          "id": 4,
+          "id": 3,
           "name": "CeruleanCityHouse2Warp1",
           "opacity": 1,
           "properties": [
@@ -658,6 +629,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "CeruleanCityHouse2W1Out"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "mat_down"
             }
           ],
           "rotation": 0,
@@ -669,7 +645,7 @@
         },
         {
           "height": 32,
-          "id": 5,
+          "id": 4,
           "name": "CeruleanCityHouse2W2",
           "opacity": 1,
           "properties": [
@@ -693,36 +669,7 @@
         },
         {
           "height": 32,
-          "id": 6,
-          "name": "CeruleanCityHouse2Warp2",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "warp",
-              "type": "string",
-              "value": "KantoWorld"
-            },
-            {
-              "name": "warp-location",
-              "type": "string",
-              "value": "CeruleanCityHouse2W2Out"
-            }
-          ],
-          "rotation": 0,
-          "type": "warp",
-          "visible": true,
-          "width": 32,
-          "x": 128,
-          "y": 224
-        },
-        {
-          "height": 32,
-          "id": 7,
+          "id": 5,
           "name": "CeruleanCityHouse2W3",
           "opacity": 1,
           "properties": [
@@ -746,7 +693,7 @@
         },
         {
           "height": 32,
-          "id": 8,
+          "id": 6,
           "name": "CeruleanCityHouse2Warp3",
           "opacity": 1,
           "properties": [
@@ -775,7 +722,7 @@
         },
         {
           "height": 32,
-          "id": 9,
+          "id": 7,
           "name": "CeruleanCityHouse2Hiker",
           "opacity": 1,
           "properties": [
@@ -795,9 +742,81 @@
               "value": "hiker"
             },
             {
-              "name": "text",
-              "type": "string",
-              "value": "Those miserable ROCKETS!\n\nLook what they've done to my\nhouse!\n\nThey stole a TM for teaching\nPOK{e}MON how to DIG holes!\n\nI was going to use it on a\nMANKEY or a SANDSHREW\u2026\n\nThat cost me a bundle, it did!"
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_flag",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_flag",
+                    "else": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "Those miserable ROCKETS!\n\nLook what they've done to my\nhouse!\n\nThey stole a TM for teaching\nPOK{e}MON how to DIG holes!\n\nI was going to use it on a\nMANKEY or a SANDSHREW\u2026\n\nThat cost me a bundle, it did!"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-quest_start",
+                        "type": "class",
+                        "value": {
+                          "cmd": "quest_start",
+                          "quest": "stolen_tm"
+                        }
+                      }
+                    ],
+                    "key": "got_tm28_from_rocket",
+                    "then": [
+                      {
+                        "propertytype": "cmd-if_flag",
+                        "type": "class",
+                        "value": {
+                          "cmd": "if_flag",
+                          "else": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "Oh! You got my TM28 back from that\nROCKET?\n\nThat's kind of you, but you keep it!\nYou've earned it."
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-set_flag",
+                              "type": "class",
+                              "value": {
+                                "cmd": "set_flag",
+                                "key": "told_to_keep_tm28",
+                                "value": true
+                              }
+                            }
+                          ],
+                          "key": "told_to_keep_tm28",
+                          "then": [],
+                          "value": "true"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "I figure what's lost is lost.\n\nI decided to teach DIGLETT how to\nDIG without a TM."
+                        }
+                      }
+                    ],
+                    "value": "true"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -809,7 +828,7 @@
         },
         {
           "height": 32,
-          "id": 10,
+          "id": 8,
           "name": "CeruleanCityHouse2Lass",
           "opacity": 1,
           "properties": [
@@ -824,7 +843,12 @@
               "value": true
             },
             {
-              "name": "move-radius",
+              "name": "move-radius-x",
+              "type": "int",
+              "value": 1
+            },
+            {
+              "name": "move-radius-y",
               "type": "int",
               "value": 1
             },
@@ -853,7 +877,7 @@
         },
         {
           "height": 32,
-          "id": 11,
+          "id": 9,
           "name": "CeruleanCityHouse2Read1",
           "opacity": 1,
           "properties": [
@@ -877,7 +901,7 @@
         },
         {
           "height": 32,
-          "id": 12,
+          "id": 10,
           "name": "CeruleanCityHouse2Read2",
           "opacity": 1,
           "properties": [
@@ -951,7 +975,7 @@
   "infinite": false,
   "compressionlevel": -1,
   "nextlayerid": 9,
-  "nextobjectid": 13,
+  "nextobjectid": 11,
   "properties": [
     {
       "name": "frlg-gen",

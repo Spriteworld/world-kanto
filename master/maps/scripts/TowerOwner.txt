@@ -1,0 +1,465 @@
+[
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "key": "tower_floor_8",
+      "then": [
+        {
+          "propertytype": "cmd-if_flag",
+          "type": "class",
+          "value": {
+            "cmd": "if_flag",
+            "else": [
+              {
+                "propertytype": "cmd-count_read",
+                "type": "class",
+                "value": {
+                  "cmd": "count_read",
+                  "key": "tower_clock",
+                  "max": 3599.99,
+                  "of": "seconds",
+                  "to": "tower_time"
+                }
+              },
+              {
+                "propertytype": "cmd-set_flag",
+                "type": "class",
+                "value": {
+                  "cmd": "set_flag",
+                  "key": "tower_timed",
+                  "value": true
+                }
+              },
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "Hello…\n\nI am the owner of this TOWER…\n\nHow the sky soars above this\nrooftop…\n\nThe caress of the winds up here…\n\nIt's all so perfect…\n\nThe way you battled…\nIt, too, was perfection…"
+                }
+              },
+              {
+                "propertytype": "cmd-if_flag",
+                "type": "class",
+                "value": {
+                  "cmd": "if_flag",
+                  "key": "tower_single",
+                  "then": [
+                    {
+                      "propertytype": "cmd-if_flag",
+                      "type": "class",
+                      "value": {
+                        "cmd": "if_flag",
+                        "else": [
+                          {
+                            "propertytype": "cmd-text",
+                            "type": "class",
+                            "value": {
+                              "cmd": "text",
+                              "text": "This is for you…"
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-give_item",
+                            "type": "class",
+                            "value": {
+                              "cmd": "give_item",
+                              "item": "up_grade",
+                              "qty": 1
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-set_flag",
+                            "type": "class",
+                            "value": {
+                              "cmd": "set_flag",
+                              "key": "tower_prize_single",
+                              "value": true
+                            }
+                          }
+                        ],
+                        "key": "tower_prize_single",
+                        "then": [],
+                        "value": "true"
+                      }
+                    }
+                  ],
+                  "value": "true"
+                }
+              },
+              {
+                "propertytype": "cmd-if_flag",
+                "type": "class",
+                "value": {
+                  "cmd": "if_flag",
+                  "key": "tower_double",
+                  "then": [
+                    {
+                      "propertytype": "cmd-if_flag",
+                      "type": "class",
+                      "value": {
+                        "cmd": "if_flag",
+                        "else": [
+                          {
+                            "propertytype": "cmd-text",
+                            "type": "class",
+                            "value": {
+                              "cmd": "text",
+                              "text": "This is for you…"
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-give_item",
+                            "type": "class",
+                            "value": {
+                              "cmd": "give_item",
+                              "item": "dragon_scale",
+                              "qty": 1
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-set_flag",
+                            "type": "class",
+                            "value": {
+                              "cmd": "set_flag",
+                              "key": "tower_prize_double",
+                              "value": true
+                            }
+                          }
+                        ],
+                        "key": "tower_prize_double",
+                        "then": [],
+                        "value": "true"
+                      }
+                    }
+                  ],
+                  "value": "true"
+                }
+              },
+              {
+                "propertytype": "cmd-if_flag",
+                "type": "class",
+                "value": {
+                  "cmd": "if_flag",
+                  "key": "tower_knockout",
+                  "then": [
+                    {
+                      "propertytype": "cmd-if_flag",
+                      "type": "class",
+                      "value": {
+                        "cmd": "if_flag",
+                        "else": [
+                          {
+                            "propertytype": "cmd-text",
+                            "type": "class",
+                            "value": {
+                              "cmd": "text",
+                              "text": "This is for you…"
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-give_item",
+                            "type": "class",
+                            "value": {
+                              "cmd": "give_item",
+                              "item": "metal_coat",
+                              "qty": 1
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-set_flag",
+                            "type": "class",
+                            "value": {
+                              "cmd": "set_flag",
+                              "key": "tower_prize_knockout",
+                              "value": true
+                            }
+                          }
+                        ],
+                        "key": "tower_prize_knockout",
+                        "then": [],
+                        "value": "true"
+                      }
+                    }
+                  ],
+                  "value": "true"
+                }
+              },
+              {
+                "propertytype": "cmd-if_flag",
+                "type": "class",
+                "value": {
+                  "cmd": "if_flag",
+                  "key": "tower_mixed",
+                  "then": [
+                    {
+                      "propertytype": "cmd-if_flag",
+                      "type": "class",
+                      "value": {
+                        "cmd": "if_flag",
+                        "else": [
+                          {
+                            "propertytype": "cmd-text",
+                            "type": "class",
+                            "value": {
+                              "cmd": "text",
+                              "text": "This is for you…"
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-give_item",
+                            "type": "class",
+                            "value": {
+                              "cmd": "give_item",
+                              "item": "kings_rock",
+                              "qty": 1
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-set_flag",
+                            "type": "class",
+                            "value": {
+                              "cmd": "set_flag",
+                              "key": "tower_prize_mixed",
+                              "value": true
+                            }
+                          }
+                        ],
+                        "key": "tower_prize_mixed",
+                        "then": [],
+                        "value": "true"
+                      }
+                    }
+                  ],
+                  "value": "true"
+                }
+              },
+              {
+                "propertytype": "cmd-if_flag",
+                "type": "class",
+                "value": {
+                  "cmd": "if_flag",
+                  "key": "tower_single",
+                  "then": [
+                    {
+                      "propertytype": "cmd-if_var",
+                      "type": "class",
+                      "value": {
+                        "cmd": "if_var",
+                        "comparison": "lt",
+                        "else": [
+                          {
+                            "propertytype": "cmd-text",
+                            "type": "class",
+                            "value": {
+                              "cmd": "text",
+                              "text": "You seem to have taken your sweet\ntime getting here…"
+                            }
+                          }
+                        ],
+                        "key": "tower_time",
+                        "scope": "game",
+                        "then": [
+                          {
+                            "propertytype": "cmd-text",
+                            "type": "class",
+                            "value": {
+                              "cmd": "text",
+                              "text": "Oh!\nStupendous!\n\nIt's marvelous how you've come up\nhere so quickly.\n\nThe fact is, you've done it in\nrecord time…\n\nI'll have your record posted at\nthe reception counter."
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-set_var",
+                            "type": "class",
+                            "value": {
+                              "cmd": "set_var",
+                              "key": "tower_record_single",
+                              "scope": "game",
+                              "value_var": "tower_time"
+                            }
+                          }
+                        ],
+                        "value_var": "tower_record_single"
+                      }
+                    }
+                  ],
+                  "value": "true"
+                }
+              },
+              {
+                "propertytype": "cmd-if_flag",
+                "type": "class",
+                "value": {
+                  "cmd": "if_flag",
+                  "key": "tower_double",
+                  "then": [
+                    {
+                      "propertytype": "cmd-if_var",
+                      "type": "class",
+                      "value": {
+                        "cmd": "if_var",
+                        "comparison": "lt",
+                        "else": [
+                          {
+                            "propertytype": "cmd-text",
+                            "type": "class",
+                            "value": {
+                              "cmd": "text",
+                              "text": "You seem to have taken your sweet\ntime getting here…"
+                            }
+                          }
+                        ],
+                        "key": "tower_time",
+                        "scope": "game",
+                        "then": [
+                          {
+                            "propertytype": "cmd-text",
+                            "type": "class",
+                            "value": {
+                              "cmd": "text",
+                              "text": "Oh!\nStupendous!\n\nIt's marvelous how you've come up\nhere so quickly.\n\nThe fact is, you've done it in\nrecord time…\n\nI'll have your record posted at\nthe reception counter."
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-set_var",
+                            "type": "class",
+                            "value": {
+                              "cmd": "set_var",
+                              "key": "tower_record_double",
+                              "scope": "game",
+                              "value_var": "tower_time"
+                            }
+                          }
+                        ],
+                        "value_var": "tower_record_double"
+                      }
+                    }
+                  ],
+                  "value": "true"
+                }
+              },
+              {
+                "propertytype": "cmd-if_flag",
+                "type": "class",
+                "value": {
+                  "cmd": "if_flag",
+                  "key": "tower_knockout",
+                  "then": [
+                    {
+                      "propertytype": "cmd-if_var",
+                      "type": "class",
+                      "value": {
+                        "cmd": "if_var",
+                        "comparison": "lt",
+                        "else": [
+                          {
+                            "propertytype": "cmd-text",
+                            "type": "class",
+                            "value": {
+                              "cmd": "text",
+                              "text": "You seem to have taken your sweet\ntime getting here…"
+                            }
+                          }
+                        ],
+                        "key": "tower_time",
+                        "scope": "game",
+                        "then": [
+                          {
+                            "propertytype": "cmd-text",
+                            "type": "class",
+                            "value": {
+                              "cmd": "text",
+                              "text": "Oh!\nStupendous!\n\nIt's marvelous how you've come up\nhere so quickly.\n\nThe fact is, you've done it in\nrecord time…\n\nI'll have your record posted at\nthe reception counter."
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-set_var",
+                            "type": "class",
+                            "value": {
+                              "cmd": "set_var",
+                              "key": "tower_record_knockout",
+                              "scope": "game",
+                              "value_var": "tower_time"
+                            }
+                          }
+                        ],
+                        "value_var": "tower_record_knockout"
+                      }
+                    }
+                  ],
+                  "value": "true"
+                }
+              },
+              {
+                "propertytype": "cmd-if_flag",
+                "type": "class",
+                "value": {
+                  "cmd": "if_flag",
+                  "key": "tower_mixed",
+                  "then": [
+                    {
+                      "propertytype": "cmd-if_var",
+                      "type": "class",
+                      "value": {
+                        "cmd": "if_var",
+                        "comparison": "lt",
+                        "else": [
+                          {
+                            "propertytype": "cmd-text",
+                            "type": "class",
+                            "value": {
+                              "cmd": "text",
+                              "text": "You seem to have taken your sweet\ntime getting here…"
+                            }
+                          }
+                        ],
+                        "key": "tower_time",
+                        "scope": "game",
+                        "then": [
+                          {
+                            "propertytype": "cmd-text",
+                            "type": "class",
+                            "value": {
+                              "cmd": "text",
+                              "text": "Oh!\nStupendous!\n\nIt's marvelous how you've come up\nhere so quickly.\n\nThe fact is, you've done it in\nrecord time…\n\nI'll have your record posted at\nthe reception counter."
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-set_var",
+                            "type": "class",
+                            "value": {
+                              "cmd": "set_var",
+                              "key": "tower_record_mixed",
+                              "scope": "game",
+                              "value_var": "tower_time"
+                            }
+                          }
+                        ],
+                        "value_var": "tower_record_mixed"
+                      }
+                    }
+                  ],
+                  "value": "true"
+                }
+              }
+            ],
+            "key": "tower_timed",
+            "then": [],
+            "value": "true"
+          }
+        }
+      ],
+      "value": "true"
+    }
+  },
+  {
+    "propertytype": "cmd-text",
+    "type": "class",
+    "value": {
+      "cmd": "text",
+      "text": "What I would like to see is a\nbetter time out of you…\n\nI'm counting on you.\n\nUntil then, farewell…"
+    }
+  }
+]

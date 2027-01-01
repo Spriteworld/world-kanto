@@ -1163,15 +1163,15 @@
             {
               "name": "warp-dir",
               "type": "string",
-              "value": "down"
+              "value": "right"
             }
           ],
           "rotation": 0,
           "type": "warpLocation",
           "visible": true,
           "width": 32,
-          "x": 96,
-          "y": 96
+          "x": 128,
+          "y": 64
         },
         {
           "height": 32,
@@ -1221,15 +1221,15 @@
             {
               "name": "warp-dir",
               "type": "string",
-              "value": "down"
+              "value": "left"
             }
           ],
           "rotation": 0,
           "type": "warpLocation",
           "visible": true,
           "width": 32,
-          "x": 288,
-          "y": 96
+          "x": 256,
+          "y": 64
         },
         {
           "height": 32,
@@ -1268,6 +1268,44 @@
         {
           "height": 32,
           "id": 7,
+          "name": "CeladonCityDepartmentStoreF4Counter1",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "counter",
+          "visible": true,
+          "width": 256,
+          "x": 0,
+          "y": 384
+        },
+        {
+          "height": 32,
+          "id": 8,
+          "name": "CeladonCityDepartmentStoreF4Counter2",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "counter",
+          "visible": true,
+          "width": 32,
+          "x": 224,
+          "y": 416
+        },
+        {
+          "height": 32,
+          "id": 9,
           "name": "CeladonCityDepartmentStoreF4Man",
           "opacity": 1,
           "properties": [
@@ -1284,7 +1322,7 @@
             {
               "name": "overworld-texture",
               "type": "string",
-              "value": "gentleman"
+              "value": "man"
             },
             {
               "name": "text",
@@ -1301,7 +1339,7 @@
         },
         {
           "height": 32,
-          "id": 8,
+          "id": 10,
           "name": "CeladonCityDepartmentStoreF4Youngster",
           "opacity": 1,
           "properties": [
@@ -1316,7 +1354,12 @@
               "value": true
             },
             {
-              "name": "move-radius",
+              "name": "move-radius-x",
+              "type": "int",
+              "value": 1
+            },
+            {
+              "name": "move-radius-y",
               "type": "int",
               "value": 1
             },
@@ -1345,7 +1388,7 @@
         },
         {
           "height": 32,
-          "id": 9,
+          "id": 11,
           "name": "CeladonCityDepartmentStoreF4Sign",
           "opacity": 1,
           "properties": [
@@ -1374,40 +1417,50 @@
         },
         {
           "height": 32,
-          "id": 10,
-          "name": "CeladonCityDepartmentStoreF4Counter1",
+          "id": 12,
+          "name": "CeladonCityDepartmentStoreF4Clerk",
           "opacity": 1,
           "properties": [
             {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "up"
+            },
+            {
               "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "clerk"
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-open_shop",
+                  "type": "class",
+                  "value": {
+                    "cmd": "open_shop",
+                    "items": "poke_doll,fire_stone,thunder_stone,water_stone,leaf_stone,link_cable"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
               "type": "bool",
               "value": true
             }
           ],
           "rotation": 0,
-          "type": "counter",
-          "visible": true,
-          "width": 256,
-          "x": 0,
-          "y": 384
-        },
-        {
-          "height": 32,
-          "id": 11,
-          "name": "CeladonCityDepartmentStoreF4Counter2",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            }
-          ],
-          "rotation": 0,
-          "type": "counter",
+          "type": "npc",
           "visible": true,
           "width": 32,
-          "x": 224,
+          "x": 96,
           "y": 416
         }
       ]
@@ -1462,7 +1515,7 @@
   "infinite": false,
   "compressionlevel": -1,
   "nextlayerid": 9,
-  "nextobjectid": 12,
+  "nextobjectid": 13,
   "properties": [
     {
       "name": "frlg-gen",

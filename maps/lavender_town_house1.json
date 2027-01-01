@@ -633,35 +633,6 @@
         {
           "height": 32,
           "id": 2,
-          "name": "LavenderTownHouse1Warp0",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "warp",
-              "type": "string",
-              "value": "KantoWorld"
-            },
-            {
-              "name": "warp-location",
-              "type": "string",
-              "value": "LavenderTownHouse1W0Out"
-            }
-          ],
-          "rotation": 0,
-          "type": "warp",
-          "visible": true,
-          "width": 32,
-          "x": 96,
-          "y": 224
-        },
-        {
-          "height": 32,
-          "id": 3,
           "name": "LavenderTownHouse1W1",
           "opacity": 1,
           "properties": [
@@ -681,11 +652,11 @@
           "visible": true,
           "width": 32,
           "x": 128,
-          "y": 192
+          "y": 224
         },
         {
           "height": 32,
-          "id": 4,
+          "id": 3,
           "name": "LavenderTownHouse1Warp1",
           "opacity": 1,
           "properties": [
@@ -703,6 +674,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "LavenderTownHouse1W1Out"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "mat_down"
             }
           ],
           "rotation": 0,
@@ -714,7 +690,7 @@
         },
         {
           "height": 32,
-          "id": 5,
+          "id": 4,
           "name": "LavenderTownHouse1W2",
           "opacity": 1,
           "properties": [
@@ -738,36 +714,7 @@
         },
         {
           "height": 32,
-          "id": 6,
-          "name": "LavenderTownHouse1Warp2",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "warp",
-              "type": "string",
-              "value": "KantoWorld"
-            },
-            {
-              "name": "warp-location",
-              "type": "string",
-              "value": "LavenderTownHouse1W2Out"
-            }
-          ],
-          "rotation": 0,
-          "type": "warp",
-          "visible": true,
-          "width": 32,
-          "x": 160,
-          "y": 224
-        },
-        {
-          "height": 32,
-          "id": 7,
+          "id": 5,
           "name": "LavenderTownHouse1CooltrainerF",
           "opacity": 1,
           "properties": [
@@ -784,7 +731,7 @@
             {
               "name": "overworld-texture",
               "type": "string",
-              "value": "ace_trainer"
+              "value": "cooltrainer_f"
             },
             {
               "name": "text",
@@ -801,7 +748,7 @@
         },
         {
           "height": 32,
-          "id": 8,
+          "id": 6,
           "name": "LavenderTownHouse1Cubone",
           "opacity": 1,
           "properties": [
@@ -890,7 +837,7 @@
   "infinite": false,
   "compressionlevel": -1,
   "nextlayerid": 9,
-  "nextobjectid": 9,
+  "nextobjectid": 7,
   "properties": [
     {
       "name": "frlg-gen",

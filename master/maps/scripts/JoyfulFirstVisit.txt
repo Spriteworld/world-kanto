@@ -1,0 +1,277 @@
+[
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "else": [
+        {
+          "propertytype": "cmd-move_npc",
+          "type": "class",
+          "value": {
+            "character": "JoyfulDaddy",
+            "cmd": "move_npc",
+            "noclip": true,
+            "path": [
+              "left",
+              "right",
+              "right"
+            ]
+          }
+        },
+        {
+          "propertytype": "cmd-look-npc",
+          "type": "class",
+          "value": {
+            "cmd": "look-npc",
+            "direction": "up",
+            "target": "JoyfulDaddy"
+          }
+        },
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "Now, where's LOSTELLE gotten to\ntoday?\n\nShe always brings me lunch every\nday right about now…"
+          }
+        },
+        {
+          "propertytype": "cmd-look-npc",
+          "type": "class",
+          "value": {
+            "cmd": "look-npc",
+            "direction": "down",
+            "target": "JoyfulDaddy"
+          }
+        },
+        {
+          "propertytype": "cmd-show_exclamation",
+          "type": "class",
+          "value": {
+            "cmd": "show_exclamation",
+            "target": "JoyfulDaddy"
+          }
+        },
+        {
+          "propertytype": "cmd-wait",
+          "type": "class",
+          "value": {
+            "cmd": "wait",
+            "duration": 300
+          }
+        },
+        {
+          "propertytype": "cmd-walk_to_char",
+          "type": "class",
+          "value": {
+            "character1": "JoyfulDaddy",
+            "character2": "player",
+            "cmd": "walk_to_char"
+          }
+        },
+        {
+          "propertytype": "cmd-face_char",
+          "type": "class",
+          "value": {
+            "character1": "player",
+            "character2": "JoyfulDaddy",
+            "cmd": "face_char"
+          }
+        },
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "Hm? You, there!\nAre you a friend of LOSTELLE's?\n\nHave you seen LOSTELLE around?\nI don't know where she might be.\nShe should've been here long ago.\n\nLOSTELLE's a cutie - she got my\nlooks - so what if someone…\n\nWhat if something's happened to\nmy LOSTELLE?!\n\nPlease, help me find her!\nPlease go search THREE ISLAND!"
+          }
+        },
+        {
+          "propertytype": "cmd-play_sound",
+          "type": "class",
+          "value": {
+            "cmd": "play_sound",
+            "key": "door"
+          }
+        },
+        {
+          "propertytype": "cmd-move_player",
+          "type": "class",
+          "value": {
+            "cmd": "move_player",
+            "x": 3,
+            "y": 7
+          }
+        },
+        {
+          "propertytype": "cmd-look-npc",
+          "type": "class",
+          "value": {
+            "cmd": "look-npc",
+            "direction": "right",
+            "target": "player"
+          }
+        },
+        {
+          "propertytype": "cmd-bgm_start",
+          "type": "class",
+          "value": {
+            "cmd": "bgm_start",
+            "key": "encounter_boy"
+          }
+        },
+        {
+          "propertytype": "cmd-spawn_npc",
+          "type": "class",
+          "value": {
+            "cmd": "spawn_npc",
+            "facing": "up",
+            "name": "JoyfulBiker",
+            "script": [],
+            "texture": "biker",
+            "x": 5,
+            "y": 7
+          }
+        },
+        {
+          "propertytype": "cmd-look-npc",
+          "type": "class",
+          "value": {
+            "cmd": "look-npc",
+            "direction": "left",
+            "target": "JoyfulBiker"
+          }
+        },
+        {
+          "propertytype": "cmd-wait",
+          "type": "class",
+          "value": {
+            "cmd": "wait",
+            "duration": 300
+          }
+        },
+        {
+          "propertytype": "cmd-look-npc",
+          "type": "class",
+          "value": {
+            "cmd": "look-npc",
+            "direction": "right",
+            "target": "JoyfulBiker"
+          }
+        },
+        {
+          "propertytype": "cmd-wait",
+          "type": "class",
+          "value": {
+            "cmd": "wait",
+            "duration": 300
+          }
+        },
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "Hah? What is this GAME CORNER?\nHow much sadder can this get?\n\nThose clowns…\n\nThey said they'd be waiting on the\nisland, so where are they?\n\nHey, you! Is this the only THREE\nISLAND around here?"
+          }
+        },
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "Try waking up before you crawl out\nof bed, you punk.\n\nThis is TWO ISLAND!\n\nMove it! Get your filthy motorbike\nout of my place!"
+          }
+        },
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "Huh…\nOh, oh, gotcha.\n\nTch…\nThese islands are confusing…"
+          }
+        },
+        {
+          "propertytype": "cmd-look-npc",
+          "type": "class",
+          "value": {
+            "cmd": "look-npc",
+            "direction": "down",
+            "target": "JoyfulBiker"
+          }
+        },
+        {
+          "propertytype": "cmd-play_sound",
+          "type": "class",
+          "value": {
+            "cmd": "play_sound",
+            "key": "door"
+          }
+        },
+        {
+          "propertytype": "cmd-remove_npc",
+          "type": "class",
+          "value": {
+            "cmd": "remove_npc",
+            "name": "JoyfulBiker"
+          }
+        },
+        {
+          "propertytype": "cmd-bgm_start",
+          "type": "class",
+          "value": {
+            "cmd": "bgm_start",
+            "key": "map"
+          }
+        },
+        {
+          "propertytype": "cmd-wait",
+          "type": "class",
+          "value": {
+            "cmd": "wait",
+            "duration": 1000
+          }
+        },
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "Would you look at that?\nThat punk scuffed up my floor."
+          }
+        },
+        {
+          "propertytype": "cmd-set_flag",
+          "type": "class",
+          "value": {
+            "cmd": "set_flag",
+            "key": "lostelle_missing",
+            "value": true
+          }
+        },
+        {
+          "propertytype": "cmd-set_flag",
+          "type": "class",
+          "value": {
+            "cmd": "set_flag",
+            "key": "three_island_bikers",
+            "value": true
+          }
+        },
+        {
+          "propertytype": "cmd-set_flag",
+          "type": "class",
+          "value": {
+            "cmd": "set_flag",
+            "key": "three_island_antibikers",
+            "value": true
+          }
+        }
+      ],
+      "key": "lostelle_missing",
+      "then": [],
+      "value": "true"
+    }
+  }
+]

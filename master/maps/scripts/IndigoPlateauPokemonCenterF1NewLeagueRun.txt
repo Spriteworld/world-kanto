@@ -1,0 +1,123 @@
+[
+  {
+    "propertytype": "cmd-set_flag",
+    "type": "class",
+    "value": {
+      "cmd": "set_flag",
+      "key": "league_champion_beaten",
+      "value": false
+    }
+  },
+  {
+    "propertytype": "cmd-set_flag",
+    "type": "class",
+    "value": {
+      "cmd": "set_flag",
+      "key": "league_lorelei_entered",
+      "value": false
+    }
+  },
+  {
+    "propertytype": "cmd-set_flag",
+    "type": "class",
+    "value": {
+      "cmd": "set_flag",
+      "key": "league_bruno_entered",
+      "value": false
+    }
+  },
+  {
+    "propertytype": "cmd-set_flag",
+    "type": "class",
+    "value": {
+      "cmd": "set_flag",
+      "key": "league_agatha_entered",
+      "value": false
+    }
+  },
+  {
+    "propertytype": "cmd-set_flag",
+    "type": "class",
+    "value": {
+      "cmd": "set_flag",
+      "key": "league_lance_entered",
+      "value": false
+    }
+  },
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "key": "trainer_defeated_PokemonLeagueLoreleisRoomLorelei",
+      "then": [
+        {
+          "propertytype": "cmd-rearm_trainer",
+          "type": "class",
+          "value": {
+            "cmd": "rearm_trainer",
+            "trainer": "PokemonLeagueLoreleisRoomLorelei"
+          }
+        }
+      ],
+      "value": "true"
+    }
+  },
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "key": "trainer_defeated_PokemonLeagueBrunosRoomBruno",
+      "then": [
+        {
+          "propertytype": "cmd-rearm_trainer",
+          "type": "class",
+          "value": {
+            "cmd": "rearm_trainer",
+            "trainer": "PokemonLeagueBrunosRoomBruno"
+          }
+        }
+      ],
+      "value": "true"
+    }
+  },
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "key": "trainer_defeated_PokemonLeagueAgathasRoomAgatha",
+      "then": [
+        {
+          "propertytype": "cmd-rearm_trainer",
+          "type": "class",
+          "value": {
+            "cmd": "rearm_trainer",
+            "trainer": "PokemonLeagueAgathasRoomAgatha"
+          }
+        }
+      ],
+      "value": "true"
+    }
+  },
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "key": "trainer_defeated_PokemonLeagueLancesRoomLance",
+      "then": [
+        {
+          "propertytype": "cmd-rearm_trainer",
+          "type": "class",
+          "value": {
+            "cmd": "rearm_trainer",
+            "trainer": "PokemonLeagueLancesRoomLance"
+          }
+        }
+      ],
+      "value": "true"
+    }
+  }
+]

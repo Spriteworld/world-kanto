@@ -1,0 +1,139 @@
+[
+  {
+    "propertytype": "cmd-set_flag",
+    "type": "class",
+    "value": {
+      "cmd": "set_flag",
+      "key": "tower_challenge",
+      "value": false
+    }
+  },
+  {
+    "propertytype": "cmd-set_flag",
+    "type": "class",
+    "value": {
+      "cmd": "set_flag",
+      "key": "tower_single",
+      "value": false
+    }
+  },
+  {
+    "propertytype": "cmd-set_flag",
+    "type": "class",
+    "value": {
+      "cmd": "set_flag",
+      "key": "tower_double",
+      "value": false
+    }
+  },
+  {
+    "propertytype": "cmd-set_flag",
+    "type": "class",
+    "value": {
+      "cmd": "set_flag",
+      "key": "tower_knockout",
+      "value": false
+    }
+  },
+  {
+    "propertytype": "cmd-set_flag",
+    "type": "class",
+    "value": {
+      "cmd": "set_flag",
+      "key": "tower_mixed",
+      "value": false
+    }
+  },
+  {
+    "propertytype": "cmd-if_var",
+    "type": "class",
+    "value": {
+      "cmd": "if_var",
+      "comparison": "lte",
+      "key": "tower_record_single",
+      "scope": "game",
+      "then": [
+        {
+          "propertytype": "cmd-set_var",
+          "type": "class",
+          "value": {
+            "cmd": "set_var",
+            "key": "tower_record_single",
+            "scope": "game",
+            "value": "3599.99"
+          }
+        }
+      ],
+      "value": "0"
+    }
+  },
+  {
+    "propertytype": "cmd-if_var",
+    "type": "class",
+    "value": {
+      "cmd": "if_var",
+      "comparison": "lte",
+      "key": "tower_record_double",
+      "scope": "game",
+      "then": [
+        {
+          "propertytype": "cmd-set_var",
+          "type": "class",
+          "value": {
+            "cmd": "set_var",
+            "key": "tower_record_double",
+            "scope": "game",
+            "value": "3599.99"
+          }
+        }
+      ],
+      "value": "0"
+    }
+  },
+  {
+    "propertytype": "cmd-if_var",
+    "type": "class",
+    "value": {
+      "cmd": "if_var",
+      "comparison": "lte",
+      "key": "tower_record_knockout",
+      "scope": "game",
+      "then": [
+        {
+          "propertytype": "cmd-set_var",
+          "type": "class",
+          "value": {
+            "cmd": "set_var",
+            "key": "tower_record_knockout",
+            "scope": "game",
+            "value": "3599.99"
+          }
+        }
+      ],
+      "value": "0"
+    }
+  },
+  {
+    "propertytype": "cmd-if_var",
+    "type": "class",
+    "value": {
+      "cmd": "if_var",
+      "comparison": "lte",
+      "key": "tower_record_mixed",
+      "scope": "game",
+      "then": [
+        {
+          "propertytype": "cmd-set_var",
+          "type": "class",
+          "value": {
+            "cmd": "set_var",
+            "key": "tower_record_mixed",
+            "scope": "game",
+            "value": "3599.99"
+          }
+        }
+      ],
+      "value": "0"
+    }
+  }
+]

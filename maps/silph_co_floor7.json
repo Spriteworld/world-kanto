@@ -3073,9 +3073,25 @@
               "value": "left"
             },
             {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "eq",
+                "key": "hide_saffron_rockets",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "false"
+                  }
+                ]
+              }
+            },
+            {
               "name": "overworld-texture",
               "type": "string",
-              "value": "gentleman"
+              "value": "rocket_grunt_m"
             },
             {
               "name": "seen-radius",
@@ -3149,9 +3165,25 @@
               "value": "right"
             },
             {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "eq",
+                "key": "hide_saffron_rockets",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "false"
+                  }
+                ]
+              }
+            },
+            {
               "name": "overworld-texture",
               "type": "string",
-              "value": "gentleman"
+              "value": "rocket_grunt_m"
             },
             {
               "name": "seen-radius",
@@ -3225,9 +3257,25 @@
               "value": "down"
             },
             {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "eq",
+                "key": "hide_saffron_rockets",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "false"
+                  }
+                ]
+              }
+            },
+            {
               "name": "overworld-texture",
               "type": "string",
-              "value": "gentleman"
+              "value": "rocket_grunt_m"
             },
             {
               "name": "seen-radius",
@@ -3315,6 +3363,22 @@
               "name": "facing-direction",
               "type": "string",
               "value": "down"
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "eq",
+                "key": "hide_saffron_rockets",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "false"
+                  }
+                ]
+              }
             },
             {
               "name": "overworld-texture",
@@ -3431,7 +3495,7 @@
           "visible": true,
           "width": 32,
           "x": 160,
-          "y": 160
+          "y": 128
         },
         {
           "height": 64,
@@ -3520,7 +3584,7 @@
                         "propertytype": "cmd-start_battle",
                         "type": "class",
                         "value": {
-                          "battle-texture": "gary",
+                          "battle-texture": "gary_late",
                           "name": "{rival}",
                           "post_defeat_text": "Oh, man!\nSo, you are ready for BOSS\nROCKET!",
                           "team": [
@@ -3566,7 +3630,9 @@
                             }
                           ],
                           "type": "trainer",
-                          "use-ai": "trainer"
+                          "use-ai": "trainer",
+                          "vs-banner-color": "yellow",
+                          "vs-screen": true
                         }
                       }
                     ],
@@ -3584,7 +3650,7 @@
                         "propertytype": "cmd-start_battle",
                         "type": "class",
                         "value": {
-                          "battle-texture": "gary",
+                          "battle-texture": "gary_late",
                           "name": "{rival}",
                           "post_defeat_text": "Oh, man!\nSo, you are ready for BOSS\nROCKET!",
                           "team": [
@@ -3630,7 +3696,9 @@
                             }
                           ],
                           "type": "trainer",
-                          "use-ai": "trainer"
+                          "use-ai": "trainer",
+                          "vs-banner-color": "yellow",
+                          "vs-screen": true
                         }
                       }
                     ],
@@ -3648,7 +3716,7 @@
                         "propertytype": "cmd-start_battle",
                         "type": "class",
                         "value": {
-                          "battle-texture": "gary",
+                          "battle-texture": "gary_late",
                           "name": "{rival}",
                           "post_defeat_text": "Oh, man!\nSo, you are ready for BOSS\nROCKET!",
                           "team": [
@@ -3694,7 +3762,9 @@
                             }
                           ],
                           "type": "trainer",
-                          "use-ai": "trainer"
+                          "use-ai": "trainer",
+                          "vs-banner-color": "yellow",
+                          "vs-screen": true
                         }
                       }
                     ],
@@ -3730,6 +3800,20 @@
                   "value": {
                     "anchor": "SilphCoRivalExit",
                     "character": "SilphCoRival"
+                  }
+                },
+                {
+                  "propertytype": "cmd-wait",
+                  "type": "class",
+                  "value": {
+                    "duration": 267
+                  }
+                },
+                {
+                  "propertytype": "cmd-play_sound",
+                  "type": "class",
+                  "value": {
+                    "key": "warp_in"
                   }
                 },
                 {
@@ -3777,15 +3861,15 @@
             {
               "name": "warp-dir",
               "type": "string",
-              "value": "down"
+              "value": "right"
             }
           ],
           "rotation": 0,
           "type": "warpLocation",
           "visible": true,
           "width": 32,
-          "x": 608,
-          "y": 96
+          "x": 640,
+          "y": 64
         },
         {
           "height": 32,
@@ -3842,7 +3926,7 @@
           "type": "warpLocation",
           "visible": true,
           "width": 32,
-          "x": 128,
+          "x": 160,
           "y": 256
         },
         {
@@ -3901,7 +3985,7 @@
           "visible": true,
           "width": 32,
           "x": 800,
-          "y": 576
+          "y": 544
         },
         {
           "height": 32,
@@ -3951,15 +4035,15 @@
             {
               "name": "warp-dir",
               "type": "string",
-              "value": "down"
+              "value": "left"
             }
           ],
           "rotation": 0,
           "type": "warpLocation",
           "visible": true,
           "width": 32,
-          "x": 864,
-          "y": 96
+          "x": 832,
+          "y": 64
         },
         {
           "height": 32,
@@ -4017,7 +4101,7 @@
           "visible": true,
           "width": 32,
           "x": 160,
-          "y": 160
+          "y": 128
         },
         {
           "height": 32,
@@ -4117,8 +4201,179 @@
           "y": 96
         },
         {
-          "height": 32,
+          "height": 64,
           "id": 20,
+          "name": "SilphCoF7Counter1",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "counter",
+          "visible": true,
+          "width": 32,
+          "x": 384,
+          "y": 160
+        },
+        {
+          "height": 32,
+          "id": 21,
+          "name": "SilphCoF7Counter2",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "counter",
+          "visible": true,
+          "width": 128,
+          "x": 256,
+          "y": 192
+        },
+        {
+          "height": 32,
+          "id": 22,
+          "name": "SilphCoF7LaprasGuy",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "right"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "worker_m"
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_flag",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_flag",
+                    "else": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "Oh! Hi! You're not a ROCKET!\nYou came to save us?\nWhy, thank you!\n\nI want you to have this POK{e}MON\nfor saving us."
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-if_flag",
+                        "type": "class",
+                        "value": {
+                          "cmd": "if_flag",
+                          "else": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "There's no more room for any more\nPOK{e}MON, it looks like."
+                              }
+                            }
+                          ],
+                          "key": "pokemon_room",
+                          "then": [
+                            {
+                              "propertytype": "cmd-set_flag",
+                              "type": "class",
+                              "value": {
+                                "cmd": "set_flag",
+                                "key": "got_lapras_from_silph",
+                                "value": true
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-play_sound",
+                              "type": "class",
+                              "value": {
+                                "cmd": "play_sound",
+                                "key": "item_get"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "{player} obtained a LAPRAS from\nthe SILPH employee!"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-give_pokemon",
+                              "type": "class",
+                              "value": {
+                                "cmd": "give_pokemon",
+                                "from": "SILPH",
+                                "level": 25,
+                                "species": "lapras"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "It's a LAPRAS.\nIt's a very intelligent POK{e}MON.\n\nWe kept it in our lab, but it will\nbe much better off with you.\n\nI think you will be a good TRAINER\nfor LAPRAS!\n\nIt's a good swimmer.\nIt'll give you a lift across water!"
+                              }
+                            }
+                          ],
+                          "value": "true"
+                        }
+                      }
+                    ],
+                    "key": "got_lapras_from_silph",
+                    "then": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "TEAM ROCKET's BOSS went to the\nboardroom!\n\nIs our PRESIDENT okay?\nI'm worried."
+                        }
+                      }
+                    ],
+                    "value": "true"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 0,
+          "y": 224
+        },
+        {
+          "height": 32,
+          "id": 23,
           "name": "SilphCoF7Calcium",
           "opacity": 1,
           "properties": [
@@ -4142,7 +4397,7 @@
         },
         {
           "height": 32,
-          "id": 21,
+          "id": 24,
           "name": "SilphCoF7Tm08",
           "opacity": 1,
           "properties": [
@@ -4166,7 +4421,7 @@
         },
         {
           "height": 32,
-          "id": 22,
+          "id": 25,
           "name": "SilphCoF7HiddenZinc",
           "opacity": 1,
           "properties": [
@@ -4177,6 +4432,11 @@
             },
             {
               "name": "hidden",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "invisible",
               "type": "bool",
               "value": true
             },
@@ -4195,7 +4455,7 @@
         },
         {
           "height": 32,
-          "id": 23,
+          "id": 26,
           "name": "SilphCoF7WorkerF",
           "opacity": 1,
           "properties": [
@@ -4212,7 +4472,7 @@
             {
               "name": "overworld-texture",
               "type": "string",
-              "value": "psychic_f"
+              "value": "worker_f"
             },
             {
               "name": "spin-rate",
@@ -4234,7 +4494,7 @@
         },
         {
           "height": 32,
-          "id": 24,
+          "id": 27,
           "name": "SilphCoF7WorkerM",
           "opacity": 1,
           "properties": [
@@ -4251,7 +4511,7 @@
             {
               "name": "overworld-texture",
               "type": "string",
-              "value": "engineer"
+              "value": "worker_m"
             },
             {
               "name": "text",
@@ -4268,7 +4528,7 @@
         },
         {
           "height": 32,
-          "id": 25,
+          "id": 28,
           "name": "SilphCoF7WorkerM2",
           "opacity": 1,
           "properties": [
@@ -4283,9 +4543,14 @@
               "value": true
             },
             {
-              "name": "move-radius",
+              "name": "move-radius-x",
               "type": "int",
               "value": 1
+            },
+            {
+              "name": "move-radius-y",
+              "type": "int",
+              "value": 0
             },
             {
               "name": "move-rate",
@@ -4295,7 +4560,7 @@
             {
               "name": "overworld-texture",
               "type": "string",
-              "value": "engineer"
+              "value": "worker_m"
             },
             {
               "name": "text",
@@ -4312,7 +4577,7 @@
         },
         {
           "height": 32,
-          "id": 26,
+          "id": 29,
           "name": "SilphCoF7Sign",
           "opacity": 1,
           "properties": [
@@ -4335,46 +4600,8 @@
           "y": 32
         },
         {
-          "height": 64,
-          "id": 27,
-          "name": "SilphCoF7Counter1",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            }
-          ],
-          "rotation": 0,
-          "type": "counter",
-          "visible": true,
-          "width": 32,
-          "x": 384,
-          "y": 160
-        },
-        {
           "height": 32,
-          "id": 28,
-          "name": "SilphCoF7Counter2",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            }
-          ],
-          "rotation": 0,
-          "type": "counter",
-          "visible": true,
-          "width": 128,
-          "x": 256,
-          "y": 192
-        },
-        {
-          "height": 32,
-          "id": 29,
+          "id": 30,
           "name": "SilphCoF7Door1Lock1",
           "opacity": 1,
           "properties": [
@@ -4473,7 +4700,7 @@
         },
         {
           "height": 32,
-          "id": 30,
+          "id": 31,
           "name": "SilphCoF7Door1Lock2",
           "opacity": 1,
           "properties": [
@@ -4572,7 +4799,7 @@
         },
         {
           "height": 32,
-          "id": 31,
+          "id": 32,
           "name": "SilphCoF7Door1Lock3",
           "opacity": 1,
           "properties": [
@@ -4671,7 +4898,7 @@
         },
         {
           "height": 32,
-          "id": 32,
+          "id": 33,
           "name": "SilphCoF7Door1Lock4",
           "opacity": 1,
           "properties": [
@@ -4770,7 +4997,7 @@
         },
         {
           "height": 32,
-          "id": 33,
+          "id": 34,
           "name": "SilphCoF7Door2Lock1",
           "opacity": 1,
           "properties": [
@@ -4869,7 +5096,7 @@
         },
         {
           "height": 32,
-          "id": 34,
+          "id": 35,
           "name": "SilphCoF7Door2Lock2",
           "opacity": 1,
           "properties": [
@@ -4968,7 +5195,7 @@
         },
         {
           "height": 32,
-          "id": 35,
+          "id": 36,
           "name": "SilphCoF7Door2Lock3",
           "opacity": 1,
           "properties": [
@@ -5067,7 +5294,7 @@
         },
         {
           "height": 32,
-          "id": 36,
+          "id": 37,
           "name": "SilphCoF7Door2Lock4",
           "opacity": 1,
           "properties": [
@@ -5166,7 +5393,7 @@
         },
         {
           "height": 32,
-          "id": 37,
+          "id": 38,
           "name": "SilphCoF7Door3Lock1",
           "opacity": 1,
           "properties": [
@@ -5265,7 +5492,7 @@
         },
         {
           "height": 32,
-          "id": 38,
+          "id": 39,
           "name": "SilphCoF7Door3Lock2",
           "opacity": 1,
           "properties": [
@@ -5364,7 +5591,7 @@
         },
         {
           "height": 32,
-          "id": 39,
+          "id": 40,
           "name": "SilphCoF7Door3Lock3",
           "opacity": 1,
           "properties": [
@@ -5463,7 +5690,7 @@
         },
         {
           "height": 32,
-          "id": 40,
+          "id": 41,
           "name": "SilphCoF7Door3Lock4",
           "opacity": 1,
           "properties": [
@@ -5574,7 +5801,7 @@
       "objects": [
         {
           "height": 64,
-          "id": 41,
+          "id": 42,
           "name": "SilphCoF7Door1",
           "opacity": 1,
           "properties": [
@@ -5608,7 +5835,7 @@
         },
         {
           "height": 32,
-          "id": 42,
+          "id": 43,
           "name": "SilphCoF7Door1_2",
           "opacity": 1,
           "properties": [
@@ -5642,7 +5869,7 @@
         },
         {
           "height": 32,
-          "id": 43,
+          "id": 44,
           "name": "SilphCoF7Door1Top",
           "opacity": 1,
           "properties": [
@@ -5681,7 +5908,7 @@
         },
         {
           "height": 64,
-          "id": 44,
+          "id": 45,
           "name": "SilphCoF7Door2",
           "opacity": 1,
           "properties": [
@@ -5715,7 +5942,7 @@
         },
         {
           "height": 32,
-          "id": 45,
+          "id": 46,
           "name": "SilphCoF7Door2_2",
           "opacity": 1,
           "properties": [
@@ -5749,7 +5976,7 @@
         },
         {
           "height": 32,
-          "id": 46,
+          "id": 47,
           "name": "SilphCoF7Door2Top",
           "opacity": 1,
           "properties": [
@@ -5788,7 +6015,7 @@
         },
         {
           "height": 64,
-          "id": 47,
+          "id": 48,
           "name": "SilphCoF7Door3",
           "opacity": 1,
           "properties": [
@@ -5822,7 +6049,7 @@
         },
         {
           "height": 32,
-          "id": 48,
+          "id": 49,
           "name": "SilphCoF7Door3_2",
           "opacity": 1,
           "properties": [
@@ -5856,7 +6083,7 @@
         },
         {
           "height": 32,
-          "id": 49,
+          "id": 50,
           "name": "SilphCoF7Door3Top",
           "opacity": 1,
           "properties": [
@@ -5922,7 +6149,7 @@
   "infinite": false,
   "compressionlevel": -1,
   "nextlayerid": 9,
-  "nextobjectid": 50,
+  "nextobjectid": 51,
   "properties": [
     {
       "name": "frlg-gen",

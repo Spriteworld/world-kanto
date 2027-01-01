@@ -65,10 +65,31 @@
       "key": "got_dexnav",
       "then": [
         {
-          "propertytype": "cmd-text",
+          "propertytype": "cmd-if_flag",
           "type": "class",
           "value": {
-            "text": "How's the DEXNAV working out?\n\nWhile you have it with you, it can\nlist the wild POK{e}MON nearby on\nyour MENU."
+            "cmd": "if_flag",
+            "else": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "text": "How's the DEXNAV working out?\n\nWhile you have it with you, it can\nlist the wild POK{e}MON nearby on\nyour MENU."
+                }
+              }
+            ],
+            "key": "defeated_rival_champion",
+            "then": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "Hi, {player}. I bet you've become\ngood friends with your POK{e}MON.\n\nBy the way, did you know about\nDAISY?\n\nIf you show DAISY your POK{e}MON,\nshe can tell how much it likes you.\n\nOccasionally, she will even groom\na POK{e}MON for you.\n\nThis is a secret, so please don't\ntell anyone."
+                }
+              }
+            ],
+            "value": "true"
           }
         }
       ],

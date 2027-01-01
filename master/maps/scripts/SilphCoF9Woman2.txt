@@ -1,0 +1,47 @@
+[
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "else": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "You look tired.\nYou should take a quick nap."
+          }
+        },
+        {
+          "propertytype": "cmd-heal_party",
+          "type": "class",
+          "value": {
+            "cmd": "heal_party",
+            "style": "rest"
+          }
+        },
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "Don't give up!"
+          }
+        }
+      ],
+      "key": "hide_saffron_rockets",
+      "then": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "Thank you so much."
+          }
+        }
+      ],
+      "value": "true"
+    }
+  }
+]

@@ -1678,35 +1678,6 @@
         {
           "height": 32,
           "id": 2,
-          "name": "PewterCityMuseumF1Warp0",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "warp",
-              "type": "string",
-              "value": "KantoWorld"
-            },
-            {
-              "name": "warp-location",
-              "type": "string",
-              "value": "PewterCityMuseumF1W0Out"
-            }
-          ],
-          "rotation": 0,
-          "type": "warp",
-          "visible": true,
-          "width": 32,
-          "x": 416,
-          "y": 288
-        },
-        {
-          "height": 32,
-          "id": 3,
           "name": "PewterCityMuseumF1W1",
           "opacity": 1,
           "properties": [
@@ -1726,11 +1697,11 @@
           "visible": true,
           "width": 32,
           "x": 448,
-          "y": 256
+          "y": 288
         },
         {
           "height": 32,
-          "id": 4,
+          "id": 3,
           "name": "PewterCityMuseumF1Warp1",
           "opacity": 1,
           "properties": [
@@ -1748,6 +1719,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "PewterCityMuseumF1W1Out"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "mat_down"
             }
           ],
           "rotation": 0,
@@ -1759,7 +1735,7 @@
         },
         {
           "height": 32,
-          "id": 5,
+          "id": 4,
           "name": "PewterCityMuseumF1W2",
           "opacity": 1,
           "properties": [
@@ -1783,36 +1759,7 @@
         },
         {
           "height": 32,
-          "id": 6,
-          "name": "PewterCityMuseumF1Warp2",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "warp",
-              "type": "string",
-              "value": "KantoWorld"
-            },
-            {
-              "name": "warp-location",
-              "type": "string",
-              "value": "PewterCityMuseumF1W2Out"
-            }
-          ],
-          "rotation": 0,
-          "type": "warp",
-          "visible": true,
-          "width": 32,
-          "x": 480,
-          "y": 288
-        },
-        {
-          "height": 32,
-          "id": 7,
+          "id": 5,
           "name": "PewterCityMuseumF1W3",
           "opacity": 1,
           "properties": [
@@ -1832,11 +1779,11 @@
           "visible": true,
           "width": 32,
           "x": 672,
-          "y": 256
+          "y": 288
         },
         {
           "height": 32,
-          "id": 8,
+          "id": 6,
           "name": "PewterCityMuseumF1Warp3",
           "opacity": 1,
           "properties": [
@@ -1854,6 +1801,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "PewterCityMuseumF1W3Out"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "mat_down"
             }
           ],
           "rotation": 0,
@@ -1865,7 +1817,7 @@
         },
         {
           "height": 32,
-          "id": 9,
+          "id": 7,
           "name": "PewterCityMuseumF1W4",
           "opacity": 1,
           "properties": [
@@ -1889,36 +1841,7 @@
         },
         {
           "height": 32,
-          "id": 10,
-          "name": "PewterCityMuseumF1Warp4",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "warp",
-              "type": "string",
-              "value": "KantoWorld"
-            },
-            {
-              "name": "warp-location",
-              "type": "string",
-              "value": "PewterCityMuseumF1W4Out"
-            }
-          ],
-          "rotation": 0,
-          "type": "warp",
-          "visible": true,
-          "width": 32,
-          "x": 704,
-          "y": 288
-        },
-        {
-          "height": 32,
-          "id": 11,
+          "id": 8,
           "name": "PewterCityMuseumF1W5",
           "opacity": 1,
           "properties": [
@@ -1942,7 +1865,7 @@
         },
         {
           "height": 32,
-          "id": 12,
+          "id": 9,
           "name": "PewterCityMuseumF1Warp5",
           "opacity": 1,
           "properties": [
@@ -1975,8 +1898,1035 @@
           "y": 256
         },
         {
+          "height": 160,
+          "id": 10,
+          "name": "PewterCityMuseumF1Counter1",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "counter",
+          "visible": true,
+          "width": 32,
+          "x": 480,
+          "y": 64
+        },
+        {
+          "height": 96,
+          "id": 11,
+          "name": "PewterCityMuseumF1Counter2",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "counter",
+          "visible": true,
+          "width": 32,
+          "x": 352,
+          "y": 160
+        },
+        {
           "height": 32,
+          "id": 12,
+          "name": "PewterCityMuseumF1Counter3",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "counter",
+          "visible": true,
+          "width": 64,
+          "x": 512,
+          "y": 224
+        },
+        {
+          "height": 64,
           "id": 13,
+          "name": "PewterCityMuseumF1Counter4",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "counter",
+          "visible": true,
+          "width": 32,
+          "x": 544,
+          "y": 256
+        },
+        {
+          "height": 32,
+          "id": 14,
+          "name": "PewterCityMuseumF1Entry1",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "eq",
+                "key": "pewter_museum_ticket",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "false"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-look-npc",
+                  "type": "class",
+                  "value": {
+                    "cmd": "look",
+                    "direction": "right",
+                    "target": "player"
+                  }
+                },
+                {
+                  "propertytype": "cmd-yes_no",
+                  "type": "class",
+                  "value": {
+                    "cmd": "yes_no",
+                    "no": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "Come again!"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-move_player",
+                        "type": "class",
+                        "value": {
+                          "cmd": "move_player",
+                          "path": [
+                            "down"
+                          ]
+                        }
+                      }
+                    ],
+                    "text": "Yes, yes.\nIt's \u00a550 for a child's ticket.\n\nWould you like to come in?",
+                    "yes": [
+                      {
+                        "propertytype": "cmd-if_money",
+                        "type": "class",
+                        "value": {
+                          "amount": 50,
+                          "cmd": "if_money",
+                          "else": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "You don't have enough money."
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-move_player",
+                              "type": "class",
+                              "value": {
+                                "cmd": "move_player",
+                                "path": [
+                                  "down"
+                                ]
+                              }
+                            }
+                          ],
+                          "then": [
+                            {
+                              "propertytype": "cmd-move_player",
+                              "type": "class",
+                              "value": {
+                                "cmd": "move_player",
+                                "path": [
+                                  "right",
+                                  "right"
+                                ]
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-look-npc",
+                              "type": "class",
+                              "value": {
+                                "cmd": "look",
+                                "direction": "right",
+                                "target": "player"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-play_sound",
+                              "type": "class",
+                              "value": {
+                                "cmd": "play_sound",
+                                "key": "shop"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-take_money",
+                              "type": "class",
+                              "value": {
+                                "amount": 50,
+                                "cmd": "take_money"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "Right, \u00a550!\nThank you!"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-set_flag",
+                              "type": "class",
+                              "value": {
+                                "cmd": "set_flag",
+                                "key": "pewter_museum_ticket",
+                                "value": true
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "trigger",
+              "type": "string",
+              "value": "enter"
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
+          "visible": true,
+          "width": 32,
+          "x": 384,
+          "y": 160
+        },
+        {
+          "height": 32,
+          "id": 15,
+          "name": "PewterCityMuseumF1Entry2",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "eq",
+                "key": "pewter_museum_ticket",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "false"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-look-npc",
+                  "type": "class",
+                  "value": {
+                    "cmd": "look",
+                    "direction": "right",
+                    "target": "player"
+                  }
+                },
+                {
+                  "propertytype": "cmd-yes_no",
+                  "type": "class",
+                  "value": {
+                    "cmd": "yes_no",
+                    "no": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "Come again!"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-move_player",
+                        "type": "class",
+                        "value": {
+                          "cmd": "move_player",
+                          "path": [
+                            "down"
+                          ]
+                        }
+                      }
+                    ],
+                    "text": "Yes, yes.\nIt's \u00a550 for a child's ticket.\n\nWould you like to come in?",
+                    "yes": [
+                      {
+                        "propertytype": "cmd-if_money",
+                        "type": "class",
+                        "value": {
+                          "amount": 50,
+                          "cmd": "if_money",
+                          "else": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "You don't have enough money."
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-move_player",
+                              "type": "class",
+                              "value": {
+                                "cmd": "move_player",
+                                "path": [
+                                  "down"
+                                ]
+                              }
+                            }
+                          ],
+                          "then": [
+                            {
+                              "propertytype": "cmd-move_player",
+                              "type": "class",
+                              "value": {
+                                "cmd": "move_player",
+                                "path": [
+                                  "right"
+                                ]
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-look-npc",
+                              "type": "class",
+                              "value": {
+                                "cmd": "look",
+                                "direction": "right",
+                                "target": "player"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-play_sound",
+                              "type": "class",
+                              "value": {
+                                "cmd": "play_sound",
+                                "key": "shop"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-take_money",
+                              "type": "class",
+                              "value": {
+                                "amount": 50,
+                                "cmd": "take_money"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "Right, \u00a550!\nThank you!"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-set_flag",
+                              "type": "class",
+                              "value": {
+                                "cmd": "set_flag",
+                                "key": "pewter_museum_ticket",
+                                "value": true
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "trigger",
+              "type": "string",
+              "value": "enter"
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
+          "visible": true,
+          "width": 32,
+          "x": 416,
+          "y": 160
+        },
+        {
+          "height": 32,
+          "id": 16,
+          "name": "PewterCityMuseumF1Entry3",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "eq",
+                "key": "pewter_museum_ticket",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "false"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-look-npc",
+                  "type": "class",
+                  "value": {
+                    "cmd": "look",
+                    "direction": "right",
+                    "target": "player"
+                  }
+                },
+                {
+                  "propertytype": "cmd-yes_no",
+                  "type": "class",
+                  "value": {
+                    "cmd": "yes_no",
+                    "no": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "Come again!"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-move_player",
+                        "type": "class",
+                        "value": {
+                          "cmd": "move_player",
+                          "path": [
+                            "down"
+                          ]
+                        }
+                      }
+                    ],
+                    "text": "Yes, yes.\nIt's \u00a550 for a child's ticket.\n\nWould you like to come in?",
+                    "yes": [
+                      {
+                        "propertytype": "cmd-if_money",
+                        "type": "class",
+                        "value": {
+                          "amount": 50,
+                          "cmd": "if_money",
+                          "else": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "You don't have enough money."
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-move_player",
+                              "type": "class",
+                              "value": {
+                                "cmd": "move_player",
+                                "path": [
+                                  "down"
+                                ]
+                              }
+                            }
+                          ],
+                          "then": [
+                            {
+                              "propertytype": "cmd-look-npc",
+                              "type": "class",
+                              "value": {
+                                "cmd": "look",
+                                "direction": "right",
+                                "target": "player"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-play_sound",
+                              "type": "class",
+                              "value": {
+                                "cmd": "play_sound",
+                                "key": "shop"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-take_money",
+                              "type": "class",
+                              "value": {
+                                "amount": 50,
+                                "cmd": "take_money"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "Right, \u00a550!\nThank you!"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-set_flag",
+                              "type": "class",
+                              "value": {
+                                "cmd": "set_flag",
+                                "key": "pewter_museum_ticket",
+                                "value": true
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "trigger",
+              "type": "string",
+              "value": "enter"
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
+          "visible": true,
+          "width": 32,
+          "x": 448,
+          "y": 160
+        },
+        {
+          "height": 32,
+          "id": 17,
+          "name": "PewterCityMuseumF1Clerk",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "left"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "worker_m"
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_facing",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_facing",
+                    "direction": "right",
+                    "else": [
+                      {
+                        "propertytype": "cmd-yes_no",
+                        "type": "class",
+                        "value": {
+                          "cmd": "yes_no",
+                          "no": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "AMBER is actually sap, that gooey\nstuff that oozes from trees.\n\nThe ancient sap fossilized over\ntime to become rock-hard AMBER."
+                              }
+                            }
+                          ],
+                          "text": "You can't sneak in the back way!\nNice try, kid, but no.\n\nOh, whatever!\nDo you know what AMBER is?",
+                          "yes": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "AMBER contains the genetic matter\nof ancient POK{e}MON.\n\nThere's a LAB somewhere trying to\nresurrect POK{e}MON from AMBER."
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ],
+                    "target": "player",
+                    "then": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "Please enjoy yourself."
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 512,
+          "y": 160
+        },
+        {
+          "height": 32,
+          "id": 18,
+          "name": "PewterCityMuseumF1AmberScientist",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "down"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "scientist"
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_flag",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_flag",
+                    "else": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "Ssh! Listen, I need to share a\nsecret with someone.\n\nI think that this chunk of AMBER\ncontains POK{e}MON DNA!\n\nIt would be a shattering scientific\nbreakthrough if POK{e}MON could be\nresurrected from it.\n\nBut, my colleagues just ignore\nwhat I have to say.\n\nSo, I have a favor to ask!\n\nI want you to get this examined at\na POK{e}MON LAB somewhere."
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-set_flag",
+                        "type": "class",
+                        "value": {
+                          "cmd": "set_flag",
+                          "key": "got_old_amber",
+                          "value": true
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-remove_npc",
+                        "type": "class",
+                        "value": {
+                          "cmd": "remove_npc",
+                          "name": "PewterCityMuseumF1OldAmber"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-give_item",
+                        "type": "class",
+                        "value": {
+                          "cmd": "give_item",
+                          "item": "old_amber"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "Ssh!\nGet the OLD AMBER checked!"
+                        }
+                      }
+                    ],
+                    "key": "got_old_amber",
+                    "then": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "Ssh!\nGet the OLD AMBER checked!"
+                        }
+                      }
+                    ],
+                    "value": "true"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 672,
+          "y": 96
+        },
+        {
+          "height": 32,
+          "id": 19,
+          "name": "PewterCityMuseumF1OldAmber",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "down"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "eq",
+                "key": "got_old_amber",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "false"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "old_amber"
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-text",
+                  "type": "class",
+                  "value": {
+                    "cmd": "text",
+                    "text": "There is a beautiful piece of\nAMBER in a clear gold color."
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 704,
+          "y": 96
+        },
+        {
+          "height": 32,
+          "id": 20,
+          "name": "PewterCityMuseumF1Tutor",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "right"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "scientist"
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_flag",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_flag",
+                    "else": [
+                      {
+                        "propertytype": "cmd-yes_no",
+                        "type": "class",
+                        "value": {
+                          "cmd": "yes_no",
+                          "no": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "Is that so?\nI'm sure you'll be back for it."
+                              }
+                            }
+                          ],
+                          "text": "The secrets of space\u2026\nThe mysteries of earth\u2026\n\nThere are so many things about\nwhich we know so little.\n\nBut that should spur us to study\nharder, not toss in the towel.\n\nThe only thing you should toss\u2026\n\nWell, how about SEISMIC TOSS?\nShould I teach that to a POK{e}MON?",
+                          "yes": [
+                            {
+                              "propertytype": "cmd-yes_no",
+                              "type": "class",
+                              "value": {
+                                "cmd": "yes_no",
+                                "no": [
+                                  {
+                                    "propertytype": "cmd-text",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "text",
+                                      "text": "Is that so?\nI'm sure you'll be back for it."
+                                    }
+                                  }
+                                ],
+                                "text": "This move can be learned only\nonce. Is that okay?",
+                                "yes": [
+                                  {
+                                    "propertytype": "cmd-pokemon_service",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "pokemon_service",
+                                      "flag": "tutor_seismic_toss",
+                                      "move": "Seismic Toss",
+                                      "service": "move_tutor",
+                                      "text": "Which POK{e}MON wants to learn\nSEISMIC TOSS?"
+                                    }
+                                  },
+                                  {
+                                    "propertytype": "cmd-if_flag",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "if_flag",
+                                      "else": [
+                                        {
+                                          "propertytype": "cmd-text",
+                                          "type": "class",
+                                          "value": {
+                                            "cmd": "text",
+                                            "text": "Is that so?\nI'm sure you'll be back for it."
+                                          }
+                                        }
+                                      ],
+                                      "key": "tutor_seismic_toss",
+                                      "then": [
+                                        {
+                                          "propertytype": "cmd-text",
+                                          "type": "class",
+                                          "value": {
+                                            "cmd": "text",
+                                            "text": "I hope you won't toss in the towel.\nKeep it up."
+                                          }
+                                        }
+                                      ],
+                                      "value": "true"
+                                    }
+                                  }
+                                ]
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ],
+                    "key": "tutor_seismic_toss",
+                    "then": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "I hope you won't toss in the towel.\nKeep it up."
+                        }
+                      }
+                    ],
+                    "value": "true"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 832,
+          "y": 224
+        },
+        {
+          "height": 32,
+          "id": 21,
+          "name": "PewterCityMuseumF1Aerodactyl",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "AERODACTYL Fossil\nA primitive and rare POK{e}MON."
+            }
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 128,
+          "y": 128
+        },
+        {
+          "height": 32,
+          "id": 22,
+          "name": "PewterCityMuseumF1Kabutops",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "KABUTOPS Fossil\nA primitive and rare POK{e}MON."
+            }
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 128,
+          "y": 224
+        },
+        {
+          "height": 32,
+          "id": 23,
           "name": "PewterCityMuseumF1OldMan1",
           "opacity": 1,
           "properties": [
@@ -2010,31 +2960,7 @@
         },
         {
           "height": 32,
-          "id": 14,
-          "name": "PewterCityMuseumF1Sign",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "There is a beautiful piece of\nAMBER in a clear gold color."
-            }
-          ],
-          "rotation": 0,
-          "type": "sign",
-          "visible": true,
-          "width": 32,
-          "x": 704,
-          "y": 96
-        },
-        {
-          "height": 32,
-          "id": 15,
+          "id": 24,
           "name": "PewterCityMuseumF1Scientist",
           "opacity": 1,
           "properties": [
@@ -2068,7 +2994,7 @@
         },
         {
           "height": 32,
-          "id": 16,
+          "id": 25,
           "name": "PewterCityMuseumF1Sign2",
           "opacity": 1,
           "properties": [
@@ -2097,7 +3023,7 @@
         },
         {
           "height": 32,
-          "id": 17,
+          "id": 26,
           "name": "PewterCityMuseumF1Sign3",
           "opacity": 1,
           "properties": [
@@ -2123,82 +3049,6 @@
           "width": 32,
           "x": 832,
           "y": 32
-        },
-        {
-          "height": 160,
-          "id": 18,
-          "name": "PewterCityMuseumF1Counter1",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            }
-          ],
-          "rotation": 0,
-          "type": "counter",
-          "visible": true,
-          "width": 32,
-          "x": 480,
-          "y": 64
-        },
-        {
-          "height": 96,
-          "id": 19,
-          "name": "PewterCityMuseumF1Counter2",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            }
-          ],
-          "rotation": 0,
-          "type": "counter",
-          "visible": true,
-          "width": 32,
-          "x": 352,
-          "y": 160
-        },
-        {
-          "height": 32,
-          "id": 20,
-          "name": "PewterCityMuseumF1Counter3",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            }
-          ],
-          "rotation": 0,
-          "type": "counter",
-          "visible": true,
-          "width": 64,
-          "x": 512,
-          "y": 224
-        },
-        {
-          "height": 64,
-          "id": 21,
-          "name": "PewterCityMuseumF1Counter4",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            }
-          ],
-          "rotation": 0,
-          "type": "counter",
-          "visible": true,
-          "width": 32,
-          "x": 544,
-          "y": 256
         }
       ]
     },
@@ -2252,7 +3102,7 @@
   "infinite": false,
   "compressionlevel": -1,
   "nextlayerid": 9,
-  "nextobjectid": 22,
+  "nextobjectid": 27,
   "properties": [
     {
       "name": "frlg-gen",

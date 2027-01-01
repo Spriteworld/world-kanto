@@ -1,0 +1,31 @@
+[
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "else": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "It's a blank chart of some sort.\n\nIt has spaces for writing in\nrecords of some kind."
+          }
+        }
+      ],
+      "key": "heracross_shown",
+      "then": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "The biggest HERACROSS that I have\never seen measured so far is:\n\n{tenths:heracross_record} inches!"
+          }
+        }
+      ],
+      "value": "true"
+    }
+  }
+]

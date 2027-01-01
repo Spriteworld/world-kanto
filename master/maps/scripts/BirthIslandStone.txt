@@ -1,0 +1,1429 @@
+[
+  {
+    "propertytype": "cmd-count_read",
+    "type": "class",
+    "value": {
+      "cmd": "count_read",
+      "key": "birth_steps",
+      "of": "steps",
+      "to": "birth_walked"
+    }
+  },
+  {
+    "propertytype": "cmd-if_var",
+    "type": "class",
+    "value": {
+      "cmd": "if_var",
+      "else": [
+        {
+          "propertytype": "cmd-if_var",
+          "type": "class",
+          "value": {
+            "cmd": "if_var",
+            "else": [
+              {
+                "propertytype": "cmd-if_var",
+                "type": "class",
+                "value": {
+                  "cmd": "if_var",
+                  "else": [
+                    {
+                      "propertytype": "cmd-if_var",
+                      "type": "class",
+                      "value": {
+                        "cmd": "if_var",
+                        "else": [
+                          {
+                            "propertytype": "cmd-if_var",
+                            "type": "class",
+                            "value": {
+                              "cmd": "if_var",
+                              "else": [
+                                {
+                                  "propertytype": "cmd-if_var",
+                                  "type": "class",
+                                  "value": {
+                                    "cmd": "if_var",
+                                    "else": [
+                                      {
+                                        "propertytype": "cmd-if_var",
+                                        "type": "class",
+                                        "value": {
+                                          "cmd": "if_var",
+                                          "else": [
+                                            {
+                                              "propertytype": "cmd-if_var",
+                                              "type": "class",
+                                              "value": {
+                                                "cmd": "if_var",
+                                                "else": [
+                                                  {
+                                                    "propertytype": "cmd-if_var",
+                                                    "type": "class",
+                                                    "value": {
+                                                      "cmd": "if_var",
+                                                      "else": [
+                                                        {
+                                                          "propertytype": "cmd-if_var",
+                                                          "type": "class",
+                                                          "value": {
+                                                            "cmd": "if_var",
+                                                            "else": [
+                                                              {
+                                                                "propertytype": "cmd-if_var",
+                                                                "type": "class",
+                                                                "value": {
+                                                                  "cmd": "if_var",
+                                                                  "comparison": "gt",
+                                                                  "else": [
+                                                                    {
+                                                                      "propertytype": "cmd-play_sound",
+                                                                      "type": "class",
+                                                                      "value": {
+                                                                        "cmd": "play_sound",
+                                                                        "key": "hit_strong"
+                                                                      }
+                                                                    },
+                                                                    {
+                                                                      "propertytype": "cmd-remove_npc",
+                                                                      "type": "class",
+                                                                      "value": {
+                                                                        "cmd": "remove_npc",
+                                                                        "name": "BirthIslandStone"
+                                                                      }
+                                                                    },
+                                                                    {
+                                                                      "propertytype": "cmd-bgm_start",
+                                                                      "type": "class",
+                                                                      "value": {
+                                                                        "cmd": "bgm_start",
+                                                                        "key": "encounter_rival"
+                                                                      }
+                                                                    },
+                                                                    {
+                                                                      "propertytype": "cmd-spawn_pkmn",
+                                                                      "type": "class",
+                                                                      "value": {
+                                                                        "anchor": "BirthIslandDeoxysComes",
+                                                                        "cmd": "spawn_pkmn",
+                                                                        "facing": "down",
+                                                                        "name": "BirthIslandDeoxys",
+                                                                        "texture": "386"
+                                                                      }
+                                                                    },
+                                                                    {
+                                                                      "propertytype": "cmd-look-npc",
+                                                                      "type": "class",
+                                                                      "value": {
+                                                                        "cmd": "look-npc",
+                                                                        "direction": "up",
+                                                                        "target": "player"
+                                                                      }
+                                                                    },
+                                                                    {
+                                                                      "propertytype": "cmd-move_npc",
+                                                                      "type": "class",
+                                                                      "value": {
+                                                                        "anchor": "BirthIslandDeoxysLands",
+                                                                        "character": "BirthIslandDeoxys",
+                                                                        "cmd": "move_npc",
+                                                                        "noclip": true,
+                                                                        "speed": 2
+                                                                      }
+                                                                    },
+                                                                    {
+                                                                      "propertytype": "cmd-wait",
+                                                                      "type": "class",
+                                                                      "value": {
+                                                                        "cmd": "wait",
+                                                                        "duration": 300
+                                                                      }
+                                                                    },
+                                                                    {
+                                                                      "propertytype": "cmd-cry",
+                                                                      "type": "class",
+                                                                      "value": {
+                                                                        "cmd": "cry",
+                                                                        "species": "386"
+                                                                      }
+                                                                    },
+                                                                    {
+                                                                      "propertytype": "cmd-wait",
+                                                                      "type": "class",
+                                                                      "value": {
+                                                                        "cmd": "wait",
+                                                                        "duration": 1200
+                                                                      }
+                                                                    },
+                                                                    {
+                                                                      "propertytype": "cmd-set_flag",
+                                                                      "type": "class",
+                                                                      "value": {
+                                                                        "cmd": "set_flag",
+                                                                        "key": "deoxys_done",
+                                                                        "value": true
+                                                                      }
+                                                                    },
+                                                                    {
+                                                                      "propertytype": "cmd-start_battle",
+                                                                      "type": "class",
+                                                                      "value": {
+                                                                        "can_lose": false,
+                                                                        "cmd": "start_battle",
+                                                                        "team": [
+                                                                          {
+                                                                            "propertytype": "trainer-pokemon",
+                                                                            "type": "class",
+                                                                            "value": {
+                                                                              "level": 30,
+                                                                              "species": 386
+                                                                            }
+                                                                          }
+                                                                        ],
+                                                                        "type": "wild"
+                                                                      }
+                                                                    },
+                                                                    {
+                                                                      "propertytype": "cmd-remove_npc",
+                                                                      "type": "class",
+                                                                      "value": {
+                                                                        "cmd": "remove_npc",
+                                                                        "name": "BirthIslandDeoxys"
+                                                                      }
+                                                                    },
+                                                                    {
+                                                                      "propertytype": "cmd-if_var",
+                                                                      "type": "class",
+                                                                      "value": {
+                                                                        "cmd": "if_var",
+                                                                        "key": "battle_result",
+                                                                        "then": [
+                                                                          {
+                                                                            "propertytype": "cmd-set_flag",
+                                                                            "type": "class",
+                                                                            "value": {
+                                                                              "cmd": "set_flag",
+                                                                              "key": "deoxys_done",
+                                                                              "value": false
+                                                                            }
+                                                                          },
+                                                                          {
+                                                                            "propertytype": "cmd-text",
+                                                                            "type": "class",
+                                                                            "value": {
+                                                                              "cmd": "text",
+                                                                              "text": "The DEOXYS flew away!"
+                                                                            }
+                                                                          },
+                                                                          {
+                                                                            "propertytype": "cmd-set_flag",
+                                                                            "type": "class",
+                                                                            "value": {
+                                                                              "cmd": "set_flag",
+                                                                              "key": "deoxys_flew",
+                                                                              "value": true
+                                                                            }
+                                                                          }
+                                                                        ],
+                                                                        "value": "won"
+                                                                      }
+                                                                    },
+                                                                    {
+                                                                      "propertytype": "cmd-if_var",
+                                                                      "type": "class",
+                                                                      "value": {
+                                                                        "cmd": "if_var",
+                                                                        "key": "battle_result",
+                                                                        "then": [
+                                                                          {
+                                                                            "propertytype": "cmd-set_flag",
+                                                                            "type": "class",
+                                                                            "value": {
+                                                                              "cmd": "set_flag",
+                                                                              "key": "deoxys_done",
+                                                                              "value": false
+                                                                            }
+                                                                          },
+                                                                          {
+                                                                            "propertytype": "cmd-text",
+                                                                            "type": "class",
+                                                                            "value": {
+                                                                              "cmd": "text",
+                                                                              "text": "The DEOXYS flew away!"
+                                                                            }
+                                                                          },
+                                                                          {
+                                                                            "propertytype": "cmd-set_flag",
+                                                                            "type": "class",
+                                                                            "value": {
+                                                                              "cmd": "set_flag",
+                                                                              "key": "deoxys_flew",
+                                                                              "value": true
+                                                                            }
+                                                                          }
+                                                                        ],
+                                                                        "value": "run"
+                                                                      }
+                                                                    },
+                                                                    {
+                                                                      "propertytype": "cmd-bgm_start",
+                                                                      "type": "class",
+                                                                      "value": {
+                                                                        "cmd": "bgm_start",
+                                                                        "key": "map"
+                                                                      }
+                                                                    }
+                                                                  ],
+                                                                  "key": "birth_walked",
+                                                                  "scope": "game",
+                                                                  "then": [
+                                                                    {
+                                                                      "propertytype": "cmd-set_var",
+                                                                      "type": "class",
+                                                                      "value": {
+                                                                        "cmd": "set_var",
+                                                                        "key": "birth_stone",
+                                                                        "value": "0"
+                                                                      }
+                                                                    },
+                                                                    {
+                                                                      "propertytype": "cmd-play_sound",
+                                                                      "type": "class",
+                                                                      "value": {
+                                                                        "cmd": "play_sound",
+                                                                        "key": "warp_out"
+                                                                      }
+                                                                    },
+                                                                    {
+                                                                      "propertytype": "cmd-npc_texture",
+                                                                      "type": "class",
+                                                                      "value": {
+                                                                        "cmd": "npc_texture",
+                                                                        "target": "BirthIslandStone",
+                                                                        "texture": "birth_island_stone"
+                                                                      }
+                                                                    },
+                                                                    {
+                                                                      "propertytype": "cmd-move_npc",
+                                                                      "type": "class",
+                                                                      "value": {
+                                                                        "anchor": "BirthIslandStone0",
+                                                                        "character": "BirthIslandStone",
+                                                                        "cmd": "move_npc",
+                                                                        "noclip": true,
+                                                                        "speed": 16,
+                                                                        "through_people": true
+                                                                      }
+                                                                    },
+                                                                    {
+                                                                      "propertytype": "cmd-count_start",
+                                                                      "type": "class",
+                                                                      "value": {
+                                                                        "cmd": "count_start",
+                                                                        "key": "birth_steps",
+                                                                        "of": "steps"
+                                                                      }
+                                                                    }
+                                                                  ],
+                                                                  "value": "3"
+                                                                }
+                                                              }
+                                                            ],
+                                                            "key": "birth_stone",
+                                                            "then": [
+                                                              {
+                                                                "propertytype": "cmd-if_var",
+                                                                "type": "class",
+                                                                "value": {
+                                                                  "cmd": "if_var",
+                                                                  "comparison": "gt",
+                                                                  "else": [
+                                                                    {
+                                                                      "propertytype": "cmd-set_var",
+                                                                      "type": "class",
+                                                                      "value": {
+                                                                        "cmd": "set_var",
+                                                                        "key": "birth_stone",
+                                                                        "value": "10"
+                                                                      }
+                                                                    },
+                                                                    {
+                                                                      "propertytype": "cmd-play_sound",
+                                                                      "type": "class",
+                                                                      "value": {
+                                                                        "cmd": "play_sound",
+                                                                        "key": "warp_in"
+                                                                      }
+                                                                    },
+                                                                    {
+                                                                      "propertytype": "cmd-npc_texture",
+                                                                      "type": "class",
+                                                                      "value": {
+                                                                        "cmd": "npc_texture",
+                                                                        "target": "BirthIslandStone",
+                                                                        "texture": "birth_island_stone_10"
+                                                                      }
+                                                                    },
+                                                                    {
+                                                                      "propertytype": "cmd-move_npc",
+                                                                      "type": "class",
+                                                                      "value": {
+                                                                        "anchor": "BirthIslandStone10",
+                                                                        "character": "BirthIslandStone",
+                                                                        "cmd": "move_npc",
+                                                                        "noclip": true,
+                                                                        "speed": 16,
+                                                                        "through_people": true
+                                                                      }
+                                                                    },
+                                                                    {
+                                                                      "propertytype": "cmd-count_start",
+                                                                      "type": "class",
+                                                                      "value": {
+                                                                        "cmd": "count_start",
+                                                                        "key": "birth_steps",
+                                                                        "of": "steps"
+                                                                      }
+                                                                    }
+                                                                  ],
+                                                                  "key": "birth_walked",
+                                                                  "scope": "game",
+                                                                  "then": [
+                                                                    {
+                                                                      "propertytype": "cmd-set_var",
+                                                                      "type": "class",
+                                                                      "value": {
+                                                                        "cmd": "set_var",
+                                                                        "key": "birth_stone",
+                                                                        "value": "0"
+                                                                      }
+                                                                    },
+                                                                    {
+                                                                      "propertytype": "cmd-play_sound",
+                                                                      "type": "class",
+                                                                      "value": {
+                                                                        "cmd": "play_sound",
+                                                                        "key": "warp_out"
+                                                                      }
+                                                                    },
+                                                                    {
+                                                                      "propertytype": "cmd-npc_texture",
+                                                                      "type": "class",
+                                                                      "value": {
+                                                                        "cmd": "npc_texture",
+                                                                        "target": "BirthIslandStone",
+                                                                        "texture": "birth_island_stone"
+                                                                      }
+                                                                    },
+                                                                    {
+                                                                      "propertytype": "cmd-move_npc",
+                                                                      "type": "class",
+                                                                      "value": {
+                                                                        "anchor": "BirthIslandStone0",
+                                                                        "character": "BirthIslandStone",
+                                                                        "cmd": "move_npc",
+                                                                        "noclip": true,
+                                                                        "speed": 16,
+                                                                        "through_people": true
+                                                                      }
+                                                                    },
+                                                                    {
+                                                                      "propertytype": "cmd-count_start",
+                                                                      "type": "class",
+                                                                      "value": {
+                                                                        "cmd": "count_start",
+                                                                        "key": "birth_steps",
+                                                                        "of": "steps"
+                                                                      }
+                                                                    }
+                                                                  ],
+                                                                  "value": "3"
+                                                                }
+                                                              }
+                                                            ],
+                                                            "value": "9"
+                                                          }
+                                                        }
+                                                      ],
+                                                      "key": "birth_stone",
+                                                      "then": [
+                                                        {
+                                                          "propertytype": "cmd-if_var",
+                                                          "type": "class",
+                                                          "value": {
+                                                            "cmd": "if_var",
+                                                            "comparison": "gt",
+                                                            "else": [
+                                                              {
+                                                                "propertytype": "cmd-set_var",
+                                                                "type": "class",
+                                                                "value": {
+                                                                  "cmd": "set_var",
+                                                                  "key": "birth_stone",
+                                                                  "value": "9"
+                                                                }
+                                                              },
+                                                              {
+                                                                "propertytype": "cmd-play_sound",
+                                                                "type": "class",
+                                                                "value": {
+                                                                  "cmd": "play_sound",
+                                                                  "key": "warp_in"
+                                                                }
+                                                              },
+                                                              {
+                                                                "propertytype": "cmd-npc_texture",
+                                                                "type": "class",
+                                                                "value": {
+                                                                  "cmd": "npc_texture",
+                                                                  "target": "BirthIslandStone",
+                                                                  "texture": "birth_island_stone_9"
+                                                                }
+                                                              },
+                                                              {
+                                                                "propertytype": "cmd-move_npc",
+                                                                "type": "class",
+                                                                "value": {
+                                                                  "anchor": "BirthIslandStone9",
+                                                                  "character": "BirthIslandStone",
+                                                                  "cmd": "move_npc",
+                                                                  "noclip": true,
+                                                                  "speed": 16,
+                                                                  "through_people": true
+                                                                }
+                                                              },
+                                                              {
+                                                                "propertytype": "cmd-count_start",
+                                                                "type": "class",
+                                                                "value": {
+                                                                  "cmd": "count_start",
+                                                                  "key": "birth_steps",
+                                                                  "of": "steps"
+                                                                }
+                                                              }
+                                                            ],
+                                                            "key": "birth_walked",
+                                                            "scope": "game",
+                                                            "then": [
+                                                              {
+                                                                "propertytype": "cmd-set_var",
+                                                                "type": "class",
+                                                                "value": {
+                                                                  "cmd": "set_var",
+                                                                  "key": "birth_stone",
+                                                                  "value": "0"
+                                                                }
+                                                              },
+                                                              {
+                                                                "propertytype": "cmd-play_sound",
+                                                                "type": "class",
+                                                                "value": {
+                                                                  "cmd": "play_sound",
+                                                                  "key": "warp_out"
+                                                                }
+                                                              },
+                                                              {
+                                                                "propertytype": "cmd-npc_texture",
+                                                                "type": "class",
+                                                                "value": {
+                                                                  "cmd": "npc_texture",
+                                                                  "target": "BirthIslandStone",
+                                                                  "texture": "birth_island_stone"
+                                                                }
+                                                              },
+                                                              {
+                                                                "propertytype": "cmd-move_npc",
+                                                                "type": "class",
+                                                                "value": {
+                                                                  "anchor": "BirthIslandStone0",
+                                                                  "character": "BirthIslandStone",
+                                                                  "cmd": "move_npc",
+                                                                  "noclip": true,
+                                                                  "speed": 16,
+                                                                  "through_people": true
+                                                                }
+                                                              },
+                                                              {
+                                                                "propertytype": "cmd-count_start",
+                                                                "type": "class",
+                                                                "value": {
+                                                                  "cmd": "count_start",
+                                                                  "key": "birth_steps",
+                                                                  "of": "steps"
+                                                                }
+                                                              }
+                                                            ],
+                                                            "value": "6"
+                                                          }
+                                                        }
+                                                      ],
+                                                      "value": "8"
+                                                    }
+                                                  }
+                                                ],
+                                                "key": "birth_stone",
+                                                "then": [
+                                                  {
+                                                    "propertytype": "cmd-if_var",
+                                                    "type": "class",
+                                                    "value": {
+                                                      "cmd": "if_var",
+                                                      "comparison": "gt",
+                                                      "else": [
+                                                        {
+                                                          "propertytype": "cmd-set_var",
+                                                          "type": "class",
+                                                          "value": {
+                                                            "cmd": "set_var",
+                                                            "key": "birth_stone",
+                                                            "value": "8"
+                                                          }
+                                                        },
+                                                        {
+                                                          "propertytype": "cmd-play_sound",
+                                                          "type": "class",
+                                                          "value": {
+                                                            "cmd": "play_sound",
+                                                            "key": "warp_in"
+                                                          }
+                                                        },
+                                                        {
+                                                          "propertytype": "cmd-npc_texture",
+                                                          "type": "class",
+                                                          "value": {
+                                                            "cmd": "npc_texture",
+                                                            "target": "BirthIslandStone",
+                                                            "texture": "birth_island_stone_8"
+                                                          }
+                                                        },
+                                                        {
+                                                          "propertytype": "cmd-move_npc",
+                                                          "type": "class",
+                                                          "value": {
+                                                            "anchor": "BirthIslandStone8",
+                                                            "character": "BirthIslandStone",
+                                                            "cmd": "move_npc",
+                                                            "noclip": true,
+                                                            "speed": 16,
+                                                            "through_people": true
+                                                          }
+                                                        },
+                                                        {
+                                                          "propertytype": "cmd-count_start",
+                                                          "type": "class",
+                                                          "value": {
+                                                            "cmd": "count_start",
+                                                            "key": "birth_steps",
+                                                            "of": "steps"
+                                                          }
+                                                        }
+                                                      ],
+                                                      "key": "birth_walked",
+                                                      "scope": "game",
+                                                      "then": [
+                                                        {
+                                                          "propertytype": "cmd-set_var",
+                                                          "type": "class",
+                                                          "value": {
+                                                            "cmd": "set_var",
+                                                            "key": "birth_stone",
+                                                            "value": "0"
+                                                          }
+                                                        },
+                                                        {
+                                                          "propertytype": "cmd-play_sound",
+                                                          "type": "class",
+                                                          "value": {
+                                                            "cmd": "play_sound",
+                                                            "key": "warp_out"
+                                                          }
+                                                        },
+                                                        {
+                                                          "propertytype": "cmd-npc_texture",
+                                                          "type": "class",
+                                                          "value": {
+                                                            "cmd": "npc_texture",
+                                                            "target": "BirthIslandStone",
+                                                            "texture": "birth_island_stone"
+                                                          }
+                                                        },
+                                                        {
+                                                          "propertytype": "cmd-move_npc",
+                                                          "type": "class",
+                                                          "value": {
+                                                            "anchor": "BirthIslandStone0",
+                                                            "character": "BirthIslandStone",
+                                                            "cmd": "move_npc",
+                                                            "noclip": true,
+                                                            "speed": 16,
+                                                            "through_people": true
+                                                          }
+                                                        },
+                                                        {
+                                                          "propertytype": "cmd-count_start",
+                                                          "type": "class",
+                                                          "value": {
+                                                            "cmd": "count_start",
+                                                            "key": "birth_steps",
+                                                            "of": "steps"
+                                                          }
+                                                        }
+                                                      ],
+                                                      "value": "4"
+                                                    }
+                                                  }
+                                                ],
+                                                "value": "7"
+                                              }
+                                            }
+                                          ],
+                                          "key": "birth_stone",
+                                          "then": [
+                                            {
+                                              "propertytype": "cmd-if_var",
+                                              "type": "class",
+                                              "value": {
+                                                "cmd": "if_var",
+                                                "comparison": "gt",
+                                                "else": [
+                                                  {
+                                                    "propertytype": "cmd-set_var",
+                                                    "type": "class",
+                                                    "value": {
+                                                      "cmd": "set_var",
+                                                      "key": "birth_stone",
+                                                      "value": "7"
+                                                    }
+                                                  },
+                                                  {
+                                                    "propertytype": "cmd-play_sound",
+                                                    "type": "class",
+                                                    "value": {
+                                                      "cmd": "play_sound",
+                                                      "key": "warp_in"
+                                                    }
+                                                  },
+                                                  {
+                                                    "propertytype": "cmd-npc_texture",
+                                                    "type": "class",
+                                                    "value": {
+                                                      "cmd": "npc_texture",
+                                                      "target": "BirthIslandStone",
+                                                      "texture": "birth_island_stone_7"
+                                                    }
+                                                  },
+                                                  {
+                                                    "propertytype": "cmd-move_npc",
+                                                    "type": "class",
+                                                    "value": {
+                                                      "anchor": "BirthIslandStone7",
+                                                      "character": "BirthIslandStone",
+                                                      "cmd": "move_npc",
+                                                      "noclip": true,
+                                                      "speed": 16,
+                                                      "through_people": true
+                                                    }
+                                                  },
+                                                  {
+                                                    "propertytype": "cmd-count_start",
+                                                    "type": "class",
+                                                    "value": {
+                                                      "cmd": "count_start",
+                                                      "key": "birth_steps",
+                                                      "of": "steps"
+                                                    }
+                                                  }
+                                                ],
+                                                "key": "birth_walked",
+                                                "scope": "game",
+                                                "then": [
+                                                  {
+                                                    "propertytype": "cmd-set_var",
+                                                    "type": "class",
+                                                    "value": {
+                                                      "cmd": "set_var",
+                                                      "key": "birth_stone",
+                                                      "value": "0"
+                                                    }
+                                                  },
+                                                  {
+                                                    "propertytype": "cmd-play_sound",
+                                                    "type": "class",
+                                                    "value": {
+                                                      "cmd": "play_sound",
+                                                      "key": "warp_out"
+                                                    }
+                                                  },
+                                                  {
+                                                    "propertytype": "cmd-npc_texture",
+                                                    "type": "class",
+                                                    "value": {
+                                                      "cmd": "npc_texture",
+                                                      "target": "BirthIslandStone",
+                                                      "texture": "birth_island_stone"
+                                                    }
+                                                  },
+                                                  {
+                                                    "propertytype": "cmd-move_npc",
+                                                    "type": "class",
+                                                    "value": {
+                                                      "anchor": "BirthIslandStone0",
+                                                      "character": "BirthIslandStone",
+                                                      "cmd": "move_npc",
+                                                      "noclip": true,
+                                                      "speed": 16,
+                                                      "through_people": true
+                                                    }
+                                                  },
+                                                  {
+                                                    "propertytype": "cmd-count_start",
+                                                    "type": "class",
+                                                    "value": {
+                                                      "cmd": "count_start",
+                                                      "key": "birth_steps",
+                                                      "of": "steps"
+                                                    }
+                                                  }
+                                                ],
+                                                "value": "4"
+                                              }
+                                            }
+                                          ],
+                                          "value": "6"
+                                        }
+                                      }
+                                    ],
+                                    "key": "birth_stone",
+                                    "then": [
+                                      {
+                                        "propertytype": "cmd-if_var",
+                                        "type": "class",
+                                        "value": {
+                                          "cmd": "if_var",
+                                          "comparison": "gt",
+                                          "else": [
+                                            {
+                                              "propertytype": "cmd-set_var",
+                                              "type": "class",
+                                              "value": {
+                                                "cmd": "set_var",
+                                                "key": "birth_stone",
+                                                "value": "6"
+                                              }
+                                            },
+                                            {
+                                              "propertytype": "cmd-play_sound",
+                                              "type": "class",
+                                              "value": {
+                                                "cmd": "play_sound",
+                                                "key": "warp_in"
+                                              }
+                                            },
+                                            {
+                                              "propertytype": "cmd-npc_texture",
+                                              "type": "class",
+                                              "value": {
+                                                "cmd": "npc_texture",
+                                                "target": "BirthIslandStone",
+                                                "texture": "birth_island_stone_6"
+                                              }
+                                            },
+                                            {
+                                              "propertytype": "cmd-move_npc",
+                                              "type": "class",
+                                              "value": {
+                                                "anchor": "BirthIslandStone6",
+                                                "character": "BirthIslandStone",
+                                                "cmd": "move_npc",
+                                                "noclip": true,
+                                                "speed": 16,
+                                                "through_people": true
+                                              }
+                                            },
+                                            {
+                                              "propertytype": "cmd-count_start",
+                                              "type": "class",
+                                              "value": {
+                                                "cmd": "count_start",
+                                                "key": "birth_steps",
+                                                "of": "steps"
+                                              }
+                                            }
+                                          ],
+                                          "key": "birth_walked",
+                                          "scope": "game",
+                                          "then": [
+                                            {
+                                              "propertytype": "cmd-set_var",
+                                              "type": "class",
+                                              "value": {
+                                                "cmd": "set_var",
+                                                "key": "birth_stone",
+                                                "value": "0"
+                                              }
+                                            },
+                                            {
+                                              "propertytype": "cmd-play_sound",
+                                              "type": "class",
+                                              "value": {
+                                                "cmd": "play_sound",
+                                                "key": "warp_out"
+                                              }
+                                            },
+                                            {
+                                              "propertytype": "cmd-npc_texture",
+                                              "type": "class",
+                                              "value": {
+                                                "cmd": "npc_texture",
+                                                "target": "BirthIslandStone",
+                                                "texture": "birth_island_stone"
+                                              }
+                                            },
+                                            {
+                                              "propertytype": "cmd-move_npc",
+                                              "type": "class",
+                                              "value": {
+                                                "anchor": "BirthIslandStone0",
+                                                "character": "BirthIslandStone",
+                                                "cmd": "move_npc",
+                                                "noclip": true,
+                                                "speed": 16,
+                                                "through_people": true
+                                              }
+                                            },
+                                            {
+                                              "propertytype": "cmd-count_start",
+                                              "type": "class",
+                                              "value": {
+                                                "cmd": "count_start",
+                                                "key": "birth_steps",
+                                                "of": "steps"
+                                              }
+                                            }
+                                          ],
+                                          "value": "4"
+                                        }
+                                      }
+                                    ],
+                                    "value": "5"
+                                  }
+                                }
+                              ],
+                              "key": "birth_stone",
+                              "then": [
+                                {
+                                  "propertytype": "cmd-if_var",
+                                  "type": "class",
+                                  "value": {
+                                    "cmd": "if_var",
+                                    "comparison": "gt",
+                                    "else": [
+                                      {
+                                        "propertytype": "cmd-set_var",
+                                        "type": "class",
+                                        "value": {
+                                          "cmd": "set_var",
+                                          "key": "birth_stone",
+                                          "value": "5"
+                                        }
+                                      },
+                                      {
+                                        "propertytype": "cmd-play_sound",
+                                        "type": "class",
+                                        "value": {
+                                          "cmd": "play_sound",
+                                          "key": "warp_in"
+                                        }
+                                      },
+                                      {
+                                        "propertytype": "cmd-npc_texture",
+                                        "type": "class",
+                                        "value": {
+                                          "cmd": "npc_texture",
+                                          "target": "BirthIslandStone",
+                                          "texture": "birth_island_stone_5"
+                                        }
+                                      },
+                                      {
+                                        "propertytype": "cmd-move_npc",
+                                        "type": "class",
+                                        "value": {
+                                          "anchor": "BirthIslandStone5",
+                                          "character": "BirthIslandStone",
+                                          "cmd": "move_npc",
+                                          "noclip": true,
+                                          "speed": 16,
+                                          "through_people": true
+                                        }
+                                      },
+                                      {
+                                        "propertytype": "cmd-count_start",
+                                        "type": "class",
+                                        "value": {
+                                          "cmd": "count_start",
+                                          "key": "birth_steps",
+                                          "of": "steps"
+                                        }
+                                      }
+                                    ],
+                                    "key": "birth_walked",
+                                    "scope": "game",
+                                    "then": [
+                                      {
+                                        "propertytype": "cmd-set_var",
+                                        "type": "class",
+                                        "value": {
+                                          "cmd": "set_var",
+                                          "key": "birth_stone",
+                                          "value": "0"
+                                        }
+                                      },
+                                      {
+                                        "propertytype": "cmd-play_sound",
+                                        "type": "class",
+                                        "value": {
+                                          "cmd": "play_sound",
+                                          "key": "warp_out"
+                                        }
+                                      },
+                                      {
+                                        "propertytype": "cmd-npc_texture",
+                                        "type": "class",
+                                        "value": {
+                                          "cmd": "npc_texture",
+                                          "target": "BirthIslandStone",
+                                          "texture": "birth_island_stone"
+                                        }
+                                      },
+                                      {
+                                        "propertytype": "cmd-move_npc",
+                                        "type": "class",
+                                        "value": {
+                                          "anchor": "BirthIslandStone0",
+                                          "character": "BirthIslandStone",
+                                          "cmd": "move_npc",
+                                          "noclip": true,
+                                          "speed": 16,
+                                          "through_people": true
+                                        }
+                                      },
+                                      {
+                                        "propertytype": "cmd-count_start",
+                                        "type": "class",
+                                        "value": {
+                                          "cmd": "count_start",
+                                          "key": "birth_steps",
+                                          "of": "steps"
+                                        }
+                                      }
+                                    ],
+                                    "value": "8"
+                                  }
+                                }
+                              ],
+                              "value": "4"
+                            }
+                          }
+                        ],
+                        "key": "birth_stone",
+                        "then": [
+                          {
+                            "propertytype": "cmd-if_var",
+                            "type": "class",
+                            "value": {
+                              "cmd": "if_var",
+                              "comparison": "gt",
+                              "else": [
+                                {
+                                  "propertytype": "cmd-set_var",
+                                  "type": "class",
+                                  "value": {
+                                    "cmd": "set_var",
+                                    "key": "birth_stone",
+                                    "value": "4"
+                                  }
+                                },
+                                {
+                                  "propertytype": "cmd-play_sound",
+                                  "type": "class",
+                                  "value": {
+                                    "cmd": "play_sound",
+                                    "key": "warp_in"
+                                  }
+                                },
+                                {
+                                  "propertytype": "cmd-npc_texture",
+                                  "type": "class",
+                                  "value": {
+                                    "cmd": "npc_texture",
+                                    "target": "BirthIslandStone",
+                                    "texture": "birth_island_stone_4"
+                                  }
+                                },
+                                {
+                                  "propertytype": "cmd-move_npc",
+                                  "type": "class",
+                                  "value": {
+                                    "anchor": "BirthIslandStone4",
+                                    "character": "BirthIslandStone",
+                                    "cmd": "move_npc",
+                                    "noclip": true,
+                                    "speed": 16,
+                                    "through_people": true
+                                  }
+                                },
+                                {
+                                  "propertytype": "cmd-count_start",
+                                  "type": "class",
+                                  "value": {
+                                    "cmd": "count_start",
+                                    "key": "birth_steps",
+                                    "of": "steps"
+                                  }
+                                }
+                              ],
+                              "key": "birth_walked",
+                              "scope": "game",
+                              "then": [
+                                {
+                                  "propertytype": "cmd-set_var",
+                                  "type": "class",
+                                  "value": {
+                                    "cmd": "set_var",
+                                    "key": "birth_stone",
+                                    "value": "0"
+                                  }
+                                },
+                                {
+                                  "propertytype": "cmd-play_sound",
+                                  "type": "class",
+                                  "value": {
+                                    "cmd": "play_sound",
+                                    "key": "warp_out"
+                                  }
+                                },
+                                {
+                                  "propertytype": "cmd-npc_texture",
+                                  "type": "class",
+                                  "value": {
+                                    "cmd": "npc_texture",
+                                    "target": "BirthIslandStone",
+                                    "texture": "birth_island_stone"
+                                  }
+                                },
+                                {
+                                  "propertytype": "cmd-move_npc",
+                                  "type": "class",
+                                  "value": {
+                                    "anchor": "BirthIslandStone0",
+                                    "character": "BirthIslandStone",
+                                    "cmd": "move_npc",
+                                    "noclip": true,
+                                    "speed": 16,
+                                    "through_people": true
+                                  }
+                                },
+                                {
+                                  "propertytype": "cmd-count_start",
+                                  "type": "class",
+                                  "value": {
+                                    "cmd": "count_start",
+                                    "key": "birth_steps",
+                                    "of": "steps"
+                                  }
+                                }
+                              ],
+                              "value": "8"
+                            }
+                          }
+                        ],
+                        "value": "3"
+                      }
+                    }
+                  ],
+                  "key": "birth_stone",
+                  "then": [
+                    {
+                      "propertytype": "cmd-if_var",
+                      "type": "class",
+                      "value": {
+                        "cmd": "if_var",
+                        "comparison": "gt",
+                        "else": [
+                          {
+                            "propertytype": "cmd-set_var",
+                            "type": "class",
+                            "value": {
+                              "cmd": "set_var",
+                              "key": "birth_stone",
+                              "value": "3"
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-play_sound",
+                            "type": "class",
+                            "value": {
+                              "cmd": "play_sound",
+                              "key": "warp_in"
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-npc_texture",
+                            "type": "class",
+                            "value": {
+                              "cmd": "npc_texture",
+                              "target": "BirthIslandStone",
+                              "texture": "birth_island_stone_3"
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-move_npc",
+                            "type": "class",
+                            "value": {
+                              "anchor": "BirthIslandStone3",
+                              "character": "BirthIslandStone",
+                              "cmd": "move_npc",
+                              "noclip": true,
+                              "speed": 16,
+                              "through_people": true
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-count_start",
+                            "type": "class",
+                            "value": {
+                              "cmd": "count_start",
+                              "key": "birth_steps",
+                              "of": "steps"
+                            }
+                          }
+                        ],
+                        "key": "birth_walked",
+                        "scope": "game",
+                        "then": [
+                          {
+                            "propertytype": "cmd-set_var",
+                            "type": "class",
+                            "value": {
+                              "cmd": "set_var",
+                              "key": "birth_stone",
+                              "value": "0"
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-play_sound",
+                            "type": "class",
+                            "value": {
+                              "cmd": "play_sound",
+                              "key": "warp_out"
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-npc_texture",
+                            "type": "class",
+                            "value": {
+                              "cmd": "npc_texture",
+                              "target": "BirthIslandStone",
+                              "texture": "birth_island_stone"
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-move_npc",
+                            "type": "class",
+                            "value": {
+                              "anchor": "BirthIslandStone0",
+                              "character": "BirthIslandStone",
+                              "cmd": "move_npc",
+                              "noclip": true,
+                              "speed": 16,
+                              "through_people": true
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-count_start",
+                            "type": "class",
+                            "value": {
+                              "cmd": "count_start",
+                              "key": "birth_steps",
+                              "of": "steps"
+                            }
+                          }
+                        ],
+                        "value": "8"
+                      }
+                    }
+                  ],
+                  "value": "2"
+                }
+              }
+            ],
+            "key": "birth_stone",
+            "then": [
+              {
+                "propertytype": "cmd-if_var",
+                "type": "class",
+                "value": {
+                  "cmd": "if_var",
+                  "comparison": "gt",
+                  "else": [
+                    {
+                      "propertytype": "cmd-set_var",
+                      "type": "class",
+                      "value": {
+                        "cmd": "set_var",
+                        "key": "birth_stone",
+                        "value": "2"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-play_sound",
+                      "type": "class",
+                      "value": {
+                        "cmd": "play_sound",
+                        "key": "warp_in"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-npc_texture",
+                      "type": "class",
+                      "value": {
+                        "cmd": "npc_texture",
+                        "target": "BirthIslandStone",
+                        "texture": "birth_island_stone_2"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-move_npc",
+                      "type": "class",
+                      "value": {
+                        "anchor": "BirthIslandStone2",
+                        "character": "BirthIslandStone",
+                        "cmd": "move_npc",
+                        "noclip": true,
+                        "speed": 16,
+                        "through_people": true
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-count_start",
+                      "type": "class",
+                      "value": {
+                        "cmd": "count_start",
+                        "key": "birth_steps",
+                        "of": "steps"
+                      }
+                    }
+                  ],
+                  "key": "birth_walked",
+                  "scope": "game",
+                  "then": [
+                    {
+                      "propertytype": "cmd-set_var",
+                      "type": "class",
+                      "value": {
+                        "cmd": "set_var",
+                        "key": "birth_stone",
+                        "value": "0"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-play_sound",
+                      "type": "class",
+                      "value": {
+                        "cmd": "play_sound",
+                        "key": "warp_out"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-npc_texture",
+                      "type": "class",
+                      "value": {
+                        "cmd": "npc_texture",
+                        "target": "BirthIslandStone",
+                        "texture": "birth_island_stone"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-move_npc",
+                      "type": "class",
+                      "value": {
+                        "anchor": "BirthIslandStone0",
+                        "character": "BirthIslandStone",
+                        "cmd": "move_npc",
+                        "noclip": true,
+                        "speed": 16,
+                        "through_people": true
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-count_start",
+                      "type": "class",
+                      "value": {
+                        "cmd": "count_start",
+                        "key": "birth_steps",
+                        "of": "steps"
+                      }
+                    }
+                  ],
+                  "value": "4"
+                }
+              }
+            ],
+            "value": "1"
+          }
+        }
+      ],
+      "key": "birth_stone",
+      "then": [
+        {
+          "propertytype": "cmd-set_var",
+          "type": "class",
+          "value": {
+            "cmd": "set_var",
+            "key": "birth_stone",
+            "value": "1"
+          }
+        },
+        {
+          "propertytype": "cmd-play_sound",
+          "type": "class",
+          "value": {
+            "cmd": "play_sound",
+            "key": "warp_in"
+          }
+        },
+        {
+          "propertytype": "cmd-npc_texture",
+          "type": "class",
+          "value": {
+            "cmd": "npc_texture",
+            "target": "BirthIslandStone",
+            "texture": "birth_island_stone_1"
+          }
+        },
+        {
+          "propertytype": "cmd-move_npc",
+          "type": "class",
+          "value": {
+            "anchor": "BirthIslandStone1",
+            "character": "BirthIslandStone",
+            "cmd": "move_npc",
+            "noclip": true,
+            "speed": 16,
+            "through_people": true
+          }
+        },
+        {
+          "propertytype": "cmd-count_start",
+          "type": "class",
+          "value": {
+            "cmd": "count_start",
+            "key": "birth_steps",
+            "of": "steps"
+          }
+        }
+      ],
+      "value": "0"
+    }
+  }
+]

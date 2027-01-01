@@ -16,6 +16,11 @@ import sys
 
 HERE = pathlib.Path(__file__).parent
 
+# Each aide's quest (worlds/kanto/quests.js), started when the player says they haven't owned enough species yet, or hasn't.
+QUESTS = {'Route2_EastBuilding': 'aide_flash', 'Route10_PokemonCenter_1F': 'aide_everstone',
+          'Route11_EastEntrance_2F': 'aide_itemfinder', 'Route15_WestEntrance_2F': 'aide_exp_share',
+          'Route16_NorthEntrance_2F': 'aide_amulet_coin'}
+
 # map → (species needed, item, its name, the flag set, the map's five texts)
 AIDES = {
     'Route2_EastBuilding': (10, 'hm05_flash', 'HM05', 'has_flash',
@@ -47,11 +52,12 @@ def scripts(texts):
             return _c(cmd, text=t.replace('{STR_VAR_3}', '{flag:dex_caught}'), **more)
         ask, great, received, explain = (f'{m}_Text_{n}' for n in names)
         give = [say(great), _c('give_item', item=item), say(received), _c('set_flag', key=flag, value=True), say(explain)]
+        start = _c('quest_start', quest=QUESTS[m])
         out[f'{m}_EventScript_Aide'] = [
             _c('if_flag', key=flag, value='true', then=[say(explain)], **{'else': [
-                say(ask, 'yes_no', no=[say('Aide_Text_GetEnoughMonsComeBackForItem')], yes=[
+                say(ask, 'yes_no', no=[say('Aide_Text_GetEnoughMonsComeBackForItem'), start], yes=[
                     _c('if_flag', key='dex_caught', comparison='gte', value=str(need), then=give,
-                       **{'else': [say('Aide_Text_HaventCaughtEnoughMonsForItem')]})])]})]
+                       **{'else': [say('Aide_Text_HaventCaughtEnoughMonsForItem'), start]})])]})]
     return out
 
 
@@ -63,7 +69,7 @@ def hidden_item(b):
 
 def hidden_props(b, item):
     """A hidden item's properties, from its FRLG bg_event and our item id."""
-    p = {'hidden': True, 'item': item}
+    p = {'hidden': True, 'invisible': True, 'item': item}  # the games draw nothing
     if (b.get('quantity') or 1) > 1:
         p['quantity'] = b['quantity']
     if b.get('underfoot'):

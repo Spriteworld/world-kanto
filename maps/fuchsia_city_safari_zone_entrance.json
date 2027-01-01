@@ -596,35 +596,6 @@
         {
           "height": 32,
           "id": 4,
-          "name": "FuchsiaCitySafariZoneEntranceWarp1",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "warp",
-              "type": "string",
-              "value": "KantoWorld"
-            },
-            {
-              "name": "warp-location",
-              "type": "string",
-              "value": "FuchsiaCitySafariZoneEntranceW1Out"
-            }
-          ],
-          "rotation": 0,
-          "type": "warp",
-          "visible": true,
-          "width": 32,
-          "x": 160,
-          "y": 224
-        },
-        {
-          "height": 32,
-          "id": 5,
           "name": "FuchsiaCitySafariZoneEntranceW2",
           "opacity": 1,
           "properties": [
@@ -644,11 +615,11 @@
           "visible": true,
           "width": 32,
           "x": 128,
-          "y": 192
+          "y": 224
         },
         {
           "height": 32,
-          "id": 6,
+          "id": 5,
           "name": "FuchsiaCitySafariZoneEntranceWarp2",
           "opacity": 1,
           "properties": [
@@ -666,6 +637,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "FuchsiaCitySafariZoneEntranceW2Out"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "mat_down"
             }
           ],
           "rotation": 0,
@@ -677,7 +653,7 @@
         },
         {
           "height": 32,
-          "id": 7,
+          "id": 6,
           "name": "FuchsiaCitySafariZoneEntranceW3",
           "opacity": 1,
           "properties": [
@@ -700,33 +676,42 @@
           "y": 192
         },
         {
-          "height": 32,
-          "id": 8,
-          "name": "FuchsiaCitySafariZoneEntranceWarp3",
+          "height": 192,
+          "id": 7,
+          "name": "FuchsiaCitySafariZoneEntranceCounter1",
           "opacity": 1,
           "properties": [
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
-            },
-            {
-              "name": "warp",
-              "type": "string",
-              "value": "KantoWorld"
-            },
-            {
-              "name": "warp-location",
-              "type": "string",
-              "value": "FuchsiaCitySafariZoneEntranceW3Out"
             }
           ],
           "rotation": 0,
-          "type": "warp",
+          "type": "counter",
           "visible": true,
           "width": 32,
-          "x": 96,
-          "y": 224
+          "x": 64,
+          "y": 64
+        },
+        {
+          "height": 192,
+          "id": 8,
+          "name": "FuchsiaCitySafariZoneEntranceCounter2",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "counter",
+          "visible": true,
+          "width": 32,
+          "x": 192,
+          "y": 64
         },
         {
           "height": 32,
@@ -1582,7 +1567,7 @@
             {
               "name": "overworld-texture",
               "type": "string",
-              "value": "engineer"
+              "value": "worker_m"
             }
           ],
           "rotation": 0,
@@ -1611,7 +1596,7 @@
             {
               "name": "overworld-texture",
               "type": "string",
-              "value": "engineer"
+              "value": "worker_m"
             },
             {
               "name": "script",
@@ -1659,44 +1644,6 @@
           "width": 32,
           "x": 32,
           "y": 192
-        },
-        {
-          "height": 192,
-          "id": 16,
-          "name": "FuchsiaCitySafariZoneEntranceCounter1",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            }
-          ],
-          "rotation": 0,
-          "type": "counter",
-          "visible": true,
-          "width": 32,
-          "x": 64,
-          "y": 64
-        },
-        {
-          "height": 192,
-          "id": 17,
-          "name": "FuchsiaCitySafariZoneEntranceCounter2",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            }
-          ],
-          "rotation": 0,
-          "type": "counter",
-          "visible": true,
-          "width": 32,
-          "x": 192,
-          "y": 64
         }
       ]
     },
@@ -1750,7 +1697,7 @@
   "infinite": false,
   "compressionlevel": -1,
   "nextlayerid": 9,
-  "nextobjectid": 18,
+  "nextobjectid": 16,
   "properties": [
     {
       "name": "frlg-gen",

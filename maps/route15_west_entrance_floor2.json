@@ -887,54 +887,6 @@
         {
           "height": 32,
           "id": 3,
-          "name": "Route15WestEntranceF2Sign",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "Let's see what the binoculars have\nto show\u2026\n\nA large, shining bird is flying\ntoward the sea."
-            }
-          ],
-          "rotation": 0,
-          "type": "sign",
-          "visible": true,
-          "width": 32,
-          "x": 128,
-          "y": 32
-        },
-        {
-          "height": 32,
-          "id": 4,
-          "name": "Route15WestEntranceF2Sign2",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "Let's see what the binoculars have\nto show\u2026\n\nIt looks like a small island on\nthe horizon!"
-            }
-          ],
-          "rotation": 0,
-          "type": "sign",
-          "visible": true,
-          "width": 32,
-          "x": 256,
-          "y": 32
-        },
-        {
-          "height": 32,
-          "id": 5,
           "name": "Route15WestEntranceF2Scientist",
           "opacity": 1,
           "properties": [
@@ -976,6 +928,14 @@
                                 "cmd": "text",
                                 "text": "\u2026Oh. I see.\n\nWhen you get 50 kinds of POK{e}MON,\ncome back for the EXP. SHARE."
                               }
+                            },
+                            {
+                              "propertytype": "cmd-quest_start",
+                              "type": "class",
+                              "value": {
+                                "cmd": "quest_start",
+                                "quest": "aide_exp_share"
+                              }
                             }
                           ],
                           "text": "Hi! Remember me?\nI'm one of PROF. OAK's AIDES.\n\nIf your POK{e}DEX has complete data\non 50 species, I'm supposed to\ngive you a reward.\n\nPROF. OAK entrusted me with the\nEXP. SHARE for you.\n\nSo, {player}, let me ask you.\n\nHave you gathered data on at least\n50 kinds of POK{e}MON?",
@@ -993,6 +953,14 @@
                                     "value": {
                                       "cmd": "text",
                                       "text": "Let's see\u2026\nUh-oh! You have caught only\n{flag:dex_caught} kinds of POK{e}MON!\n\nYou need 50 kinds\nif you want the EXP. SHARE."
+                                    }
+                                  },
+                                  {
+                                    "propertytype": "cmd-quest_start",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "quest_start",
+                                      "quest": "aide_exp_share"
                                     }
                                   }
                                 ],
@@ -1075,6 +1043,54 @@
           "width": 32,
           "x": 160,
           "y": 160
+        },
+        {
+          "height": 32,
+          "id": 4,
+          "name": "Route15WestEntranceF2Sign",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Let's see what the binoculars have\nto show\u2026\n\nA large, shining bird is flying\ntoward the sea."
+            }
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 128,
+          "y": 32
+        },
+        {
+          "height": 32,
+          "id": 5,
+          "name": "Route15WestEntranceF2Sign2",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Let's see what the binoculars have\nto show\u2026\n\nIt looks like a small island on\nthe horizon!"
+            }
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 256,
+          "y": 32
         }
       ]
     },

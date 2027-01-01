@@ -1,0 +1,143 @@
+[
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "key": "sevii_rainbow_pass",
+      "then": [
+        {
+          "propertytype": "cmd-if_flag",
+          "type": "class",
+          "value": {
+            "cmd": "if_flag",
+            "else": [
+              {
+                "propertytype": "cmd-spawn_npc",
+                "type": "class",
+                "value": {
+                  "cmd": "spawn_npc",
+                  "facing": "down",
+                  "name": "SixIslandRival",
+                  "script": [],
+                  "texture": "gary",
+                  "x": 6,
+                  "y": 6
+                }
+              },
+              {
+                "propertytype": "cmd-bgm_start",
+                "type": "class",
+                "value": {
+                  "cmd": "bgm_start",
+                  "key": "encounter_rival"
+                }
+              },
+              {
+                "propertytype": "cmd-show_exclamation",
+                "type": "class",
+                "value": {
+                  "cmd": "show_exclamation",
+                  "target": "SixIslandRival"
+                }
+              },
+              {
+                "propertytype": "cmd-wait",
+                "type": "class",
+                "value": {
+                  "cmd": "wait",
+                  "duration": 600
+                }
+              },
+              {
+                "propertytype": "cmd-walk_to_char",
+                "type": "class",
+                "value": {
+                  "character1": "SixIslandRival",
+                  "character2": "player",
+                  "cmd": "walk_to_char"
+                }
+              },
+              {
+                "propertytype": "cmd-face_char",
+                "type": "class",
+                "value": {
+                  "character1": "player",
+                  "character2": "SixIslandRival",
+                  "cmd": "face_char"
+                }
+              },
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "{rival}: Hey, {player}!\nHow's your POK{e}DEX filling up?\n\nIt looks like it's impossible to get\nall the POK{e}MON by hanging around\njust these parts.\n\nMaybe there are POK{e}MON we don't\nknow about somewhere far away…\n\n… … …  … … …  … … …\n\nWell, if I can't do it, there's no\nway for you to get it done.\n\nI'm not going to get all desperate\nover this.\n\nI'll keep collecting POK{e}MON at my\nown pace while I train them.\n\nThat's what I'll do.\nSo there's no point staying here.\nI may as well leave for home.\n\nThat's that, then!\nSmell ya later!"
+                }
+              },
+              {
+                "propertytype": "cmd-move_npc",
+                "type": "class",
+                "value": {
+                  "character": "SixIslandRival",
+                  "cmd": "move_npc",
+                  "noclip": true,
+                  "path": [
+                    "down",
+                    "down",
+                    "down"
+                  ]
+                }
+              },
+              {
+                "propertytype": "cmd-play_sound",
+                "type": "class",
+                "value": {
+                  "cmd": "play_sound",
+                  "key": "door"
+                }
+              },
+              {
+                "propertytype": "cmd-remove_npc",
+                "type": "class",
+                "value": {
+                  "cmd": "remove_npc",
+                  "name": "SixIslandRival"
+                }
+              },
+              {
+                "propertytype": "cmd-bgm_start",
+                "type": "class",
+                "value": {
+                  "cmd": "bgm_start",
+                  "key": "map"
+                }
+              },
+              {
+                "propertytype": "cmd-set_flag",
+                "type": "class",
+                "value": {
+                  "cmd": "set_flag",
+                  "key": "sevii_rival_six",
+                  "value": true
+                }
+              },
+              {
+                "propertytype": "cmd-set_flag",
+                "type": "class",
+                "value": {
+                  "cmd": "set_flag",
+                  "key": "sevii_rival_four",
+                  "value": true
+                }
+              }
+            ],
+            "key": "sevii_rival_six",
+            "then": [],
+            "value": "true"
+          }
+        }
+      ]
+    }
+  }
+]

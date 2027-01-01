@@ -1,0 +1,222 @@
+[
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "key": "tower_single",
+      "then": [
+        {
+          "propertytype": "cmd-spawn_npc",
+          "type": "class",
+          "value": {
+            "cmd": "spawn_npc",
+            "facing": "left",
+            "name": "Tower4Trainer1",
+            "script": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "TCH TCH YOU'RE TOO STRONG"
+                }
+              }
+            ],
+            "texture": "youngster",
+            "x": 15,
+            "y": 13
+          }
+        }
+      ],
+      "value": "true"
+    }
+  },
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "key": "tower_double",
+      "then": [
+        {
+          "propertytype": "cmd-spawn_npc",
+          "type": "class",
+          "value": {
+            "cmd": "spawn_npc",
+            "facing": "down",
+            "name": "Tower4Trainer1",
+            "script": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "MY GIRL ISN'T SHAKY SHE IS LOVEY-DOVEY"
+                }
+              }
+            ],
+            "texture": "cooltrainer_m",
+            "x": 10,
+            "y": 10
+          }
+        },
+        {
+          "propertytype": "cmd-spawn_npc",
+          "type": "class",
+          "value": {
+            "cmd": "spawn_npc",
+            "facing": "down",
+            "name": "Tower4Trainer2",
+            "script": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "I AM LOVEY-DOVEY FOR HIM NOT SHAKY"
+                }
+              }
+            ],
+            "texture": "cooltrainer_f",
+            "x": 11,
+            "y": 10
+          }
+        }
+      ],
+      "value": "true"
+    }
+  },
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "key": "tower_knockout",
+      "then": [
+        {
+          "propertytype": "cmd-spawn_npc",
+          "type": "class",
+          "value": {
+            "cmd": "spawn_npc",
+            "facing": "left",
+            "name": "Tower4Trainer1",
+            "script": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "I DON'T GRUDGE YOU BUT…"
+                }
+              }
+            ],
+            "texture": "sailor",
+            "x": 15,
+            "y": 13
+          }
+        },
+        {
+          "propertytype": "cmd-spawn_npc",
+          "type": "class",
+          "value": {
+            "cmd": "spawn_npc",
+            "facing": "down",
+            "name": "Tower4Trainer2",
+            "script": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "FASHION APPEAL WON'T GET ME WINS"
+                }
+              }
+            ],
+            "texture": "fisherman",
+            "x": 10,
+            "y": 10
+          }
+        },
+        {
+          "propertytype": "cmd-spawn_npc",
+          "type": "class",
+          "value": {
+            "cmd": "spawn_npc",
+            "facing": "up",
+            "name": "Tower4Trainer3",
+            "script": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "I AM SORRY THAT I WAS YOUR OPPONENT"
+                }
+              }
+            ],
+            "texture": "gentleman",
+            "x": 10,
+            "y": 16
+          }
+        }
+      ],
+      "value": "true"
+    }
+  },
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "key": "tower_mixed",
+      "then": [
+        {
+          "propertytype": "cmd-spawn_npc",
+          "type": "class",
+          "value": {
+            "cmd": "spawn_npc",
+            "facing": "down",
+            "name": "Tower4Trainer1",
+            "script": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "WON'T YOU GET LOST PLEASE?"
+                }
+              }
+            ],
+            "texture": "cooltrainer_m",
+            "x": 10,
+            "y": 10
+          }
+        },
+        {
+          "propertytype": "cmd-spawn_npc",
+          "type": "class",
+          "value": {
+            "cmd": "spawn_npc",
+            "facing": "down",
+            "name": "Tower4Trainer2",
+            "script": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "WE NEED TO TRAIN SOME MORE"
+                }
+              }
+            ],
+            "texture": "cooltrainer_f",
+            "x": 11,
+            "y": 10
+          }
+        }
+      ],
+      "value": "true"
+    }
+  }
+]

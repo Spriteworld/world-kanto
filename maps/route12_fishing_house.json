@@ -633,35 +633,6 @@
         {
           "height": 32,
           "id": 2,
-          "name": "Route12FishingHouseWarp0",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "warp",
-              "type": "string",
-              "value": "KantoWorld"
-            },
-            {
-              "name": "warp-location",
-              "type": "string",
-              "value": "Route12FishingHouseW0Out"
-            }
-          ],
-          "rotation": 0,
-          "type": "warp",
-          "visible": true,
-          "width": 32,
-          "x": 64,
-          "y": 256
-        },
-        {
-          "height": 32,
-          "id": 3,
           "name": "Route12FishingHouseW1",
           "opacity": 1,
           "properties": [
@@ -681,11 +652,11 @@
           "visible": true,
           "width": 32,
           "x": 96,
-          "y": 192
+          "y": 224
         },
         {
           "height": 32,
-          "id": 4,
+          "id": 3,
           "name": "Route12FishingHouseWarp1",
           "opacity": 1,
           "properties": [
@@ -703,6 +674,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "Route12FishingHouseW1Out"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "mat_down"
             }
           ],
           "rotation": 0,
@@ -714,7 +690,7 @@
         },
         {
           "height": 32,
-          "id": 5,
+          "id": 4,
           "name": "Route12FishingHouseW2",
           "opacity": 1,
           "properties": [
@@ -738,32 +714,125 @@
         },
         {
           "height": 32,
-          "id": 6,
-          "name": "Route12FishingHouseWarp2",
+          "id": 5,
+          "name": "Route12FishingHouseFisher",
           "opacity": 1,
           "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "down"
+            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
             },
             {
-              "name": "warp",
+              "name": "overworld-texture",
               "type": "string",
-              "value": "KantoWorld"
+              "value": "fisherman"
             },
             {
-              "name": "warp-location",
-              "type": "string",
-              "value": "Route12FishingHouseW2Out"
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_flag",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_flag",
+                    "else": [
+                      {
+                        "propertytype": "cmd-yes_no",
+                        "type": "class",
+                        "value": {
+                          "cmd": "yes_no",
+                          "no": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "Oh\u2026\nThat's so disappointing\u2026"
+                              }
+                            }
+                          ],
+                          "text": "I'm the FISHING GURU's younger\nbrother.\n\nI simply looove fishing!\nI can't bear to go without.\n\nTell me, do you like to fish?",
+                          "yes": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "Grand! I like your style.\nI think we can be friends.\n\nTake this and fish, young friend!"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-give_item",
+                              "type": "class",
+                              "value": {
+                                "cmd": "give_item",
+                                "item": "super_rod"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "{player} received a SUPER ROD from\nthe FISHING GURU's brother."
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-set_flag",
+                              "type": "class",
+                              "value": {
+                                "cmd": "set_flag",
+                                "key": "got_super_rod",
+                                "value": true
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "Fishing is a way of life!\nIt is like the finest poetry.\n\nFrom the seas to rivers, go out\nand land the big one, my friend.\n\nNow, I have a request.\n\nIf you catch a big MAGIKARP \nwith that ROD, I want to see it.\n\nAs much as I love to fish, I also\nlove seeing gigantic MAGIKARP."
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ],
+                    "key": "got_super_rod",
+                    "then": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "Hello there, {player}!\nHave you been fishing?\n\nTry fishing with the SUPER ROD in\nany body of water.\n\nYou'll find different POK{e}MON in\ndifferent places.\n\nOh, and don't forget to bring me\ngigantic MAGIKARP."
+                        }
+                      }
+                    ],
+                    "value": "true"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
-          "type": "warp",
+          "type": "npc",
           "visible": true,
           "width": 32,
           "x": 128,
-          "y": 256
+          "y": 128
         }
       ]
     },
@@ -817,7 +886,7 @@
   "infinite": false,
   "compressionlevel": -1,
   "nextlayerid": 9,
-  "nextobjectid": 7,
+  "nextobjectid": 6,
   "properties": [
     {
       "name": "frlg-gen",

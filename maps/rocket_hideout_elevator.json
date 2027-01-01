@@ -313,30 +313,6 @@
         {
           "height": 32,
           "id": 2,
-          "name": "RocketHideoutElevatorWarp0",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "warp",
-              "type": "string",
-              "value": "_elevator_"
-            }
-          ],
-          "rotation": 0,
-          "type": "warp",
-          "visible": true,
-          "width": 32,
-          "x": 32,
-          "y": 160
-        },
-        {
-          "height": 32,
-          "id": 3,
           "name": "RocketHideoutElevatorW1",
           "opacity": 1,
           "properties": [
@@ -356,11 +332,11 @@
           "visible": true,
           "width": 32,
           "x": 64,
-          "y": 128
+          "y": 160
         },
         {
           "height": 32,
-          "id": 4,
+          "id": 3,
           "name": "RocketHideoutElevatorWarp1",
           "opacity": 1,
           "properties": [
@@ -373,6 +349,11 @@
               "name": "warp",
               "type": "string",
               "value": "_elevator_"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "mat_down"
             }
           ],
           "rotation": 0,
@@ -384,7 +365,7 @@
         },
         {
           "height": 32,
-          "id": 5,
+          "id": 4,
           "name": "RocketHideoutElevatorPanel",
           "opacity": 1,
           "properties": [
@@ -496,7 +477,7 @@
   "infinite": false,
   "compressionlevel": -1,
   "nextlayerid": 9,
-  "nextobjectid": 6,
+  "nextobjectid": 5,
   "properties": [
     {
       "name": "frlg-gen",

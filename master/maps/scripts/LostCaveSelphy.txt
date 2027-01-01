@@ -1,0 +1,142 @@
+[
+  {
+    "propertytype": "cmd-text",
+    "type": "class",
+    "value": {
+      "cmd": "text",
+      "text": "W-what do you intend to do with\nme?"
+    }
+  },
+  {
+    "propertytype": "cmd-start_battle",
+    "type": "class",
+    "value": {
+      "battle-texture": "lady",
+      "cmd": "start_battle",
+      "items": [
+        {
+          "propertytype": "inventory-entry",
+          "type": "class",
+          "value": {
+            "name": "full_restore",
+            "qty": 1
+          }
+        }
+      ],
+      "name": "Selphy",
+      "post_defeat_text": "Oh… I was afraid that you meant to\nharm me.",
+      "team": [
+        {
+          "propertytype": "trainer-pokemon",
+          "type": "class",
+          "value": {
+            "item": "nugget",
+            "level": 49,
+            "move1": "Pay Day",
+            "move2": "Bite",
+            "move3": "Taunt",
+            "move4": "Torment",
+            "species": "persian"
+          }
+        },
+        {
+          "propertytype": "trainer-pokemon",
+          "type": "class",
+          "value": {
+            "item": "nugget",
+            "level": 49,
+            "move1": "Pay Day",
+            "move2": "Scratch",
+            "move3": "Torment",
+            "move4": "Taunt",
+            "species": "persian"
+          }
+        }
+      ],
+      "type": "trainer"
+    }
+  },
+  {
+    "propertytype": "cmd-text",
+    "type": "class",
+    "value": {
+      "cmd": "text",
+      "text": "I am so glad that you happened\nhere.\n\nI grew rather bored of walking,\nand I am feeling fatigued.\n\nMay I ask you to take me home\nfrom here?"
+    }
+  },
+  {
+    "propertytype": "cmd-set_flag",
+    "type": "class",
+    "value": {
+      "cmd": "set_flag",
+      "key": "selphy_home",
+      "value": true
+    }
+  },
+  {
+    "propertytype": "cmd-warp_player",
+    "type": "class",
+    "value": {
+      "anchor": "ResortGorgeousFront",
+      "cmd": "warp_player",
+      "map": "KantoWorld"
+    }
+  },
+  {
+    "propertytype": "cmd-spawn_npc",
+    "type": "class",
+    "value": {
+      "anchor": "ResortGorgeousDoor",
+      "cmd": "spawn_npc",
+      "facing": "down",
+      "name": "SelphyGoesIn",
+      "script": [],
+      "texture": "woman_2"
+    }
+  },
+  {
+    "propertytype": "cmd-look-npc",
+    "type": "class",
+    "value": {
+      "cmd": "look-npc",
+      "direction": "up",
+      "target": "player"
+    }
+  },
+  {
+    "propertytype": "cmd-text",
+    "type": "class",
+    "value": {
+      "cmd": "text",
+      "text": "SELPHY: Thank you.\n\nYou may go now."
+    }
+  },
+  {
+    "propertytype": "cmd-move_npc",
+    "type": "class",
+    "value": {
+      "character": "SelphyGoesIn",
+      "cmd": "move_npc",
+      "noclip": true,
+      "path": [
+        "up"
+      ]
+    }
+  },
+  {
+    "propertytype": "cmd-play_sound",
+    "type": "class",
+    "value": {
+      "cmd": "play_sound",
+      "key": "door"
+    }
+  },
+  {
+    "propertytype": "cmd-remove_npc",
+    "type": "class",
+    "value": {
+      "cmd": "remove_npc",
+      "name": "SelphyGoesIn"
+    }
+  }
+]

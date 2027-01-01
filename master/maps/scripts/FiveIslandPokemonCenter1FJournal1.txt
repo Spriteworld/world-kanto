@@ -1,0 +1,20 @@
+[
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "key": "defeated_rival_champion",
+      "then": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "POK{e}MON JOURNAL\n\nSpecial Feature:\nELITE FOUR's LORELEI!\n\nKnown for her logical, calculated,\nand cool battling style, LORELEI\nhas a surprising secret!"
+          }
+        }
+      ]
+    }
+  }
+]

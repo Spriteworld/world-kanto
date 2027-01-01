@@ -1,0 +1,77 @@
+[
+  {
+    "propertytype": "cmd-if_facing",
+    "type": "class",
+    "value": {
+      "cmd": "if_facing",
+      "direction": "down",
+      "else": [],
+      "then": [
+        {
+          "propertytype": "cmd-look-npc",
+          "type": "class",
+          "value": {
+            "cmd": "look-npc",
+            "direction": "left",
+            "target": "VermilionCityFerrySailor"
+          }
+        },
+        {
+          "propertytype": "cmd-look-npc",
+          "type": "class",
+          "value": {
+            "cmd": "look-npc",
+            "direction": "right"
+          }
+        },
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "Welcome to the S.S. ANNE!\n\nExcuse me, do you have a ticket?"
+          }
+        },
+        {
+          "propertytype": "cmd-if_flag",
+          "type": "class",
+          "value": {
+            "cmd": "if_flag",
+            "else": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "{player} doesn't have the needed\nS.S. TICKET.\n\nSorry!\n\nYou need a ticket to get aboard."
+                }
+              },
+              {
+                "propertytype": "cmd-move_player",
+                "type": "class",
+                "value": {
+                  "cmd": "move_player",
+                  "path": [
+                    "up"
+                  ]
+                }
+              }
+            ],
+            "key": "got_ss_ticket",
+            "then": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "{player} flashed the S.S. TICKET!\n\nGreat!\nWelcome to the S.S. ANNE!"
+                }
+              }
+            ],
+            "value": "true"
+          }
+        }
+      ]
+    }
+  }
+]

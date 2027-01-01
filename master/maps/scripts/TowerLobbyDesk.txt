@@ -1,0 +1,818 @@
+[
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "else": [
+        {
+          "propertytype": "cmd-look-npc",
+          "type": "class",
+          "value": {
+            "cmd": "look-npc",
+            "direction": "right",
+            "target": "player"
+          }
+        },
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "Hello!\n\nWelcome to TRAINER TOWER where\nTRAINERS gather from all over!"
+          }
+        },
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "TRAINERS are awaiting your\nchallenge up to the eighth floor."
+          }
+        },
+        {
+          "propertytype": "cmd-yes_no",
+          "type": "class",
+          "value": {
+            "cmd": "yes_no",
+            "no": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "Please do visit us again!"
+                }
+              },
+              {
+                "propertytype": "cmd-move_player",
+                "type": "class",
+                "value": {
+                  "cmd": "move_player",
+                  "path": [
+                    "down"
+                  ]
+                }
+              }
+            ],
+            "text": "Would you like to challenge the\nwaiting TRAINERS?",
+            "yes": [
+              {
+                "propertytype": "cmd-choose",
+                "type": "class",
+                "value": {
+                  "choices": "SINGLE,DOUBLE,KNOCKOUT,MIXED",
+                  "cmd": "choose",
+                  "key": "tower_choice",
+                  "text": "Which challenge?"
+                }
+              },
+              {
+                "propertytype": "cmd-if_var",
+                "type": "class",
+                "value": {
+                  "cmd": "if_var",
+                  "key": "tower_choice",
+                  "then": [
+                    {
+                      "propertytype": "cmd-set_flag",
+                      "type": "class",
+                      "value": {
+                        "cmd": "set_flag",
+                        "key": "tower_floor_1",
+                        "value": false
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-set_flag",
+                      "type": "class",
+                      "value": {
+                        "cmd": "set_flag",
+                        "key": "tower_floor_2",
+                        "value": false
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-set_flag",
+                      "type": "class",
+                      "value": {
+                        "cmd": "set_flag",
+                        "key": "tower_floor_3",
+                        "value": false
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-set_flag",
+                      "type": "class",
+                      "value": {
+                        "cmd": "set_flag",
+                        "key": "tower_floor_4",
+                        "value": false
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-set_flag",
+                      "type": "class",
+                      "value": {
+                        "cmd": "set_flag",
+                        "key": "tower_floor_5",
+                        "value": false
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-set_flag",
+                      "type": "class",
+                      "value": {
+                        "cmd": "set_flag",
+                        "key": "tower_floor_6",
+                        "value": false
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-set_flag",
+                      "type": "class",
+                      "value": {
+                        "cmd": "set_flag",
+                        "key": "tower_floor_7",
+                        "value": false
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-set_flag",
+                      "type": "class",
+                      "value": {
+                        "cmd": "set_flag",
+                        "key": "tower_floor_8",
+                        "value": false
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-set_flag",
+                      "type": "class",
+                      "value": {
+                        "cmd": "set_flag",
+                        "key": "tower_single",
+                        "value": true
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-set_flag",
+                      "type": "class",
+                      "value": {
+                        "cmd": "set_flag",
+                        "key": "tower_double",
+                        "value": false
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-set_flag",
+                      "type": "class",
+                      "value": {
+                        "cmd": "set_flag",
+                        "key": "tower_knockout",
+                        "value": false
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-set_flag",
+                      "type": "class",
+                      "value": {
+                        "cmd": "set_flag",
+                        "key": "tower_mixed",
+                        "value": false
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-set_flag",
+                      "type": "class",
+                      "value": {
+                        "cmd": "set_flag",
+                        "key": "tower_challenge",
+                        "value": true
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-set_flag",
+                      "type": "class",
+                      "value": {
+                        "cmd": "set_flag",
+                        "key": "tower_timed",
+                        "value": false
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-heal_party",
+                      "type": "class",
+                      "value": {
+                        "cmd": "heal_party",
+                        "style": "instant"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "Okay, I'll get the clock started,\nso give it everything you have.\n\nOn your marks…\n\nGet set…\n\nGo!"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-count_start",
+                      "type": "class",
+                      "value": {
+                        "cmd": "count_start",
+                        "key": "tower_clock",
+                        "of": "seconds"
+                      }
+                    }
+                  ],
+                  "value": "SINGLE"
+                }
+              },
+              {
+                "propertytype": "cmd-if_var",
+                "type": "class",
+                "value": {
+                  "cmd": "if_var",
+                  "key": "tower_choice",
+                  "then": [
+                    {
+                      "propertytype": "cmd-if_party_count",
+                      "type": "class",
+                      "value": {
+                        "cmd": "if_party_count",
+                        "comparison": "gte",
+                        "count": 2,
+                        "else": [
+                          {
+                            "propertytype": "cmd-text",
+                            "type": "class",
+                            "value": {
+                              "cmd": "text",
+                              "text": "This is a two-on-two battle.\n\nYou may not battle unless you have\nat least two POK{e}MON."
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-move_player",
+                            "type": "class",
+                            "value": {
+                              "cmd": "move_player",
+                              "path": [
+                                "down"
+                              ]
+                            }
+                          }
+                        ],
+                        "then": [
+                          {
+                            "propertytype": "cmd-set_flag",
+                            "type": "class",
+                            "value": {
+                              "cmd": "set_flag",
+                              "key": "tower_floor_1",
+                              "value": false
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-set_flag",
+                            "type": "class",
+                            "value": {
+                              "cmd": "set_flag",
+                              "key": "tower_floor_2",
+                              "value": false
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-set_flag",
+                            "type": "class",
+                            "value": {
+                              "cmd": "set_flag",
+                              "key": "tower_floor_3",
+                              "value": false
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-set_flag",
+                            "type": "class",
+                            "value": {
+                              "cmd": "set_flag",
+                              "key": "tower_floor_4",
+                              "value": false
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-set_flag",
+                            "type": "class",
+                            "value": {
+                              "cmd": "set_flag",
+                              "key": "tower_floor_5",
+                              "value": false
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-set_flag",
+                            "type": "class",
+                            "value": {
+                              "cmd": "set_flag",
+                              "key": "tower_floor_6",
+                              "value": false
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-set_flag",
+                            "type": "class",
+                            "value": {
+                              "cmd": "set_flag",
+                              "key": "tower_floor_7",
+                              "value": false
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-set_flag",
+                            "type": "class",
+                            "value": {
+                              "cmd": "set_flag",
+                              "key": "tower_floor_8",
+                              "value": false
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-set_flag",
+                            "type": "class",
+                            "value": {
+                              "cmd": "set_flag",
+                              "key": "tower_single",
+                              "value": false
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-set_flag",
+                            "type": "class",
+                            "value": {
+                              "cmd": "set_flag",
+                              "key": "tower_double",
+                              "value": true
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-set_flag",
+                            "type": "class",
+                            "value": {
+                              "cmd": "set_flag",
+                              "key": "tower_knockout",
+                              "value": false
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-set_flag",
+                            "type": "class",
+                            "value": {
+                              "cmd": "set_flag",
+                              "key": "tower_mixed",
+                              "value": false
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-set_flag",
+                            "type": "class",
+                            "value": {
+                              "cmd": "set_flag",
+                              "key": "tower_challenge",
+                              "value": true
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-set_flag",
+                            "type": "class",
+                            "value": {
+                              "cmd": "set_flag",
+                              "key": "tower_timed",
+                              "value": false
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-heal_party",
+                            "type": "class",
+                            "value": {
+                              "cmd": "heal_party",
+                              "style": "instant"
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-text",
+                            "type": "class",
+                            "value": {
+                              "cmd": "text",
+                              "text": "Okay, I'll get the clock started,\nso give it everything you have.\n\nOn your marks…\n\nGet set…\n\nGo!"
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-count_start",
+                            "type": "class",
+                            "value": {
+                              "cmd": "count_start",
+                              "key": "tower_clock",
+                              "of": "seconds"
+                            }
+                          }
+                        ]
+                      }
+                    }
+                  ],
+                  "value": "DOUBLE"
+                }
+              },
+              {
+                "propertytype": "cmd-if_var",
+                "type": "class",
+                "value": {
+                  "cmd": "if_var",
+                  "key": "tower_choice",
+                  "then": [
+                    {
+                      "propertytype": "cmd-set_flag",
+                      "type": "class",
+                      "value": {
+                        "cmd": "set_flag",
+                        "key": "tower_floor_1",
+                        "value": false
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-set_flag",
+                      "type": "class",
+                      "value": {
+                        "cmd": "set_flag",
+                        "key": "tower_floor_2",
+                        "value": false
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-set_flag",
+                      "type": "class",
+                      "value": {
+                        "cmd": "set_flag",
+                        "key": "tower_floor_3",
+                        "value": false
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-set_flag",
+                      "type": "class",
+                      "value": {
+                        "cmd": "set_flag",
+                        "key": "tower_floor_4",
+                        "value": false
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-set_flag",
+                      "type": "class",
+                      "value": {
+                        "cmd": "set_flag",
+                        "key": "tower_floor_5",
+                        "value": false
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-set_flag",
+                      "type": "class",
+                      "value": {
+                        "cmd": "set_flag",
+                        "key": "tower_floor_6",
+                        "value": false
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-set_flag",
+                      "type": "class",
+                      "value": {
+                        "cmd": "set_flag",
+                        "key": "tower_floor_7",
+                        "value": false
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-set_flag",
+                      "type": "class",
+                      "value": {
+                        "cmd": "set_flag",
+                        "key": "tower_floor_8",
+                        "value": false
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-set_flag",
+                      "type": "class",
+                      "value": {
+                        "cmd": "set_flag",
+                        "key": "tower_single",
+                        "value": false
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-set_flag",
+                      "type": "class",
+                      "value": {
+                        "cmd": "set_flag",
+                        "key": "tower_double",
+                        "value": false
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-set_flag",
+                      "type": "class",
+                      "value": {
+                        "cmd": "set_flag",
+                        "key": "tower_knockout",
+                        "value": true
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-set_flag",
+                      "type": "class",
+                      "value": {
+                        "cmd": "set_flag",
+                        "key": "tower_mixed",
+                        "value": false
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-set_flag",
+                      "type": "class",
+                      "value": {
+                        "cmd": "set_flag",
+                        "key": "tower_challenge",
+                        "value": true
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-set_flag",
+                      "type": "class",
+                      "value": {
+                        "cmd": "set_flag",
+                        "key": "tower_timed",
+                        "value": false
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-heal_party",
+                      "type": "class",
+                      "value": {
+                        "cmd": "heal_party",
+                        "style": "instant"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "Okay, I'll get the clock started,\nso give it everything you have.\n\nOn your marks…\n\nGet set…\n\nGo!"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-count_start",
+                      "type": "class",
+                      "value": {
+                        "cmd": "count_start",
+                        "key": "tower_clock",
+                        "of": "seconds"
+                      }
+                    }
+                  ],
+                  "value": "KNOCKOUT"
+                }
+              },
+              {
+                "propertytype": "cmd-if_var",
+                "type": "class",
+                "value": {
+                  "cmd": "if_var",
+                  "key": "tower_choice",
+                  "then": [
+                    {
+                      "propertytype": "cmd-if_party_count",
+                      "type": "class",
+                      "value": {
+                        "cmd": "if_party_count",
+                        "comparison": "gte",
+                        "count": 2,
+                        "else": [
+                          {
+                            "propertytype": "cmd-text",
+                            "type": "class",
+                            "value": {
+                              "cmd": "text",
+                              "text": "This is a two-on-two battle.\n\nYou may not battle unless you have\nat least two POK{e}MON."
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-move_player",
+                            "type": "class",
+                            "value": {
+                              "cmd": "move_player",
+                              "path": [
+                                "down"
+                              ]
+                            }
+                          }
+                        ],
+                        "then": [
+                          {
+                            "propertytype": "cmd-set_flag",
+                            "type": "class",
+                            "value": {
+                              "cmd": "set_flag",
+                              "key": "tower_floor_1",
+                              "value": false
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-set_flag",
+                            "type": "class",
+                            "value": {
+                              "cmd": "set_flag",
+                              "key": "tower_floor_2",
+                              "value": false
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-set_flag",
+                            "type": "class",
+                            "value": {
+                              "cmd": "set_flag",
+                              "key": "tower_floor_3",
+                              "value": false
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-set_flag",
+                            "type": "class",
+                            "value": {
+                              "cmd": "set_flag",
+                              "key": "tower_floor_4",
+                              "value": false
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-set_flag",
+                            "type": "class",
+                            "value": {
+                              "cmd": "set_flag",
+                              "key": "tower_floor_5",
+                              "value": false
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-set_flag",
+                            "type": "class",
+                            "value": {
+                              "cmd": "set_flag",
+                              "key": "tower_floor_6",
+                              "value": false
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-set_flag",
+                            "type": "class",
+                            "value": {
+                              "cmd": "set_flag",
+                              "key": "tower_floor_7",
+                              "value": false
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-set_flag",
+                            "type": "class",
+                            "value": {
+                              "cmd": "set_flag",
+                              "key": "tower_floor_8",
+                              "value": false
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-set_flag",
+                            "type": "class",
+                            "value": {
+                              "cmd": "set_flag",
+                              "key": "tower_single",
+                              "value": false
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-set_flag",
+                            "type": "class",
+                            "value": {
+                              "cmd": "set_flag",
+                              "key": "tower_double",
+                              "value": false
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-set_flag",
+                            "type": "class",
+                            "value": {
+                              "cmd": "set_flag",
+                              "key": "tower_knockout",
+                              "value": false
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-set_flag",
+                            "type": "class",
+                            "value": {
+                              "cmd": "set_flag",
+                              "key": "tower_mixed",
+                              "value": true
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-set_flag",
+                            "type": "class",
+                            "value": {
+                              "cmd": "set_flag",
+                              "key": "tower_challenge",
+                              "value": true
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-set_flag",
+                            "type": "class",
+                            "value": {
+                              "cmd": "set_flag",
+                              "key": "tower_timed",
+                              "value": false
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-heal_party",
+                            "type": "class",
+                            "value": {
+                              "cmd": "heal_party",
+                              "style": "instant"
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-text",
+                            "type": "class",
+                            "value": {
+                              "cmd": "text",
+                              "text": "Okay, I'll get the clock started,\nso give it everything you have.\n\nOn your marks…\n\nGet set…\n\nGo!"
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-count_start",
+                            "type": "class",
+                            "value": {
+                              "cmd": "count_start",
+                              "key": "tower_clock",
+                              "of": "seconds"
+                            }
+                          }
+                        ]
+                      }
+                    }
+                  ],
+                  "value": "MIXED"
+                }
+              },
+              {
+                "propertytype": "cmd-if_var",
+                "type": "class",
+                "value": {
+                  "cmd": "if_var",
+                  "key": "tower_choice",
+                  "then": [
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "Please do visit us again!"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-move_player",
+                      "type": "class",
+                      "value": {
+                        "cmd": "move_player",
+                        "path": [
+                          "down"
+                        ]
+                      }
+                    }
+                  ],
+                  "value": "none"
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "key": "tower_challenge",
+      "then": [],
+      "value": "true"
+    }
+  }
+]

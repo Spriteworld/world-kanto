@@ -1,0 +1,10 @@
+[
+  {
+    "propertytype": "cmd-text",
+    "type": "class",
+    "value": {
+      "cmd": "text",
+      "text": "The discerning TRAINER knows to\nbuy rare items here!"
+    }
+  }
+]

@@ -1,0 +1,222 @@
+[
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "key": "tower_single",
+      "then": [
+        {
+          "propertytype": "cmd-spawn_npc",
+          "type": "class",
+          "value": {
+            "cmd": "spawn_npc",
+            "facing": "left",
+            "name": "Tower5Trainer1",
+            "script": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "THE WAY POKéMON MATCH UP IS IMPORTANT"
+                }
+              }
+            ],
+            "texture": "camper",
+            "x": 15,
+            "y": 13
+          }
+        }
+      ],
+      "value": "true"
+    }
+  },
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "key": "tower_double",
+      "then": [
+        {
+          "propertytype": "cmd-spawn_npc",
+          "type": "class",
+          "value": {
+            "cmd": "spawn_npc",
+            "facing": "down",
+            "name": "Tower5Trainer1",
+            "script": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "I AM DISAPPOINTED BUT YOU WIN…"
+                }
+              }
+            ],
+            "texture": "cooltrainer_m",
+            "x": 10,
+            "y": 10
+          }
+        },
+        {
+          "propertytype": "cmd-spawn_npc",
+          "type": "class",
+          "value": {
+            "cmd": "spawn_npc",
+            "facing": "down",
+            "name": "Tower5Trainer2",
+            "script": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "HOW COULD I LOSE THIS?"
+                }
+              }
+            ],
+            "texture": "cooltrainer_f",
+            "x": 11,
+            "y": 10
+          }
+        }
+      ],
+      "value": "true"
+    }
+  },
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "key": "tower_knockout",
+      "then": [
+        {
+          "propertytype": "cmd-spawn_npc",
+          "type": "class",
+          "value": {
+            "cmd": "spawn_npc",
+            "facing": "left",
+            "name": "Tower5Trainer1",
+            "script": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "HEY! THE GROUND IS SLIMY"
+                }
+              }
+            ],
+            "texture": "beauty",
+            "x": 15,
+            "y": 13
+          }
+        },
+        {
+          "propertytype": "cmd-spawn_npc",
+          "type": "class",
+          "value": {
+            "cmd": "spawn_npc",
+            "facing": "down",
+            "name": "Tower5Trainer2",
+            "script": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "YOU SPIT UP ME AS IF I AM NOTHING"
+                }
+              }
+            ],
+            "texture": "lass",
+            "x": 10,
+            "y": 10
+          }
+        },
+        {
+          "propertytype": "cmd-spawn_npc",
+          "type": "class",
+          "value": {
+            "cmd": "spawn_npc",
+            "facing": "up",
+            "name": "Tower5Trainer3",
+            "script": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "WHOAH! I AM DROOLING ALL OVER"
+                }
+              }
+            ],
+            "texture": "balding_man",
+            "x": 10,
+            "y": 16
+          }
+        }
+      ],
+      "value": "true"
+    }
+  },
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "key": "tower_mixed",
+      "then": [
+        {
+          "propertytype": "cmd-spawn_npc",
+          "type": "class",
+          "value": {
+            "cmd": "spawn_npc",
+            "facing": "down",
+            "name": "Tower5Trainer1",
+            "script": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "OKAY MY AWESOME BROTHER FIGHT FIGHT"
+                }
+              }
+            ],
+            "texture": "swimmer_f",
+            "x": 10,
+            "y": 10
+          }
+        },
+        {
+          "propertytype": "cmd-spawn_npc",
+          "type": "class",
+          "value": {
+            "cmd": "spawn_npc",
+            "facing": "down",
+            "name": "Tower5Trainer2",
+            "script": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "WAAAH WAAAH OH BIG SISTER!"
+                }
+              }
+            ],
+            "texture": "tuber_m",
+            "x": 11,
+            "y": 10
+          }
+        }
+      ],
+      "value": "true"
+    }
+  }
+]

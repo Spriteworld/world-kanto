@@ -49,7 +49,7 @@
         2135,
         2134,
         2136,
-        2137,
+        3567,
         2139,
         2135,
         2134,
@@ -62,7 +62,7 @@
         2141,
         2140,
         2142,
-        2143,
+        627,
         2144,
         2141,
         2140,
@@ -415,6 +415,7 @@
         0,
         0,
         0,
+        2137,
         0,
         0,
         0,
@@ -427,6 +428,7 @@
         0,
         0,
         0,
+        2143,
         0,
         0,
         0,
@@ -542,6 +544,9 @@
         0,
         0,
         0,
+        2135,
+        3568,
+        2134,
         0,
         0,
         0,
@@ -552,14 +557,9 @@
         0,
         0,
         0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
+        2141,
+        3569,
+        2140,
         0,
         0,
         0,
@@ -963,9 +963,9 @@
           "opacity": 1,
           "properties": [
             {
-              "name": "battle-texture",
+              "name": "beaten-flag",
               "type": "string",
-              "value": "phoebe"
+              "value": "league_agatha_beaten"
             },
             {
               "name": "encounter-music",
@@ -980,7 +980,96 @@
             {
               "name": "overworld-texture",
               "type": "string",
-              "value": "pheobe"
+              "value": "agatha"
+            },
+            {
+              "name": "rematch-teams",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "rematch-team",
+                  "type": "class",
+                  "value": {
+                    "only_if": {
+                      "key": "sevii_linked",
+                      "value": [
+                        {
+                          "type": "string",
+                          "value": "true"
+                        }
+                      ]
+                    },
+                    "pokemon": [
+                      {
+                        "propertytype": "trainer-pokemon",
+                        "type": "class",
+                        "value": {
+                          "level": 66,
+                          "move1": "Shadow Ball",
+                          "move2": "Psychic",
+                          "move3": "Confuse Ray",
+                          "move4": "Hypnosis",
+                          "species": "gengar"
+                        }
+                      },
+                      {
+                        "propertytype": "trainer-pokemon",
+                        "type": "class",
+                        "value": {
+                          "level": 66,
+                          "move1": "Sludge Bomb",
+                          "move2": "Air Cutter",
+                          "move3": "Shadow Ball",
+                          "move4": "Confuse Ray",
+                          "species": "crobat"
+                        }
+                      },
+                      {
+                        "propertytype": "trainer-pokemon",
+                        "type": "class",
+                        "value": {
+                          "level": 65,
+                          "move1": "Shadow Ball",
+                          "move2": "Psychic",
+                          "move3": "Thunderbolt",
+                          "move4": "Attract",
+                          "species": "misdreavus"
+                        }
+                      },
+                      {
+                        "propertytype": "trainer-pokemon",
+                        "type": "class",
+                        "value": {
+                          "level": 68,
+                          "move1": "Sludge Bomb",
+                          "move2": "Earthquake",
+                          "move3": "Giga Drain",
+                          "move4": "Double Team",
+                          "species": "arbok"
+                        }
+                      },
+                      {
+                        "propertytype": "trainer-pokemon",
+                        "type": "class",
+                        "value": {
+                          "item": "chesto_berry",
+                          "level": 70,
+                          "move1": "Shadow Ball",
+                          "move2": "Psychic",
+                          "move3": "Thunderbolt",
+                          "move4": "Sludge Bomb",
+                          "species": "gengar"
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "name": "says-post-defeat",
+              "type": "bool",
+              "value": true
             },
             {
               "name": "seen-radius",
@@ -1001,6 +1090,11 @@
               "name": "text-post-defeat",
               "type": "string",
               "value": "You win!\n\nI see what the old duff sees in\nyou now.\n\nI have nothing else to say.\nRun along now, child!"
+            },
+            {
+              "name": "text-rematch-intro",
+              "type": "string",
+              "value": "I am AGATHA of the ELITE FOUR.\n\nYou're the child that OAK's taken\nunder his wing, aren't you?\n\nThat old duff was once tough and\nhandsome.\n\nBut that was decades ago.\nHe's a shadow of his former self.\n\nNow he just wants to fiddle with\nhis POK{e}DEX.\n\nHe's wrong.\nPOK{e}MON are for battling!\n\n{player}! I'll show you how a real\nTRAINER battles!"
             },
             {
               "name": "trainer-items",
@@ -1092,6 +1186,17 @@
               "name": "use-ai",
               "type": "string",
               "value": "elite_four"
+            },
+            {
+              "name": "vs-banner-color",
+              "propertytype": "vs-banner-color",
+              "type": "string",
+              "value": "pink"
+            },
+            {
+              "name": "vs-screen",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -1190,6 +1295,21 @@
               "value": true
             },
             {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "eq",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "league_agatha_beaten"
+                  }
+                ]
+              }
+            },
+            {
               "name": "warp",
               "type": "string",
               "value": "KantoPokemonLeagueLancesRoom"
@@ -1206,6 +1326,96 @@
           "width": 32,
           "x": 192,
           "y": 64
+        },
+        {
+          "height": 32,
+          "id": 6,
+          "name": "PokemonLeagueAgathasRoomWalkIn",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "nin",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "league_agatha_entered"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_npc_at",
+                  "type": "class",
+                  "value": {
+                    "anchor": "PokemonLeagueAgathasRoomW0",
+                    "cmd": "if_npc_at",
+                    "name": "player",
+                    "then": [
+                      {
+                        "propertytype": "cmd-move_player",
+                        "type": "class",
+                        "value": {
+                          "cmd": "move_player",
+                          "path": [
+                            "up",
+                            "up",
+                            "up"
+                          ]
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-play_sound",
+                        "type": "class",
+                        "value": {
+                          "cmd": "play_sound",
+                          "key": "unlock"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-set_flag",
+                        "type": "class",
+                        "value": {
+                          "cmd": "set_flag",
+                          "key": "league_agatha_entered",
+                          "value": true
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "trigger",
+              "type": "string",
+              "value": "map_enter"
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
+          "visible": true,
+          "width": 32,
+          "x": 0,
+          "y": 0
         }
       ]
     },
@@ -1220,15 +1430,116 @@
       "y": 0,
       "objects": [
         {
-          "height": 32,
-          "id": 1,
-          "name": "player",
+          "height": 64,
+          "id": 7,
+          "name": "PokemonLeagueAgathasRoomExit",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "hidden_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "eq",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "league_agatha_beaten"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "hide-sound",
+              "type": "string",
+              "value": "door"
+            }
+          ],
           "rotation": 0,
-          "type": "playerSpawn",
+          "type": "placeable",
           "visible": true,
           "width": 32,
           "x": 192,
-          "y": 192
+          "y": 32
+        },
+        {
+          "height": 64,
+          "id": 8,
+          "name": "PokemonLeagueAgathasRoomEntry",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "hidden_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "nin",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "league_agatha_entered"
+                  }
+                ]
+              }
+            }
+          ],
+          "rotation": 0,
+          "type": "placeable",
+          "visible": true,
+          "width": 96,
+          "x": 160,
+          "y": 352
+        },
+        {
+          "height": 32,
+          "id": 9,
+          "name": "PokemonLeagueAgathasRoomEntryOpenWall",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "hidden_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "in",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "league_agatha_entered"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "layer",
+              "type": "string",
+              "value": "top"
+            }
+          ],
+          "rotation": 0,
+          "type": "placeable",
+          "visible": true,
+          "width": 32,
+          "x": 192,
+          "y": 352
         }
       ]
     },
@@ -1259,7 +1570,7 @@
   "infinite": false,
   "compressionlevel": -1,
   "nextlayerid": 9,
-  "nextobjectid": 6,
+  "nextobjectid": 10,
   "properties": [
     {
       "name": "frlg-gen",

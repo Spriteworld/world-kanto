@@ -1,0 +1,59 @@
+[
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "else": [
+        {
+          "propertytype": "cmd-yes_no",
+          "type": "class",
+          "value": {
+            "cmd": "yes_no",
+            "no": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "It's a free service!\nLet's get happening!"
+                }
+              }
+            ],
+            "text": "Hiya!\nDo you want to dream big?\n\nDo you dare to dream of becoming\nthe POK{e}MON champ?\n\nI'm no TRAINER, but I can advise\nyou on how to win.\n\nLet me take you to the top!",
+            "yes": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "All right!\nLet's get happening!"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "The first POK{e}MON out in a match is\nat the left of the POK{e}MON LIST.\n\nBy changing the order of POK{e}MON,\nyou may gain an advantage.\n\nTry different orders to suit your\nopponent's party."
+          }
+        }
+      ],
+      "key": "trainer_defeated_PewterGymBrock",
+      "then": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "Just as I thought!\nYou're POK{e}MON champ material!"
+          }
+        }
+      ],
+      "value": "true"
+    }
+  }
+]

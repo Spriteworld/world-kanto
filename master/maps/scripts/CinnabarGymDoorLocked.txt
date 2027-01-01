@@ -1,0 +1,51 @@
+[
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "else": [],
+      "key": "doors_shuffled",
+      "then": [
+        {
+          "propertytype": "cmd-if_has_item",
+          "type": "class",
+          "value": {
+            "cmd": "if_has_item",
+            "else": [
+              {
+                "propertytype": "cmd-look-npc",
+                "type": "class",
+                "value": {
+                  "cmd": "look-npc",
+                  "direction": "up"
+                }
+              },
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "The door is locked…"
+                }
+              },
+              {
+                "propertytype": "cmd-move_player",
+                "type": "class",
+                "value": {
+                  "cmd": "move_player",
+                  "path": [
+                    "down"
+                  ]
+                }
+              }
+            ],
+            "item": "secret_key",
+            "then": []
+          }
+        }
+      ],
+      "value": "false"
+    }
+  }
+]

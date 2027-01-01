@@ -1,0 +1,84 @@
+[
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "else": [
+        {
+          "propertytype": "cmd-yes_no",
+          "type": "class",
+          "value": {
+            "cmd": "yes_no",
+            "no": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "Oh…\nThat's so disappointing…"
+                }
+              }
+            ],
+            "text": "I'm the FISHING GURU's older\nbrother.\n\nI simply looove fishing!\nI can't bear to go without.\n\nTell me, do you like to fish?",
+            "yes": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "Grand! I like your style.\nI think we can be friends.\n\nTake this and fish, young friend!"
+                }
+              },
+              {
+                "propertytype": "cmd-give_item",
+                "type": "class",
+                "value": {
+                  "cmd": "give_item",
+                  "item": "good_rod"
+                }
+              },
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "{player} received a GOOD ROD from\nthe FISHING GURU's brother."
+                }
+              },
+              {
+                "propertytype": "cmd-set_flag",
+                "type": "class",
+                "value": {
+                  "cmd": "set_flag",
+                  "key": "got_good_rod",
+                  "value": true
+                }
+              },
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "Fishing is a way of life!\nIt is like the finest poetry.\n\nA crummy OLD ROD could only catch\nMAGIKARP, yes?\n\nBut with a GOOD ROD, you can\ncatch much better POK{e}MON."
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "key": "got_good_rod",
+      "then": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "Hello there, {player}!\n\nHow are the fish biting?"
+          }
+        }
+      ],
+      "value": "true"
+    }
+  }
+]

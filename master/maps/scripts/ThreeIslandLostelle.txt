@@ -1,0 +1,10 @@
+[
+  {
+    "propertytype": "cmd-text",
+    "type": "class",
+    "value": {
+      "cmd": "text",
+      "text": "LOSTELLE: Hi, {player}!\nYou're always so cool!\n\nI'll make lunch for you, too, one\nday, {player}."
+    }
+  }
+]

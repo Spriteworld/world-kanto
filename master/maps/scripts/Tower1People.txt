@@ -1,0 +1,200 @@
+[
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "key": "tower_single",
+      "then": [
+        {
+          "propertytype": "cmd-spawn_npc",
+          "type": "class",
+          "value": {
+            "cmd": "spawn_npc",
+            "facing": "left",
+            "name": "Tower1Trainer1",
+            "script": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "OKAY I CONCEDE… I LOST"
+                }
+              }
+            ],
+            "texture": "sailor",
+            "x": 15,
+            "y": 13
+          }
+        }
+      ],
+      "value": "true"
+    }
+  },
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "key": "tower_double",
+      "then": [
+        {
+          "propertytype": "cmd-spawn_npc",
+          "type": "class",
+          "value": {
+            "cmd": "spawn_npc",
+            "facing": "down",
+            "name": "Tower1Trainer1",
+            "script": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "I WILL TRY TO GET BETTER"
+                }
+              }
+            ],
+            "texture": "little_girl",
+            "x": 10,
+            "y": 10
+          }
+        },
+        {
+          "propertytype": "cmd-spawn_npc",
+          "type": "class",
+          "value": {
+            "cmd": "spawn_npc",
+            "facing": "down",
+            "name": "Tower1Trainer2",
+            "script": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "WE HAVE TO WORK BETTER"
+                }
+              }
+            ],
+            "texture": "little_girl",
+            "x": 11,
+            "y": 10
+          }
+        }
+      ],
+      "value": "true"
+    }
+  },
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "key": "tower_knockout",
+      "then": [
+        {
+          "propertytype": "cmd-spawn_npc",
+          "type": "class",
+          "value": {
+            "cmd": "spawn_npc",
+            "facing": "left",
+            "name": "Tower1Trainer1",
+            "script": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "DARN! I DON'T GET IT"
+                }
+              }
+            ],
+            "texture": "biker",
+            "x": 15,
+            "y": 13
+          }
+        },
+        {
+          "propertytype": "cmd-spawn_npc",
+          "type": "class",
+          "value": {
+            "cmd": "spawn_npc",
+            "facing": "down",
+            "name": "Tower1Trainer2",
+            "script": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "I AM BEAT I NEED A NAP"
+                }
+              }
+            ],
+            "texture": "biker",
+            "x": 10,
+            "y": 10
+          }
+        },
+        {
+          "propertytype": "cmd-spawn_npc",
+          "type": "class",
+          "value": {
+            "cmd": "spawn_npc",
+            "facing": "up",
+            "name": "Tower1Trainer3",
+            "script": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "I AM GOING TO WIN NEXT TIME"
+                }
+              }
+            ],
+            "texture": "biker",
+            "x": 10,
+            "y": 16
+          }
+        }
+      ],
+      "value": "true"
+    }
+  },
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "key": "tower_mixed",
+      "then": [
+        {
+          "propertytype": "cmd-spawn_npc",
+          "type": "class",
+          "value": {
+            "cmd": "spawn_npc",
+            "facing": "left",
+            "name": "Tower1Trainer1",
+            "script": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "YOU'RE TOO STRONG TODAY THAT'S ALL"
+                }
+              }
+            ],
+            "texture": "cooltrainer_f",
+            "x": 15,
+            "y": 13
+          }
+        }
+      ],
+      "value": "true"
+    }
+  }
+]

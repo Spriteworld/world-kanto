@@ -1,0 +1,4889 @@
+{
+  "height": 11,
+  "width": 19,
+  "tilewidth": 32,
+  "tileheight": 32,
+  "orientation": "orthogonal",
+  "renderorder": "right-down",
+  "tiledversion": "1.11.2",
+  "type": "map",
+  "version": "1.10",
+  "tilesets": [
+    {
+      "firstgid": 1,
+      "source": "../tilesets/kanto_interactables.json"
+    },
+    {
+      "firstgid": 6,
+      "source": "../tilesets/kanto_inside.json"
+    }
+  ],
+  "layers": [
+    {
+      "height": 11,
+      "id": 1,
+      "name": "floor",
+      "opacity": 1,
+      "type": "tilelayer",
+      "visible": true,
+      "width": 19,
+      "x": 0,
+      "y": 0,
+      "data": [
+        157,
+        672,
+        672,
+        672,
+        672,
+        672,
+        672,
+        672,
+        672,
+        672,
+        672,
+        672,
+        672,
+        672,
+        672,
+        672,
+        672,
+        672,
+        162,
+        159,
+        160,
+        160,
+        160,
+        160,
+        160,
+        160,
+        2953,
+        160,
+        53,
+        160,
+        160,
+        160,
+        3128,
+        3129,
+        3129,
+        3130,
+        160,
+        163,
+        2946,
+        667,
+        174,
+        175,
+        176,
+        147,
+        138,
+        179,
+        180,
+        666,
+        147,
+        138,
+        3132,
+        3133,
+        3134,
+        3134,
+        3135,
+        3136,
+        3126,
+        666,
+        134,
+        181,
+        674,
+        674,
+        184,
+        674,
+        674,
+        187,
+        142,
+        134,
+        134,
+        3137,
+        3138,
+        3139,
+        3139,
+        3140,
+        3141,
+        3313,
+        139,
+        134,
+        146,
+        138,
+        138,
+        138,
+        138,
+        138,
+        138,
+        137,
+        134,
+        134,
+        3142,
+        3317,
+        3318,
+        3319,
+        3320,
+        3147,
+        3313,
+        139,
+        134,
+        134,
+        134,
+        134,
+        134,
+        134,
+        134,
+        148,
+        149,
+        150,
+        134,
+        3314,
+        3148,
+        3149,
+        3150,
+        3151,
+        3315,
+        666,
+        139,
+        134,
+        134,
+        134,
+        134,
+        134,
+        134,
+        134,
+        151,
+        152,
+        153,
+        134,
+        3124,
+        666,
+        666,
+        666,
+        666,
+        666,
+        666,
+        666,
+        134,
+        2954,
+        2957,
+        134,
+        134,
+        134,
+        134,
+        154,
+        155,
+        156,
+        134,
+        134,
+        134,
+        134,
+        134,
+        134,
+        134,
+        134,
+        666,
+        134,
+        2955,
+        2956,
+        143,
+        2954,
+        134,
+        134,
+        134,
+        134,
+        134,
+        134,
+        134,
+        134,
+        134,
+        134,
+        134,
+        134,
+        134,
+        666,
+        134,
+        2958,
+        2959,
+        142,
+        2957,
+        134,
+        134,
+        134,
+        134,
+        134,
+        134,
+        134,
+        134,
+        134,
+        2954,
+        2957,
+        2954,
+        134,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        97,
+        98,
+        99,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "properties": []
+    },
+    {
+      "height": 11,
+      "id": 2,
+      "name": "water",
+      "opacity": 1,
+      "type": "tilelayer",
+      "visible": true,
+      "width": 19,
+      "x": 0,
+      "y": 0,
+      "data": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "properties": []
+    },
+    {
+      "height": 11,
+      "id": 3,
+      "name": "subground",
+      "opacity": 1,
+      "type": "tilelayer",
+      "visible": true,
+      "width": 19,
+      "x": 0,
+      "y": 0,
+      "data": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        165,
+        166,
+        0,
+        0,
+        45,
+        14,
+        15,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        167,
+        168,
+        169,
+        170,
+        171,
+        0,
+        0,
+        0,
+        18,
+        19,
+        3127,
+        0,
+        0,
+        0,
+        0,
+        3131,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        59,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        89,
+        90,
+        91,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "properties": []
+    },
+    {
+      "height": 11,
+      "id": 4,
+      "name": "ground",
+      "opacity": 1,
+      "type": "tilelayer",
+      "visible": true,
+      "width": 19,
+      "x": 0,
+      "y": 0,
+      "data": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3143,
+        3144,
+        3145,
+        3146,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "properties": [
+        {
+          "name": "ge_charLayer",
+          "type": "string",
+          "value": "ground"
+        }
+      ]
+    },
+    {
+      "height": 11,
+      "id": 5,
+      "name": "middle",
+      "opacity": 1,
+      "type": "tilelayer",
+      "visible": true,
+      "width": 19,
+      "x": 0,
+      "y": 0,
+      "data": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "properties": []
+    },
+    {
+      "height": 11,
+      "id": 6,
+      "name": "top",
+      "opacity": 1,
+      "type": "tilelayer",
+      "visible": true,
+      "width": 19,
+      "x": 0,
+      "y": 0,
+      "data": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        167,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        177,
+        673,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2964,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2965,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        0,
+        0,
+        0,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "properties": [
+        {
+          "name": "ge_charLayer",
+          "type": "string",
+          "value": "top"
+        }
+      ]
+    },
+    {
+      "draworder": "topdown",
+      "id": 7,
+      "name": "interactions",
+      "opacity": 1,
+      "type": "objectgroup",
+      "visible": true,
+      "x": 0,
+      "y": 0,
+      "objects": [
+        {
+          "height": 32,
+          "id": 1,
+          "name": "OneIslandPokemonCenterF1W0",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
+            }
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 288,
+          "y": 288
+        },
+        {
+          "height": 32,
+          "id": 2,
+          "name": "OneIslandPokemonCenterF1Warp0",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "warp",
+              "type": "string",
+              "value": "KantoWorld"
+            },
+            {
+              "name": "warp-location",
+              "type": "string",
+              "value": "OneIslandW0"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "mat_down"
+            }
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 288,
+          "y": 288
+        },
+        {
+          "height": 32,
+          "id": 3,
+          "name": "OneIslandPokemonCenterF1Counter1",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "counter",
+          "visible": true,
+          "width": 32,
+          "x": 64,
+          "y": 64
+        },
+        {
+          "height": 32,
+          "id": 4,
+          "name": "OneIslandPokemonCenterF1Counter2",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "counter",
+          "visible": true,
+          "width": 32,
+          "x": 256,
+          "y": 64
+        },
+        {
+          "height": 32,
+          "id": 5,
+          "name": "OneIslandPokemonCenterF1Counter3",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "counter",
+          "visible": true,
+          "width": 160,
+          "x": 96,
+          "y": 96
+        },
+        {
+          "height": 32,
+          "id": 6,
+          "name": "OneIslandPokemonCenterF1NurseJoy",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "down"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "nurse_joy"
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 160,
+          "y": 64
+        },
+        {
+          "height": 32,
+          "id": 7,
+          "name": "OneIslandPokemonCenterF1Heal",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-yes_no",
+                  "type": "class",
+                  "value": {
+                    "no": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "text": "We hope to see you again!"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-look-npc",
+                        "type": "class",
+                        "value": {
+                          "direction": "down",
+                          "target": "player"
+                        }
+                      }
+                    ],
+                    "pokecenter": true,
+                    "text": "Hello, and welcome to\nthe POK{e}MON CENTER.\n\nWe restore your tired POK{e}MON\nto full health.\n\nWould you like to rest your\nPOK{e}MON?",
+                    "yes": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "text": "Okay, I'll take your POK{e}MON\nfor a few seconds."
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-heal_party",
+                        "type": "class",
+                        "value": {
+                          "npc": "OneIslandPokemonCenterF1NurseJoy",
+                          "style": "nurse"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-set_heal_location",
+                        "type": "class",
+                        "value": {
+                          "facing": "up",
+                          "x": 5,
+                          "y": 4
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-parallel",
+                        "type": "class",
+                        "value": {
+                          "branches": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "text": "Thank you for waiting.\n\nWe've restored your POK{e}MON\nto full health."
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-bow",
+                              "type": "class",
+                              "value": {
+                                "target": "OneIslandPokemonCenterF1NurseJoy"
+                              }
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "text": "We hope to see you again!"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-look-npc",
+                        "type": "class",
+                        "value": {
+                          "direction": "down",
+                          "target": "player"
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
+          "visible": true,
+          "width": 32,
+          "x": 160,
+          "y": 96
+        },
+        {
+          "height": 32,
+          "id": 8,
+          "name": "OneIslandPokemonCenterF1WhiteOut",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-text",
+                  "type": "class",
+                  "value": {
+                    "text": "First, you should restore your\nPOK{e}MON to full health."
+                  }
+                },
+                {
+                  "propertytype": "cmd-heal_party",
+                  "type": "class",
+                  "value": {
+                    "npc": "OneIslandPokemonCenterF1NurseJoy",
+                    "style": "nurse"
+                  }
+                },
+                {
+                  "propertytype": "cmd-text",
+                  "type": "class",
+                  "value": {
+                    "text": "Your POK{e}MON have been healed\nto perfect health."
+                  }
+                },
+                {
+                  "propertytype": "cmd-text",
+                  "type": "class",
+                  "value": {
+                    "text": "We hope to see you again!"
+                  }
+                },
+                {
+                  "propertytype": "cmd-look-npc",
+                  "type": "class",
+                  "value": {
+                    "direction": "down",
+                    "target": "player"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "trigger",
+              "type": "string",
+              "value": "white_out"
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
+          "visible": true,
+          "width": 32,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "height": 32,
+          "id": 9,
+          "name": "OneIslandPokemonCenterF1PC",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "pokecenterComputer",
+          "visible": true,
+          "width": 32,
+          "x": 288,
+          "y": 32
+        },
+        {
+          "height": 32,
+          "id": 10,
+          "name": "OneIslandCelio",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "up"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "celio"
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_flag",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_flag",
+                    "else": [
+                      {
+                        "propertytype": "cmd-if_flag",
+                        "type": "class",
+                        "value": {
+                          "cmd": "if_flag",
+                          "else": [
+                            {
+                              "propertytype": "cmd-if_flag",
+                              "type": "class",
+                              "value": {
+                                "cmd": "if_flag",
+                                "else": [
+                                  {
+                                    "propertytype": "cmd-if_flag",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "if_flag",
+                                      "else": [
+                                        {
+                                          "propertytype": "cmd-if_flag",
+                                          "type": "class",
+                                          "value": {
+                                            "cmd": "if_flag",
+                                            "else": [
+                                              {
+                                                "propertytype": "cmd-if_flag",
+                                                "type": "class",
+                                                "value": {
+                                                  "cmd": "if_flag",
+                                                  "else": [
+                                                    {
+                                                      "propertytype": "cmd-text",
+                                                      "type": "class",
+                                                      "value": {
+                                                        "cmd": "text",
+                                                        "text": "I'm sorry for taking up so much of\nBILL's time.\n\nI'm also sorry for being such a \npoor host on your visit here."
+                                                      }
+                                                    }
+                                                  ],
+                                                  "key": "sevii_detour_finished",
+                                                  "then": [
+                                                    {
+                                                      "propertytype": "cmd-if_flag",
+                                                      "type": "class",
+                                                      "value": {
+                                                        "cmd": "if_flag",
+                                                        "else": [
+                                                          {
+                                                            "propertytype": "cmd-text",
+                                                            "type": "class",
+                                                            "value": {
+                                                              "cmd": "text",
+                                                              "text": "CELIO: Hello!\nYou look awfully busy as always.\n\nHow am I doing?\n\nWell, I'm modifying my Network\nMachine.\n\nWhen I get done with the machine,\nI hope you'll be first to use it,\n{player}."
+                                                            }
+                                                          }
+                                                        ],
+                                                        "key": "national_dex",
+                                                        "then": [
+                                                          {
+                                                            "propertytype": "cmd-text",
+                                                            "type": "class",
+                                                            "value": {
+                                                              "cmd": "text",
+                                                              "text": "CELIO: {player}, how have things\nbeen for you?\n\nOh, is that right?\nYou've caught more POK{e}MON.\n\nDo you know what?\nMaybe I can be useful to you."
+                                                            }
+                                                          },
+                                                          {
+                                                            "propertytype": "cmd-look-npc",
+                                                            "type": "class",
+                                                            "value": {
+                                                              "cmd": "look-npc",
+                                                              "direction": "up",
+                                                              "target": "OneIslandCelio"
+                                                            }
+                                                          },
+                                                          {
+                                                            "propertytype": "cmd-text",
+                                                            "type": "class",
+                                                            "value": {
+                                                              "cmd": "text",
+                                                              "text": "I'm modifying the Network Machine\nright now.\n\nI'm changing it so it can handle\ntrades over long distances.\n\nWhen I get finished, you'll be\ntrading for exotic POK{e}MON from\nTRAINERS far away."
+                                                            }
+                                                          },
+                                                          {
+                                                            "propertytype": "cmd-face_char",
+                                                            "type": "class",
+                                                            "value": {
+                                                              "character1": "OneIslandCelio",
+                                                              "character2": "player",
+                                                              "cmd": "face_char"
+                                                            }
+                                                          },
+                                                          {
+                                                            "propertytype": "cmd-text",
+                                                            "type": "class",
+                                                            "value": {
+                                                              "cmd": "text",
+                                                              "text": "But, there is a slight catch.\n\nFor the link to work, the Machine\nneeds a special gemstone.\n\nIt's supposed to be on ONE ISLAND,\nbut I haven't found one yet.\n\nWho knows where it could be."
+                                                            }
+                                                          },
+                                                          {
+                                                            "propertytype": "cmd-set_flag",
+                                                            "type": "class",
+                                                            "value": {
+                                                              "cmd": "set_flag",
+                                                              "key": "sevii_gem_quest",
+                                                              "value": true
+                                                            }
+                                                          },
+                                                          {
+                                                            "propertytype": "cmd-set_flag",
+                                                            "type": "class",
+                                                            "value": {
+                                                              "cmd": "set_flag",
+                                                              "key": "ember_rockets",
+                                                              "value": true
+                                                            }
+                                                          }
+                                                        ],
+                                                        "value": "true"
+                                                      }
+                                                    }
+                                                  ],
+                                                  "value": "true"
+                                                }
+                                              }
+                                            ],
+                                            "key": "sevii_gem_quest",
+                                            "then": [
+                                              {
+                                                "propertytype": "cmd-text",
+                                                "type": "class",
+                                                "value": {
+                                                  "cmd": "text",
+                                                  "text": "I was trying to find the gem\neven while I was studying.\n\nAs a result, I've made no headway\nin both my search and studies\u2026\n\nIf I relied on BILL, I'm sure my\nresearch would progress.\n\nBut this time, I want to try to do\nthings by myself."
+                                                }
+                                              }
+                                            ],
+                                            "value": "true"
+                                          }
+                                        }
+                                      ],
+                                      "key": "recovered_ruby",
+                                      "then": [
+                                        {
+                                          "propertytype": "cmd-text",
+                                          "type": "class",
+                                          "value": {
+                                            "cmd": "text",
+                                            "text": "Oh!\nTh-that's\u2026"
+                                          }
+                                        },
+                                        {
+                                          "propertytype": "cmd-text",
+                                          "type": "class",
+                                          "value": {
+                                            "cmd": "text",
+                                            "text": "{player} handed the RUBY\nto CELIO."
+                                          }
+                                        },
+                                        {
+                                          "propertytype": "cmd-look-npc",
+                                          "type": "class",
+                                          "value": {
+                                            "cmd": "look-npc",
+                                            "direction": "up",
+                                            "target": "OneIslandCelio"
+                                          }
+                                        },
+                                        {
+                                          "propertytype": "cmd-wait",
+                                          "type": "class",
+                                          "value": {
+                                            "cmd": "wait",
+                                            "duration": 500
+                                          }
+                                        },
+                                        {
+                                          "propertytype": "cmd-play_sound",
+                                          "type": "class",
+                                          "value": {
+                                            "cmd": "play_sound",
+                                            "key": "pc_on"
+                                          }
+                                        },
+                                        {
+                                          "propertytype": "cmd-remove_item",
+                                          "type": "class",
+                                          "value": {
+                                            "cmd": "remove_item",
+                                            "item": "ruby",
+                                            "qty": 1
+                                          }
+                                        },
+                                        {
+                                          "propertytype": "cmd-set_flag",
+                                          "type": "class",
+                                          "value": {
+                                            "cmd": "set_flag",
+                                            "key": "sevii_rainbow_pass",
+                                            "value": true
+                                          }
+                                        },
+                                        {
+                                          "propertytype": "cmd-wait",
+                                          "type": "class",
+                                          "value": {
+                                            "cmd": "wait",
+                                            "duration": 500
+                                          }
+                                        },
+                                        {
+                                          "propertytype": "cmd-look-npc",
+                                          "type": "class",
+                                          "value": {
+                                            "cmd": "look-npc",
+                                            "direction": "left",
+                                            "target": "OneIslandCelio"
+                                          }
+                                        },
+                                        {
+                                          "propertytype": "cmd-yes_no",
+                                          "type": "class",
+                                          "value": {
+                                            "cmd": "yes_no",
+                                            "no": [
+                                              {
+                                                "propertytype": "cmd-text",
+                                                "type": "class",
+                                                "value": {
+                                                  "cmd": "text",
+                                                  "text": "It\u2026 It's not anything weird.\nPlease, I need your help."
+                                                }
+                                              }
+                                            ],
+                                            "text": "Thank you!\n{player}, you're simply amazing.\n\n\u2026 \u2026 \u2026  \u2026 \u2026 \u2026\n\nUm\u2026 May I ask one more giant favor\nof you?",
+                                            "yes": []
+                                          }
+                                        },
+                                        {
+                                          "propertytype": "cmd-text",
+                                          "type": "class",
+                                          "value": {
+                                            "cmd": "text",
+                                            "text": "While I was studying gemstones,\nI discovered something important.\n\nThere is another gem that forms\na pair with this RUBY.\n\nThat other gemstone is supposed to\nbe in the SEVII ISLANDS.\n\n{player}, please, I need you to go\nfind the other gem.\n\n{player}, may I have your ferry\nPASS and the TOWN MAP?"
+                                          }
+                                        },
+                                        {
+                                          "propertytype": "cmd-remove_item",
+                                          "type": "class",
+                                          "value": {
+                                            "cmd": "remove_item",
+                                            "item": "tri_pass",
+                                            "qty": 1
+                                          }
+                                        },
+                                        {
+                                          "propertytype": "cmd-text",
+                                          "type": "class",
+                                          "value": {
+                                            "cmd": "text",
+                                            "text": "{player} returned the TRI-PASS and\nreceived the RAINBOW PASS."
+                                          }
+                                        },
+                                        {
+                                          "propertytype": "cmd-give_item",
+                                          "type": "class",
+                                          "value": {
+                                            "cmd": "give_item",
+                                            "item": "rainbow_pass",
+                                            "qty": 1
+                                          }
+                                        },
+                                        {
+                                          "propertytype": "cmd-text",
+                                          "type": "class",
+                                          "value": {
+                                            "cmd": "text",
+                                            "text": "Obtained an extra page for the\nTOWN MAP!"
+                                          }
+                                        },
+                                        {
+                                          "propertytype": "cmd-text",
+                                          "type": "class",
+                                          "value": {
+                                            "cmd": "text",
+                                            "text": "This is my own ferry PASS.\n\nIt will let you get to all the\nSEVII ISLANDS.\n\n{player}, please, I can't do\nit without your help."
+                                          }
+                                        }
+                                      ],
+                                      "value": "true"
+                                    }
+                                  }
+                                ],
+                                "key": "sevii_rainbow_pass",
+                                "then": [
+                                  {
+                                    "propertytype": "cmd-text",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "text",
+                                      "text": "This is my own ferry PASS.\n\nIt will let you get to all the\nSEVII ISLANDS.\n\n{player}, please, I can't do\nit without your help."
+                                    }
+                                  }
+                                ],
+                                "value": "true"
+                              }
+                            }
+                          ],
+                          "key": "recovered_sapphire",
+                          "then": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "{player} handed the SAPPHIRE\nto CELIO."
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-play_sound",
+                              "type": "class",
+                              "value": {
+                                "cmd": "play_sound",
+                                "key": "key_item_get"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-remove_item",
+                              "type": "class",
+                              "value": {
+                                "cmd": "remove_item",
+                                "item": "sapphire",
+                                "qty": 1
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "CELIO: So this is the gem that\nforms a pair with the RUBY\u2026\n\n{player}, you've gone through a lot\nto get this, didn't you?\n\nYou don't have to tell me. I know\nit wasn't easy.\n\nThank you so much!\n\nNow it's my turn to work for you!\nPlease give me a little time."
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-look-npc",
+                              "type": "class",
+                              "value": {
+                                "cmd": "look-npc",
+                                "direction": "up",
+                                "target": "OneIslandCelio"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-wait",
+                              "type": "class",
+                              "value": {
+                                "cmd": "wait",
+                                "duration": 500
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "Okay, this is good\u2026"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-wait",
+                              "type": "class",
+                              "value": {
+                                "cmd": "wait",
+                                "duration": 1000
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-look-npc",
+                              "type": "class",
+                              "value": {
+                                "cmd": "look-npc",
+                                "direction": "left",
+                                "target": "OneIslandCelio"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-wait",
+                              "type": "class",
+                              "value": {
+                                "cmd": "wait",
+                                "duration": 400
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-look-npc",
+                              "type": "class",
+                              "value": {
+                                "cmd": "look-npc",
+                                "direction": "up",
+                                "target": "OneIslandCelio"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-wait",
+                              "type": "class",
+                              "value": {
+                                "cmd": "wait",
+                                "duration": 800
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-play_sound",
+                              "type": "class",
+                              "value": {
+                                "cmd": "play_sound",
+                                "key": "pc_on"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-set_flag",
+                              "type": "class",
+                              "value": {
+                                "cmd": "set_flag",
+                                "key": "sevii_linked",
+                                "value": true
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-set_flag",
+                              "type": "class",
+                              "value": {
+                                "cmd": "set_flag",
+                                "key": "hide_cerulean_cave_guard",
+                                "value": true
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-wait",
+                              "type": "class",
+                              "value": {
+                                "cmd": "wait",
+                                "duration": 600
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "I did it!\nI linked up with LANETTE!"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-face_char",
+                              "type": "class",
+                              "value": {
+                                "character1": "OneIslandCelio",
+                                "character2": "player",
+                                "cmd": "face_char"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "{player}\u2026\n{player}, I did it!\n\nI've managed to link up with\nTRAINERS in the HOENN region!\n\nFinally, the Network Machine is\nfully operational!\n\n{player}, I owe it all to you!\n\nThanks to you, my dream came\ntrue\u2026"
+                              }
+                            }
+                          ],
+                          "value": "true"
+                        }
+                      }
+                    ],
+                    "key": "sevii_linked",
+                    "then": [
+                      {
+                        "propertytype": "cmd-if_flag",
+                        "type": "class",
+                        "value": {
+                          "cmd": "if_flag",
+                          "else": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "I\u2026\nI'm not crying.\n\nThat's enough about me!\n\n{player}, you're going to keep\nlooking for exotic POK{e}MON, right?\n\nI wish you the best of luck!"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-set_flag",
+                              "type": "class",
+                              "value": {
+                                "cmd": "set_flag",
+                                "key": "celio_wished_luck",
+                                "value": true
+                              }
+                            }
+                          ],
+                          "key": "celio_wished_luck",
+                          "then": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "CELIO: Hello!\n\n{player}, I've been hearing rumors\nabout you."
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-random_var",
+                              "type": "class",
+                              "value": {
+                                "cmd": "random_var",
+                                "key": "celio_fact",
+                                "values": [
+                                  "BillsFirstMonWasAbra",
+                                  "BillsHometownInGoldenrod",
+                                  "BillCantStomachMilk"
+                                ]
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-if_var",
+                              "type": "class",
+                              "value": {
+                                "cmd": "if_var",
+                                "key": "celio_fact",
+                                "then": [
+                                  {
+                                    "propertytype": "cmd-text",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "text",
+                                      "text": "{player}, what's your favorite kind\nof POK{e}MON?\n\nBILL is a POK{e}MANIAC, so he loves\nevery kind.\n\nApparently, the first one he caught\nwas an ABRA."
+                                    }
+                                  }
+                                ],
+                                "value": "BillsFirstMonWasAbra"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-if_var",
+                              "type": "class",
+                              "value": {
+                                "cmd": "if_var",
+                                "key": "celio_fact",
+                                "then": [
+                                  {
+                                    "propertytype": "cmd-text",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "text",
+                                      "text": "By the way, {player}, you're from\nPALLET TOWN, aren't you?\n\nI've heard that it's a quiet and\npleasant place.\n\nBILL's hometown is GOLDENROD CITY,\nwhere his folks still live.\n\nI've heard that it's quite the\nfestive, bustling city.\n\nI'd like to go there one day."
+                                    }
+                                  }
+                                ],
+                                "value": "BillsHometownInGoldenrod"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-if_var",
+                              "type": "class",
+                              "value": {
+                                "cmd": "if_var",
+                                "key": "celio_fact",
+                                "then": [
+                                  {
+                                    "propertytype": "cmd-text",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "text",
+                                      "text": "{player}, is there anything that\nyou can't stand?\n\nApparently, BILL simply can't\nstomach milk at all."
+                                    }
+                                  }
+                                ],
+                                "value": "BillCantStomachMilk"
+                              }
+                            }
+                          ],
+                          "value": "true"
+                        }
+                      }
+                    ],
+                    "value": "true"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 480,
+          "y": 192
+        },
+        {
+          "height": 32,
+          "id": 11,
+          "name": "OneIslandBill",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "up"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "eq",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "sevii_bill_here"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "bill"
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_flag",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_flag",
+                    "else": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "Hmm\u2026\n\nHow about we try this like this\u2026"
+                        }
+                      }
+                    ],
+                    "key": "sevii_meteorite_given",
+                    "then": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "Oh, hey, {player}!\n\nDid you see?\nWe got the PC working!\n\nI've got a few things to show\nCELIO here.\n\nCan you go out on a stroll or\nsomething for a while more?"
+                        }
+                      }
+                    ],
+                    "value": "true"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 448,
+          "y": 192
+        },
+        {
+          "height": 32,
+          "id": 12,
+          "name": "OneIslandCrushGirl",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "right"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "crush_girl"
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_flag",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_flag",
+                    "else": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "I wish I could trade POK{e}MON with\nmy boyfriend who lives far away\u2026"
+                        }
+                      }
+                    ],
+                    "key": "sevii_linked",
+                    "then": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "I traded POK{e}MON with my boyfriend\nfar away!\n\nEveryone's saying that we can\nthank you and CELIO.\n\nSo, thank you!"
+                        }
+                      }
+                    ],
+                    "value": "true"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 224,
+          "y": 128
+        },
+        {
+          "height": 32,
+          "id": 13,
+          "name": "OneIslandDeliveryman",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "right"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "eq",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "sevii_linked"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "mg_deliveryman"
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_flag",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_flag",
+                    "else": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "Thank you for using the MYSTERY\nGIFT System."
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "You must be {player}.\nThere is a ticket here for you."
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-give_item",
+                        "type": "class",
+                        "value": {
+                          "cmd": "give_item",
+                          "item": "mystic_ticket",
+                          "qty": 1
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "It appears to be for use at the\nVERMILION CITY port.\n\nWhy not give it a try and see what\nit is about?"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-set_flag",
+                        "type": "class",
+                        "value": {
+                          "cmd": "set_flag",
+                          "key": "got_mystic_ticket",
+                          "value": true
+                        }
+                      }
+                    ],
+                    "key": "got_mystic_ticket",
+                    "then": [
+                      {
+                        "propertytype": "cmd-if_flag",
+                        "type": "class",
+                        "value": {
+                          "cmd": "if_flag",
+                          "else": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "Thank you for using the MYSTERY\nGIFT System."
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "You must be {player}.\nThere is a ticket here for you."
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-give_item",
+                              "type": "class",
+                              "value": {
+                                "cmd": "give_item",
+                                "item": "aurora_ticket",
+                                "qty": 1
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "It appears to be for use at the\nVERMILION CITY port.\n\nWhy not give it a try and see what\nit is about?"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-set_flag",
+                              "type": "class",
+                              "value": {
+                                "cmd": "set_flag",
+                                "key": "got_aurora_ticket",
+                                "value": true
+                              }
+                            }
+                          ],
+                          "key": "got_aurora_ticket",
+                          "then": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "Thank you for using the MYSTERY\nGIFT System."
+                              }
+                            }
+                          ],
+                          "value": "true"
+                        }
+                      }
+                    ],
+                    "value": "true"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 128,
+          "y": 224
+        },
+        {
+          "height": 32,
+          "id": 14,
+          "name": "OneIslandMeeting",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "eq",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "sevii_bill_came"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_flag",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_flag",
+                    "else": [
+                      {
+                        "propertytype": "cmd-set_flag",
+                        "type": "class",
+                        "value": {
+                          "cmd": "set_flag",
+                          "key": "sevii_bill_waiting",
+                          "value": false
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-set_flag",
+                        "type": "class",
+                        "value": {
+                          "cmd": "set_flag",
+                          "key": "sevii_bill_leads",
+                          "value": false
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-spawn_npc",
+                        "type": "class",
+                        "value": {
+                          "cmd": "spawn_npc",
+                          "facing": "up",
+                          "name": "OneIslandBill",
+                          "script": [
+                            {
+                              "propertytype": "cmd-if_flag",
+                              "type": "class",
+                              "value": {
+                                "cmd": "if_flag",
+                                "else": [
+                                  {
+                                    "propertytype": "cmd-text",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "text",
+                                      "text": "Hmm\u2026\n\nHow about we try this like this\u2026"
+                                    }
+                                  }
+                                ],
+                                "key": "sevii_meteorite_given",
+                                "then": [
+                                  {
+                                    "propertytype": "cmd-text",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "text",
+                                      "text": "Oh, hey, {player}!\n\nDid you see?\nWe got the PC working!\n\nI've got a few things to show\nCELIO here.\n\nCan you go out on a stroll or\nsomething for a while more?"
+                                    }
+                                  }
+                                ],
+                                "value": "true"
+                              }
+                            }
+                          ],
+                          "texture": "bill",
+                          "x": 9,
+                          "y": 7
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-wait",
+                        "type": "class",
+                        "value": {
+                          "cmd": "wait",
+                          "duration": 300
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-parallel",
+                        "type": "class",
+                        "value": {
+                          "branches": [
+                            {
+                              "propertytype": "branch",
+                              "type": "class",
+                              "value": {
+                                "commands": [
+                                  {
+                                    "propertytype": "cmd-move_npc",
+                                    "type": "class",
+                                    "value": {
+                                      "character": "OneIslandBill",
+                                      "cmd": "move_npc",
+                                      "noclip": true,
+                                      "path": [
+                                        "right",
+                                        "right",
+                                        "right",
+                                        "right",
+                                        "right",
+                                        "up"
+                                      ]
+                                    }
+                                  },
+                                  {
+                                    "propertytype": "cmd-look-npc",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "look-npc",
+                                      "direction": "right",
+                                      "target": "OneIslandBill"
+                                    }
+                                  }
+                                ]
+                              }
+                            },
+                            {
+                              "propertytype": "branch",
+                              "type": "class",
+                              "value": {
+                                "commands": [
+                                  {
+                                    "propertytype": "cmd-wait",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "wait",
+                                      "duration": 300
+                                    }
+                                  },
+                                  {
+                                    "propertytype": "cmd-move_player",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "move_player",
+                                      "x": 14,
+                                      "y": 7
+                                    }
+                                  },
+                                  {
+                                    "propertytype": "cmd-look-npc",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "look-npc",
+                                      "direction": "up",
+                                      "target": "player"
+                                    }
+                                  }
+                                ]
+                              }
+                            }
+                          ],
+                          "cmd": "parallel"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "BILL: Hey, there!\nCELIO!"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-look-npc",
+                        "type": "class",
+                        "value": {
+                          "cmd": "look-npc",
+                          "direction": "right",
+                          "target": "player"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-show_exclamation",
+                        "type": "class",
+                        "value": {
+                          "cmd": "show_exclamation",
+                          "target": "OneIslandCelio"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-look-npc",
+                        "type": "class",
+                        "value": {
+                          "cmd": "look-npc",
+                          "direction": "left",
+                          "target": "OneIslandCelio"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-wait",
+                        "type": "class",
+                        "value": {
+                          "cmd": "wait",
+                          "duration": 300
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "CELIO: BILL!\nI can't believe you came out here."
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "BILL: Well, absolutely!\nHow's your research coming along?\n\n\u2026Oh, wait a sec."
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-look-npc",
+                        "type": "class",
+                        "value": {
+                          "cmd": "look-npc",
+                          "direction": "down",
+                          "target": "OneIslandBill"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-look-npc",
+                        "type": "class",
+                        "value": {
+                          "cmd": "look-npc",
+                          "direction": "up",
+                          "target": "player"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "{player}, this is my buddy CELIO.\nHe's one dedicated PC MANIAC!"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-look-npc",
+                        "type": "class",
+                        "value": {
+                          "cmd": "look-npc",
+                          "direction": "right",
+                          "target": "OneIslandBill"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-look-npc",
+                        "type": "class",
+                        "value": {
+                          "cmd": "look-npc",
+                          "direction": "right",
+                          "target": "player"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-if_flag",
+                        "type": "class",
+                        "value": {
+                          "cmd": "if_flag",
+                          "else": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "CELIO, this is {player}, a rising\ncontender as the POK{e}MON CHAMP!"
+                              }
+                            }
+                          ],
+                          "key": "defeated_rival_champion",
+                          "then": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "CELIO, this is {player}, the\nreigning POK{e}MON CHAMP!"
+                              }
+                            }
+                          ],
+                          "value": "true"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-look-npc",
+                        "type": "class",
+                        "value": {
+                          "cmd": "look-npc",
+                          "direction": "down",
+                          "target": "OneIslandCelio"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "CELIO: That's really impressive.\n\nI hate to say it, but I have zero\naptitude for battling.\n\nAnyways, I'm glad to meet you."
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "BILL: So, bring me up to speed.\nHow's your machine running?"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-look-npc",
+                        "type": "class",
+                        "value": {
+                          "cmd": "look-npc",
+                          "direction": "left",
+                          "target": "OneIslandCelio"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "CELIO: It's running fine, but we're\ntoo remote out here.\n\nThe PCs on this island just can't\nlink with your PC, BILL."
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-look-npc",
+                        "type": "class",
+                        "value": {
+                          "cmd": "look-npc",
+                          "direction": "up",
+                          "target": "OneIslandBill"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "BILL: Oh, yeah?\nOkay, let me take a look-see.\n\n\u2026Hang on here\u2026\nI think we can make it work.\nLet me help you, okay?"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-look-npc",
+                        "type": "class",
+                        "value": {
+                          "cmd": "look-npc",
+                          "direction": "down",
+                          "target": "OneIslandBill"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-look-npc",
+                        "type": "class",
+                        "value": {
+                          "cmd": "look-npc",
+                          "direction": "up",
+                          "target": "player"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "{player}, can I get you to wait for\nme just a bit?\n\n\u2026Actually, can I get you to do\nme a favor?\n\nThe island next to this one's\ncalled TWO ISLAND.\n\nThere's a guy there that runs\na GAME CORNER.\n\nHe has this thing for rare rocks\nand gems.\n\nWe keep in touch, being fellow\nmaniacs.\n\nSo, can I get you to deliver this\nMETEORITE to him?"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-give_item",
+                        "type": "class",
+                        "value": {
+                          "cmd": "give_item",
+                          "item": "meteorite",
+                          "qty": 1
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-look-npc",
+                        "type": "class",
+                        "value": {
+                          "cmd": "look-npc",
+                          "direction": "down",
+                          "target": "OneIslandCelio"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "CELIO: {player}, if you are going\nto TWO ISLAND, please take this."
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-give_item",
+                        "type": "class",
+                        "value": {
+                          "cmd": "give_item",
+                          "item": "tri_pass",
+                          "qty": 1
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "It's a PASS for the ferry service\nserving the local islands.\n\nIt will let you travel between the\nISLANDS ONE, TWO, and THREE.\n\nOh, you should have this, too."
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-if_has_item",
+                        "type": "class",
+                        "value": {
+                          "cmd": "if_has_item",
+                          "else": [
+                            {
+                              "propertytype": "cmd-give_item",
+                              "type": "class",
+                              "value": {
+                                "cmd": "give_item",
+                                "item": "town_map",
+                                "qty": 1
+                              }
+                            }
+                          ],
+                          "item": "town_map",
+                          "qty": 1,
+                          "then": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "{player} received an extra page\nfor the TOWN MAP!"
+                              }
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "BILL: I'll catch you later!\nSay hi to the guy for me!"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-look-npc",
+                        "type": "class",
+                        "value": {
+                          "cmd": "look-npc",
+                          "direction": "up",
+                          "target": "OneIslandBill"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-look-npc",
+                        "type": "class",
+                        "value": {
+                          "cmd": "look-npc",
+                          "direction": "up",
+                          "target": "OneIslandCelio"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-set_flag",
+                        "type": "class",
+                        "value": {
+                          "cmd": "set_flag",
+                          "key": "sevii_started",
+                          "value": true
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-set_flag",
+                        "type": "class",
+                        "value": {
+                          "cmd": "set_flag",
+                          "key": "sevii_bill_here",
+                          "value": true
+                        }
+                      }
+                    ],
+                    "key": "sevii_started",
+                    "then": [],
+                    "value": "true"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "trigger",
+              "type": "string",
+              "value": "map_enter"
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
+          "visible": true,
+          "width": 32,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "height": 32,
+          "id": 15,
+          "name": "OneIslandReady",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "background",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "eq",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "sevii_meteorite_given"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_flag",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_flag",
+                    "else": [
+                      {
+                        "propertytype": "cmd-warp_npc",
+                        "type": "class",
+                        "value": {
+                          "character": "OneIslandBill",
+                          "cmd": "warp_npc",
+                          "x": 14,
+                          "y": 7
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-warp_npc",
+                        "type": "class",
+                        "value": {
+                          "character": "OneIslandCelio",
+                          "cmd": "warp_npc",
+                          "x": 14,
+                          "y": 8
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-look-npc",
+                        "type": "class",
+                        "value": {
+                          "cmd": "look-npc",
+                          "direction": "left",
+                          "target": "OneIslandBill"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-look-npc",
+                        "type": "class",
+                        "value": {
+                          "cmd": "look-npc",
+                          "direction": "left",
+                          "target": "OneIslandCelio"
+                        }
+                      }
+                    ],
+                    "key": "sevii_detour_finished",
+                    "then": [],
+                    "value": "true"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "trigger",
+              "type": "string",
+              "value": "map_enter"
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
+          "visible": true,
+          "width": 32,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "height": 128,
+          "id": 16,
+          "name": "OneIslandGoingHome",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "eq",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "sevii_meteorite_given"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_flag",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_flag",
+                    "else": [
+                      {
+                        "propertytype": "cmd-show_exclamation",
+                        "type": "class",
+                        "value": {
+                          "cmd": "show_exclamation",
+                          "target": "OneIslandBill"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "BILL: Oh, hey!\n{player}!"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-move_player",
+                        "type": "class",
+                        "value": {
+                          "cmd": "move_player",
+                          "x": 13,
+                          "y": 7
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-look-npc",
+                        "type": "class",
+                        "value": {
+                          "cmd": "look-npc",
+                          "direction": "right",
+                          "target": "player"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "BILL: What kept you so long?\nBeen out having a good time?\n\nWe got it done.\nThe PCs are up and running!"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-look-npc",
+                        "type": "class",
+                        "value": {
+                          "cmd": "look-npc",
+                          "direction": "down",
+                          "target": "player"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "CELIO: The job went incredibly\nquick.\n\nBILL is one amazing guy\u2026"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-look-npc",
+                        "type": "class",
+                        "value": {
+                          "cmd": "look-npc",
+                          "direction": "down",
+                          "target": "OneIslandBill"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-look-npc",
+                        "type": "class",
+                        "value": {
+                          "cmd": "look-npc",
+                          "direction": "up",
+                          "target": "OneIslandCelio"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "BILL: No, no! There was almost\nnothing left for me to do.\n\nCELIO, I have to hand it to you.\nYou've learned a lot."
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "CELIO: Oh, really?\nEhehe\u2026"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-look-npc",
+                        "type": "class",
+                        "value": {
+                          "cmd": "look-npc",
+                          "direction": "left",
+                          "target": "OneIslandBill"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-look-npc",
+                        "type": "class",
+                        "value": {
+                          "cmd": "look-npc",
+                          "direction": "right",
+                          "target": "player"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "BILL: Well, there you have it.\nI'm finished with the job.\nWe should head back to KANTO.\n\nCELIO, I'll be seeing you again."
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-look-npc",
+                        "type": "class",
+                        "value": {
+                          "cmd": "look-npc",
+                          "direction": "down",
+                          "target": "OneIslandBill"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-look-npc",
+                        "type": "class",
+                        "value": {
+                          "cmd": "look-npc",
+                          "direction": "left",
+                          "target": "OneIslandCelio"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-look-npc",
+                        "type": "class",
+                        "value": {
+                          "cmd": "look-npc",
+                          "direction": "down",
+                          "target": "player"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "CELIO: {player}, I'm really sorry\nthat we sent you off alone today.\n\nI promise, I will show you around\nthese islands sometime."
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-set_flag",
+                        "type": "class",
+                        "value": {
+                          "cmd": "set_flag",
+                          "key": "sevii_detour_finished",
+                          "value": true
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-set_flag",
+                        "type": "class",
+                        "value": {
+                          "cmd": "set_flag",
+                          "key": "sevii_bill_here",
+                          "value": false
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-parallel",
+                        "type": "class",
+                        "value": {
+                          "branches": [
+                            {
+                              "propertytype": "cmd-move_player",
+                              "type": "class",
+                              "value": {
+                                "cmd": "move_player",
+                                "path": [
+                                  "left",
+                                  "left",
+                                  "left",
+                                  "left"
+                                ]
+                              }
+                            },
+                            {
+                              "propertytype": "branch",
+                              "type": "class",
+                              "value": {
+                                "commands": [
+                                  {
+                                    "propertytype": "cmd-wait",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "wait",
+                                      "duration": 300
+                                    }
+                                  },
+                                  {
+                                    "propertytype": "cmd-move_npc",
+                                    "type": "class",
+                                    "value": {
+                                      "character": "OneIslandBill",
+                                      "cmd": "move_npc",
+                                      "noclip": true,
+                                      "path": [
+                                        "left",
+                                        "left",
+                                        "left",
+                                        "left"
+                                      ]
+                                    }
+                                  }
+                                ]
+                              }
+                            }
+                          ],
+                          "cmd": "parallel"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-play_sound",
+                        "type": "class",
+                        "value": {
+                          "cmd": "play_sound",
+                          "key": "door"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-remove_npc",
+                        "type": "class",
+                        "value": {
+                          "cmd": "remove_npc",
+                          "name": "OneIslandBill"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-set_flag",
+                        "type": "class",
+                        "value": {
+                          "cmd": "set_flag",
+                          "key": "sevii_ship_at_cinnabar",
+                          "value": true
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-play_sound",
+                        "type": "class",
+                        "value": {
+                          "cmd": "play_sound",
+                          "key": "ship"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-ferry_ride",
+                        "type": "class",
+                        "value": {
+                          "cmd": "ferry_ride",
+                          "direction": "west"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-warp_player",
+                        "type": "class",
+                        "value": {
+                          "anchor": "CinnabarFerryLanding",
+                          "cmd": "warp_player",
+                          "map": "KantoWorld"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-spawn_npc",
+                        "type": "class",
+                        "value": {
+                          "anchor": "CinnabarBillLeaves",
+                          "cmd": "spawn_npc",
+                          "facing": "up",
+                          "name": "CinnabarBillLeaving",
+                          "script": [],
+                          "texture": "bill"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-look-npc",
+                        "type": "class",
+                        "value": {
+                          "cmd": "look-npc",
+                          "direction": "down",
+                          "target": "player"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-wait",
+                        "type": "class",
+                        "value": {
+                          "cmd": "wait",
+                          "duration": 300
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "Hey, wasn't that a long cruise?\n\nMy buddy CELIO seemed to enjoy\nyour company.\n\nI'm sure he'd welcome you if you\nwere to visit him again.\n\nIf you have a TRI-PASS, you can\nalways take a ferry there from\nVERMILION PORT.\n\nAll right, thanks for your company!"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-move_npc",
+                        "type": "class",
+                        "value": {
+                          "character": "CinnabarBillLeaving",
+                          "cmd": "move_npc",
+                          "noclip": true,
+                          "path": [
+                            "down",
+                            "down",
+                            "down",
+                            "down",
+                            "down",
+                            "down"
+                          ]
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-remove_npc",
+                        "type": "class",
+                        "value": {
+                          "cmd": "remove_npc",
+                          "name": "CinnabarBillLeaving"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-set_flag",
+                        "type": "class",
+                        "value": {
+                          "cmd": "set_flag",
+                          "key": "sevii_ship_at_cinnabar",
+                          "value": false
+                        }
+                      }
+                    ],
+                    "key": "sevii_detour_finished",
+                    "then": [],
+                    "value": "true"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "trigger",
+              "type": "string",
+              "value": "enter"
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
+          "visible": true,
+          "width": 32,
+          "x": 384,
+          "y": 192
+        },
+        {
+          "height": 32,
+          "id": 17,
+          "name": "OneIslandMachineRuby",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "flag",
+              "type": "string",
+              "value": "sevii_rainbow_pass"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "rockBarrier",
+          "visible": true,
+          "width": 32,
+          "x": 416,
+          "y": 128
+        },
+        {
+          "height": 32,
+          "id": 18,
+          "name": "OneIslandMachineLink",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "flag",
+              "type": "string",
+              "value": "sevii_linked"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "rockBarrier",
+          "visible": true,
+          "width": 96,
+          "x": 448,
+          "y": 128
+        },
+        {
+          "height": 32,
+          "id": 19,
+          "name": "OneIslandMachine1",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_flag",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_flag",
+                    "else": [
+                      {
+                        "propertytype": "cmd-if_flag",
+                        "type": "class",
+                        "value": {
+                          "cmd": "if_flag",
+                          "else": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "Network Machine\nLink Level 0\n\n\u2026POK{e}MON Storage System under\nadjustment\u2026"
+                              }
+                            }
+                          ],
+                          "key": "sevii_detour_finished",
+                          "then": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "Network Machine\nLink Level 1\n\nLink established with the KANTO\nregion."
+                              }
+                            }
+                          ],
+                          "value": "true"
+                        }
+                      }
+                    ],
+                    "key": "sevii_linked",
+                    "then": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "Network Machine\nLink Level 2\n\nLink established with the KANTO\nand HOENN regions."
+                        }
+                      }
+                    ],
+                    "value": "true"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
+          "visible": true,
+          "width": 32,
+          "x": 384,
+          "y": 64
+        },
+        {
+          "height": 32,
+          "id": 20,
+          "name": "OneIslandMachine2",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_flag",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_flag",
+                    "else": [
+                      {
+                        "propertytype": "cmd-if_flag",
+                        "type": "class",
+                        "value": {
+                          "cmd": "if_flag",
+                          "else": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "Network Machine\nLink Level 0\n\n\u2026POK{e}MON Storage System under\nadjustment\u2026"
+                              }
+                            }
+                          ],
+                          "key": "sevii_detour_finished",
+                          "then": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "Network Machine\nLink Level 1\n\nLink established with the KANTO\nregion."
+                              }
+                            }
+                          ],
+                          "value": "true"
+                        }
+                      }
+                    ],
+                    "key": "sevii_linked",
+                    "then": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "Network Machine\nLink Level 2\n\nLink established with the KANTO\nand HOENN regions."
+                        }
+                      }
+                    ],
+                    "value": "true"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
+          "visible": true,
+          "width": 32,
+          "x": 384,
+          "y": 96
+        },
+        {
+          "height": 32,
+          "id": 21,
+          "name": "OneIslandMachine3",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_flag",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_flag",
+                    "else": [
+                      {
+                        "propertytype": "cmd-if_flag",
+                        "type": "class",
+                        "value": {
+                          "cmd": "if_flag",
+                          "else": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "Network Machine\nLink Level 0\n\n\u2026POK{e}MON Storage System under\nadjustment\u2026"
+                              }
+                            }
+                          ],
+                          "key": "sevii_detour_finished",
+                          "then": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "Network Machine\nLink Level 1\n\nLink established with the KANTO\nregion."
+                              }
+                            }
+                          ],
+                          "value": "true"
+                        }
+                      }
+                    ],
+                    "key": "sevii_linked",
+                    "then": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "Network Machine\nLink Level 2\n\nLink established with the KANTO\nand HOENN regions."
+                        }
+                      }
+                    ],
+                    "value": "true"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
+          "visible": true,
+          "width": 32,
+          "x": 384,
+          "y": 128
+        },
+        {
+          "height": 32,
+          "id": 22,
+          "name": "OneIslandMachine4",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_flag",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_flag",
+                    "else": [
+                      {
+                        "propertytype": "cmd-if_flag",
+                        "type": "class",
+                        "value": {
+                          "cmd": "if_flag",
+                          "else": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "Network Machine\nLink Level 0\n\n\u2026POK{e}MON Storage System under\nadjustment\u2026"
+                              }
+                            }
+                          ],
+                          "key": "sevii_detour_finished",
+                          "then": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "Network Machine\nLink Level 1\n\nLink established with the KANTO\nregion."
+                              }
+                            }
+                          ],
+                          "value": "true"
+                        }
+                      }
+                    ],
+                    "key": "sevii_linked",
+                    "then": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "Network Machine\nLink Level 2\n\nLink established with the KANTO\nand HOENN regions."
+                        }
+                      }
+                    ],
+                    "value": "true"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
+          "visible": true,
+          "width": 32,
+          "x": 384,
+          "y": 160
+        },
+        {
+          "height": 32,
+          "id": 23,
+          "name": "OneIslandMachine5",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_flag",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_flag",
+                    "else": [
+                      {
+                        "propertytype": "cmd-if_flag",
+                        "type": "class",
+                        "value": {
+                          "cmd": "if_flag",
+                          "else": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "Network Machine\nLink Level 0\n\n\u2026POK{e}MON Storage System under\nadjustment\u2026"
+                              }
+                            }
+                          ],
+                          "key": "sevii_detour_finished",
+                          "then": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "Network Machine\nLink Level 1\n\nLink established with the KANTO\nregion."
+                              }
+                            }
+                          ],
+                          "value": "true"
+                        }
+                      }
+                    ],
+                    "key": "sevii_linked",
+                    "then": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "Network Machine\nLink Level 2\n\nLink established with the KANTO\nand HOENN regions."
+                        }
+                      }
+                    ],
+                    "value": "true"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
+          "visible": true,
+          "width": 32,
+          "x": 416,
+          "y": 160
+        },
+        {
+          "height": 32,
+          "id": 24,
+          "name": "OneIslandMachine6",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_flag",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_flag",
+                    "else": [
+                      {
+                        "propertytype": "cmd-if_flag",
+                        "type": "class",
+                        "value": {
+                          "cmd": "if_flag",
+                          "else": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "Network Machine\nLink Level 0\n\n\u2026POK{e}MON Storage System under\nadjustment\u2026"
+                              }
+                            }
+                          ],
+                          "key": "sevii_detour_finished",
+                          "then": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "Network Machine\nLink Level 1\n\nLink established with the KANTO\nregion."
+                              }
+                            }
+                          ],
+                          "value": "true"
+                        }
+                      }
+                    ],
+                    "key": "sevii_linked",
+                    "then": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "Network Machine\nLink Level 2\n\nLink established with the KANTO\nand HOENN regions."
+                        }
+                      }
+                    ],
+                    "value": "true"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
+          "visible": true,
+          "width": 32,
+          "x": 480,
+          "y": 160
+        },
+        {
+          "height": 32,
+          "id": 25,
+          "name": "OneIslandMachine7",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_flag",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_flag",
+                    "else": [
+                      {
+                        "propertytype": "cmd-if_flag",
+                        "type": "class",
+                        "value": {
+                          "cmd": "if_flag",
+                          "else": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "Network Machine\nLink Level 0\n\n\u2026POK{e}MON Storage System under\nadjustment\u2026"
+                              }
+                            }
+                          ],
+                          "key": "sevii_detour_finished",
+                          "then": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "Network Machine\nLink Level 1\n\nLink established with the KANTO\nregion."
+                              }
+                            }
+                          ],
+                          "value": "true"
+                        }
+                      }
+                    ],
+                    "key": "sevii_linked",
+                    "then": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "Network Machine\nLink Level 2\n\nLink established with the KANTO\nand HOENN regions."
+                        }
+                      }
+                    ],
+                    "value": "true"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
+          "visible": true,
+          "width": 32,
+          "x": 448,
+          "y": 160
+        },
+        {
+          "height": 32,
+          "id": 26,
+          "name": "OneIslandMachine8",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_flag",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_flag",
+                    "else": [
+                      {
+                        "propertytype": "cmd-if_flag",
+                        "type": "class",
+                        "value": {
+                          "cmd": "if_flag",
+                          "else": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "Network Machine\nLink Level 0\n\n\u2026POK{e}MON Storage System under\nadjustment\u2026"
+                              }
+                            }
+                          ],
+                          "key": "sevii_detour_finished",
+                          "then": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "Network Machine\nLink Level 1\n\nLink established with the KANTO\nregion."
+                              }
+                            }
+                          ],
+                          "value": "true"
+                        }
+                      }
+                    ],
+                    "key": "sevii_linked",
+                    "then": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "Network Machine\nLink Level 2\n\nLink established with the KANTO\nand HOENN regions."
+                        }
+                      }
+                    ],
+                    "value": "true"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
+          "visible": true,
+          "width": 32,
+          "x": 512,
+          "y": 160
+        },
+        {
+          "height": 32,
+          "id": 27,
+          "name": "OneIslandMachine9",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_flag",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_flag",
+                    "else": [
+                      {
+                        "propertytype": "cmd-if_flag",
+                        "type": "class",
+                        "value": {
+                          "cmd": "if_flag",
+                          "else": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "Network Machine\nLink Level 0\n\n\u2026POK{e}MON Storage System under\nadjustment\u2026"
+                              }
+                            }
+                          ],
+                          "key": "sevii_detour_finished",
+                          "then": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "Network Machine\nLink Level 1\n\nLink established with the KANTO\nregion."
+                              }
+                            }
+                          ],
+                          "value": "true"
+                        }
+                      }
+                    ],
+                    "key": "sevii_linked",
+                    "then": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "Network Machine\nLink Level 2\n\nLink established with the KANTO\nand HOENN regions."
+                        }
+                      }
+                    ],
+                    "value": "true"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
+          "visible": true,
+          "width": 32,
+          "x": 544,
+          "y": 160
+        },
+        {
+          "height": 32,
+          "id": 28,
+          "name": "OneIslandPokemonCenterF1LittleBoy",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "move",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "move-radius-x",
+              "type": "int",
+              "value": 1
+            },
+            {
+              "name": "move-radius-y",
+              "type": "int",
+              "value": 1
+            },
+            {
+              "name": "move-rate",
+              "type": "int",
+              "value": 1800
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "little_boy"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Oh, you're a stranger here!\nHi! Where did you come from?\n\n\u2026PALLET TOWN?\nI don't know it!"
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 192,
+          "y": 256
+        },
+        {
+          "height": 32,
+          "id": 29,
+          "name": "OneIslandPokemonCenterF1Hiker",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "down"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "hiker"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "On this island, there's an enormous\nvolcano.\n\nIt hasn't erupted lately, so why\nnot enjoy a hike?"
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 96,
+          "y": 224
+        },
+        {
+          "height": 32,
+          "id": 30,
+          "name": "OneIslandPokemonCenterF1Sign",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Network Machine\nLink Level 0\n\n\u2026POK{e}MON Storage System under\nadjustment\u2026"
+            }
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 384,
+          "y": 64
+        },
+        {
+          "height": 32,
+          "id": 31,
+          "name": "OneIslandPokemonCenterF1Sign2",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Network Machine\nLink Level 0\n\n\u2026POK{e}MON Storage System under\nadjustment\u2026"
+            }
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 384,
+          "y": 96
+        },
+        {
+          "height": 32,
+          "id": 32,
+          "name": "OneIslandPokemonCenterF1Sign3",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Network Machine\nLink Level 0\n\n\u2026POK{e}MON Storage System under\nadjustment\u2026"
+            }
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 384,
+          "y": 128
+        },
+        {
+          "height": 32,
+          "id": 33,
+          "name": "OneIslandPokemonCenterF1Sign4",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Network Machine\nLink Level 0\n\n\u2026POK{e}MON Storage System under\nadjustment\u2026"
+            }
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 384,
+          "y": 160
+        },
+        {
+          "height": 32,
+          "id": 34,
+          "name": "OneIslandPokemonCenterF1Sign5",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Network Machine\nLink Level 0\n\n\u2026POK{e}MON Storage System under\nadjustment\u2026"
+            }
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 416,
+          "y": 160
+        },
+        {
+          "height": 32,
+          "id": 35,
+          "name": "OneIslandPokemonCenterF1Sign6",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Network Machine\nLink Level 0\n\n\u2026POK{e}MON Storage System under\nadjustment\u2026"
+            }
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 480,
+          "y": 160
+        },
+        {
+          "height": 32,
+          "id": 36,
+          "name": "OneIslandPokemonCenterF1Sign7",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Network Machine\nLink Level 0\n\n\u2026POK{e}MON Storage System under\nadjustment\u2026"
+            }
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 448,
+          "y": 160
+        },
+        {
+          "height": 32,
+          "id": 37,
+          "name": "OneIslandPokemonCenterF1Sign8",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Network Machine\nLink Level 0\n\n\u2026POK{e}MON Storage System under\nadjustment\u2026"
+            }
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 512,
+          "y": 160
+        },
+        {
+          "height": 32,
+          "id": 38,
+          "name": "OneIslandPokemonCenterF1Sign9",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Network Machine\nLink Level 0\n\n\u2026POK{e}MON Storage System under\nadjustment\u2026"
+            }
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 544,
+          "y": 160
+        }
+      ]
+    },
+    {
+      "draworder": "topdown",
+      "id": 8,
+      "name": "placeables",
+      "opacity": 1,
+      "type": "objectgroup",
+      "visible": true,
+      "x": 0,
+      "y": 0,
+      "objects": [
+        {
+          "height": 32,
+          "id": 1,
+          "name": "player",
+          "rotation": 0,
+          "type": "playerSpawn",
+          "visible": true,
+          "width": 32,
+          "x": 288,
+          "y": 160
+        }
+      ]
+    },
+    {
+      "draworder": "topdown",
+      "id": 9,
+      "name": "scripts",
+      "opacity": 1,
+      "type": "objectgroup",
+      "visible": true,
+      "x": 0,
+      "y": 0,
+      "objects": [
+        {
+          "height": 32,
+          "id": 1,
+          "name": "player",
+          "rotation": 0,
+          "type": "playerSpawn",
+          "visible": true,
+          "width": 32,
+          "x": 288,
+          "y": 160
+        }
+      ]
+    }
+  ],
+  "infinite": false,
+  "compressionlevel": -1,
+  "nextlayerid": 10,
+  "nextobjectid": 39,
+  "properties": [
+    {
+      "name": "frlg-gen",
+      "type": "bool",
+      "value": true
+    },
+    {
+      "name": "map-settings",
+      "propertytype": "map-settings",
+      "type": "class",
+      "value": {
+        "bgm": "poke_center",
+        "can_bike": false,
+        "can_escape": false,
+        "can_run": false,
+        "can_see": true
+      }
+    }
+  ]
+}

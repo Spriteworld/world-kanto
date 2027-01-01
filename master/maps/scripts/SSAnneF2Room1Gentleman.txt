@@ -1,0 +1,19 @@
+[
+  {
+    "propertytype": "cmd-text",
+    "type": "class",
+    "value": {
+      "cmd": "text",
+      "text": "I've journeyed far and wide, but in\nall my travels I've never seen\nany POK{e}MON sleep like this one!"
+    }
+  },
+  {
+    "propertytype": "cmd-text",
+    "type": "class",
+    "value": {
+      "cmd": "text",
+      "picture": 143,
+      "text": "It was something like this!"
+    }
+  }
+]

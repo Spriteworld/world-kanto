@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """
-FRLG's lifts: SILPH CO.'s, the CELADON DEPARTMENT STORE's and the ROCKET HIDEOUT's, which needs the LIFT KEY.
+FRLG's lifts: SILPH CO.'s, the CELADON DEPARTMENT STORE's, the ROCKET HIDEOUT's, which needs the LIFT KEY, and
+TRAINER TOWER's, which only knows the lobby and the roof.
 
 Each gets an `elevator` object on its panel (docs/map_building.md), whose floors are the maps with a warp into the lift,
 and its ways out lead to `_elevator_`, the floor it is at. build_kanto_frlg.py leaves them leading outdoors
@@ -15,9 +16,11 @@ import sys
 HERE = pathlib.Path(__file__).parent
 
 # FRLG map -> what its panel needs. The hideout's flag, FLAG_CAN_USE_ROCKET_HIDEOUT_LIFT, comes with the key.
+ONLY = {'TrainerTower_Elevator': {'TrainerTower_Roof': ('ROOFTOP', 9), 'TrainerTower_Lobby': ('1F', 1)}}    # map → (label, order)
 LIFTS = {
     'SilphCo_Elevator': {},
     'CeladonCity_DepartmentStore_Elevator': {},
+    'TrainerTower_Elevator': {},
     'RocketHideout_Elevator': {'needs-item': 'lift_key', 'text-locked': 'It appears to need a key.'},
 }
 
@@ -31,15 +34,17 @@ def floors(d, names, lift):
     """The floors `lift` stops at, the highest first: (its label, where a rider gets out)."""
     import frlg_puzzles as P
     lift_id = d.map_json(lift)['id']
-    out = []
+    only, out = ONLY.get(lift), []
     for n in names:
+        if only and n not in only:
+            continue
         for i, w in enumerate(d.map_json(n).get('warp_events') or []):
             # The hideout's lifts are up to three warps wide; the one with the door is where FRLG lets the player out.
             if w['dest_map'] == lift_id and (d.load_map(n).behavior(w['x'], w['y']) != 0):
-                label = re.search(r'_(B?\d+F)$', n)[1]
-                out.append((label, P.loc_name(n), i))
+                label, order = only[n] if only else (re.search(r'_(B?\d+F)$', n)[1],) * 2
+                out.append((order if only else level(order), label, P.loc_name(n), i))
                 break
-    return sorted(out, key=lambda f: -level(f[0]))
+    return [f[1:] for f in sorted(out, key=lambda f: -f[0])]
 
 
 def main():

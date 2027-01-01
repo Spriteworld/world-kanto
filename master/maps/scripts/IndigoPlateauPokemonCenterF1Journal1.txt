@@ -1,0 +1,10 @@
+[
+  {
+    "propertytype": "cmd-text",
+    "type": "class",
+    "value": {
+      "cmd": "text",
+      "text": "POK{e}MON JOURNAL\n\nSpecial Feature:\nELITE FOUR's LANCE!\n\nLANCE's grandfather is thought to\nbe the elder of a famous clan of\ndragon masters."
+    }
+  }
+]

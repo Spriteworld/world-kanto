@@ -1828,9 +1828,25 @@
               "value": "up"
             },
             {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "eq",
+                "key": "hide_saffron_rockets",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "false"
+                  }
+                ]
+              }
+            },
+            {
               "name": "overworld-texture",
               "type": "string",
-              "value": "gentleman"
+              "value": "rocket_grunt_m"
             },
             {
               "name": "seen-radius",
@@ -1928,9 +1944,25 @@
               "value": "up"
             },
             {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "eq",
+                "key": "hide_saffron_rockets",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "false"
+                  }
+                ]
+              }
+            },
+            {
               "name": "overworld-texture",
               "type": "string",
-              "value": "gentleman"
+              "value": "rocket_grunt_m"
             },
             {
               "name": "seen-radius",
@@ -2009,15 +2041,15 @@
             {
               "name": "warp-dir",
               "type": "string",
-              "value": "down"
+              "value": "right"
             }
           ],
           "rotation": 0,
           "type": "warpLocation",
           "visible": true,
           "width": 32,
-          "x": 224,
-          "y": 96
+          "x": 256,
+          "y": 64
         },
         {
           "height": 32,
@@ -2074,7 +2106,7 @@
           "type": "warpLocation",
           "visible": true,
           "width": 32,
-          "x": 32,
+          "x": 64,
           "y": 160
         },
         {
@@ -2177,6 +2209,364 @@
         {
           "height": 32,
           "id": 9,
+          "name": "SilphCoF11Giovanni",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "encounter-music",
+              "type": "string",
+              "value": "rocket"
+            },
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "right"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "eq",
+                "key": "hide_saffron_rockets",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "false"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "giovanni"
+            },
+            {
+              "name": "post-defeat-script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-text",
+                  "type": "class",
+                  "value": {
+                    "cmd": "text",
+                    "text": "Blast it all!\nYou ruined our plans for SILPH!\n\nBut, TEAM ROCKET will never fall!\n\n{player}! Never forget that all\nPOK{e}MON exist for TEAM ROCKET!\n\nI must go, but I shall return!"
+                  }
+                },
+                {
+                  "propertytype": "cmd-fade_out",
+                  "type": "class",
+                  "value": {
+                    "cmd": "fade_out"
+                  }
+                },
+                {
+                  "propertytype": "cmd-remove_npc",
+                  "type": "class",
+                  "value": {
+                    "cmd": "remove_npc",
+                    "name": "trainer_SilphCoF11Giovanni"
+                  }
+                },
+                {
+                  "propertytype": "cmd-remove_npc",
+                  "type": "class",
+                  "value": {
+                    "cmd": "remove_npc",
+                    "name": "trainer_SilphCoF11Grunt"
+                  }
+                },
+                {
+                  "propertytype": "cmd-remove_npc",
+                  "type": "class",
+                  "value": {
+                    "cmd": "remove_npc",
+                    "name": "trainer_SilphCoF11Grunt1"
+                  }
+                },
+                {
+                  "propertytype": "cmd-set_flag",
+                  "type": "class",
+                  "value": {
+                    "cmd": "set_flag",
+                    "key": "hide_saffron_rockets",
+                    "value": true
+                  }
+                },
+                {
+                  "propertytype": "cmd-fade_in",
+                  "type": "class",
+                  "value": {
+                    "cmd": "fade_in"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "post-defeat-talk-script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-text",
+                  "type": "class",
+                  "value": {
+                    "cmd": "text",
+                    "text": "Blast it all!\nYou ruined our plans for SILPH!\n\nBut, TEAM ROCKET will never fall!\n\n{player}! Never forget that all\nPOK{e}MON exist for TEAM ROCKET!\n\nI must go, but I shall return!"
+                  }
+                },
+                {
+                  "propertytype": "cmd-fade_out",
+                  "type": "class",
+                  "value": {
+                    "cmd": "fade_out"
+                  }
+                },
+                {
+                  "propertytype": "cmd-remove_npc",
+                  "type": "class",
+                  "value": {
+                    "cmd": "remove_npc",
+                    "name": "trainer_SilphCoF11Giovanni"
+                  }
+                },
+                {
+                  "propertytype": "cmd-remove_npc",
+                  "type": "class",
+                  "value": {
+                    "cmd": "remove_npc",
+                    "name": "trainer_SilphCoF11Grunt"
+                  }
+                },
+                {
+                  "propertytype": "cmd-remove_npc",
+                  "type": "class",
+                  "value": {
+                    "cmd": "remove_npc",
+                    "name": "trainer_SilphCoF11Grunt1"
+                  }
+                },
+                {
+                  "propertytype": "cmd-set_flag",
+                  "type": "class",
+                  "value": {
+                    "cmd": "set_flag",
+                    "key": "hide_saffron_rockets",
+                    "value": true
+                  }
+                },
+                {
+                  "propertytype": "cmd-fade_in",
+                  "type": "class",
+                  "value": {
+                    "cmd": "fade_in"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "seen-radius",
+              "type": "int",
+              "value": 0
+            },
+            {
+              "name": "text-defeated",
+              "type": "string",
+              "value": "Arrgh!!\nI lost again!?"
+            },
+            {
+              "name": "text-intro",
+              "type": "string",
+              "value": "Ah, {player}!\nSo we meet again!\n\nThe PRESIDENT and I are discussing\na vital business proposition.\n\nKeep your nose out of grown-up\nmatters\u2026\n\nOr, experience a world of pain!"
+            },
+            {
+              "name": "text-post-defeat",
+              "type": "string",
+              "value": "Blast it all!\nYou ruined our plans for SILPH!\n\nBut, TEAM ROCKET will never fall!\n\n{player}! Never forget that all\nPOK{e}MON exist for TEAM ROCKET!\n\nI must go, but I shall return!"
+            },
+            {
+              "name": "trainer-name",
+              "type": "string",
+              "value": "Giovanni"
+            },
+            {
+              "name": "trainer-pokemon",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "trainer-pokemon",
+                  "type": "class",
+                  "value": {
+                    "level": 37,
+                    "species": "nidorino"
+                  }
+                },
+                {
+                  "propertytype": "trainer-pokemon",
+                  "type": "class",
+                  "value": {
+                    "level": 35,
+                    "species": "kangaskhan"
+                  }
+                },
+                {
+                  "propertytype": "trainer-pokemon",
+                  "type": "class",
+                  "value": {
+                    "level": 37,
+                    "species": "rhyhorn"
+                  }
+                },
+                {
+                  "propertytype": "trainer-pokemon",
+                  "type": "class",
+                  "value": {
+                    "level": 41,
+                    "species": "nidoqueen"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "use-ai",
+              "type": "string",
+              "value": "gym_leader"
+            }
+          ],
+          "rotation": 0,
+          "type": "trainer",
+          "visible": true,
+          "width": 32,
+          "x": 192,
+          "y": 352
+        },
+        {
+          "height": 32,
+          "id": 10,
+          "name": "SilphCoF11GiovanniTrigger1",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "eq",
+                "key": "hide_saffron_rockets",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "false"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-fight_trainer",
+                  "type": "class",
+                  "value": {
+                    "cmd": "fight_trainer",
+                    "trainer": "SilphCoF11Giovanni"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "trigger",
+              "type": "string",
+              "value": "enter"
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
+          "visible": true,
+          "width": 32,
+          "x": 160,
+          "y": 480
+        },
+        {
+          "height": 32,
+          "id": 11,
+          "name": "SilphCoF11GiovanniTrigger2",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "eq",
+                "key": "hide_saffron_rockets",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "false"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-fight_trainer",
+                  "type": "class",
+                  "value": {
+                    "cmd": "fight_trainer",
+                    "trainer": "SilphCoF11Giovanni"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "trigger",
+              "type": "string",
+              "value": "enter"
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
+          "visible": true,
+          "width": 32,
+          "x": 192,
+          "y": 480
+        },
+        {
+          "height": 32,
+          "id": 12,
           "name": "SilphCoF11Zinc",
           "opacity": 1,
           "properties": [
@@ -2200,7 +2590,7 @@
         },
         {
           "height": 32,
-          "id": 10,
+          "id": 13,
           "name": "SilphCoF11HiddenRevive",
           "opacity": 1,
           "properties": [
@@ -2211,6 +2601,11 @@
             },
             {
               "name": "hidden",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "invisible",
               "type": "bool",
               "value": true
             },
@@ -2229,7 +2624,130 @@
         },
         {
           "height": 32,
-          "id": 11,
+          "id": 14,
+          "name": "SilphCoF11OldMan2",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "down"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "old_man_2"
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_flag",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_flag",
+                    "else": [
+                      {
+                        "propertytype": "cmd-if_flag",
+                        "type": "class",
+                        "value": {
+                          "cmd": "if_flag",
+                          "else": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "PRESIDENT: Oh, dear boy!\nThank you for saving SILPH.\n\nI will never forget you saved us in\nour moment of peril.\n\nI have to thank you in some way.\n\nBecause I am rich, I can give you\nanything.\n\nHere, maybe this will do."
+                              }
+                            }
+                          ],
+                          "key": "player_gender",
+                          "then": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "PRESIDENT: Oh, dear girl!\nThank you for saving SILPH.\n\nI will never forget you saved us in\nour moment of peril.\n\nI have to thank you in some way.\n\nBecause I am rich, I can give you\nanything.\n\nHere, maybe this will do."
+                              }
+                            }
+                          ],
+                          "value": "female"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-give_item",
+                        "type": "class",
+                        "value": {
+                          "cmd": "give_item",
+                          "item": "master_ball"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "{player} obtained a MASTER BALL\nfrom the PRESIDENT!"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-set_flag",
+                        "type": "class",
+                        "value": {
+                          "cmd": "set_flag",
+                          "key": "got_master_ball_from_silph",
+                          "value": true
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "PRESIDENT: You can't buy that\nanywhere.\n\nIt's our secret prototype MASTER\nBALL.\n\nIt will catch any POK{e}MON without\nfail!\n\nYou should be quiet about using it,\nthough."
+                        }
+                      }
+                    ],
+                    "key": "got_master_ball_from_silph",
+                    "then": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "PRESIDENT: You can't buy that\nanywhere.\n\nIt's our secret prototype MASTER\nBALL.\n\nIt will catch any POK{e}MON without\nfail!\n\nYou should be quiet about using it,\nthough."
+                        }
+                      }
+                    ],
+                    "value": "true"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 288,
+          "y": 288
+        },
+        {
+          "height": 32,
+          "id": 15,
           "name": "SilphCoF11WorkerF",
           "opacity": 1,
           "properties": [
@@ -2246,7 +2764,7 @@
             {
               "name": "overworld-texture",
               "type": "string",
-              "value": "psychic_f"
+              "value": "worker_f"
             },
             {
               "name": "text",
@@ -2263,7 +2781,7 @@
         },
         {
           "height": 32,
-          "id": 12,
+          "id": 16,
           "name": "SilphCoF11Sign",
           "opacity": 1,
           "properties": [
@@ -2287,7 +2805,7 @@
         },
         {
           "height": 32,
-          "id": 13,
+          "id": 17,
           "name": "SilphCoF11DoorLock1",
           "opacity": 1,
           "properties": [
@@ -2386,7 +2904,7 @@
         },
         {
           "height": 32,
-          "id": 14,
+          "id": 18,
           "name": "SilphCoF11DoorLock2",
           "opacity": 1,
           "properties": [
@@ -2485,7 +3003,7 @@
         },
         {
           "height": 32,
-          "id": 15,
+          "id": 19,
           "name": "SilphCoF11DoorLock3",
           "opacity": 1,
           "properties": [
@@ -2584,7 +3102,7 @@
         },
         {
           "height": 32,
-          "id": 16,
+          "id": 20,
           "name": "SilphCoF11DoorLock4",
           "opacity": 1,
           "properties": [
@@ -2680,6 +3198,25 @@
           "width": 32,
           "x": 192,
           "y": 544
+        },
+        {
+          "height": 32,
+          "id": 21,
+          "name": "SilphCoF11PC",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "pokecenterComputer",
+          "visible": true,
+          "width": 32,
+          "x": 160,
+          "y": 224
         }
       ]
     },
@@ -2695,7 +3232,7 @@
       "objects": [
         {
           "height": 64,
-          "id": 17,
+          "id": 22,
           "name": "SilphCoF11Door",
           "opacity": 1,
           "properties": [
@@ -2729,7 +3266,7 @@
         },
         {
           "height": 32,
-          "id": 18,
+          "id": 23,
           "name": "SilphCoF11Door_2",
           "opacity": 1,
           "properties": [
@@ -2763,7 +3300,7 @@
         },
         {
           "height": 32,
-          "id": 19,
+          "id": 24,
           "name": "SilphCoF11DoorTop",
           "opacity": 1,
           "properties": [
@@ -2829,7 +3366,7 @@
   "infinite": false,
   "compressionlevel": -1,
   "nextlayerid": 9,
-  "nextobjectid": 20,
+  "nextobjectid": 25,
   "properties": [
     {
       "name": "frlg-gen",

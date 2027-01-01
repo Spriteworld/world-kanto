@@ -1,0 +1,103 @@
+[
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "else": [
+        {
+          "propertytype": "cmd-yes_no",
+          "type": "class",
+          "value": {
+            "cmd": "yes_no",
+            "no": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "You'll come crawling back when you\nrealize the value of MEGA KICK."
+                }
+              }
+            ],
+            "text": "A kick of brutal ferocity!\n\nPacked with destructive power!\n\nWhen you get right down to it,\nMEGA KICK is the ultimate attack!\nDon't you agree?\n\nOkay!\nI'll teach it to your POK{e}MON!",
+            "yes": [
+              {
+                "propertytype": "cmd-yes_no",
+                "type": "class",
+                "value": {
+                  "cmd": "yes_no",
+                  "no": [
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "You'll come crawling back when you\nrealize the value of MEGA KICK."
+                      }
+                    }
+                  ],
+                  "text": "This move can be learned only\nonce. Is that okay?",
+                  "yes": [
+                    {
+                      "propertytype": "cmd-pokemon_service",
+                      "type": "class",
+                      "value": {
+                        "cmd": "pokemon_service",
+                        "flag": "tutor_mega_kick",
+                        "move": "mega_kick",
+                        "service": "move_tutor",
+                        "text": "All right!\nWhich POK{e}MON wants to learn it?"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-if_flag",
+                      "type": "class",
+                      "value": {
+                        "cmd": "if_flag",
+                        "else": [
+                          {
+                            "propertytype": "cmd-text",
+                            "type": "class",
+                            "value": {
+                              "cmd": "text",
+                              "text": "You'll come crawling back when you\nrealize the value of MEGA KICK."
+                            }
+                          }
+                        ],
+                        "key": "tutor_mega_kick",
+                        "then": [
+                          {
+                            "propertytype": "cmd-text",
+                            "type": "class",
+                            "value": {
+                              "cmd": "text",
+                              "text": "Now, we are soul mates in the way\nof kicking!\n\nYou should run before you're seen\nby the deluded nitwit who trains\nonly simple punching over there."
+                            }
+                          }
+                        ],
+                        "value": "true"
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "key": "tutor_mega_kick",
+      "then": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "Now, we are soul mates in the way\nof kicking!\n\nYou should run before you're seen\nby the deluded nitwit who trains\nonly simple punching over there."
+          }
+        }
+      ],
+      "value": "true"
+    }
+  }
+]

@@ -59,6 +59,7 @@ def scripts(texts):
                 say(shop, 'OhBikeVoucherHereYouGo'), _c('remove_item', item='bike_voucher'),
                 _c('give_item', item='bicycle'), say(shop, 'ExchangedVoucherForBicycle'),
                 say(shop, 'ThankYouComeAgain')], **{'else': [
+                    _c('show_money'),
                     _c('yes_no', text=texts[f'{shop}_Text_WelcomeToBikeShop'] + '\n\nBICYCLE  ¥1,000,000\nWould you like it?',
                        yes=[say(shop, 'SorryYouCantAffordIt'), say(shop, 'ThankYouComeAgain')],
                        no=[say(shop, 'ThankYouComeAgain')])]})]})],

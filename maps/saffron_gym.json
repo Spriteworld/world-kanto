@@ -622,40 +622,11 @@
         5,
         507,
         508,
+        3681,
         508,
         508,
         508,
-        508,
-        508,
-        508,
-        508,
-        5,
-        507,
-        508,
-        508,
-        508,
-        508,
-        508,
-        508,
-        508,
-        508,
-        507,
-        508,
-        508,
-        508,
-        508,
-        508,
-        508,
-        508,
-        508,
-        5,
-        507,
-        508,
-        508,
-        508,
-        508,
-        508,
-        508,
+        3681,
         508,
         508,
         5,
@@ -726,6 +697,35 @@
         508,
         508,
         508,
+        507,
+        508,
+        508,
+        508,
+        508,
+        508,
+        508,
+        508,
+        508,
+        5,
+        507,
+        508,
+        508,
+        508,
+        508,
+        508,
+        508,
+        508,
+        508,
+        5,
+        507,
+        508,
+        508,
+        508,
+        508,
+        508,
+        508,
+        508,
+        508,
         5,
         5,
         5,
@@ -739,9 +739,9 @@
         5,
         5,
         5,
-        5,
-        5,
-        5,
+        3646,
+        3647,
+        3648,
         5,
         5,
         5,
@@ -1361,11 +1361,11 @@
         490,
         0,
         0,
-        260,
         0,
         0,
         0,
-        260,
+        0,
+        0,
         0,
         489,
         490,
@@ -1478,9 +1478,9 @@
         0,
         0,
         0,
-        261,
-        262,
-        263,
+        0,
+        0,
+        0,
         0,
         0,
         0,
@@ -3765,6 +3765,11 @@
               "name": "warp",
               "type": "string",
               "value": "_lastmap_"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "mat_down"
             }
           ],
           "rotation": 0,
@@ -3772,7 +3777,7 @@
           "visible": true,
           "width": 32,
           "x": 448,
-          "y": 768
+          "y": 736
         },
         {
           "height": 32,
@@ -3950,6 +3955,17 @@
               "propertytype": "ai-list",
               "type": "string",
               "value": "gym_leader"
+            },
+            {
+              "name": "vs-banner-color",
+              "propertytype": "vs-banner-color",
+              "type": "string",
+              "value": "pink"
+            },
+            {
+              "name": "vs-screen",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -3966,6 +3982,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "battle-texture",
+              "type": "string",
+              "value": "psychic_m"
+            },
+            {
               "name": "encounter-music",
               "type": "string",
               "value": "boy"
@@ -3978,7 +3999,7 @@
             {
               "name": "overworld-texture",
               "type": "string",
-              "value": "psychic_m"
+              "value": "cooltrainer_m"
             },
             {
               "name": "seen-radius",
@@ -4046,7 +4067,7 @@
             {
               "name": "overworld-texture",
               "type": "string",
-              "value": "psychic_f"
+              "value": "channeler"
             },
             {
               "name": "seen-radius",
@@ -4110,6 +4131,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "battle-texture",
+              "type": "string",
+              "value": "psychic_m"
+            },
+            {
               "name": "encounter-music",
               "type": "string",
               "value": "boy"
@@ -4122,7 +4148,7 @@
             {
               "name": "overworld-texture",
               "type": "string",
-              "value": "psychic_m"
+              "value": "cooltrainer_m"
             },
             {
               "name": "seen-radius",
@@ -4202,6 +4228,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "battle-texture",
+              "type": "string",
+              "value": "psychic_m"
+            },
+            {
               "name": "encounter-music",
               "type": "string",
               "value": "boy"
@@ -4214,7 +4245,7 @@
             {
               "name": "overworld-texture",
               "type": "string",
-              "value": "psychic_m"
+              "value": "cooltrainer_m"
             },
             {
               "name": "seen-radius",
@@ -4286,6 +4317,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "battle-texture",
+              "type": "string",
+              "value": "psychic_m"
+            },
+            {
               "name": "encounter-music",
               "type": "string",
               "value": "boy"
@@ -4298,7 +4334,7 @@
             {
               "name": "overworld-texture",
               "type": "string",
-              "value": "psychic_m"
+              "value": "cooltrainer_m"
             },
             {
               "name": "seen-radius",
@@ -4374,7 +4410,7 @@
             {
               "name": "overworld-texture",
               "type": "string",
-              "value": "psychic_f"
+              "value": "channeler"
             },
             {
               "name": "seen-radius",
@@ -4442,7 +4478,7 @@
             {
               "name": "overworld-texture",
               "type": "string",
-              "value": "psychic_f"
+              "value": "channeler"
             },
             {
               "name": "seen-radius",
@@ -4526,7 +4562,7 @@
             {
               "name": "overworld-texture",
               "type": "string",
-              "value": "fat_man"
+              "value": "gym_guy"
             },
             {
               "name": "text",
@@ -4588,6 +4624,1446 @@
           "width": 32,
           "x": 512,
           "y": 640
+        },
+        {
+          "height": 32,
+          "id": 14,
+          "name": "SaffronGymW3",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "down"
+            }
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 576,
+          "y": 640
+        },
+        {
+          "height": 32,
+          "id": 15,
+          "name": "SaffronGymWarp3",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "warp",
+              "type": "string",
+              "value": "KantoSaffronGym"
+            },
+            {
+              "name": "warp-location",
+              "type": "string",
+              "value": "SaffronGymW32"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "pad"
+            }
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 576,
+          "y": 640
+        },
+        {
+          "height": 32,
+          "id": 16,
+          "name": "SaffronGymW4",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "down"
+            }
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 0,
+          "y": 128
+        },
+        {
+          "height": 32,
+          "id": 17,
+          "name": "SaffronGymWarp4",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "warp",
+              "type": "string",
+              "value": "KantoSaffronGym"
+            },
+            {
+              "name": "warp-location",
+              "type": "string",
+              "value": "SaffronGymW22"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "pad"
+            }
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 0,
+          "y": 128
+        },
+        {
+          "height": 32,
+          "id": 18,
+          "name": "SaffronGymW5",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "down"
+            }
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 0,
+          "y": 224
+        },
+        {
+          "height": 32,
+          "id": 19,
+          "name": "SaffronGymWarp5",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "warp",
+              "type": "string",
+              "value": "KantoSaffronGym"
+            },
+            {
+              "name": "warp-location",
+              "type": "string",
+              "value": "SaffronGymW20"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "pad"
+            }
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 0,
+          "y": 224
+        },
+        {
+          "height": 32,
+          "id": 20,
+          "name": "SaffronGymW6",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "down"
+            }
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 0,
+          "y": 384
+        },
+        {
+          "height": 32,
+          "id": 21,
+          "name": "SaffronGymWarp6",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "warp",
+              "type": "string",
+              "value": "KantoSaffronGym"
+            },
+            {
+              "name": "warp-location",
+              "type": "string",
+              "value": "SaffronGymW30"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "pad"
+            }
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 0,
+          "y": 384
+        },
+        {
+          "height": 32,
+          "id": 22,
+          "name": "SaffronGymW7",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "down"
+            }
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 0,
+          "y": 480
+        },
+        {
+          "height": 32,
+          "id": 23,
+          "name": "SaffronGymWarp7",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "warp",
+              "type": "string",
+              "value": "KantoSaffronGym"
+            },
+            {
+              "name": "warp-location",
+              "type": "string",
+              "value": "SaffronGymW11"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "pad"
+            }
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 0,
+          "y": 480
+        },
+        {
+          "height": 32,
+          "id": 24,
+          "name": "SaffronGymW8",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "down"
+            }
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 0,
+          "y": 640
+        },
+        {
+          "height": 32,
+          "id": 25,
+          "name": "SaffronGymWarp8",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "warp",
+              "type": "string",
+              "value": "KantoSaffronGym"
+            },
+            {
+              "name": "warp-location",
+              "type": "string",
+              "value": "SaffronGymW28"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "pad"
+            }
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 0,
+          "y": 640
+        },
+        {
+          "height": 32,
+          "id": 26,
+          "name": "SaffronGymW9",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "down"
+            }
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 0,
+          "y": 736
+        },
+        {
+          "height": 32,
+          "id": 27,
+          "name": "SaffronGymWarp9",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "warp",
+              "type": "string",
+              "value": "KantoSaffronGym"
+            },
+            {
+              "name": "warp-location",
+              "type": "string",
+              "value": "SaffronGymW19"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "pad"
+            }
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 0,
+          "y": 736
+        },
+        {
+          "height": 32,
+          "id": 28,
+          "name": "SaffronGymW10",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "down"
+            }
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 256,
+          "y": 128
+        },
+        {
+          "height": 32,
+          "id": 29,
+          "name": "SaffronGymWarp10",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "warp",
+              "type": "string",
+              "value": "KantoSaffronGym"
+            },
+            {
+              "name": "warp-location",
+              "type": "string",
+              "value": "SaffronGymW18"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "pad"
+            }
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 256,
+          "y": 128
+        },
+        {
+          "height": 32,
+          "id": 30,
+          "name": "SaffronGymW11",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "down"
+            }
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 256,
+          "y": 224
+        },
+        {
+          "height": 32,
+          "id": 31,
+          "name": "SaffronGymWarp11",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "warp",
+              "type": "string",
+              "value": "KantoSaffronGym"
+            },
+            {
+              "name": "warp-location",
+              "type": "string",
+              "value": "SaffronGymW7"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "pad"
+            }
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 256,
+          "y": 224
+        },
+        {
+          "height": 32,
+          "id": 32,
+          "name": "SaffronGymW12",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "down"
+            }
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 256,
+          "y": 384
+        },
+        {
+          "height": 32,
+          "id": 33,
+          "name": "SaffronGymWarp12",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "warp",
+              "type": "string",
+              "value": "KantoSaffronGym"
+            },
+            {
+              "name": "warp-location",
+              "type": "string",
+              "value": "SaffronGymW17"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "pad"
+            }
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 256,
+          "y": 384
+        },
+        {
+          "height": 32,
+          "id": 34,
+          "name": "SaffronGymW13",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "down"
+            }
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 256,
+          "y": 480
+        },
+        {
+          "height": 32,
+          "id": 35,
+          "name": "SaffronGymWarp13",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "warp",
+              "type": "string",
+              "value": "KantoSaffronGym"
+            },
+            {
+              "name": "warp-location",
+              "type": "string",
+              "value": "SaffronGymW15"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "pad"
+            }
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 256,
+          "y": 480
+        },
+        {
+          "height": 32,
+          "id": 36,
+          "name": "SaffronGymW14",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "down"
+            }
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 256,
+          "y": 640
+        },
+        {
+          "height": 32,
+          "id": 37,
+          "name": "SaffronGymWarp14",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "warp",
+              "type": "string",
+              "value": "KantoSaffronGym"
+            },
+            {
+              "name": "warp-location",
+              "type": "string",
+              "value": "SaffronGymW26"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "pad"
+            }
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 256,
+          "y": 640
+        },
+        {
+          "height": 32,
+          "id": 38,
+          "name": "SaffronGymW15",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "down"
+            }
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 256,
+          "y": 736
+        },
+        {
+          "height": 32,
+          "id": 39,
+          "name": "SaffronGymWarp15",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "warp",
+              "type": "string",
+              "value": "KantoSaffronGym"
+            },
+            {
+              "name": "warp-location",
+              "type": "string",
+              "value": "SaffronGymW13"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "pad"
+            }
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 256,
+          "y": 736
+        },
+        {
+          "height": 32,
+          "id": 40,
+          "name": "SaffronGymW16",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "down"
+            }
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 384,
+          "y": 128
+        },
+        {
+          "height": 32,
+          "id": 41,
+          "name": "SaffronGymWarp16",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "warp",
+              "type": "string",
+              "value": "KantoSaffronGym"
+            },
+            {
+              "name": "warp-location",
+              "type": "string",
+              "value": "SaffronGymW24"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "pad"
+            }
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 384,
+          "y": 128
+        },
+        {
+          "height": 32,
+          "id": 42,
+          "name": "SaffronGymW17",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "down"
+            }
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 384,
+          "y": 224
+        },
+        {
+          "height": 32,
+          "id": 43,
+          "name": "SaffronGymWarp17",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "warp",
+              "type": "string",
+              "value": "KantoSaffronGym"
+            },
+            {
+              "name": "warp-location",
+              "type": "string",
+              "value": "SaffronGymW12"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "pad"
+            }
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 384,
+          "y": 224
+        },
+        {
+          "height": 32,
+          "id": 44,
+          "name": "SaffronGymW18",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "down"
+            }
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 512,
+          "y": 128
+        },
+        {
+          "height": 32,
+          "id": 45,
+          "name": "SaffronGymWarp18",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "warp",
+              "type": "string",
+              "value": "KantoSaffronGym"
+            },
+            {
+              "name": "warp-location",
+              "type": "string",
+              "value": "SaffronGymW10"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "pad"
+            }
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 512,
+          "y": 128
+        },
+        {
+          "height": 32,
+          "id": 46,
+          "name": "SaffronGymW19",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "down"
+            }
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 512,
+          "y": 224
+        },
+        {
+          "height": 32,
+          "id": 47,
+          "name": "SaffronGymWarp19",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "warp",
+              "type": "string",
+              "value": "KantoSaffronGym"
+            },
+            {
+              "name": "warp-location",
+              "type": "string",
+              "value": "SaffronGymW9"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "pad"
+            }
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 512,
+          "y": 224
+        },
+        {
+          "height": 32,
+          "id": 48,
+          "name": "SaffronGymW20",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "down"
+            }
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 576,
+          "y": 480
+        },
+        {
+          "height": 32,
+          "id": 49,
+          "name": "SaffronGymWarp20",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "warp",
+              "type": "string",
+              "value": "KantoSaffronGym"
+            },
+            {
+              "name": "warp-location",
+              "type": "string",
+              "value": "SaffronGymW5"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "pad"
+            }
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 576,
+          "y": 480
+        },
+        {
+          "height": 32,
+          "id": 50,
+          "name": "SaffronGymW21",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "down"
+            }
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 640,
+          "y": 128
+        },
+        {
+          "height": 32,
+          "id": 51,
+          "name": "SaffronGymWarp21",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "warp",
+              "type": "string",
+              "value": "KantoSaffronGym"
+            },
+            {
+              "name": "warp-location",
+              "type": "string",
+              "value": "SaffronGymW23"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "pad"
+            }
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 640,
+          "y": 128
+        },
+        {
+          "height": 32,
+          "id": 52,
+          "name": "SaffronGymW22",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "down"
+            }
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 640,
+          "y": 224
+        },
+        {
+          "height": 32,
+          "id": 53,
+          "name": "SaffronGymWarp22",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "warp",
+              "type": "string",
+              "value": "KantoSaffronGym"
+            },
+            {
+              "name": "warp-location",
+              "type": "string",
+              "value": "SaffronGymW4"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "pad"
+            }
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 640,
+          "y": 224
+        },
+        {
+          "height": 32,
+          "id": 54,
+          "name": "SaffronGymW23",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "down"
+            }
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 640,
+          "y": 384
+        },
+        {
+          "height": 32,
+          "id": 55,
+          "name": "SaffronGymWarp23",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "warp",
+              "type": "string",
+              "value": "KantoSaffronGym"
+            },
+            {
+              "name": "warp-location",
+              "type": "string",
+              "value": "SaffronGymW21"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "pad"
+            }
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 640,
+          "y": 384
+        },
+        {
+          "height": 32,
+          "id": 56,
+          "name": "SaffronGymW24",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "down"
+            }
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 640,
+          "y": 480
+        },
+        {
+          "height": 32,
+          "id": 57,
+          "name": "SaffronGymWarp24",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "warp",
+              "type": "string",
+              "value": "KantoSaffronGym"
+            },
+            {
+              "name": "warp-location",
+              "type": "string",
+              "value": "SaffronGymW16"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "pad"
+            }
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 640,
+          "y": 480
+        },
+        {
+          "height": 32,
+          "id": 58,
+          "name": "SaffronGymW25",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "down"
+            }
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 640,
+          "y": 640
+        },
+        {
+          "height": 32,
+          "id": 59,
+          "name": "SaffronGymWarp25",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "warp",
+              "type": "string",
+              "value": "KantoSaffronGym"
+            },
+            {
+              "name": "warp-location",
+              "type": "string",
+              "value": "SaffronGymW27"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "pad"
+            }
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 640,
+          "y": 640
+        },
+        {
+          "height": 32,
+          "id": 60,
+          "name": "SaffronGymW26",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "down"
+            }
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 640,
+          "y": 736
+        },
+        {
+          "height": 32,
+          "id": 61,
+          "name": "SaffronGymWarp26",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "warp",
+              "type": "string",
+              "value": "KantoSaffronGym"
+            },
+            {
+              "name": "warp-location",
+              "type": "string",
+              "value": "SaffronGymW14"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "pad"
+            }
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 640,
+          "y": 736
+        },
+        {
+          "height": 32,
+          "id": 62,
+          "name": "SaffronGymW27",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "down"
+            }
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 896,
+          "y": 128
+        },
+        {
+          "height": 32,
+          "id": 63,
+          "name": "SaffronGymWarp27",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "warp",
+              "type": "string",
+              "value": "KantoSaffronGym"
+            },
+            {
+              "name": "warp-location",
+              "type": "string",
+              "value": "SaffronGymW25"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "pad"
+            }
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 896,
+          "y": 128
+        },
+        {
+          "height": 32,
+          "id": 64,
+          "name": "SaffronGymW28",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "down"
+            }
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 896,
+          "y": 224
+        },
+        {
+          "height": 32,
+          "id": 65,
+          "name": "SaffronGymWarp28",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "warp",
+              "type": "string",
+              "value": "KantoSaffronGym"
+            },
+            {
+              "name": "warp-location",
+              "type": "string",
+              "value": "SaffronGymW8"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "pad"
+            }
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 896,
+          "y": 224
+        },
+        {
+          "height": 32,
+          "id": 66,
+          "name": "SaffronGymW29",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "down"
+            }
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 896,
+          "y": 384
+        },
+        {
+          "height": 32,
+          "id": 67,
+          "name": "SaffronGymWarp29",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "warp",
+              "type": "string",
+              "value": "KantoSaffronGym"
+            },
+            {
+              "name": "warp-location",
+              "type": "string",
+              "value": "SaffronGymW31"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "pad"
+            }
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 896,
+          "y": 384
+        },
+        {
+          "height": 32,
+          "id": 68,
+          "name": "SaffronGymW30",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "down"
+            }
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 896,
+          "y": 480
+        },
+        {
+          "height": 32,
+          "id": 69,
+          "name": "SaffronGymWarp30",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "warp",
+              "type": "string",
+              "value": "KantoSaffronGym"
+            },
+            {
+              "name": "warp-location",
+              "type": "string",
+              "value": "SaffronGymW6"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "pad"
+            }
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 896,
+          "y": 480
+        },
+        {
+          "height": 32,
+          "id": 70,
+          "name": "SaffronGymW31",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "down"
+            }
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 896,
+          "y": 640
+        },
+        {
+          "height": 32,
+          "id": 71,
+          "name": "SaffronGymWarp31",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "warp",
+              "type": "string",
+              "value": "KantoSaffronGym"
+            },
+            {
+              "name": "warp-location",
+              "type": "string",
+              "value": "SaffronGymW29"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "pad"
+            }
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 896,
+          "y": 640
+        },
+        {
+          "height": 32,
+          "id": 72,
+          "name": "SaffronGymW32",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "down"
+            }
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 896,
+          "y": 736
+        },
+        {
+          "height": 32,
+          "id": 73,
+          "name": "SaffronGymWarp32",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "warp",
+              "type": "string",
+              "value": "KantoSaffronGym"
+            },
+            {
+              "name": "warp-location",
+              "type": "string",
+              "value": "SaffronGymW3"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "pad"
+            }
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 896,
+          "y": 736
         }
       ]
     }
@@ -4595,7 +6071,7 @@
   "infinite": false,
   "compressionlevel": -1,
   "nextlayerid": 7,
-  "nextobjectid": 14,
+  "nextobjectid": 74,
   "properties": [
     {
       "name": "map-settings",

@@ -1,0 +1,493 @@
+[
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "else": [
+        {
+          "propertytype": "cmd-set_flag",
+          "type": "class",
+          "value": {
+            "cmd": "set_flag",
+            "key": "sevii_bill_waiting",
+            "value": false
+          }
+        },
+        {
+          "propertytype": "cmd-set_flag",
+          "type": "class",
+          "value": {
+            "cmd": "set_flag",
+            "key": "sevii_bill_leads",
+            "value": false
+          }
+        },
+        {
+          "propertytype": "cmd-spawn_npc",
+          "type": "class",
+          "value": {
+            "cmd": "spawn_npc",
+            "facing": "up",
+            "name": "OneIslandBill",
+            "script": [
+              {
+                "propertytype": "cmd-if_flag",
+                "type": "class",
+                "value": {
+                  "cmd": "if_flag",
+                  "else": [
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "Hmm…\n\nHow about we try this like this…"
+                      }
+                    }
+                  ],
+                  "key": "sevii_meteorite_given",
+                  "then": [
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "Oh, hey, {player}!\n\nDid you see?\nWe got the PC working!\n\nI've got a few things to show\nCELIO here.\n\nCan you go out on a stroll or\nsomething for a while more?"
+                      }
+                    }
+                  ],
+                  "value": "true"
+                }
+              }
+            ],
+            "texture": "bill",
+            "x": 9,
+            "y": 7
+          }
+        },
+        {
+          "propertytype": "cmd-wait",
+          "type": "class",
+          "value": {
+            "cmd": "wait",
+            "duration": 300
+          }
+        },
+        {
+          "propertytype": "cmd-parallel",
+          "type": "class",
+          "value": {
+            "branches": [
+              {
+                "propertytype": "branch",
+                "type": "class",
+                "value": {
+                  "commands": [
+                    {
+                      "propertytype": "cmd-move_npc",
+                      "type": "class",
+                      "value": {
+                        "character": "OneIslandBill",
+                        "cmd": "move_npc",
+                        "noclip": true,
+                        "path": [
+                          "right",
+                          "right",
+                          "right",
+                          "right",
+                          "right",
+                          "up"
+                        ]
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-look-npc",
+                      "type": "class",
+                      "value": {
+                        "cmd": "look-npc",
+                        "direction": "right",
+                        "target": "OneIslandBill"
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "propertytype": "branch",
+                "type": "class",
+                "value": {
+                  "commands": [
+                    {
+                      "propertytype": "cmd-wait",
+                      "type": "class",
+                      "value": {
+                        "cmd": "wait",
+                        "duration": 300
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-move_player",
+                      "type": "class",
+                      "value": {
+                        "cmd": "move_player",
+                        "x": 14,
+                        "y": 7
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-look-npc",
+                      "type": "class",
+                      "value": {
+                        "cmd": "look-npc",
+                        "direction": "up",
+                        "target": "player"
+                      }
+                    }
+                  ]
+                }
+              }
+            ],
+            "cmd": "parallel"
+          }
+        },
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "BILL: Hey, there!\nCELIO!"
+          }
+        },
+        {
+          "propertytype": "cmd-look-npc",
+          "type": "class",
+          "value": {
+            "cmd": "look-npc",
+            "direction": "right",
+            "target": "player"
+          }
+        },
+        {
+          "propertytype": "cmd-show_exclamation",
+          "type": "class",
+          "value": {
+            "cmd": "show_exclamation",
+            "target": "OneIslandCelio"
+          }
+        },
+        {
+          "propertytype": "cmd-look-npc",
+          "type": "class",
+          "value": {
+            "cmd": "look-npc",
+            "direction": "left",
+            "target": "OneIslandCelio"
+          }
+        },
+        {
+          "propertytype": "cmd-wait",
+          "type": "class",
+          "value": {
+            "cmd": "wait",
+            "duration": 300
+          }
+        },
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "CELIO: BILL!\nI can't believe you came out here."
+          }
+        },
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "BILL: Well, absolutely!\nHow's your research coming along?\n\n…Oh, wait a sec."
+          }
+        },
+        {
+          "propertytype": "cmd-look-npc",
+          "type": "class",
+          "value": {
+            "cmd": "look-npc",
+            "direction": "down",
+            "target": "OneIslandBill"
+          }
+        },
+        {
+          "propertytype": "cmd-look-npc",
+          "type": "class",
+          "value": {
+            "cmd": "look-npc",
+            "direction": "up",
+            "target": "player"
+          }
+        },
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "{player}, this is my buddy CELIO.\nHe's one dedicated PC MANIAC!"
+          }
+        },
+        {
+          "propertytype": "cmd-look-npc",
+          "type": "class",
+          "value": {
+            "cmd": "look-npc",
+            "direction": "right",
+            "target": "OneIslandBill"
+          }
+        },
+        {
+          "propertytype": "cmd-look-npc",
+          "type": "class",
+          "value": {
+            "cmd": "look-npc",
+            "direction": "right",
+            "target": "player"
+          }
+        },
+        {
+          "propertytype": "cmd-if_flag",
+          "type": "class",
+          "value": {
+            "cmd": "if_flag",
+            "else": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "CELIO, this is {player}, a rising\ncontender as the POK{e}MON CHAMP!"
+                }
+              }
+            ],
+            "key": "defeated_rival_champion",
+            "then": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "CELIO, this is {player}, the\nreigning POK{e}MON CHAMP!"
+                }
+              }
+            ],
+            "value": "true"
+          }
+        },
+        {
+          "propertytype": "cmd-look-npc",
+          "type": "class",
+          "value": {
+            "cmd": "look-npc",
+            "direction": "down",
+            "target": "OneIslandCelio"
+          }
+        },
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "CELIO: That's really impressive.\n\nI hate to say it, but I have zero\naptitude for battling.\n\nAnyways, I'm glad to meet you."
+          }
+        },
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "BILL: So, bring me up to speed.\nHow's your machine running?"
+          }
+        },
+        {
+          "propertytype": "cmd-look-npc",
+          "type": "class",
+          "value": {
+            "cmd": "look-npc",
+            "direction": "left",
+            "target": "OneIslandCelio"
+          }
+        },
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "CELIO: It's running fine, but we're\ntoo remote out here.\n\nThe PCs on this island just can't\nlink with your PC, BILL."
+          }
+        },
+        {
+          "propertytype": "cmd-look-npc",
+          "type": "class",
+          "value": {
+            "cmd": "look-npc",
+            "direction": "up",
+            "target": "OneIslandBill"
+          }
+        },
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "BILL: Oh, yeah?\nOkay, let me take a look-see.\n\n…Hang on here…\nI think we can make it work.\nLet me help you, okay?"
+          }
+        },
+        {
+          "propertytype": "cmd-look-npc",
+          "type": "class",
+          "value": {
+            "cmd": "look-npc",
+            "direction": "down",
+            "target": "OneIslandBill"
+          }
+        },
+        {
+          "propertytype": "cmd-look-npc",
+          "type": "class",
+          "value": {
+            "cmd": "look-npc",
+            "direction": "up",
+            "target": "player"
+          }
+        },
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "{player}, can I get you to wait for\nme just a bit?\n\n…Actually, can I get you to do\nme a favor?\n\nThe island next to this one's\ncalled TWO ISLAND.\n\nThere's a guy there that runs\na GAME CORNER.\n\nHe has this thing for rare rocks\nand gems.\n\nWe keep in touch, being fellow\nmaniacs.\n\nSo, can I get you to deliver this\nMETEORITE to him?"
+          }
+        },
+        {
+          "propertytype": "cmd-give_item",
+          "type": "class",
+          "value": {
+            "cmd": "give_item",
+            "item": "meteorite",
+            "qty": 1
+          }
+        },
+        {
+          "propertytype": "cmd-look-npc",
+          "type": "class",
+          "value": {
+            "cmd": "look-npc",
+            "direction": "down",
+            "target": "OneIslandCelio"
+          }
+        },
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "CELIO: {player}, if you are going\nto TWO ISLAND, please take this."
+          }
+        },
+        {
+          "propertytype": "cmd-give_item",
+          "type": "class",
+          "value": {
+            "cmd": "give_item",
+            "item": "tri_pass",
+            "qty": 1
+          }
+        },
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "It's a PASS for the ferry service\nserving the local islands.\n\nIt will let you travel between the\nISLANDS ONE, TWO, and THREE.\n\nOh, you should have this, too."
+          }
+        },
+        {
+          "propertytype": "cmd-if_has_item",
+          "type": "class",
+          "value": {
+            "cmd": "if_has_item",
+            "else": [
+              {
+                "propertytype": "cmd-give_item",
+                "type": "class",
+                "value": {
+                  "cmd": "give_item",
+                  "item": "town_map",
+                  "qty": 1
+                }
+              }
+            ],
+            "item": "town_map",
+            "qty": 1,
+            "then": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "{player} received an extra page\nfor the TOWN MAP!"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "BILL: I'll catch you later!\nSay hi to the guy for me!"
+          }
+        },
+        {
+          "propertytype": "cmd-look-npc",
+          "type": "class",
+          "value": {
+            "cmd": "look-npc",
+            "direction": "up",
+            "target": "OneIslandBill"
+          }
+        },
+        {
+          "propertytype": "cmd-look-npc",
+          "type": "class",
+          "value": {
+            "cmd": "look-npc",
+            "direction": "up",
+            "target": "OneIslandCelio"
+          }
+        },
+        {
+          "propertytype": "cmd-set_flag",
+          "type": "class",
+          "value": {
+            "cmd": "set_flag",
+            "key": "sevii_started",
+            "value": true
+          }
+        },
+        {
+          "propertytype": "cmd-set_flag",
+          "type": "class",
+          "value": {
+            "cmd": "set_flag",
+            "key": "sevii_bill_here",
+            "value": true
+          }
+        }
+      ],
+      "key": "sevii_started",
+      "then": [],
+      "value": "true"
+    }
+  }
+]

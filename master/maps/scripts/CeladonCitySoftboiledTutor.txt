@@ -1,0 +1,103 @@
+[
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "else": [
+        {
+          "propertytype": "cmd-yes_no",
+          "type": "class",
+          "value": {
+            "cmd": "yes_no",
+            "no": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "I'll always be keeping an eye out\nfor you.\n\nI hope we can chat again."
+                }
+              }
+            ],
+            "text": "Hello, there!\n\nI've seen you about, but I never\nhad a chance to chat.\n\nIt must be good luck that brought\nus together finally.\n\nI'd like to celebrate by teaching\nyou the move SOFTBOILED.",
+            "yes": [
+              {
+                "propertytype": "cmd-yes_no",
+                "type": "class",
+                "value": {
+                  "cmd": "yes_no",
+                  "no": [
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "I'll always be keeping an eye out\nfor you.\n\nI hope we can chat again."
+                      }
+                    }
+                  ],
+                  "text": "This move can be learned only\nonce. Is that okay?",
+                  "yes": [
+                    {
+                      "propertytype": "cmd-pokemon_service",
+                      "type": "class",
+                      "value": {
+                        "cmd": "pokemon_service",
+                        "flag": "tutor_softboiled",
+                        "move": "softboiled",
+                        "service": "move_tutor",
+                        "text": "So, who's the POK{e}MON that gets\nthe chance to learn SOFTBOILED?"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-if_flag",
+                      "type": "class",
+                      "value": {
+                        "cmd": "if_flag",
+                        "else": [
+                          {
+                            "propertytype": "cmd-text",
+                            "type": "class",
+                            "value": {
+                              "cmd": "text",
+                              "text": "I'll always be keeping an eye out\nfor you.\n\nI hope we can chat again."
+                            }
+                          }
+                        ],
+                        "key": "tutor_softboiled",
+                        "then": [
+                          {
+                            "propertytype": "cmd-text",
+                            "type": "class",
+                            "value": {
+                              "cmd": "text",
+                              "text": "I wish you the best of luck!"
+                            }
+                          }
+                        ],
+                        "value": "true"
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "key": "tutor_softboiled",
+      "then": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "I wish you the best of luck!"
+          }
+        }
+      ],
+      "value": "true"
+    }
+  }
+]

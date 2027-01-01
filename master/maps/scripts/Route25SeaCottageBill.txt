@@ -1,0 +1,106 @@
+[
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "else": [
+        {
+          "propertytype": "cmd-if_flag",
+          "type": "class",
+          "value": {
+            "cmd": "if_flag",
+            "else": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "BILL: Yeehah!\nThanks, bud! I owe you one!\n\nSo, did you come to see my\nPOK{e}MON collection?\n\nYou didn't?\nThat's a bummer.\n\nI've got to thank you…\nOh, here, maybe this'll do."
+                }
+              }
+            ],
+            "key": "player_gender",
+            "then": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "BILL: Yeehah!\nThanks, lady! I owe you one!\n\nSo, did you come to see my\nPOK{e}MON collection?\n\nYou didn't?\nThat's a bummer.\n\nI've got to thank you…\nOh, here, maybe this'll do."
+                }
+              }
+            ],
+            "value": "female"
+          }
+        },
+        {
+          "propertytype": "cmd-give_item",
+          "type": "class",
+          "value": {
+            "cmd": "give_item",
+            "item": "ss_ticket"
+          }
+        },
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "{player} received an S.S. TICKET\nfrom BILL."
+          }
+        },
+        {
+          "propertytype": "cmd-set_flag",
+          "type": "class",
+          "value": {
+            "cmd": "set_flag",
+            "key": "got_ss_ticket",
+            "value": true
+          }
+        },
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "That cruise ship S.S. ANNE is in\nVERMILION CITY.\n\nI hear there are lots of TRAINERS\non board, too.\n\nThey invited me to their party, but\nI can't stand fancy do's.\n\nWhy don't you go instead of me?\nGo on and have a good time."
+          }
+        }
+      ],
+      "key": "got_ss_ticket",
+      "then": [
+        {
+          "propertytype": "cmd-if_var",
+          "type": "class",
+          "value": {
+            "cmd": "if_var",
+            "else": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "That cruise ship S.S. ANNE is in\nVERMILION CITY.\n\nI hear there are lots of TRAINERS\non board, too.\n\nThey invited me to their party, but\nI can't stand fancy do's.\n\nWhy don't you go instead of me?\nGo on and have a good time."
+                }
+              }
+            ],
+            "key": "back_after_ticket",
+            "then": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "BILL: Feel like checking out some\nof my rare POK{e}MON on my PC?\n\nGo on, check out my PC."
+                }
+              }
+            ],
+            "value": "true"
+          }
+        }
+      ],
+      "value": "true"
+    }
+  }
+]

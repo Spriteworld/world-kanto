@@ -1,0 +1,31 @@
+[
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "else": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "I'm sorry.\nWe're not running any games today."
+          }
+        }
+      ],
+      "key": "lostelle_rescued",
+      "then": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "We'll get the games going soon\nfor you!"
+          }
+        }
+      ],
+      "value": "true"
+    }
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "key": "defeated_rival_champion",
+      "then": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "POK{e}MON JOURNAL\n\nSpecial Feature:\nELITE FOUR's AGATHA!\n\nIn her youth, AGATHA and PROF.\nOAK were rivals who vied for\nsupremacy as TRAINERS."
+          }
+        }
+      ]
+    }
+  }
+]

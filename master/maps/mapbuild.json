@@ -19,6 +19,7 @@
   },
   "postBuild": ["export_scripts.py"],
   "townmap": {
-    "markerSides": { "PowerPlant": "east" }
+    "markerSides": { "PowerPlant": "east" },
+    "exclude": ["OneIsland", "KindleRoad", "TreasureBeach", "MtEmber", "TwoIsland", "CapeBrink", "ThreeIsland", "ThreeIslandPort", "BondBridge", "FourIsland", "FiveIsland", "WaterLabyrinth", "FiveIsleMeadow", "MemorialPillar", "ResortGorgeous", "SixIsland", "WaterPath", "GreenPath", "RuinValley", "OutcastIsland", "SevenIsland", "TrainerTower", "CanyonEntrance", "SevaultCanyon", "TanobyRuins", "NavelRock", "BirthIsland"]
   }
 }

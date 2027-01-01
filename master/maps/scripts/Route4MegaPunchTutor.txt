@@ -1,0 +1,103 @@
+[
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "else": [
+        {
+          "propertytype": "cmd-yes_no",
+          "type": "class",
+          "value": {
+            "cmd": "yes_no",
+            "no": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "You'll be back when you understand\nthe worth of MEGA PUNCH."
+                }
+              }
+            ],
+            "text": "A punch of roaring ferocity!\n\nPacked with destructive power!\n\nWhen the chips are down,\nMEGA PUNCH is the ultimate attack!\nYou agree, yes?\n\nNow!\nLet me teach it to your POK{e}MON!",
+            "yes": [
+              {
+                "propertytype": "cmd-yes_no",
+                "type": "class",
+                "value": {
+                  "cmd": "yes_no",
+                  "no": [
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "You'll be back when you understand\nthe worth of MEGA PUNCH."
+                      }
+                    }
+                  ],
+                  "text": "This move can be learned only\nonce. Is that okay?",
+                  "yes": [
+                    {
+                      "propertytype": "cmd-pokemon_service",
+                      "type": "class",
+                      "value": {
+                        "cmd": "pokemon_service",
+                        "flag": "tutor_mega_punch",
+                        "move": "mega_punch",
+                        "service": "move_tutor",
+                        "text": "Fine!\nWhich POK{e}MON will learn it?"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-if_flag",
+                      "type": "class",
+                      "value": {
+                        "cmd": "if_flag",
+                        "else": [
+                          {
+                            "propertytype": "cmd-text",
+                            "type": "class",
+                            "value": {
+                              "cmd": "text",
+                              "text": "You'll be back when you understand\nthe worth of MEGA PUNCH."
+                            }
+                          }
+                        ],
+                        "key": "tutor_mega_punch",
+                        "then": [
+                          {
+                            "propertytype": "cmd-text",
+                            "type": "class",
+                            "value": {
+                              "cmd": "text",
+                              "text": "Now, we are comrades in the way of\npunching!\n\nYou should go before you're seen\nby the misguided fool who trains\nonly his silly kicking over there."
+                            }
+                          }
+                        ],
+                        "value": "true"
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "key": "tutor_mega_punch",
+      "then": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "Now, we are comrades in the way of\npunching!\n\nYou should go before you're seen\nby the misguided fool who trains\nonly his silly kicking over there."
+          }
+        }
+      ],
+      "value": "true"
+    }
+  }
+]

@@ -10,8 +10,17 @@
           "value": {
             "text": "We hope to see you again!"
           }
+        },
+        {
+          "propertytype": "cmd-look-npc",
+          "type": "class",
+          "value": {
+            "direction": "down",
+            "target": "player"
+          }
         }
       ],
+      "pokecenter": true,
       "text": "Hello, and welcome to\nthe POK{e}MON CENTER.\n\nWe restore your tired POK{e}MON\nto full health.\n\nWould you like to rest your\nPOK{e}MON?",
       "yes": [
         {
@@ -65,6 +74,14 @@
           "type": "class",
           "value": {
             "text": "We hope to see you again!"
+          }
+        },
+        {
+          "propertytype": "cmd-look-npc",
+          "type": "class",
+          "value": {
+            "direction": "down",
+            "target": "player"
           }
         }
       ]

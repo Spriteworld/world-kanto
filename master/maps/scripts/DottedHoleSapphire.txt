@@ -1,0 +1,183 @@
+[
+  {
+    "propertytype": "cmd-text",
+    "type": "class",
+    "value": {
+      "cmd": "text",
+      "text": "{player} found a SAPPHIRE!"
+    }
+  },
+  {
+    "propertytype": "cmd-play_sound",
+    "type": "class",
+    "value": {
+      "cmd": "play_sound",
+      "key": "key_item_get"
+    }
+  },
+  {
+    "propertytype": "cmd-wait",
+    "type": "class",
+    "value": {
+      "cmd": "wait",
+      "duration": 600
+    }
+  },
+  {
+    "propertytype": "cmd-spawn_npc",
+    "type": "class",
+    "value": {
+      "cmd": "spawn_npc",
+      "facing": "up",
+      "name": "SapphireThief",
+      "script": [],
+      "texture": "scientist",
+      "x": 25,
+      "y": 21
+    }
+  },
+  {
+    "propertytype": "cmd-play_sound",
+    "type": "class",
+    "value": {
+      "cmd": "play_sound",
+      "key": "fall"
+    }
+  },
+  {
+    "propertytype": "cmd-wait",
+    "type": "class",
+    "value": {
+      "cmd": "wait",
+      "duration": 400
+    }
+  },
+  {
+    "propertytype": "cmd-play_sound",
+    "type": "class",
+    "value": {
+      "cmd": "play_sound",
+      "key": "hit_strong"
+    }
+  },
+  {
+    "propertytype": "cmd-wait",
+    "type": "class",
+    "value": {
+      "cmd": "wait",
+      "duration": 1000
+    }
+  },
+  {
+    "propertytype": "cmd-face_char",
+    "type": "class",
+    "value": {
+      "character1": "player",
+      "character2": "SapphireThief",
+      "cmd": "face_char"
+    }
+  },
+  {
+    "propertytype": "cmd-show_exclamation",
+    "type": "class",
+    "value": {
+      "cmd": "show_exclamation",
+      "target": "SapphireThief"
+    }
+  },
+  {
+    "propertytype": "cmd-wait",
+    "type": "class",
+    "value": {
+      "cmd": "wait",
+      "duration": 200
+    }
+  },
+  {
+    "propertytype": "cmd-walk_to_char",
+    "type": "class",
+    "value": {
+      "character1": "SapphireThief",
+      "character2": "player",
+      "cmd": "walk_to_char"
+    }
+  },
+  {
+    "propertytype": "cmd-face_char",
+    "type": "class",
+    "value": {
+      "character1": "player",
+      "character2": "SapphireThief",
+      "cmd": "face_char"
+    }
+  },
+  {
+    "propertytype": "cmd-text",
+    "type": "class",
+    "value": {
+      "cmd": "text",
+      "text": "Fufu… Fufufufu…\nI guessed right.\n\nI was right in tailing you!"
+    }
+  },
+  {
+    "propertytype": "cmd-remove_npc",
+    "type": "class",
+    "value": {
+      "cmd": "remove_npc",
+      "name": "DottedHoleSapphire"
+    }
+  },
+  {
+    "propertytype": "cmd-text",
+    "type": "class",
+    "value": {
+      "cmd": "text",
+      "text": "I knew that there was a SAPPHIRE\nhere, so it belongs to me!\n\nI'll sell it to TEAM ROCKET for\nserious money.\n\n…D-don't glare at me like that!\n\nIf you want it back, why don't you\ngo get it after I sell it?\n\nI'll even tell you one of the\npasswords to TEAM ROCKET's\nWAREHOUSE.\n\nThe WAREHOUSE password I know is\n“Yes, nah, CHANSEY.”\n\nI'm done.\nDon't think badly of me!"
+    }
+  },
+  {
+    "propertytype": "cmd-move_npc",
+    "type": "class",
+    "value": {
+      "character": "SapphireThief",
+      "cmd": "move_npc",
+      "noclip": true,
+      "speed": 8,
+      "x": 31,
+      "y": 19
+    }
+  },
+  {
+    "propertytype": "cmd-play_sound",
+    "type": "class",
+    "value": {
+      "cmd": "play_sound",
+      "key": "door"
+    }
+  },
+  {
+    "propertytype": "cmd-wait",
+    "type": "class",
+    "value": {
+      "cmd": "wait",
+      "duration": 400
+    }
+  },
+  {
+    "propertytype": "cmd-remove_npc",
+    "type": "class",
+    "value": {
+      "cmd": "remove_npc",
+      "name": "SapphireThief"
+    }
+  },
+  {
+    "propertytype": "cmd-set_flag",
+    "type": "class",
+    "value": {
+      "cmd": "set_flag",
+      "key": "sapphire_stolen",
+      "value": true
+    }
+  }
+]

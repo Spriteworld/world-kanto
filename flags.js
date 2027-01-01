@@ -2,7 +2,7 @@ export default {
   // pallet
   has_pokemon: false, // do we have pokemon yet?
   has_pokedex: false, // have we been given the pokedex?
-  has_running_shoes: true, // do we have the running shoes?
+  has_running_shoes: false, // from PROF. OAK's aide in Pewter, once BROCK is beaten; no running (nor Always Run) without them
   
   // lab
   rival_has_bulbasaur: false, // rival picked bulbasaur
@@ -25,6 +25,12 @@ export default {
   defeated_rival_route22_late: false, // route 22, after the earth badge
   defeated_rival_champion: false, // champion's room, indigo plateau
   
+  // pewter museum 1F (maps/frlg_museum.py)
+  pewter_museum_ticket: false, // paid the ¥50
+  got_old_amber: false, // from the scientist in the back
+  tutor_seismic_toss: false, // each tutor teaches one Pokémon
+  tutor_explosion: false,
+
   // mt moon
   got_fossil_from_mt_moon: false, // took a fossil on B2F (Miguel took the other); hides both
   got_dome_fossil: false,
@@ -36,7 +42,10 @@ export default {
 
   // prof. oak's aides
   got_dexnav: false, // Oak's aide, his lab (once the player has the Pokédex)
-  got_sky_chart: false, // the girl who gives HM02, route 16 (frlg_hms.py)
+  got_jump_boots: false, // the hiker in Fuchsia City
+  got_sky_chart: false, // set in saves from when the girl on route 16 gave it: the one on Cinnabar Island isn't there then
+  got_fame_checker: false, // the rival, once beaten in cerulean city
+  got_teachy_tv: false, // the old man, after his tutorial
   got_itemfinder: false, // Oak's aide, route 11 gate 2F (30 species owned)
   got_everstone_from_aide: false, // Oak's aide, route 10 pokemon center (20 species owned)
   got_exp_share_from_aide: false, // Oak's aide, route 15 gate 2F (50 species owned)
@@ -54,6 +63,8 @@ export default {
   did_seelor_trade: false, // Seel, cinnabar lab
 
   got_vs_seeker: false, // the woman in vermilion's pokemon center gave us the VS Seeker
+
+  got_route1_potion: false, // the mart clerk on route 1 gave us a Potion
 
   // hms
   has_cut: false, // have we been given the HM for cut
@@ -79,16 +90,25 @@ export default {
   has_volcanobadge: false, // have we got the volcano badge?
   has_earthbadge: false, // have we got the earth badge?
 
+  // the guards on the way to the Pokémon League who have seen their badge (frlg_guards.py)
+  shown_boulderbadge: false,
+  shown_cascadebadge: false,
+  shown_thunderbadge: false,
+  shown_rainbowbadge: false,
+  shown_soulbadge: false,
+  shown_marshbadge: false,
+  shown_volcanobadge: false,
+  shown_earthbadge: false,
+
   // FRLG object flags (build_kanto_frlg.py events stage). true = the object
   // is gone: a static Pokémon was battled, or the story moved the NPC on.
   hide_zapdos: false, // Power Plant
   hide_articuno: false, // Seafoam Islands B4F
   hide_mewtwo: false, // Cerulean Cave B1F
-  hide_moltres: false, // Victory Road 2F (its Red/Blue spot; Mt. Ember isn't built)
+  hide_moltres: false, // Mt. Ember's summit
   hide_power_plant_electrode_1: false, // Power Plant "item" Electrodes
   hide_power_plant_electrode_2: false,
   hide_cerulean_cave_guard: false, // guard leaves after the Elite Four
-  hide_celadon_rockets: false, // Rocket Hideout cleared
   hide_saffron_rockets: false, // Silph Co. freed
 
   // visited poke centers
@@ -105,6 +125,13 @@ export default {
   visited_fuchsia: false,
   visited_cinnabar: false,
   visited_indigo: false,
+  visited_one_island: false,
+  visited_two_island: false,
+  visited_three_island: false,
+  visited_four_island: false,
+  visited_five_island: false,
+  visited_six_island: false,
+  visited_seven_island: false,
 
   // routes been to, for the Fly to Routes rule (flyPoints.js)
   visited_route1: false,
@@ -192,4 +219,144 @@ export default {
   cinnabar_gym_quiz_4: false,
   cinnabar_gym_quiz_5: false,
   cinnabar_gym_quiz_6: false,
+
+  // Gifts and one-off sales (master/maps/frlg_gifts.py)
+  bought_magikarp: false, // the salesman in the Mt. Moon Pokémon Center
+  got_tea: false, // Celadon Mansion
+  guards_got_tea: false, // one drink opens all four Saffron gates (master/maps/frlg_saffron.py)
+  got_tm28_from_rocket: false, // the thief behind the robbed house in Cerulean gave the TM back and left
+  told_to_keep_tm28: false, // the robbed house's owner let them keep it
+  got_eevee: false, // Celadon Mansion' roof room
+  got_tm16_from_thirsty_girl: false, // Celadon Department Store's roof: for FRESH WATER
+  got_tm20_from_thirsty_girl: false, // for SODA POP
+  got_tm33_from_thirsty_girl: false, // for LEMONADE
+  got_old_rod: false, // Vermilion City
+  got_good_rod: false, // Fuchsia City
+  got_super_rod: false, // Route 12
+  rescued_mr_fuji: false, // Pokémon Tower 7F: he is back at his house
+  got_poke_flute: false,
+  got_tm27: false, // Route 12's gate
+  got_tm29_from_mr_psychic: false, // Saffron City
+  got_hitmon_from_dojo: false, // the Dojo's prize is taken: one of the next two
+  got_hitmonlee_from_dojo: false,
+  got_hitmonchan_from_dojo: false,
+  got_lapras_from_silph: false, // Silph Co. 7F
+  got_master_ball_from_silph: false, // Silph Co. 11F
+  fossil_in_lab: false, // the Cinnabar lab is reviving a fossil: one of the next three
+  helix_fossil_in_lab: false,
+  dome_fossil_in_lab: false,
+  old_amber_in_lab: false,
+  revived_mt_moon_fossil: false, // the lab gave back the DOME or HELIX FOSSIL as a Pokémon (quest `fossil`)
+  fossil_ready: false, // it is alive again (the player left and came back through the lab's entrance)
+  helped_bill: false, // Sea Cottage: Bill is himself again
+  got_ss_ticket: false,
+
+  // The Sevii Islands' story (master/maps/frlg_sevii_story.py, frlg_sevii_south.py)
+  celio_wished_luck: false,
+  dotted_hole_open: false,
+  dunsparce_nugget: false,
+  ember_password_heard: false,
+  ember_rockets: false,
+  got_aurora_ticket: false,
+  got_mystic_ticket: false,
+  got_togepi_egg: false,
+  heracross_shown: false,
+  icefall_rockets_gone: false,
+  league_champion_beaten: false, // in this run of the League (master/maps/frlg_league_again.py)
+  // In this run too, for the Elite Four's doors (master/maps/frlg_doors.py): beaten, and walked in on
+  league_agatha_beaten: false,
+  league_agatha_entered: false,
+  league_bruno_beaten: false,
+  league_bruno_entered: false,
+  league_lance_beaten: false,
+  league_lance_entered: false,
+  league_lorelei_beaten: false,
+  league_lorelei_entered: false,
+  lorelei_returns: false,
+  lostelle_missing: false,
+  lostelle_rescued: false,
+  oak_leads_to_lab: false, // from Pallet Town, to make the POKéDEX the NATIONAL DEX
+  oak_visited_pallet: false,
+  recovered_ruby: false,
+  recovered_sapphire: false,
+  rocket_warehouse_beaten: false,
+  rocket_warehouse_open: false,
+  ruin_valley_scientist: false,
+  sapphire_stolen: false,
+  selphy_home: false,
+  selphy_waits: false, // for the POKéMON in the game variable `selphy_wish`
+  sevii_bill_came: false, // to One Island, with the player
+  sevii_bill_here: false,
+  sevii_bill_leads: false,
+  sevii_bill_waiting: false, // Cinnabar Island: Bill waits for the player to go to One Island
+  sevii_detour_finished: false,
+  sevii_gem_quest: false,
+  sevii_linked: false, // Celio's machine works: Lorelei is back, and the League's door is open again
+  sevii_meteorite_given: false,
+  sevii_rainbow_pass: false, // the ferry goes to Four to Seven Island
+  sevii_rival_four: false,
+  sevii_rival_six: false,
+  sevii_ship_at_cinnabar: false,
+  sevii_started: false,
+  tanoby_key_1: false,
+  tanoby_key_2: false,
+  tanoby_key_3: false,
+  tanoby_key_4: false,
+  tanoby_key_5: false,
+  tanoby_key_6: false,
+  tanoby_key_7: false,
+  tanoby_unlocked: false, // the seven boulders of Tanoby Key are in place
+  tectonix_lemonade: false,
+  three_island_antibikers: false,
+  three_island_bikers: false,
+  three_island_bikers_beaten: false,
+  three_island_boss_heard: false,
+  three_island_full_restore: false,
+  togepi_no_room: false,
+  tutor_blast_burn: false,
+  tutor_body_slam: false,
+  tutor_counter: false,
+  tutor_double_edge: false,
+  tutor_dream_eater: false,
+  tutor_frenzy_plant: false,
+  tutor_hydro_cannon: false,
+  tutor_mega_kick: false,
+  tutor_mega_punch: false,
+  tutor_metronome: false,
+  tutor_mimic: false, // COPYCAT, for a POKé DOLL
+  tutor_rock_slide: false,
+  tutor_softboiled: false,
+  tutor_substitute: false,
+  tutor_swords_dance: false,
+  tutor_thunder_wave: false,
+  two_island_shop_1: false,
+  two_island_shop_2: false,
+  two_island_shop_3: false,
+  warehouse_way_back: false,
+
+  // Navel Rock, Birth Island and Trainer Tower (master/maps/frlg_sevii_legends.py)
+  deoxys_done: false,
+  deoxys_flew: false,
+  ho_oh_done: false,
+  ho_oh_flew: false,
+  lugia_done: false, // caught, or it beat the player: gone for good
+  lugia_flew: false, // beaten or run from: back once the League is won again
+  tower_challenge: false, // on a challenge in Trainer Tower: one of the next four
+  tower_double: false,
+  tower_floor_1: false,
+  tower_floor_2: false,
+  tower_floor_3: false,
+  tower_floor_4: false,
+  tower_floor_5: false,
+  tower_floor_6: false,
+  tower_floor_7: false,
+  tower_floor_8: false,
+  tower_knockout: false,
+  tower_mixed: false,
+  tower_prize_double: false,
+  tower_prize_knockout: false,
+  tower_prize_mixed: false,
+  tower_prize_single: false,
+  tower_single: false,
+  tower_timed: false, // the OWNER read the clock of this challenge
 };

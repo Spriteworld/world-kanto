@@ -1,0 +1,518 @@
+[
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "else": [
+        {
+          "propertytype": "cmd-if_flag",
+          "type": "class",
+          "value": {
+            "cmd": "if_flag",
+            "else": [
+              {
+                "propertytype": "cmd-if_flag",
+                "type": "class",
+                "value": {
+                  "cmd": "if_flag",
+                  "else": [
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "Oh!\nHello, welcome to my shop!\n\nWe've only opened up recently.\n\nOur merchandise is limited, but I\nhope we can serve your needs."
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-open_shop",
+                      "type": "class",
+                      "value": {
+                        "cmd": "open_shop",
+                        "items": "great_ball,fresh_water"
+                      }
+                    }
+                  ],
+                  "key": "lostelle_rescued",
+                  "then": [
+                    {
+                      "propertytype": "cmd-if_flag",
+                      "type": "class",
+                      "value": {
+                        "cmd": "if_flag",
+                        "else": [
+                          {
+                            "propertytype": "cmd-text",
+                            "type": "class",
+                            "value": {
+                              "cmd": "text",
+                              "text": "I can't tell you how grateful I am\nfor your rescue of LOSTELLE.\n\nThanks to your feat, the people of\nTHREE ISLAND have changed their\nattitudes about KANTO people.\n\nAnd, I'm from KANTO, you see.\n\nThe people of THREE ISLAND\nhelped me add to my merchandise."
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-set_flag",
+                            "type": "class",
+                            "value": {
+                              "cmd": "set_flag",
+                              "key": "two_island_shop_3",
+                              "value": true
+                            }
+                          }
+                        ],
+                        "key": "two_island_shop_3",
+                        "then": [
+                          {
+                            "propertytype": "cmd-text",
+                            "type": "class",
+                            "value": {
+                              "cmd": "text",
+                              "text": "Hi, there!\nMay I help you?"
+                            }
+                          }
+                        ],
+                        "value": "true"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-open_shop",
+                      "type": "class",
+                      "value": {
+                        "cmd": "open_shop",
+                        "items": "ultra_ball,great_ball,soda_pop,fresh_water"
+                      }
+                    }
+                  ],
+                  "value": "true"
+                }
+              }
+            ],
+            "key": "lostelle_rescued",
+            "then": [
+              {
+                "propertytype": "cmd-if_flag",
+                "type": "class",
+                "value": {
+                  "cmd": "if_flag",
+                  "else": [
+                    {
+                      "propertytype": "cmd-if_flag",
+                      "type": "class",
+                      "value": {
+                        "cmd": "if_flag",
+                        "else": [
+                          {
+                            "propertytype": "cmd-text",
+                            "type": "class",
+                            "value": {
+                              "cmd": "text",
+                              "text": "Oh!\nHello, welcome to my shop!\n\nWe've only opened up recently.\n\nOur merchandise is limited, but I\nhope we can serve your needs."
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-open_shop",
+                            "type": "class",
+                            "value": {
+                              "cmd": "open_shop",
+                              "items": "great_ball,fresh_water"
+                            }
+                          }
+                        ],
+                        "key": "lostelle_rescued",
+                        "then": [
+                          {
+                            "propertytype": "cmd-if_flag",
+                            "type": "class",
+                            "value": {
+                              "cmd": "if_flag",
+                              "else": [
+                                {
+                                  "propertytype": "cmd-text",
+                                  "type": "class",
+                                  "value": {
+                                    "cmd": "text",
+                                    "text": "I can't tell you how grateful I am\nfor your rescue of LOSTELLE.\n\nThanks to your feat, the people of\nTHREE ISLAND have changed their\nattitudes about KANTO people.\n\nAnd, I'm from KANTO, you see.\n\nThe people of THREE ISLAND\nhelped me add to my merchandise."
+                                  }
+                                },
+                                {
+                                  "propertytype": "cmd-set_flag",
+                                  "type": "class",
+                                  "value": {
+                                    "cmd": "set_flag",
+                                    "key": "two_island_shop_3",
+                                    "value": true
+                                  }
+                                }
+                              ],
+                              "key": "two_island_shop_3",
+                              "then": [
+                                {
+                                  "propertytype": "cmd-text",
+                                  "type": "class",
+                                  "value": {
+                                    "cmd": "text",
+                                    "text": "Hi, there!\nMay I help you?"
+                                  }
+                                }
+                              ],
+                              "value": "true"
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-open_shop",
+                            "type": "class",
+                            "value": {
+                              "cmd": "open_shop",
+                              "items": "ultra_ball,great_ball,soda_pop,fresh_water"
+                            }
+                          }
+                        ],
+                        "value": "true"
+                      }
+                    }
+                  ],
+                  "key": "defeated_rival_champion",
+                  "then": [
+                    {
+                      "propertytype": "cmd-if_flag",
+                      "type": "class",
+                      "value": {
+                        "cmd": "if_flag",
+                        "else": [
+                          {
+                            "propertytype": "cmd-text",
+                            "type": "class",
+                            "value": {
+                              "cmd": "text",
+                              "text": "Hi! I'm giving it my best here.\nI hope you do too, {player}."
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-set_flag",
+                            "type": "class",
+                            "value": {
+                              "cmd": "set_flag",
+                              "key": "two_island_shop_2",
+                              "value": true
+                            }
+                          }
+                        ],
+                        "key": "two_island_shop_2",
+                        "then": [
+                          {
+                            "propertytype": "cmd-text",
+                            "type": "class",
+                            "value": {
+                              "cmd": "text",
+                              "text": "Hi, there!\nMay I help you?"
+                            }
+                          }
+                        ],
+                        "value": "true"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-open_shop",
+                      "type": "class",
+                      "value": {
+                        "cmd": "open_shop",
+                        "items": "ultra_ball,great_ball,lemonade,soda_pop,fresh_water,moomoo_milk"
+                      }
+                    }
+                  ],
+                  "value": "true"
+                }
+              }
+            ],
+            "value": "true"
+          }
+        }
+      ],
+      "key": "lostelle_rescued",
+      "then": [
+        {
+          "propertytype": "cmd-if_flag",
+          "type": "class",
+          "value": {
+            "cmd": "if_flag",
+            "else": [
+              {
+                "propertytype": "cmd-if_flag",
+                "type": "class",
+                "value": {
+                  "cmd": "if_flag",
+                  "else": [
+                    {
+                      "propertytype": "cmd-if_flag",
+                      "type": "class",
+                      "value": {
+                        "cmd": "if_flag",
+                        "else": [
+                          {
+                            "propertytype": "cmd-text",
+                            "type": "class",
+                            "value": {
+                              "cmd": "text",
+                              "text": "Oh!\nHello, welcome to my shop!\n\nWe've only opened up recently.\n\nOur merchandise is limited, but I\nhope we can serve your needs."
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-open_shop",
+                            "type": "class",
+                            "value": {
+                              "cmd": "open_shop",
+                              "items": "great_ball,fresh_water"
+                            }
+                          }
+                        ],
+                        "key": "lostelle_rescued",
+                        "then": [
+                          {
+                            "propertytype": "cmd-if_flag",
+                            "type": "class",
+                            "value": {
+                              "cmd": "if_flag",
+                              "else": [
+                                {
+                                  "propertytype": "cmd-text",
+                                  "type": "class",
+                                  "value": {
+                                    "cmd": "text",
+                                    "text": "I can't tell you how grateful I am\nfor your rescue of LOSTELLE.\n\nThanks to your feat, the people of\nTHREE ISLAND have changed their\nattitudes about KANTO people.\n\nAnd, I'm from KANTO, you see.\n\nThe people of THREE ISLAND\nhelped me add to my merchandise."
+                                  }
+                                },
+                                {
+                                  "propertytype": "cmd-set_flag",
+                                  "type": "class",
+                                  "value": {
+                                    "cmd": "set_flag",
+                                    "key": "two_island_shop_3",
+                                    "value": true
+                                  }
+                                }
+                              ],
+                              "key": "two_island_shop_3",
+                              "then": [
+                                {
+                                  "propertytype": "cmd-text",
+                                  "type": "class",
+                                  "value": {
+                                    "cmd": "text",
+                                    "text": "Hi, there!\nMay I help you?"
+                                  }
+                                }
+                              ],
+                              "value": "true"
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-open_shop",
+                            "type": "class",
+                            "value": {
+                              "cmd": "open_shop",
+                              "items": "ultra_ball,great_ball,soda_pop,fresh_water"
+                            }
+                          }
+                        ],
+                        "value": "true"
+                      }
+                    }
+                  ],
+                  "key": "lostelle_rescued",
+                  "then": [
+                    {
+                      "propertytype": "cmd-if_flag",
+                      "type": "class",
+                      "value": {
+                        "cmd": "if_flag",
+                        "else": [
+                          {
+                            "propertytype": "cmd-if_flag",
+                            "type": "class",
+                            "value": {
+                              "cmd": "if_flag",
+                              "else": [
+                                {
+                                  "propertytype": "cmd-text",
+                                  "type": "class",
+                                  "value": {
+                                    "cmd": "text",
+                                    "text": "Oh!\nHello, welcome to my shop!\n\nWe've only opened up recently.\n\nOur merchandise is limited, but I\nhope we can serve your needs."
+                                  }
+                                },
+                                {
+                                  "propertytype": "cmd-open_shop",
+                                  "type": "class",
+                                  "value": {
+                                    "cmd": "open_shop",
+                                    "items": "great_ball,fresh_water"
+                                  }
+                                }
+                              ],
+                              "key": "lostelle_rescued",
+                              "then": [
+                                {
+                                  "propertytype": "cmd-if_flag",
+                                  "type": "class",
+                                  "value": {
+                                    "cmd": "if_flag",
+                                    "else": [
+                                      {
+                                        "propertytype": "cmd-text",
+                                        "type": "class",
+                                        "value": {
+                                          "cmd": "text",
+                                          "text": "I can't tell you how grateful I am\nfor your rescue of LOSTELLE.\n\nThanks to your feat, the people of\nTHREE ISLAND have changed their\nattitudes about KANTO people.\n\nAnd, I'm from KANTO, you see.\n\nThe people of THREE ISLAND\nhelped me add to my merchandise."
+                                        }
+                                      },
+                                      {
+                                        "propertytype": "cmd-set_flag",
+                                        "type": "class",
+                                        "value": {
+                                          "cmd": "set_flag",
+                                          "key": "two_island_shop_3",
+                                          "value": true
+                                        }
+                                      }
+                                    ],
+                                    "key": "two_island_shop_3",
+                                    "then": [
+                                      {
+                                        "propertytype": "cmd-text",
+                                        "type": "class",
+                                        "value": {
+                                          "cmd": "text",
+                                          "text": "Hi, there!\nMay I help you?"
+                                        }
+                                      }
+                                    ],
+                                    "value": "true"
+                                  }
+                                },
+                                {
+                                  "propertytype": "cmd-open_shop",
+                                  "type": "class",
+                                  "value": {
+                                    "cmd": "open_shop",
+                                    "items": "ultra_ball,great_ball,soda_pop,fresh_water"
+                                  }
+                                }
+                              ],
+                              "value": "true"
+                            }
+                          }
+                        ],
+                        "key": "defeated_rival_champion",
+                        "then": [
+                          {
+                            "propertytype": "cmd-if_flag",
+                            "type": "class",
+                            "value": {
+                              "cmd": "if_flag",
+                              "else": [
+                                {
+                                  "propertytype": "cmd-text",
+                                  "type": "class",
+                                  "value": {
+                                    "cmd": "text",
+                                    "text": "Hi! I'm giving it my best here.\nI hope you do too, {player}."
+                                  }
+                                },
+                                {
+                                  "propertytype": "cmd-set_flag",
+                                  "type": "class",
+                                  "value": {
+                                    "cmd": "set_flag",
+                                    "key": "two_island_shop_2",
+                                    "value": true
+                                  }
+                                }
+                              ],
+                              "key": "two_island_shop_2",
+                              "then": [
+                                {
+                                  "propertytype": "cmd-text",
+                                  "type": "class",
+                                  "value": {
+                                    "cmd": "text",
+                                    "text": "Hi, there!\nMay I help you?"
+                                  }
+                                }
+                              ],
+                              "value": "true"
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-open_shop",
+                            "type": "class",
+                            "value": {
+                              "cmd": "open_shop",
+                              "items": "ultra_ball,great_ball,lemonade,soda_pop,fresh_water,moomoo_milk"
+                            }
+                          }
+                        ],
+                        "value": "true"
+                      }
+                    }
+                  ],
+                  "value": "true"
+                }
+              }
+            ],
+            "key": "sevii_linked",
+            "then": [
+              {
+                "propertytype": "cmd-if_flag",
+                "type": "class",
+                "value": {
+                  "cmd": "if_flag",
+                  "else": [
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "Oh, hello, {player}!\nWelcome!\n\nI've started bringing in items from\ndistant lands.\n\nI've got some rare items in, too.\nPlease have a look!"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-set_flag",
+                      "type": "class",
+                      "value": {
+                        "cmd": "set_flag",
+                        "key": "two_island_shop_1",
+                        "value": true
+                      }
+                    }
+                  ],
+                  "key": "two_island_shop_1",
+                  "then": [
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "Hi, there!\nMay I help you?"
+                      }
+                    }
+                  ],
+                  "value": "true"
+                }
+              },
+              {
+                "propertytype": "cmd-open_shop",
+                "type": "class",
+                "value": {
+                  "cmd": "open_shop",
+                  "items": "ultra_ball,great_ball,repeat_ball,timer_ball,lemonade,soda_pop,fresh_water,moomoo_milk,lava_cookie"
+                }
+              }
+            ],
+            "value": "true"
+          }
+        }
+      ],
+      "value": "true"
+    }
+  }
+]

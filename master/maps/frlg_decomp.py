@@ -26,6 +26,8 @@ import struct
 
 from PIL import Image
 
+import frlg_edges
+
 NUM_PRIMARY = 640   # tiles and metatiles in a primary tileset
 NUM_PRIMARY_PALS = 7
 
@@ -157,17 +159,19 @@ class Decomp:
         """Copy of `fm` with `px`/`py` blocks of its border around it, as the
         game draws outside the map (GetBorderBlockAt: the border pattern is
         anchored on the map's top-left, and border blocks always collide).
+        The Safari Zone's areas go on past their edges instead (frlg_edges.py).
         Event coordinates in the copy's json are shifted to match."""
         if not px and not py:
             return fm
         lay = fm.layout
         bw, bh = lay['border_width'], lay['border_height']
         border = [b | 0xC00 for b in self.border_blocks(fm)]
+        outside = frlg_edges.outside(fm) if fm.name in frlg_edges.CONTINUED else None
         w, h = fm.w + 2 * px, fm.h + 2 * py
         blocks = []
         for y in range(-py, fm.h + py):
             for x in range(-px, fm.w + px):
-                blocks.append(fm.block(x, y) if fm.in_bounds(x, y) else border[x % bw + (y % bh) * bw])
+                blocks.append(fm.block(x, y) if fm.in_bounds(x, y) else outside(x, y) if outside else border[x % bw + (y % bh) * bw])
         mj = copy.deepcopy(fm.json)
         for key in ('warp_events', 'object_events', 'bg_events', 'coord_events'):
             for e in mj.get(key) or []:

@@ -2530,7 +2530,7 @@
             {
               "name": "overworld-texture",
               "type": "string",
-              "value": "psychic_f"
+              "value": "channeler"
             },
             {
               "name": "seen-radius",
@@ -2614,7 +2614,7 @@
             {
               "name": "overworld-texture",
               "type": "string",
-              "value": "psychic_f"
+              "value": "channeler"
             },
             {
               "name": "seen-radius",
@@ -2682,7 +2682,7 @@
             {
               "name": "overworld-texture",
               "type": "string",
-              "value": "psychic_f"
+              "value": "channeler"
             },
             {
               "name": "seen-radius",
@@ -2850,54 +2850,6 @@
         {
           "height": 32,
           "id": 8,
-          "name": "PokemonTowerF6RareCandy",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "item",
-              "type": "string",
-              "value": "rare_candy"
-            }
-          ],
-          "rotation": 0,
-          "type": "item",
-          "visible": true,
-          "width": 32,
-          "x": 160,
-          "y": 480
-        },
-        {
-          "height": 32,
-          "id": 9,
-          "name": "PokemonTowerF6XAccuracy",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "item",
-              "type": "string",
-              "value": "x_accuracy"
-            }
-          ],
-          "rotation": 0,
-          "type": "item",
-          "visible": true,
-          "width": 32,
-          "x": 480,
-          "y": 480
-        },
-        {
-          "height": 32,
-          "id": 10,
           "name": "PokemonTowerF6Ghost1",
           "opacity": 1,
           "properties": [
@@ -3032,7 +2984,7 @@
         },
         {
           "height": 32,
-          "id": 11,
+          "id": 9,
           "name": "PokemonTowerF6Ghost2",
           "opacity": 1,
           "properties": [
@@ -3164,6 +3116,54 @@
           "width": 32,
           "x": 384,
           "y": 512
+        },
+        {
+          "height": 32,
+          "id": 10,
+          "name": "PokemonTowerF6RareCandy",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "item",
+              "type": "string",
+              "value": "rare_candy"
+            }
+          ],
+          "rotation": 0,
+          "type": "item",
+          "visible": true,
+          "width": 32,
+          "x": 160,
+          "y": 480
+        },
+        {
+          "height": 32,
+          "id": 11,
+          "name": "PokemonTowerF6XAccuracy",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "item",
+              "type": "string",
+              "value": "x_accuracy"
+            }
+          ],
+          "rotation": 0,
+          "type": "item",
+          "visible": true,
+          "width": 32,
+          "x": 480,
+          "y": 480
         }
       ]
     },
@@ -3277,7 +3277,8 @@
           }
         ],
         "ghosts": true,
-        "isCave": true
+        "isCave": true,
+        "weather_type": "fog"
       }
     }
   ]

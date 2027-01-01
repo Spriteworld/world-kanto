@@ -1,0 +1,133 @@
+[
+  {
+    "propertytype": "cmd-if_npc_at",
+    "type": "class",
+    "value": {
+      "anchor": "OneIslandW3",
+      "cmd": "if_npc_at",
+      "name": "player",
+      "then": [
+        {
+          "propertytype": "cmd-look-npc",
+          "type": "class",
+          "value": {
+            "cmd": "look-npc",
+            "direction": "up",
+            "target": "player"
+          }
+        },
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "BILL: Here we are!\nThis is ONE ISLAND.\n\nThere are several islands around\nhere, and this is one of them.\n\nMy friend CELIO sent the boat to\nfetch me here.\n\nHe's in charge of the island's PC\nnetwork by his lonesome.\n\n…Why am I telling you this now?\nLet's just go see CELIO!"
+          }
+        },
+        {
+          "propertytype": "cmd-set_flag",
+          "type": "class",
+          "value": {
+            "cmd": "set_flag",
+            "key": "sevii_bill_leads",
+            "value": false
+          }
+        },
+        {
+          "propertytype": "cmd-parallel",
+          "type": "class",
+          "value": {
+            "branches": [
+              {
+                "propertytype": "branch",
+                "type": "class",
+                "value": {
+                  "commands": [
+                    {
+                      "propertytype": "cmd-move_npc",
+                      "type": "class",
+                      "value": {
+                        "character": "OneIslandBillOutside",
+                        "cmd": "move_npc",
+                        "noclip": true,
+                        "path": [
+                          "up",
+                          "up",
+                          "up",
+                          "up",
+                          "right",
+                          "right",
+                          "up",
+                          "up",
+                          "up",
+                          "up",
+                          "up",
+                          "up"
+                        ]
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-remove_npc",
+                      "type": "class",
+                      "value": {
+                        "cmd": "remove_npc",
+                        "name": "OneIslandBillOutside"
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "propertytype": "branch",
+                "type": "class",
+                "value": {
+                  "commands": [
+                    {
+                      "propertytype": "cmd-wait",
+                      "type": "class",
+                      "value": {
+                        "cmd": "wait",
+                        "duration": 300
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-move_player",
+                      "type": "class",
+                      "value": {
+                        "cmd": "move_player",
+                        "path": [
+                          "up",
+                          "up",
+                          "up",
+                          "up",
+                          "up",
+                          "right",
+                          "right",
+                          "up",
+                          "up",
+                          "up",
+                          "up",
+                          "up"
+                        ]
+                      }
+                    }
+                  ]
+                }
+              }
+            ],
+            "cmd": "parallel"
+          }
+        },
+        {
+          "propertytype": "cmd-warp_player",
+          "type": "class",
+          "value": {
+            "anchor": "OneIslandPokemonCenterF1W0",
+            "cmd": "warp_player",
+            "map": "KantoOneIslandPokemonCenterF1"
+          }
+        }
+      ]
+    }
+  }
+]

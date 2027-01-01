@@ -1,0 +1,359 @@
+[
+  {
+    "propertytype": "cmd-set_var",
+    "type": "class",
+    "value": {
+      "cmd": "set_var",
+      "key": "holds_any",
+      "value": "false"
+    }
+  },
+  {
+    "propertytype": "cmd-if_has_item",
+    "type": "class",
+    "value": {
+      "cmd": "if_has_item",
+      "else": [],
+      "item": "fresh_water",
+      "then": [
+        {
+          "propertytype": "cmd-set_var",
+          "type": "class",
+          "value": {
+            "cmd": "set_var",
+            "key": "holds_any",
+            "value": "true"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "propertytype": "cmd-if_has_item",
+    "type": "class",
+    "value": {
+      "cmd": "if_has_item",
+      "else": [],
+      "item": "soda_pop",
+      "then": [
+        {
+          "propertytype": "cmd-set_var",
+          "type": "class",
+          "value": {
+            "cmd": "set_var",
+            "key": "holds_any",
+            "value": "true"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "propertytype": "cmd-if_has_item",
+    "type": "class",
+    "value": {
+      "cmd": "if_has_item",
+      "else": [],
+      "item": "lemonade",
+      "then": [
+        {
+          "propertytype": "cmd-set_var",
+          "type": "class",
+          "value": {
+            "cmd": "set_var",
+            "key": "holds_any",
+            "value": "true"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "propertytype": "cmd-if_var",
+    "type": "class",
+    "value": {
+      "cmd": "if_var",
+      "else": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "I'm thirsty!\nI want something to drink!"
+          }
+        }
+      ],
+      "key": "holds_any",
+      "then": [
+        {
+          "propertytype": "cmd-yes_no",
+          "type": "class",
+          "value": {
+            "cmd": "yes_no",
+            "no": [],
+            "text": "I'm thirsty!\nI want something to drink!\n\nGive her a drink?",
+            "yes": [
+              {
+                "propertytype": "cmd-choose_item",
+                "type": "class",
+                "value": {
+                  "cmd": "choose_item",
+                  "items": "fresh_water,soda_pop,lemonade",
+                  "key": "drink",
+                  "text": "Give her which drink?"
+                }
+              },
+              {
+                "propertytype": "cmd-if_var",
+                "type": "class",
+                "value": {
+                  "cmd": "if_var",
+                  "else": [],
+                  "key": "drink",
+                  "then": [
+                    {
+                      "propertytype": "cmd-if_flag",
+                      "type": "class",
+                      "value": {
+                        "cmd": "if_flag",
+                        "else": [
+                          {
+                            "propertytype": "cmd-text",
+                            "type": "class",
+                            "value": {
+                              "cmd": "text",
+                              "text": "Yay!\n\nFRESH WATER!\n\nThank you!\nYou can have this from me!"
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-remove_item",
+                            "type": "class",
+                            "value": {
+                              "cmd": "remove_item",
+                              "item": "fresh_water"
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-give_item",
+                            "type": "class",
+                            "value": {
+                              "cmd": "give_item",
+                              "item": "tm16_light_screen"
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-text",
+                            "type": "class",
+                            "value": {
+                              "cmd": "text",
+                              "text": "{player} received a TM16\nfrom the little girl."
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-set_flag",
+                            "type": "class",
+                            "value": {
+                              "cmd": "set_flag",
+                              "key": "got_tm16_from_thirsty_girl",
+                              "value": true
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-text",
+                            "type": "class",
+                            "value": {
+                              "cmd": "text",
+                              "text": "TM16 contains LIGHT SCREEN.\n\nIt's a move that weakens the power\nof special attacks by your foe."
+                            }
+                          }
+                        ],
+                        "key": "got_tm16_from_thirsty_girl",
+                        "then": [
+                          {
+                            "propertytype": "cmd-text",
+                            "type": "class",
+                            "value": {
+                              "cmd": "text",
+                              "text": "No, thank you!\nI'm not thirsty after all!"
+                            }
+                          }
+                        ],
+                        "value": "true"
+                      }
+                    }
+                  ],
+                  "value": "fresh_water"
+                }
+              },
+              {
+                "propertytype": "cmd-if_var",
+                "type": "class",
+                "value": {
+                  "cmd": "if_var",
+                  "else": [],
+                  "key": "drink",
+                  "then": [
+                    {
+                      "propertytype": "cmd-if_flag",
+                      "type": "class",
+                      "value": {
+                        "cmd": "if_flag",
+                        "else": [
+                          {
+                            "propertytype": "cmd-text",
+                            "type": "class",
+                            "value": {
+                              "cmd": "text",
+                              "text": "Yay!\n\nSODA POP!\n\nThank you!\nYou can have this from me!"
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-remove_item",
+                            "type": "class",
+                            "value": {
+                              "cmd": "remove_item",
+                              "item": "soda_pop"
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-give_item",
+                            "type": "class",
+                            "value": {
+                              "cmd": "give_item",
+                              "item": "tm20_safeguard"
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-text",
+                            "type": "class",
+                            "value": {
+                              "cmd": "text",
+                              "text": "{player} received a TM20\nfrom the little girl."
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-set_flag",
+                            "type": "class",
+                            "value": {
+                              "cmd": "set_flag",
+                              "key": "got_tm20_from_thirsty_girl",
+                              "value": true
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-text",
+                            "type": "class",
+                            "value": {
+                              "cmd": "text",
+                              "text": "TM20 contains SAFEGUARD.\n\nIt's a move that prevents status\nproblems among your POK{e}MON."
+                            }
+                          }
+                        ],
+                        "key": "got_tm20_from_thirsty_girl",
+                        "then": [
+                          {
+                            "propertytype": "cmd-text",
+                            "type": "class",
+                            "value": {
+                              "cmd": "text",
+                              "text": "No, thank you!\nI'm not thirsty after all!"
+                            }
+                          }
+                        ],
+                        "value": "true"
+                      }
+                    }
+                  ],
+                  "value": "soda_pop"
+                }
+              },
+              {
+                "propertytype": "cmd-if_var",
+                "type": "class",
+                "value": {
+                  "cmd": "if_var",
+                  "else": [],
+                  "key": "drink",
+                  "then": [
+                    {
+                      "propertytype": "cmd-if_flag",
+                      "type": "class",
+                      "value": {
+                        "cmd": "if_flag",
+                        "else": [
+                          {
+                            "propertytype": "cmd-text",
+                            "type": "class",
+                            "value": {
+                              "cmd": "text",
+                              "text": "Yay!\n\nLEMONADE!\n\nThank you!\nYou can have this from me!"
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-remove_item",
+                            "type": "class",
+                            "value": {
+                              "cmd": "remove_item",
+                              "item": "lemonade"
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-give_item",
+                            "type": "class",
+                            "value": {
+                              "cmd": "give_item",
+                              "item": "tm33_reflect"
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-text",
+                            "type": "class",
+                            "value": {
+                              "cmd": "text",
+                              "text": "{player} received a TM33\nfrom the little girl."
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-set_flag",
+                            "type": "class",
+                            "value": {
+                              "cmd": "set_flag",
+                              "key": "got_tm33_from_thirsty_girl",
+                              "value": true
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-text",
+                            "type": "class",
+                            "value": {
+                              "cmd": "text",
+                              "text": "TM33 contains REFLECT.\n\nIt's a move that weakens the power\nof physical attacks by your foe."
+                            }
+                          }
+                        ],
+                        "key": "got_tm33_from_thirsty_girl",
+                        "then": [
+                          {
+                            "propertytype": "cmd-text",
+                            "type": "class",
+                            "value": {
+                              "cmd": "text",
+                              "text": "No, thank you!\nI'm not thirsty after all!"
+                            }
+                          }
+                        ],
+                        "value": "true"
+                      }
+                    }
+                  ],
+                  "value": "lemonade"
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "value": "true"
+    }
+  }
+]

@@ -853,35 +853,6 @@
         {
           "height": 32,
           "id": 2,
-          "name": "SafariZoneNorthRestHouseWarp0",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "warp",
-              "type": "string",
-              "value": "KantoSafariZoneNorth"
-            },
-            {
-              "name": "warp-location",
-              "type": "string",
-              "value": "SafariZoneNorthW12"
-            }
-          ],
-          "rotation": 0,
-          "type": "warp",
-          "visible": true,
-          "width": 32,
-          "x": 96,
-          "y": 288
-        },
-        {
-          "height": 32,
-          "id": 3,
           "name": "SafariZoneNorthRestHouseW1",
           "opacity": 1,
           "properties": [
@@ -901,11 +872,11 @@
           "visible": true,
           "width": 32,
           "x": 128,
-          "y": 256
+          "y": 288
         },
         {
           "height": 32,
-          "id": 4,
+          "id": 3,
           "name": "SafariZoneNorthRestHouseWarp1",
           "opacity": 1,
           "properties": [
@@ -923,6 +894,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "SafariZoneNorthW12"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "mat_down"
             }
           ],
           "rotation": 0,
@@ -934,7 +910,7 @@
         },
         {
           "height": 32,
-          "id": 5,
+          "id": 4,
           "name": "SafariZoneNorthRestHouseW2",
           "opacity": 1,
           "properties": [
@@ -958,32 +934,41 @@
         },
         {
           "height": 32,
-          "id": 6,
-          "name": "SafariZoneNorthRestHouseWarp2",
+          "id": 5,
+          "name": "SafariZoneNorthRestHouseCounter1",
           "opacity": 1,
           "properties": [
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
-            },
-            {
-              "name": "warp",
-              "type": "string",
-              "value": "KantoSafariZoneNorth"
-            },
-            {
-              "name": "warp-location",
-              "type": "string",
-              "value": "SafariZoneNorthW12"
             }
           ],
           "rotation": 0,
-          "type": "warp",
+          "type": "counter",
+          "visible": true,
+          "width": 96,
+          "x": 256,
+          "y": 192
+        },
+        {
+          "height": 96,
+          "id": 6,
+          "name": "SafariZoneNorthRestHouseCounter2",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "counter",
           "visible": true,
           "width": 32,
-          "x": 160,
-          "y": 288
+          "x": 256,
+          "y": 224
         },
         {
           "height": 32,
@@ -1002,7 +987,12 @@
               "value": true
             },
             {
-              "name": "move-radius",
+              "name": "move-radius-x",
+              "type": "int",
+              "value": 1
+            },
+            {
+              "name": "move-radius-y",
               "type": "int",
               "value": 1
             },
@@ -1046,7 +1036,12 @@
               "value": true
             },
             {
-              "name": "move-radius",
+              "name": "move-radius-x",
+              "type": "int",
+              "value": 1
+            },
+            {
+              "name": "move-radius-y",
               "type": "int",
               "value": 1
             },
@@ -1131,7 +1126,7 @@
             {
               "name": "overworld-texture",
               "type": "string",
-              "value": "gentleman"
+              "value": "balding_man"
             },
             {
               "name": "text",
@@ -1145,44 +1140,6 @@
           "width": 32,
           "x": 352,
           "y": 64
-        },
-        {
-          "height": 32,
-          "id": 11,
-          "name": "SafariZoneNorthRestHouseCounter1",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            }
-          ],
-          "rotation": 0,
-          "type": "counter",
-          "visible": true,
-          "width": 96,
-          "x": 256,
-          "y": 192
-        },
-        {
-          "height": 96,
-          "id": 12,
-          "name": "SafariZoneNorthRestHouseCounter2",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            }
-          ],
-          "rotation": 0,
-          "type": "counter",
-          "visible": true,
-          "width": 32,
-          "x": 256,
-          "y": 224
         }
       ]
     },
@@ -1236,7 +1193,7 @@
   "infinite": false,
   "compressionlevel": -1,
   "nextlayerid": 9,
-  "nextobjectid": 13,
+  "nextobjectid": 11,
   "properties": [
     {
       "name": "frlg-gen",

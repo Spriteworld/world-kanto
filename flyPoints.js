@@ -8,8 +8,15 @@
  * - `map`, `x`, `y`: the landing tile, on the merged outdoor map (the master cell, 11 rows up: KantoWorld.masterTile).
  * - `route`: one of our own, offered only under the Fly to Routes rule (src/utilities/flyToRoutes.js).
  * - `label`: its name on the Town Map, when the landing tile lies in a neighbour's zone.
+ * - `from`: a place off the main map (the ISLANDS page's): the locations it can be flown to from. Fly Anywhere
+ *   (src/utilities/flyAnywhere.js) offers it from everywhere.
  */
 const MAP = 'KantoWorld';
+
+// The Sevii Islands' groups, one region map each in the games (pokefirered's sSeviiMapsecs): Fly stays in its own.
+const ISLES_123 = ['OneIsland', 'KindleRoad', 'TreasureBeach', 'MtEmber', 'TwoIsland', 'CapeBrink', 'ThreeIsland', 'ThreeIslandPort', 'BondBridge'];
+const ISLES_45 = ['FourIsland', 'FiveIsland', 'WaterLabyrinth', 'FiveIsleMeadow', 'MemorialPillar', 'ResortGorgeous', 'NavelRock'];
+const ISLES_67 = ['SixIsland', 'WaterPath', 'GreenPath', 'RuinValley', 'OutcastIsland', 'SevenIsland', 'TrainerTower', 'CanyonEntrance', 'SevaultCanyon', 'TanobyRuins', 'BirthIsland'];
 
 export default [
   { flag: 'visited_pallet',      zone: 'PalletTown',             map: MAP, x: 86,  y: 274 },
@@ -25,6 +32,14 @@ export default [
   { flag: 'visited_saffron',     zone: 'SaffronCity',            map: MAP, x: 298, y: 158 },
   { flag: 'visited_cinnabar',    zone: 'CinnabarIsland',         map: MAP, x: 94,  y: 398 },
   { flag: 'visited_indigo',      zone: 'IndigoPlateau_Exterior', map: MAP, x: 31,  y: 23 },
+
+  { from: ISLES_123, flag: 'visited_one_island',   zone: 'OneIsland',   map: MAP, x: 494, y: 138 },
+  { from: ISLES_123, flag: 'visited_two_island',   zone: 'TwoIsland',   map: MAP, x: 809, y: 284 },
+  { from: ISLES_123, flag: 'visited_three_island', zone: 'ThreeIsland', map: MAP, x: 690, y: 244 },
+  { from: ISLES_45,  flag: 'visited_four_island',  zone: 'FourIsland',  map: MAP, x: 806, y: 341 },
+  { from: ISLES_45,  flag: 'visited_five_island',  zone: 'FiveIsland',  map: MAP, x: 646, y: 347 },
+  { from: ISLES_67,  flag: 'visited_six_island',   zone: 'SixIsland',   map: MAP, x: 847, y: 144 },
+  { from: ISLES_67,  flag: 'visited_seven_island', zone: 'SevenIsland', map: MAP, x: 640, y: 56 },
 
   // Routes. Each lands on open ground out of the trainers' sight, at the end a player gets to first: never past a badge
   // guard (23), a cave (10, 20) or a tree to CUT (9) that they may not have got by. Not Cycling Road (17): nobody can be

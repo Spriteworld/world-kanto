@@ -1,0 +1,59 @@
+[
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "else": [
+        {
+          "propertytype": "cmd-yes_no",
+          "type": "class",
+          "value": {
+            "cmd": "yes_no",
+            "no": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "{player} left the door alone."
+                }
+              }
+            ],
+            "text": "The door doesn't budge at all.\nCheck it more thoroughly?",
+            "yes": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "On closer inspection, there are\nseveral dots on the door…"
+                }
+              },
+              {
+                "propertytype": "cmd-braille",
+                "type": "class",
+                "value": {
+                  "cmd": "braille",
+                  "text": "CUT"
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "key": "dotted_hole_open",
+      "then": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "The door is open."
+          }
+        }
+      ],
+      "value": "true"
+    }
+  }
+]

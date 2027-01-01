@@ -703,6 +703,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "Route6NorthEntranceW1Out"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "mat_up"
             }
           ],
           "rotation": 0,
@@ -734,7 +739,7 @@
           "visible": true,
           "width": 32,
           "x": 128,
-          "y": 256
+          "y": 288
         },
         {
           "height": 32,
@@ -756,6 +761,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "Route6NorthEntranceW2Out"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "mat_down"
             }
           ],
           "rotation": 0,
@@ -790,9 +800,47 @@
           "y": 256
         },
         {
-          "height": 32,
+          "height": 256,
           "id": 8,
-          "name": "Route6NorthEntranceWarp3",
+          "name": "Route6NorthEntranceCounter1",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "counter",
+          "visible": true,
+          "width": 32,
+          "x": 64,
+          "y": 64
+        },
+        {
+          "height": 256,
+          "id": 9,
+          "name": "Route6NorthEntranceCounter2",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "counter",
+          "visible": true,
+          "width": 32,
+          "x": 192,
+          "y": 64
+        },
+        {
+          "height": 32,
+          "id": 10,
+          "name": "Route6NorthEntranceGuard1",
           "opacity": 1,
           "properties": [
             {
@@ -801,26 +849,420 @@
               "value": true
             },
             {
-              "name": "warp",
-              "type": "string",
-              "value": "KantoWorld"
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "eq",
+                "key": "guards_got_tea",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "false"
+                  }
+                ]
+              }
             },
             {
-              "name": "warp-location",
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_flag",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_flag",
+                    "else": [],
+                    "key": "doors_shuffled",
+                    "then": [
+                      {
+                        "propertytype": "cmd-look-npc",
+                        "type": "class",
+                        "value": {
+                          "cmd": "look-npc",
+                          "direction": "right"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-if_has_item",
+                        "type": "class",
+                        "value": {
+                          "cmd": "if_has_item",
+                          "else": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "I'm on guard duty.\nGee, I'm thirsty, though!\n\nOh, wait there, the road's closed."
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-move_player",
+                              "type": "class",
+                              "value": {
+                                "cmd": "move_player",
+                                "path": [
+                                  "down"
+                                ]
+                              }
+                            }
+                          ],
+                          "item": "tea",
+                          "then": [
+                            {
+                              "propertytype": "cmd-remove_item",
+                              "type": "class",
+                              "value": {
+                                "cmd": "remove_item",
+                                "item": "tea"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "Oh, that TEA\u2026\nIt looks awfully tasty\u2026"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-move_player",
+                              "type": "class",
+                              "value": {
+                                "cmd": "move_player",
+                                "path": [
+                                  "right",
+                                  "right"
+                                ]
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "Huh? I can have this drink?\nGee, thanks!\n\u2026 \u2026\nGlug, glug\u2026\n\u2026 \u2026\nGulp\u2026\nIf you want to go to SAFFRON\nCITY\u2026\n\u2026 \u2026\nYou can go on through.\n\nI'll share this TEA with the other\nguards!"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-set_flag",
+                              "type": "class",
+                              "value": {
+                                "cmd": "set_flag",
+                                "key": "guards_got_tea",
+                                "value": true
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ],
+                    "value": "false"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "trigger",
               "type": "string",
-              "value": "Route6NorthEntranceW3Out"
+              "value": "enter"
             }
           ],
           "rotation": 0,
-          "type": "warp",
+          "type": "trigger",
           "visible": true,
           "width": 32,
-          "x": 160,
-          "y": 288
+          "x": 96,
+          "y": 160
         },
         {
           "height": 32,
-          "id": 9,
+          "id": 11,
+          "name": "Route6NorthEntranceGuard2",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "eq",
+                "key": "guards_got_tea",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "false"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_flag",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_flag",
+                    "else": [],
+                    "key": "doors_shuffled",
+                    "then": [
+                      {
+                        "propertytype": "cmd-look-npc",
+                        "type": "class",
+                        "value": {
+                          "cmd": "look-npc",
+                          "direction": "right"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-if_has_item",
+                        "type": "class",
+                        "value": {
+                          "cmd": "if_has_item",
+                          "else": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "I'm on guard duty.\nGee, I'm thirsty, though!\n\nOh, wait there, the road's closed."
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-move_player",
+                              "type": "class",
+                              "value": {
+                                "cmd": "move_player",
+                                "path": [
+                                  "down"
+                                ]
+                              }
+                            }
+                          ],
+                          "item": "tea",
+                          "then": [
+                            {
+                              "propertytype": "cmd-remove_item",
+                              "type": "class",
+                              "value": {
+                                "cmd": "remove_item",
+                                "item": "tea"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "Oh, that TEA\u2026\nIt looks awfully tasty\u2026"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-move_player",
+                              "type": "class",
+                              "value": {
+                                "cmd": "move_player",
+                                "path": [
+                                  "right"
+                                ]
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "Huh? I can have this drink?\nGee, thanks!\n\u2026 \u2026\nGlug, glug\u2026\n\u2026 \u2026\nGulp\u2026\nIf you want to go to SAFFRON\nCITY\u2026\n\u2026 \u2026\nYou can go on through.\n\nI'll share this TEA with the other\nguards!"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-set_flag",
+                              "type": "class",
+                              "value": {
+                                "cmd": "set_flag",
+                                "key": "guards_got_tea",
+                                "value": true
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ],
+                    "value": "false"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "trigger",
+              "type": "string",
+              "value": "enter"
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
+          "visible": true,
+          "width": 32,
+          "x": 128,
+          "y": 160
+        },
+        {
+          "height": 32,
+          "id": 12,
+          "name": "Route6NorthEntranceGuard3",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "eq",
+                "key": "guards_got_tea",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "false"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_flag",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_flag",
+                    "else": [],
+                    "key": "doors_shuffled",
+                    "then": [
+                      {
+                        "propertytype": "cmd-look-npc",
+                        "type": "class",
+                        "value": {
+                          "cmd": "look-npc",
+                          "direction": "right"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-if_has_item",
+                        "type": "class",
+                        "value": {
+                          "cmd": "if_has_item",
+                          "else": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "I'm on guard duty.\nGee, I'm thirsty, though!\n\nOh, wait there, the road's closed."
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-move_player",
+                              "type": "class",
+                              "value": {
+                                "cmd": "move_player",
+                                "path": [
+                                  "down"
+                                ]
+                              }
+                            }
+                          ],
+                          "item": "tea",
+                          "then": [
+                            {
+                              "propertytype": "cmd-remove_item",
+                              "type": "class",
+                              "value": {
+                                "cmd": "remove_item",
+                                "item": "tea"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "Oh, that TEA\u2026\nIt looks awfully tasty\u2026"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "Huh? I can have this drink?\nGee, thanks!\n\u2026 \u2026\nGlug, glug\u2026\n\u2026 \u2026\nGulp\u2026\nIf you want to go to SAFFRON\nCITY\u2026\n\u2026 \u2026\nYou can go on through.\n\nI'll share this TEA with the other\nguards!"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-set_flag",
+                              "type": "class",
+                              "value": {
+                                "cmd": "set_flag",
+                                "key": "guards_got_tea",
+                                "value": true
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ],
+                    "value": "false"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "trigger",
+              "type": "string",
+              "value": "enter"
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
+          "visible": true,
+          "width": 32,
+          "x": 160,
+          "y": 160
+        },
+        {
+          "height": 32,
+          "id": 13,
           "name": "Route6NorthEntrancePoliceman",
           "opacity": 1,
           "properties": [
@@ -851,44 +1293,6 @@
           "width": 32,
           "x": 224,
           "y": 160
-        },
-        {
-          "height": 256,
-          "id": 10,
-          "name": "Route6NorthEntranceCounter1",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            }
-          ],
-          "rotation": 0,
-          "type": "counter",
-          "visible": true,
-          "width": 32,
-          "x": 64,
-          "y": 64
-        },
-        {
-          "height": 256,
-          "id": 11,
-          "name": "Route6NorthEntranceCounter2",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            }
-          ],
-          "rotation": 0,
-          "type": "counter",
-          "visible": true,
-          "width": 32,
-          "x": 192,
-          "y": 64
         }
       ]
     },
@@ -942,7 +1346,7 @@
   "infinite": false,
   "compressionlevel": -1,
   "nextlayerid": 9,
-  "nextobjectid": 12,
+  "nextobjectid": 14,
   "properties": [
     {
       "name": "frlg-gen",

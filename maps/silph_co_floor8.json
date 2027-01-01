@@ -3073,9 +3073,25 @@
               "value": "left"
             },
             {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "eq",
+                "key": "hide_saffron_rockets",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "false"
+                  }
+                ]
+              }
+            },
+            {
               "name": "overworld-texture",
               "type": "string",
-              "value": "gentleman"
+              "value": "rocket_grunt_m"
             },
             {
               "name": "seen-radius",
@@ -3181,9 +3197,25 @@
               "value": "right"
             },
             {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "eq",
+                "key": "hide_saffron_rockets",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "false"
+                  }
+                ]
+              }
+            },
+            {
               "name": "overworld-texture",
               "type": "string",
-              "value": "gentleman"
+              "value": "rocket_grunt_m"
             },
             {
               "name": "seen-radius",
@@ -3265,6 +3297,22 @@
               "value": "down"
             },
             {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "eq",
+                "key": "hide_saffron_rockets",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "false"
+                  }
+                ]
+              }
+            },
+            {
               "name": "overworld-texture",
               "type": "string",
               "value": "scientist"
@@ -3338,15 +3386,15 @@
             {
               "name": "warp-dir",
               "type": "string",
-              "value": "down"
+              "value": "right"
             }
           ],
           "rotation": 0,
           "type": "warpLocation",
           "visible": true,
           "width": 32,
-          "x": 512,
-          "y": 96
+          "x": 544,
+          "y": 64
         },
         {
           "height": 32,
@@ -3403,7 +3451,7 @@
           "type": "warpLocation",
           "visible": true,
           "width": 32,
-          "x": 320,
+          "x": 352,
           "y": 320
         },
         {
@@ -3462,7 +3510,7 @@
           "visible": true,
           "width": 32,
           "x": 320,
-          "y": 224
+          "y": 192
         },
         {
           "height": 32,
@@ -3512,15 +3560,15 @@
             {
               "name": "warp-dir",
               "type": "string",
-              "value": "down"
+              "value": "left"
             }
           ],
           "rotation": 0,
           "type": "warpLocation",
           "visible": true,
           "width": 32,
-          "x": 896,
-          "y": 96
+          "x": 864,
+          "y": 64
         },
         {
           "height": 32,
@@ -3578,7 +3626,7 @@
           "visible": true,
           "width": 32,
           "x": 64,
-          "y": 416
+          "y": 384
         },
         {
           "height": 32,
@@ -3636,7 +3684,7 @@
           "visible": true,
           "width": 32,
           "x": 64,
-          "y": 576
+          "y": 544
         },
         {
           "height": 32,
@@ -3776,6 +3824,11 @@
               "value": true
             },
             {
+              "name": "invisible",
+              "type": "bool",
+              "value": true
+            },
+            {
               "name": "item",
               "type": "string",
               "value": "nugget"
@@ -3805,9 +3858,14 @@
               "value": true
             },
             {
-              "name": "move-radius",
+              "name": "move-radius-x",
               "type": "int",
               "value": 1
+            },
+            {
+              "name": "move-radius-y",
+              "type": "int",
+              "value": 0
             },
             {
               "name": "move-rate",
@@ -3817,7 +3875,7 @@
             {
               "name": "overworld-texture",
               "type": "string",
-              "value": "engineer"
+              "value": "worker_m"
             },
             {
               "name": "text",

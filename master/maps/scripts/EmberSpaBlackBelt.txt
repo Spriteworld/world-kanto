@@ -1,0 +1,10 @@
+[
+  {
+    "propertytype": "cmd-text",
+    "type": "class",
+    "value": {
+      "cmd": "text",
+      "text": "After an honest day of training,\nnothing beats a relaxing soak in\nthe hot spring pool.\n\nBRUNO, who's a senior ahead of me,\nvisits the SPA on occasion.\n\nHe comes to rehab injuries, both\nhis own and his POK{e}MON's."
+    }
+  }
+]

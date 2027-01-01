@@ -1,0 +1,1016 @@
+[
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "else": [
+        {
+          "propertytype": "cmd-if_flag",
+          "type": "class",
+          "value": {
+            "cmd": "if_flag",
+            "key": "tower_single",
+            "then": [
+              {
+                "propertytype": "cmd-show_exclamation",
+                "type": "class",
+                "value": {
+                  "cmd": "show_exclamation",
+                  "target": "Tower6Trainer1"
+                }
+              },
+              {
+                "propertytype": "cmd-walk_to_char",
+                "type": "class",
+                "value": {
+                  "character1": "Tower6Trainer1",
+                  "character2": "player",
+                  "cmd": "walk_to_char"
+                }
+              },
+              {
+                "propertytype": "cmd-face_char",
+                "type": "class",
+                "value": {
+                  "character1": "player",
+                  "character2": "Tower6Trainer1",
+                  "cmd": "face_char"
+                }
+              },
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "I AM PRETTY HAPPY WITH MY TOUGHNESS"
+                }
+              },
+              {
+                "propertytype": "cmd-start_battle",
+                "type": "class",
+                "value": {
+                  "battle-texture": "swimmer_m",
+                  "can_lose": true,
+                  "cmd": "start_battle",
+                  "double": false,
+                  "name": "BRADEN",
+                  "party_level": true,
+                  "post_defeat_text": "YOU SHOCKED ME OUT OF HAPPINESS",
+                  "team": [
+                    {
+                      "propertytype": "trainer-pokemon",
+                      "type": "class",
+                      "value": {
+                        "item": "persim_berry",
+                        "level": 50,
+                        "move1": "Water Pulse",
+                        "move2": "Earthquake",
+                        "move3": "Rock Slide",
+                        "move4": "Yawn",
+                        "species": "dunsparce"
+                      }
+                    },
+                    {
+                      "propertytype": "trainer-pokemon",
+                      "type": "class",
+                      "value": {
+                        "item": "chesto_berry",
+                        "level": 50,
+                        "move1": "Surf",
+                        "move2": "Earthquake",
+                        "move3": "Hypnosis",
+                        "move4": "Swagger",
+                        "species": "politoed"
+                      }
+                    }
+                  ],
+                  "type": "trainer",
+                  "won_fight_text": "WROOOAAR! SERIOUSLY I WON?"
+                }
+              },
+              {
+                "propertytype": "cmd-if_var",
+                "type": "class",
+                "value": {
+                  "cmd": "if_var",
+                  "else": [
+                    {
+                      "propertytype": "cmd-heal_party",
+                      "type": "class",
+                      "value": {
+                        "cmd": "heal_party",
+                        "style": "instant"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-warp_player",
+                      "type": "class",
+                      "value": {
+                        "anchor": "TrainerTowerLobbyW0",
+                        "cmd": "warp_player",
+                        "map": "KantoTrainerTowerLobby"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "That was too bad.\n\nI think you put in a tremendous\neffort in your battling.\n\nPlease come back and try again!"
+                      }
+                    }
+                  ],
+                  "key": "battle_result",
+                  "then": [
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "NICE WORK YOU! YOU'RE FABULOUS"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-set_flag",
+                      "type": "class",
+                      "value": {
+                        "cmd": "set_flag",
+                        "key": "tower_floor_6",
+                        "value": true
+                      }
+                    }
+                  ],
+                  "value": "won"
+                }
+              }
+            ],
+            "value": "true"
+          }
+        },
+        {
+          "propertytype": "cmd-if_flag",
+          "type": "class",
+          "value": {
+            "cmd": "if_flag",
+            "key": "tower_double",
+            "then": [
+              {
+                "propertytype": "cmd-show_exclamation",
+                "type": "class",
+                "value": {
+                  "cmd": "show_exclamation",
+                  "target": "Tower6Trainer1"
+                }
+              },
+              {
+                "propertytype": "cmd-walk_to_char",
+                "type": "class",
+                "value": {
+                  "character1": "Tower6Trainer1",
+                  "character2": "player",
+                  "cmd": "walk_to_char"
+                }
+              },
+              {
+                "propertytype": "cmd-face_char",
+                "type": "class",
+                "value": {
+                  "character1": "player",
+                  "character2": "Tower6Trainer1",
+                  "cmd": "face_char"
+                }
+              },
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "I AM SO LOST IN LOVEY-DOVEY HAPPINESS"
+                }
+              },
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "I AM GIDDY WITH LOVEY-DOVEY JOY!!"
+                }
+              },
+              {
+                "propertytype": "cmd-start_battle",
+                "type": "class",
+                "value": {
+                  "battle-texture": "young_couple",
+                  "can_lose": true,
+                  "cmd": "start_battle",
+                  "double": true,
+                  "name": "EMY & ALEK",
+                  "party_level": true,
+                  "post_defeat_text": "AIYEEH!! YOU'RE NOT SERIOUS?\n\nWAAAH!! YOU CAN'T BE SERIOUS",
+                  "team": [
+                    {
+                      "propertytype": "trainer-pokemon",
+                      "type": "class",
+                      "value": {
+                        "item": "lum_berry",
+                        "level": 50,
+                        "move1": "Rest",
+                        "move2": "Snore",
+                        "move3": "Dig",
+                        "move4": "Slash",
+                        "species": "ursaring"
+                      }
+                    },
+                    {
+                      "propertytype": "trainer-pokemon",
+                      "type": "class",
+                      "value": {
+                        "item": "shell_bell",
+                        "level": 50,
+                        "move1": "Flamethrower",
+                        "move2": "Amnesia",
+                        "move3": "Shock Wave",
+                        "move4": "Slash",
+                        "species": "furret"
+                      }
+                    }
+                  ],
+                  "type": "trainer",
+                  "won_fight_text": "OH OH HE IS REALLY AWESOME"
+                }
+              },
+              {
+                "propertytype": "cmd-if_var",
+                "type": "class",
+                "value": {
+                  "cmd": "if_var",
+                  "else": [
+                    {
+                      "propertytype": "cmd-heal_party",
+                      "type": "class",
+                      "value": {
+                        "cmd": "heal_party",
+                        "style": "instant"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-warp_player",
+                      "type": "class",
+                      "value": {
+                        "anchor": "TrainerTowerLobbyW0",
+                        "cmd": "warp_player",
+                        "map": "KantoTrainerTowerLobby"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "That was too bad.\n\nI think you put in a tremendous\neffort in your battling.\n\nPlease come back and try again!"
+                      }
+                    }
+                  ],
+                  "key": "battle_result",
+                  "then": [
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "WHO ARE YOU?"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "WAIT… WHO ARE YOU?"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-set_flag",
+                      "type": "class",
+                      "value": {
+                        "cmd": "set_flag",
+                        "key": "tower_floor_6",
+                        "value": true
+                      }
+                    }
+                  ],
+                  "value": "won"
+                }
+              }
+            ],
+            "value": "true"
+          }
+        },
+        {
+          "propertytype": "cmd-if_flag",
+          "type": "class",
+          "value": {
+            "cmd": "if_flag",
+            "key": "tower_knockout",
+            "then": [
+              {
+                "propertytype": "cmd-show_exclamation",
+                "type": "class",
+                "value": {
+                  "cmd": "show_exclamation",
+                  "target": "Tower6Trainer1"
+                }
+              },
+              {
+                "propertytype": "cmd-walk_to_char",
+                "type": "class",
+                "value": {
+                  "character1": "Tower6Trainer1",
+                  "character2": "player",
+                  "cmd": "walk_to_char"
+                }
+              },
+              {
+                "propertytype": "cmd-face_char",
+                "type": "class",
+                "value": {
+                  "character1": "player",
+                  "character2": "Tower6Trainer1",
+                  "cmd": "face_char"
+                }
+              },
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "LALALA LET'S SING ABOUT ELECTRIC POWER"
+                }
+              },
+              {
+                "propertytype": "cmd-start_battle",
+                "type": "class",
+                "value": {
+                  "battle-texture": "rocker",
+                  "can_lose": true,
+                  "cmd": "start_battle",
+                  "double": false,
+                  "name": "BEN",
+                  "party_level": true,
+                  "post_defeat_text": "ELECTRIC ABOUT MY DIGITAL TELEVISION I AM",
+                  "team": [
+                    {
+                      "propertytype": "trainer-pokemon",
+                      "type": "class",
+                      "value": {
+                        "item": "shell_bell",
+                        "level": 50,
+                        "move1": "Thunderbolt",
+                        "move2": "Mega Kick",
+                        "move3": "Counter",
+                        "move4": "Body Slam",
+                        "species": "ampharos"
+                      }
+                    }
+                  ],
+                  "type": "trainer",
+                  "won_fight_text": "STATIC IS ELECTRIC YES IT IS"
+                }
+              },
+              {
+                "propertytype": "cmd-if_var",
+                "type": "class",
+                "value": {
+                  "cmd": "if_var",
+                  "else": [
+                    {
+                      "propertytype": "cmd-heal_party",
+                      "type": "class",
+                      "value": {
+                        "cmd": "heal_party",
+                        "style": "instant"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-warp_player",
+                      "type": "class",
+                      "value": {
+                        "anchor": "TrainerTowerLobbyW0",
+                        "cmd": "warp_player",
+                        "map": "KantoTrainerTowerLobby"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "That was too bad.\n\nI think you put in a tremendous\neffort in your battling.\n\nPlease come back and try again!"
+                      }
+                    }
+                  ],
+                  "key": "battle_result",
+                  "then": [
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "ELECTRIC! IT'S A NATURAL POWER"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-show_exclamation",
+                      "type": "class",
+                      "value": {
+                        "cmd": "show_exclamation",
+                        "target": "Tower6Trainer2"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-walk_to_char",
+                      "type": "class",
+                      "value": {
+                        "character1": "Tower6Trainer2",
+                        "character2": "player",
+                        "cmd": "walk_to_char"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-face_char",
+                      "type": "class",
+                      "value": {
+                        "character1": "player",
+                        "character2": "Tower6Trainer2",
+                        "cmd": "face_char"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "LALALA LET'S SING ABOUT ELECTRIC POWER"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-start_battle",
+                      "type": "class",
+                      "value": {
+                        "battle-texture": "engineer",
+                        "can_lose": true,
+                        "cmd": "start_battle",
+                        "double": false,
+                        "name": "CAMDEN",
+                        "party_level": true,
+                        "post_defeat_text": "ELECTRIC! IT'S ABOUT WIRELESS LINK",
+                        "team": [
+                          {
+                            "propertytype": "trainer-pokemon",
+                            "type": "class",
+                            "value": {
+                              "item": "choice_band",
+                              "level": 50,
+                              "move1": "Thunderbolt",
+                              "move2": "Crunch",
+                              "move3": "Earthquake",
+                              "move4": "Rock Tomb",
+                              "species": "granbull"
+                            }
+                          }
+                        ],
+                        "type": "trainer",
+                        "won_fight_text": "A THUNDERBOLT IS ELECTRIC TOO!"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-if_var",
+                      "type": "class",
+                      "value": {
+                        "cmd": "if_var",
+                        "else": [
+                          {
+                            "propertytype": "cmd-heal_party",
+                            "type": "class",
+                            "value": {
+                              "cmd": "heal_party",
+                              "style": "instant"
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-warp_player",
+                            "type": "class",
+                            "value": {
+                              "anchor": "TrainerTowerLobbyW0",
+                              "cmd": "warp_player",
+                              "map": "KantoTrainerTowerLobby"
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-text",
+                            "type": "class",
+                            "value": {
+                              "cmd": "text",
+                              "text": "That was too bad.\n\nI think you put in a tremendous\neffort in your battling.\n\nPlease come back and try again!"
+                            }
+                          }
+                        ],
+                        "key": "battle_result",
+                        "then": [
+                          {
+                            "propertytype": "cmd-text",
+                            "type": "class",
+                            "value": {
+                              "cmd": "text",
+                              "text": "ELECTRIC! IT'S A TREASURE!"
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-show_exclamation",
+                            "type": "class",
+                            "value": {
+                              "cmd": "show_exclamation",
+                              "target": "Tower6Trainer3"
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-walk_to_char",
+                            "type": "class",
+                            "value": {
+                              "character1": "Tower6Trainer3",
+                              "character2": "player",
+                              "cmd": "walk_to_char"
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-face_char",
+                            "type": "class",
+                            "value": {
+                              "character1": "player",
+                              "character2": "Tower6Trainer3",
+                              "cmd": "face_char"
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-text",
+                            "type": "class",
+                            "value": {
+                              "cmd": "text",
+                              "text": "LALALA LET'S SING ABOUT ELECTRIC POWER"
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-start_battle",
+                            "type": "class",
+                            "value": {
+                              "battle-texture": "scientist",
+                              "can_lose": true,
+                              "cmd": "start_battle",
+                              "double": false,
+                              "name": "ZACKERY",
+                              "party_level": true,
+                              "post_defeat_text": "ELECTRIC! FLASH FLASH FLASH!!",
+                              "team": [
+                                {
+                                  "propertytype": "trainer-pokemon",
+                                  "type": "class",
+                                  "value": {
+                                    "item": "salac_berry",
+                                    "level": 50,
+                                    "move1": "Psychic",
+                                    "move2": "Grudge",
+                                    "move3": "Confuse Ray",
+                                    "move4": "Destiny Bond",
+                                    "species": "misdreavus"
+                                  }
+                                }
+                              ],
+                              "type": "trainer",
+                              "won_fight_text": "THUNDER SHOCK IS ELECTRIC YOU KNOW?"
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-if_var",
+                            "type": "class",
+                            "value": {
+                              "cmd": "if_var",
+                              "else": [
+                                {
+                                  "propertytype": "cmd-heal_party",
+                                  "type": "class",
+                                  "value": {
+                                    "cmd": "heal_party",
+                                    "style": "instant"
+                                  }
+                                },
+                                {
+                                  "propertytype": "cmd-warp_player",
+                                  "type": "class",
+                                  "value": {
+                                    "anchor": "TrainerTowerLobbyW0",
+                                    "cmd": "warp_player",
+                                    "map": "KantoTrainerTowerLobby"
+                                  }
+                                },
+                                {
+                                  "propertytype": "cmd-text",
+                                  "type": "class",
+                                  "value": {
+                                    "cmd": "text",
+                                    "text": "That was too bad.\n\nI think you put in a tremendous\neffort in your battling.\n\nPlease come back and try again!"
+                                  }
+                                }
+                              ],
+                              "key": "battle_result",
+                              "then": [
+                                {
+                                  "propertytype": "cmd-text",
+                                  "type": "class",
+                                  "value": {
+                                    "cmd": "text",
+                                    "text": "ALL TOGETHER NOW! SPARK SPARK"
+                                  }
+                                },
+                                {
+                                  "propertytype": "cmd-set_flag",
+                                  "type": "class",
+                                  "value": {
+                                    "cmd": "set_flag",
+                                    "key": "tower_floor_6",
+                                    "value": true
+                                  }
+                                }
+                              ],
+                              "value": "won"
+                            }
+                          }
+                        ],
+                        "value": "won"
+                      }
+                    }
+                  ],
+                  "value": "won"
+                }
+              }
+            ],
+            "value": "true"
+          }
+        },
+        {
+          "propertytype": "cmd-if_flag",
+          "type": "class",
+          "value": {
+            "cmd": "if_flag",
+            "key": "tower_mixed",
+            "then": [
+              {
+                "propertytype": "cmd-show_exclamation",
+                "type": "class",
+                "value": {
+                  "cmd": "show_exclamation",
+                  "target": "Tower6Trainer1"
+                }
+              },
+              {
+                "propertytype": "cmd-walk_to_char",
+                "type": "class",
+                "value": {
+                  "character1": "Tower6Trainer1",
+                  "character2": "player",
+                  "cmd": "walk_to_char"
+                }
+              },
+              {
+                "propertytype": "cmd-face_char",
+                "type": "class",
+                "value": {
+                  "character1": "player",
+                  "character2": "Tower6Trainer1",
+                  "cmd": "face_char"
+                }
+              },
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "THE GREEN WORLD IS IMPORTANT ISN'T IT?"
+                }
+              },
+              {
+                "propertytype": "cmd-start_battle",
+                "type": "class",
+                "value": {
+                  "battle-texture": "pokemon_ranger_f",
+                  "can_lose": true,
+                  "cmd": "start_battle",
+                  "double": false,
+                  "name": "CHELSEA",
+                  "party_level": true,
+                  "post_defeat_text": "BE KIND TO THE GREEN WORLD",
+                  "team": [
+                    {
+                      "propertytype": "trainer-pokemon",
+                      "type": "class",
+                      "value": {
+                        "item": "liechi_berry",
+                        "level": 50,
+                        "move1": "Silver Wind",
+                        "move2": "Swift",
+                        "move3": "Aerial Ace",
+                        "move4": "Toxic",
+                        "species": "ledian"
+                      }
+                    }
+                  ],
+                  "type": "trainer",
+                  "won_fight_text": "YOU TAKE THE LOSS"
+                }
+              },
+              {
+                "propertytype": "cmd-if_var",
+                "type": "class",
+                "value": {
+                  "cmd": "if_var",
+                  "else": [
+                    {
+                      "propertytype": "cmd-heal_party",
+                      "type": "class",
+                      "value": {
+                        "cmd": "heal_party",
+                        "style": "instant"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-warp_player",
+                      "type": "class",
+                      "value": {
+                        "anchor": "TrainerTowerLobbyW0",
+                        "cmd": "warp_player",
+                        "map": "KantoTrainerTowerLobby"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "That was too bad.\n\nI think you put in a tremendous\neffort in your battling.\n\nPlease come back and try again!"
+                      }
+                    }
+                  ],
+                  "key": "battle_result",
+                  "then": [
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "DON'T EVER POISON THE GREEN WORLD"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-show_exclamation",
+                      "type": "class",
+                      "value": {
+                        "cmd": "show_exclamation",
+                        "target": "Tower6Trainer2"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-walk_to_char",
+                      "type": "class",
+                      "value": {
+                        "character1": "Tower6Trainer2",
+                        "character2": "player",
+                        "cmd": "walk_to_char"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-face_char",
+                      "type": "class",
+                      "value": {
+                        "character1": "player",
+                        "character2": "Tower6Trainer2",
+                        "cmd": "face_char"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "I PROTECT THE GREAT GREEN WORLD"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-start_battle",
+                      "type": "class",
+                      "value": {
+                        "battle-texture": "pokemon_ranger_m",
+                        "can_lose": true,
+                        "cmd": "start_battle",
+                        "double": false,
+                        "name": "TRENTON",
+                        "party_level": true,
+                        "post_defeat_text": "PROTECT THE GREEN WORLD",
+                        "team": [
+                          {
+                            "propertytype": "trainer-pokemon",
+                            "type": "class",
+                            "value": {
+                              "item": "sitrus_berry",
+                              "level": 50,
+                              "move1": "Earthquake",
+                              "move2": "Waterfall",
+                              "move3": "Blizzard",
+                              "move4": "Hyper Beam",
+                              "species": "gyarados"
+                            }
+                          }
+                        ],
+                        "type": "trainer",
+                        "won_fight_text": "TAKE THAT! THE LOSS IS YOURS"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-if_var",
+                      "type": "class",
+                      "value": {
+                        "cmd": "if_var",
+                        "else": [
+                          {
+                            "propertytype": "cmd-heal_party",
+                            "type": "class",
+                            "value": {
+                              "cmd": "heal_party",
+                              "style": "instant"
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-warp_player",
+                            "type": "class",
+                            "value": {
+                              "anchor": "TrainerTowerLobbyW0",
+                              "cmd": "warp_player",
+                              "map": "KantoTrainerTowerLobby"
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-text",
+                            "type": "class",
+                            "value": {
+                              "cmd": "text",
+                              "text": "That was too bad.\n\nI think you put in a tremendous\neffort in your battling.\n\nPlease come back and try again!"
+                            }
+                          }
+                        ],
+                        "key": "battle_result",
+                        "then": [
+                          {
+                            "propertytype": "cmd-text",
+                            "type": "class",
+                            "value": {
+                              "cmd": "text",
+                              "text": "PROTECT AND RESUSCITATE THE GREEN WORLD"
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-show_exclamation",
+                            "type": "class",
+                            "value": {
+                              "cmd": "show_exclamation",
+                              "target": "Tower6Trainer3"
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-walk_to_char",
+                            "type": "class",
+                            "value": {
+                              "character1": "Tower6Trainer3",
+                              "character2": "player",
+                              "cmd": "walk_to_char"
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-face_char",
+                            "type": "class",
+                            "value": {
+                              "character1": "player",
+                              "character2": "Tower6Trainer3",
+                              "cmd": "face_char"
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-text",
+                            "type": "class",
+                            "value": {
+                              "cmd": "text",
+                              "text": "LET'S HAVE AN EXCITING TIME HERE"
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-start_battle",
+                            "type": "class",
+                            "value": {
+                              "battle-texture": "cooltrainer_m",
+                              "can_lose": true,
+                              "cmd": "start_battle",
+                              "double": false,
+                              "name": "ALBERT",
+                              "party_level": true,
+                              "post_defeat_text": "YOU'RE STRONG THAT WAS WILD AND EXCITING",
+                              "team": [
+                                {
+                                  "propertytype": "trainer-pokemon",
+                                  "type": "class",
+                                  "value": {
+                                    "item": "salac_berry",
+                                    "level": 50,
+                                    "move1": "Earthquake",
+                                    "move2": "Crunch",
+                                    "move3": "Thunder",
+                                    "move4": "Fire Blast",
+                                    "species": "tyranitar"
+                                  }
+                                }
+                              ],
+                              "type": "trainer",
+                              "won_fight_text": "YOU'RE TOO WEAK TO MAKE THINGS EXCITING"
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-if_var",
+                            "type": "class",
+                            "value": {
+                              "cmd": "if_var",
+                              "else": [
+                                {
+                                  "propertytype": "cmd-heal_party",
+                                  "type": "class",
+                                  "value": {
+                                    "cmd": "heal_party",
+                                    "style": "instant"
+                                  }
+                                },
+                                {
+                                  "propertytype": "cmd-warp_player",
+                                  "type": "class",
+                                  "value": {
+                                    "anchor": "TrainerTowerLobbyW0",
+                                    "cmd": "warp_player",
+                                    "map": "KantoTrainerTowerLobby"
+                                  }
+                                },
+                                {
+                                  "propertytype": "cmd-text",
+                                  "type": "class",
+                                  "value": {
+                                    "cmd": "text",
+                                    "text": "That was too bad.\n\nI think you put in a tremendous\neffort in your battling.\n\nPlease come back and try again!"
+                                  }
+                                }
+                              ],
+                              "key": "battle_result",
+                              "then": [
+                                {
+                                  "propertytype": "cmd-text",
+                                  "type": "class",
+                                  "value": {
+                                    "cmd": "text",
+                                    "text": "I AM TIRED AFTER THAT EXCITING MATCH"
+                                  }
+                                },
+                                {
+                                  "propertytype": "cmd-set_flag",
+                                  "type": "class",
+                                  "value": {
+                                    "cmd": "set_flag",
+                                    "key": "tower_floor_6",
+                                    "value": true
+                                  }
+                                }
+                              ],
+                              "value": "won"
+                            }
+                          }
+                        ],
+                        "value": "won"
+                      }
+                    }
+                  ],
+                  "value": "won"
+                }
+              }
+            ],
+            "value": "true"
+          }
+        }
+      ],
+      "key": "tower_floor_6",
+      "then": [],
+      "value": "true"
+    }
+  }
+]

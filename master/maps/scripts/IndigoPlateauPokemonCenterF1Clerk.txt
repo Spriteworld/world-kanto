@@ -1,0 +1,10 @@
+[
+  {
+    "propertytype": "cmd-open_shop",
+    "type": "class",
+    "value": {
+      "cmd": "open_shop",
+      "items": "ultra_ball,great_ball,poke_ball,full_restore,max_potion,hyper_potion,super_potion,potion,revive,full_heal,antidote,parlyz_heal,awakening,burn_heal,ice_heal,escape_rope,max_repel,super_repel,repel"
+    }
+  }
+]

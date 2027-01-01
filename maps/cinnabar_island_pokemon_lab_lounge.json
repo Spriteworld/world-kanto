@@ -958,7 +958,7 @@
           "visible": true,
           "width": 32,
           "x": 224,
-          "y": 256
+          "y": 288
         },
         {
           "height": 32,
@@ -980,6 +980,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "CinnabarIslandPokemonLabEntranceW3"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "mat_down"
             }
           ],
           "rotation": 0,
@@ -1006,7 +1011,12 @@
               "value": true
             },
             {
-              "name": "move-radius",
+              "name": "move-radius-x",
+              "type": "int",
+              "value": 1
+            },
+            {
+              "name": "move-radius-y",
               "type": "int",
               "value": 1
             },
@@ -1052,7 +1062,7 @@
             {
               "name": "overworld-texture",
               "type": "string",
-              "value": "old_man"
+              "value": "old_man_2"
             },
             {
               "name": "script",
@@ -1200,7 +1210,7 @@
             {
               "name": "overworld-texture",
               "type": "string",
-              "value": "psychic_f"
+              "value": "woman_2"
             },
             {
               "name": "script",

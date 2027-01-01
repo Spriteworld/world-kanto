@@ -1,0 +1,166 @@
+[
+  {
+    "propertytype": "cmd-if_party_has",
+    "type": "class",
+    "value": {
+      "cmd": "if_party_has",
+      "else": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "Hera, hera, HERACROSS!\nBig and shiny, it's the bug boss!\nLove it, need it, HERACROSS!"
+          }
+        }
+      ],
+      "filter": {
+        "species": 214
+      },
+      "then": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "Eeeeek!\nThat's a HERACROSS!\n\nPlease, please, may I measure how\nbig it is?"
+          }
+        },
+        {
+          "propertytype": "cmd-choose_pokemon",
+          "type": "class",
+          "value": {
+            "cmd": "choose_pokemon",
+            "else": [],
+            "text": "Show which POKéMON?",
+            "then": [
+              {
+                "propertytype": "cmd-if_party_has",
+                "type": "class",
+                "value": {
+                  "cmd": "if_party_has",
+                  "else": [
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "Oh, no! This won't do!\n\nHERACROSS looks much more macho\nand cool, and has a lovely horn!"
+                      }
+                    }
+                  ],
+                  "filter": {
+                    "species": 214
+                  },
+                  "slot_var": "heracross_slot",
+                  "then": [
+                    {
+                      "propertytype": "cmd-measure_pokemon",
+                      "type": "class",
+                      "value": {
+                        "cmd": "measure_pokemon",
+                        "slot_var": "heracross_slot",
+                        "to": "heracross_size"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-if_var",
+                      "type": "class",
+                      "value": {
+                        "cmd": "if_var",
+                        "comparison": "gt",
+                        "else": [
+                          {
+                            "propertytype": "cmd-if_var",
+                            "type": "class",
+                            "value": {
+                              "cmd": "if_var",
+                              "comparison": "eq",
+                              "else": [
+                                {
+                                  "propertytype": "cmd-text",
+                                  "type": "class",
+                                  "value": {
+                                    "cmd": "text",
+                                    "text": "Oh, it's just {tenths:heracross_size} inches.\nThe HERACROSS before was bigger.\n\nIt was {tenths:heracross_record} inches, the biggest\nHERACROSS you've brought me."
+                                  }
+                                }
+                              ],
+                              "key": "heracross_size",
+                              "scope": "game",
+                              "then": [
+                                {
+                                  "propertytype": "cmd-text",
+                                  "type": "class",
+                                  "value": {
+                                    "cmd": "text",
+                                    "text": "Huh? This {tenths:heracross_size}-inch measurement…\nOh, boo! It's the same as before."
+                                  }
+                                }
+                              ],
+                              "value_var": "heracross_record"
+                            }
+                          }
+                        ],
+                        "key": "heracross_size",
+                        "scope": "game",
+                        "then": [
+                          {
+                            "propertytype": "cmd-text",
+                            "type": "class",
+                            "value": {
+                              "cmd": "text",
+                              "text": "Eeeek, it's {tenths:heracross_size} inches!\nI've never seen anything like this!\nYou deserve a reward!"
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-give_item",
+                            "type": "class",
+                            "value": {
+                              "cmd": "give_item",
+                              "item": "nest_ball",
+                              "qty": 1
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-set_var",
+                            "type": "class",
+                            "value": {
+                              "cmd": "set_var",
+                              "key": "heracross_record",
+                              "scope": "game",
+                              "value_var": "heracross_size"
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-set_flag",
+                            "type": "class",
+                            "value": {
+                              "cmd": "set_flag",
+                              "key": "heracross_shown",
+                              "value": true
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-text",
+                            "type": "class",
+                            "value": {
+                              "cmd": "text",
+                              "text": "I want to see a much, much bigger\nHERACROSS than that one.\n\nOh, how I adore them, big\nHERACROSS!"
+                            }
+                          }
+                        ],
+                        "value_var": "heracross_record"
+                      }
+                    }
+                  ]
+                }
+              }
+            ],
+            "var": "heracross_slot"
+          }
+        }
+      ]
+    }
+  }
+]

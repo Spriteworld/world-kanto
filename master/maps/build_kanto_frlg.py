@@ -24,19 +24,34 @@ import sys
 
 from PIL import Image
 
+# The modules below import this one for its paths: they get the copy that runs, not a second one whose CHAR_ROOT is
+# where the world's link leads (python puts a script's real folder on sys.path).
+sys.modules.setdefault('build_kanto_frlg', sys.modules[__name__])
+
 import frlg_aides as A
+import frlg_cerulean
+import frlg_tutors
 import frlg_hms as H
 import frlg_trades as T
+import frlg_gifts as Q
 import frlg_cycling as Y
 import frlg_gamecorner as G
 import frlg_ghosts as X
+import frlg_museum as M
+import frlg_nugget as N
 import frlg_daycare as C
 import frlg_decomp as F
 import frlg_doubles as D
 import frlg_events as E
+import frlg_league
 import frlg_puzzles as P
 import frlg_rematches as R
 import frlg_safari as Z
+import frlg_running_shoes as U
+import frlg_saffron as S
+import frlg_script
+import frlg_sevii as V
+import frlg_sevii_story as I
 import frlg_warps as W
 
 # The shared map pipeline lives in worlds/_mapbuild (see worlds/_mapbuild/update_maps.py). Paths
@@ -76,7 +91,7 @@ PACK_WIDTH = {'inside': 160, 'dungeons': 300}
 # Silph Co. rooms, every interior) get none: black is what the void shows.
 PAD = {'inside': (20, 12), 'dungeons': (20, 12)}
 
-# Map groups that hold Kanto interiors/dungeons.
+# Map groups that hold no Kanto interiors/dungeons (the Sevii maps that are built: frlg_sevii.MAPS).
 SKIP_GROUP_RE = re.compile(r'Island|Link|SpecialArea|TownsAndRoutes')
 
 # FRLG maps that already exist (hand-built) in the masters, or that are not Kanto.
@@ -137,8 +152,11 @@ WATER_PROPS = {'ge_collide': True, 'sw_water': True}
 
 def loc_name(frlg_name):
     """PokemonTower_1F → PokemonTowerF1, RocketHideout_B1F → RocketHideoutBF1."""
+    if frlg_name in V.NAMES:
+        return V.NAMES[frlg_name]
     parts = []
-    for p in frlg_name.split('_'):
+    # The decomp's name for it; its own signs, and so the players, call it CELADON MANSION.
+    for p in frlg_name.replace('CeladonCity_Condominiums', 'CeladonMansion').split('_'):
         m = re.fullmatch(r'(B?)(\d+)F', p)
         parts.append(f'{m.group(1)}F{m.group(2)}' if m else p[:1].upper() + p[1:])
     return ''.join(parts)
@@ -151,6 +169,8 @@ def camel(const):
 # ── Tiled property helpers ─────────────────────────────────────────────────
 
 def tprop(name, value):
+    if name == 'only_if':
+        return {'name': name, 'propertytype': 'only-if', 'type': 'class', 'value': value}
     t = ('bool' if isinstance(value, bool) else 'int' if isinstance(value, int)
          else 'list' if isinstance(value, list) else 'string')
     return {'name': name, 'type': t, 'value': value}
@@ -164,11 +184,15 @@ def is_gen(obj):
     return bool(props_of(obj).get(GEN))
 
 
+# Written on the tiles by scripts of their own, and no part of what tells one tile from another.
+TAGS = ('sw_sand', 'sw_read')
+
+
 def rel_props(props):
     """The tile properties that decide behaviour, with false/empty dropped. Sand only decides looks (frlg_steps.py)
     and `sw_read` what A says (frlg_reads.py)."""
     return {k: v for k, v in props.items()
-            if (k.startswith('ge_collide') or k.startswith('sw_')) and k not in ('sw_sand', 'sw_read') and v not in (False, None, '')}
+            if (k.startswith('ge_collide') or k.startswith('sw_')) and k not in TAGS and v not in (False, None, '')}
 
 
 # ── Tile catalogue (image → gids) ──────────────────────────────────────────
@@ -214,14 +238,18 @@ class ExtraTileset:
     def __init__(self):
         self.tiles = []        # [(key bytes, rel props)]
         self.index = {}
+        self.animation = {}    # tile id → Tiled animation frames (frlg_water.py)
+        self.tags = {}         # tile id → its properties that rel_props leaves out (sw_read, sw_sand)
         if EXTRA_JSON.exists():
             j = json.loads(EXTRA_JSON.read_text())
             for tid, k, p in tileset_tiles(j, EXTRA_PNG):
                 self._put(k, p)
+            self.animation = {t['id']: t['animation'] for t in j['tiles'] if t.get('animation')}
+            self.tags = {t['id']: [p for p in t.get('properties', []) if p['name'] in TAGS] for t in j['tiles']}
         self.added = 0
 
     def _put(self, k, p):
-        self.index[(k, json.dumps(p, sort_keys=True))] = len(self.tiles)
+        self.index.setdefault((k, json.dumps(p, sort_keys=True)), len(self.tiles))
         self.tiles.append((k, p))
 
     def get(self, k, p):
@@ -244,7 +272,9 @@ class ExtraTileset:
             props = [tprop(name, p[name]) for name in sorted(p)]
             if 'ge_collide' not in p:
                 props.insert(0, tprop('ge_collide', False))
-            tiles_json.append({'id': i, 'properties': props})
+            tiles_json.append({'id': i, 'properties': props + self.tags.get(i, [])})
+            if i in self.animation:
+                tiles_json[-1]['animation'] = self.animation[i]
         im.save(EXTRA_PNG)
         j = {
             'columns': cols, 'image': EXTRA_PNG.name, 'imageheight': rows * TS, 'imagewidth': cols * TS,
@@ -383,7 +413,8 @@ def floor_props(fm, x, y):
         want['sw_spin'] = F.SPIN_BEHAVIORS[beh]
     elif beh == F.MB_STOP_SPINNING:
         want['sw_stop'] = True
-    elif beh == F.MB_ICE:
+    # The Hall of Fame's floor is ice in FRLG for its shine alone; nobody slides on it.
+    elif beh == F.MB_ICE and fm.name != 'PokemonLeague_HallOfFame':
         want['sw_slide'] = True
     # Elevation steps: FRLG blocks moving between two different real levels.
     e = fm.elevation(x, y)
@@ -450,10 +481,26 @@ def convert_tiles(fm, cat):
 
 # ── Warps and arrival tiles ────────────────────────────────────────────────
 
+# Stairs' metatile behaviours (MB_*_STAIR_WARP) -> the side the player walks off them to, as in FRLG.
+STAIRS_OFF = {0x6C: 'left', 0x6D: 'right', 0x6E: 'left', 0x6F: 'right'}
+
+
+def beside_stairs(fm, wx, wy, warp_tiles):
+    """(x, y, facing) of the tile beside the stairs at a warp, or None: no stairs, or something is in the way."""
+    side = STAIRS_OFF.get(fm.behavior(wx, wy)) if fm.in_bounds(wx, wy) else None
+    if not side:
+        return None
+    x, y = wx + DIRS[side][0], wy + DIRS[side][1]
+    return (x, y, side) if fm.walkable(x, y) and (x, y) not in warp_tiles else None
+
+
 def arrival(fm, wx, wy, warp_tiles):
     """(x, y, facing) of the tile a player lands on when arriving by warp
-    (wx, wy): a walkable non-warp neighbour, preferring the side facing away
-    from a wall."""
+    (wx, wy): the one beside its stairs, or a walkable non-warp neighbour,
+    preferring the side facing away from a wall."""
+    beside = beside_stairs(fm, wx, wy, warp_tiles)
+    if beside:
+        return beside
     best = None
     for rank, d in enumerate(('down', 'up', 'right', 'left')):
         dx, dy = DIRS[d]
@@ -479,6 +526,11 @@ def arrival(fm, wx, wy, warp_tiles):
                 return n[0], n[1], 'down'
             q.append(n)
     return wx, wy, 'down'
+
+
+# The VS screen's banner: the Elite Four's as in FRLG, the Gym Leaders' nearest their type of the same five.
+VS_BANNER = {'MISTY': 'navy', 'ERIKA': 'green', 'KOGA': 'purple', 'SABRINA': 'pink', 'GIOVANNI': 'green',
+             'LORELEI': 'purple', 'BRUNO': 'green', 'AGATHA': 'pink', 'LANCE': 'navy'}
 
 
 def obj(oid, name, otype, x, y, props, w=1, h=1):
@@ -766,18 +818,18 @@ VARIANT_EVENTS = {
         ('LavenderTown', 'lavender'), ('CeladonCity', 'celadon'), ('FuchsiaCity', 'fuchsia'),
         ('SaffronCity', 'saffron'), ('CinnabarIsland', 'cinnabar'))
 }
+MART_OFFSET = (0, 1)     # LAYOUT_MART in the PokeMart location
+VARIANT_EVENTS.update({
+    f'{town}_Mart': ('inside', 'PokeMart', MART_OFFSET, variant)
+    for town, variant in (
+        ('ViridianCity', ('viridian', 'viridian_oaks_parcel')),    # the same shop, before and after Oak's Parcel
+        ('PewterCity', 'pewter'), ('CeruleanCity', 'cerulean'), ('VermilionCity', 'vermilion'),
+        ('LavenderTown', 'lavender'), ('FuchsiaCity', 'fuchsia'), ('SaffronCity', 'saffron'),
+        ('CinnabarIsland', 'cinnabar'))
+})
 # Events FRLG doesn't have where this Kanto needs them, in the coordinates of
-# the map's json as place() gets it (padded maps: padded, i.e. FRLG + pad). Moltres lives on Mt. Ember (Sevii, not built), so it goes back
-# to its Red/Blue home, Victory Road 2F, against the north wall of the open
-# upper-left cave (FRLG (15, 2) + the (20, 12) pad).
-EXTRA_EVENTS = {
-    'VictoryRoad_2F': [
-        E.Event('static', 35, 14, {
-            'index': -1, 'gfx': 'MOLTRES', 'script': '', 'flag': 'FLAG_HIDE_MOLTRES',
-            'movement': 'FACE_DOWN', 'range': (0, 0), 'sight': '0', 'trainer_type': '',
-            'wild': ('SPECIES_MOLTRES', 50), 'text': 'Gyaoo!', 'dex': 146}),
-    ],
-}
+# the map's json as place() gets it (padded maps: padded, i.e. FRLG + pad).
+EXTRA_EVENTS = {}
 # The birds' "Gyaoo!" is a shared text the first-text scan doesn't reach.
 STATIC_CRY = {'ZAPDOS': 'Gyaoo!', 'ARTICUNO': 'Gyaoo!', 'MOLTRES': 'Gyaoo!'}
 # Story NPCs of these maps are hand-scripted already (Mom, Daisy, Oak, aides).
@@ -793,14 +845,27 @@ def flag_key(flag):
     return flag[len('FLAG_'):].lower()
 
 
+# FRLG hides them when GIOVANNI is beaten under the Game Corner: his own flag says so.
+STORY_FLAGS = {'FLAG_HIDE_CELADON_ROCKETS': 'trainer_defeated_RocketHideoutBF4Giovanni'}
+
+
 def only_if_false(key):
     return {'name': 'only_if', 'propertytype': 'only-if', 'type': 'class',
             'value': {'key': key, 'value': [{'type': 'string', 'value': 'false'}]}}
 
 
+def variants(variant):
+    return variant if isinstance(variant, tuple) else (variant,)
+
+
+def variant_name(variant):
+    """What the variant adds to the names of its objects."""
+    return variants(variant)[0].capitalize() if variant else ''
+
+
 def only_if_variant(variant):
     return {'name': 'only_if', 'propertytype': 'only-if', 'type': 'class',
-            'value': {'type': 'variant', 'value': [{'type': 'string', 'value': variant}]}}
+            'value': {'type': 'variant', 'value': [{'type': 'string', 'value': v} for v in variants(variant)]}}
 
 
 def variant_of(o):
@@ -823,6 +888,7 @@ class Events:
         self.d = d
         self.extra = extra
         self.scripts = E.Scripts(d.root)
+        self.story = set()      # scripts frlg_sevii_story.py places
         self.trainers = E.Trainers(d.root)
         self.rematches = R.rows(d.root)
         self.species = E.species_numbers(d.root)
@@ -841,7 +907,7 @@ class Events:
         objects of the location's other variants don't count."""
         inter = layer(master, 'interactions')['objects']
         names = {o['name'] for l in master['layers'] if l['type'] == 'objectgroup' for o in l['objects']}
-        here = [o for o in inter if variant is None or variant_of(o) is None or variant in variant_of(o)]
+        here = [o for o in inter if variant is None or variant_of(o) is None or variant_of(o) & set(variants(variant))]
         pool = [o for o in here if o.get('type') in CONTENT_TYPES and not is_gen(o)
                 and ox - 1 <= o['x'] / TS < ox + w + 1 and oy - 1 <= o['y'] / TS < oy + h + 1]
         used = set()
@@ -916,7 +982,7 @@ class Events:
         Pokémon on a free walkable one. Where the master differs by a tile,
         move it to a neighbour that fits. False when none does: the master
         has nothing there (the event is dropped and reported)."""
-        if o['type'] not in ('sign', 'npc', 'pkmn', 'trainer'):
+        if o['type'] not in ('sign', 'npc', 'pkmn', 'trainer') or fn in V.FRAMES:   # those are FRLG's own tiles, swimmers' water too
             return True
         solid = self._solid(master)
         x, y = int(o['x']) // TS, int(o['y']) // TS
@@ -977,13 +1043,18 @@ class Events:
             stem = base + ('HiddenCoins' if it == 'coins' else ('Hidden' if e.kind == 'hidden' else '') + camel(dd['item'][5:]))
             p = A.hidden_props(dd, it) if e.kind == 'hidden' else {'item': it}
             return obj(nxt(), uniq(stem), 'item', x, y, p)
+        if dd.get('script') in M.PLACED | Q.PLACED | frlg_tutors.PLACED | frlg_cerulean.PLACED | self.story:
+            return None
+        if e.kind == 'npc' and (fn, dd['gfx']) in I.SCENE_PEOPLE and dd.get('script') in ('0x0', None):
+            return None     # they come and go in a scene
         by_hand = {**C.SCRIPTS, **Z.SCRIPTS, **A.scripts(self.scripts.text), **H.scripts(self.scripts.text),
                    **R.scripts(self.scripts.text), **Y.scripts(self.scripts.text),
-                   **T.scripts(self.scripts.text), **G.scripts(self.scripts.text)}
+                   **T.scripts(self.scripts.text), **G.scripts(self.scripts.text),
+                   **Q.scripts(self.scripts.text), **S.scripts(self.scripts.text), **V.scripts(self.scripts.text)}
         if e.kind == 'npc' and dd.get('script') in by_hand:
             return obj(nxt(), uniq(base + camel(dd['gfx'])), 'npc', x, y,
                        {'overworld-texture': E.GFX_TEXTURE.get(dd['gfx'], E.DEFAULT_TEXTURE), 'script': by_hand[dd['script']],
-                        'script-repeatable': True,
+                        'script-repeatable': True, **S.rocket(flag),
                         **E.movement(dd['movement'], dd['range'])})
         why = self.scripts.scripted(dd.get('script') or '') if e.kind in ('npc', 'sign', 'pokemon') else None
         if why:
@@ -993,12 +1064,12 @@ class Events:
             if not dd.get('text'):
                 self.skipped['sign without text'].append(f'{fn} ({e.x},{e.y}) {dd.get("script")}')
                 return None
-            return obj(nxt(), uniq(base + 'Sign'), 'sign', x, y, {'text': dd['text'], **E.player_facing(dd['facing'])})
+            return obj(nxt(), uniq(base + 'Sign'), 'sign', x, y, {'text': dd['text'], **E.player_facing(dd.get('facing', ''))})
         mv = E.movement(dd['movement'], dd['range'])
         extra = []
         if flag.startswith('FLAG_HIDE_') and e.kind in ('npc', 'pokemon'):
             # Visible at a new game, hidden by a story event FRLG fires later.
-            extra.append(only_if_false(flag_key(flag)))
+            extra.append(only_if_false(STORY_FLAGS.get(flag) or flag_key(flag)))
         if e.kind == 'trainer':
             const, intro, defeat, post, op = dd['trainer']
             info = self.trainers.info.get(const, {})
@@ -1006,17 +1077,23 @@ class Events:
             if const.startswith('TRAINER_LEADER_'):
                 sight = 0  # gym leaders battle when spoken to; they don't spot the player
             p = {'trainer-name': E.display_name(info.get('name', '')),
-                 'overworld-texture': E.GFX_TEXTURE.get(dd['gfx'], E.DEFAULT_TEXTURE),
+                 **E.look(dd['gfx'], info.get('pic')),
                  'seen-radius': sight if dd['trainer_type'] not in ('TRAINER_TYPE_NONE', '0', '') else 0, **mv}
             for k, v in (('text-intro', intro), ('text-defeated', defeat), ('text-post-defeat', post)):
                 if v:
                     p[k] = v
+            p.update(N.trainer(dd['script'], self.scripts.text))
+            p.update(S.rocket(flag))
+            who = re.match(r'TRAINER_(?:LEADER|ELITE_FOUR)_([A-Z]+)', const)
+            if who:
+                p.update({'vs-banner-color': VS_BANNER.get(who[1], 'yellow'), 'vs-screen': True})
             name, team, i = info.get('name', 'trainer'), self.trainers.team(const), None
             if op == 'trainerbattle_double':
                 i = D.half(info, dd['script'])
                 name, team = D.halves(info)[i], team[i:i + 1]
                 p['trainer-name'] = name
                 p.update(D.props(info, i, base, D.pairs(self.scripts, self.trainers)[const, i]))
+            p.update(Q.trainers(self.scripts.text).get(base + camel(name.replace(' ', '_')), {}))
             o = obj(nxt(), uniq(base + camel(name.replace(' ', '_'))), 'trainer', x, y, p)
             o['properties'].insert(-1, {'name': 'trainer-pokemon', 'type': 'list', 'value': team})
             if self.trainers.items(const):
@@ -1087,7 +1164,8 @@ def select_maps(d):
                 skipped.append(name)
                 continue
             chosen.append(name)
-    return chosen, skipped
+    chosen += V.MAPS    # the Sevii Islands, whose groups are skipped above
+    return chosen, [n for n in skipped if n not in V.MAPS]
 
 
 def main():
@@ -1099,6 +1177,8 @@ def main():
     d = F.Decomp(args.decomp)
     rates = d.wild_rates()
     wild = d.wild_encounters()
+    # `masters` are packed: a generated map goes where there's room. The outdoor maps made here (frlg_sevii.py) have
+    # their place, so the outdoor master joins the two only once they're packed.
     masters = {'inside': json.loads(INSIDE_MASTER.read_text()),
                'dungeons': json.loads(DUNGEON_MASTER.read_text())}
     outdoor_master = json.loads(OUTDOOR_MASTER.read_text())
@@ -1107,12 +1187,12 @@ def main():
 
     names, skipped = select_maps(d)
     print(f'{len(names)} FRLG maps to generate; skipped {len(skipped)}: {", ".join(skipped)}')
-    fmaps = {n: d.load_map(n) for n in names}
-    which = {n: HOSTED[n][0] if n in HOSTED else
+    fmaps = {n: I.after(n, d.load_map(n)) for n in names}
+    which = {n: HOSTED[n][0] if n in HOSTED else 'outdoor' if n in V.FRAMES else
              'dungeons' if fm.layout['primary_tileset'] == 'gTileset_General' else 'inside'
              for n, fm in fmaps.items()}
     # A hosted map's surroundings are its location's hand-made scenery, not FRLG's border.
-    fmaps = {n: fm if n in HOSTED or d.border_is_black(fm) else d.padded(fm, *PAD[which[n]])
+    fmaps = {n: V.framed(d, fm, n) if n in V.FRAMES else fm if n in HOSTED or d.border_is_black(fm) else d.padded(fm, *PAD[which[n]])
              for n, fm in fmaps.items()}
     padded = sorted(n for n, fm in fmaps.items() if fm.pad != (0, 0))
     print(f'padded {len(padded)} maps with a non-black border: {", ".join(padded)}')
@@ -1133,6 +1213,7 @@ def main():
         if clash:
             sys.exit(f'generated names clash with hand-made locations in {key}: {clash}')
     strip_generated(outdoor_master)
+    resize_master(outdoor_master, max(outdoor_master['width'], V.WIDTH), outdoor_master['height'])
 
     # Each hosted map's location, and where its FRLG (0, 0) lands in the master. Warps into the
     # map name its scene and warpLocations after the FRLG map, so the location must too.
@@ -1160,7 +1241,9 @@ def main():
     cats = {k: Catalogue(m, extra) for k, m in masters.items()}
     ids = {k: next_id_fn(m) for k, m in masters.items()}
     out_id = next_id_fn(outdoor_master)
-    texts = E.Scripts(d.root).text
+    scripts = E.Scripts(d.root)
+    texts = scripts.text
+    story = frlg_script.Ctx(scripts, masters['inside'], d.root)     # the Sevii Islands' story scripts
 
     # A location made by an earlier run stays where it is, if its size is unchanged: hand-made
     # objects (trainers, NPCs, signs) are placed inside generated locations and don't move
@@ -1198,6 +1281,10 @@ def main():
                 print(f'  {name} moved: hand-made objects left at its old place, move them by hand: '
                       f'{", ".join(left)}')
 
+    masters['outdoor'], ids['outdoor'] = outdoor_master, out_id
+    cats['outdoor'] = Catalogue(outdoor_master, extra)
+    places.update({n: V.place(n) for n in V.FRAMES})
+
     falls_down, fall_lands = P.falls(d, names)
     unresolved = []
     kept = set()
@@ -1209,6 +1296,9 @@ def main():
         print(f'{loc}: {fm.w}x{fm.h} at ({ox},{oy}) [{key}]')
 
         tiles = convert_tiles(fm, cat)
+        if n in V.FRAMES:
+            for i in V.blocked_water(fm, tiles['water']):   # surfing goes over the water tile's own ge_collide
+                tiles['subground'][i] = cat.get(EMPTY_KEY, {'ge_collide': True}, lambda p: p == {'ge_collide': True})
         if n in HOSTED:
             # Nothing hand-made marks this rectangle as generated, so clear it here
             # (strip_generated does it for a generated location).
@@ -1226,6 +1316,8 @@ def main():
         warps = fm.json.get('warp_events', [])
         warp_tiles = {(w['x'], w['y']) for w in warps}
         for i, w in enumerate(warps):
+            if w['dest_map'] in V.NOT_BUILT:
+                continue
             if (n, i) in fall_lands:  # only where a fall ends: no way back up
                 inter.append(obj(nxt(), f'{loc}W{i}', 'warpLocation', ox + w['x'], oy + w['y'],
                                  {**({'surf': True} if fall_lands[(n, i)] else {}), 'warp-dir': 'down'}))
@@ -1234,7 +1326,8 @@ def main():
             inter.append(obj(nxt(), f'{loc}W{i}', 'warpLocation', ox + ax, oy + ay, {'warp-dir': face}))
             dest, did = w['dest_map'], str(w['dest_warp_id'])
             if dest in by_const:
-                p = {'warp': 'Kanto' + loc_name(by_const[dest]), 'warp-location': f'{loc_name(by_const[dest])}W{did}'}
+                to = by_const[dest]
+                p = {'warp': 'KantoWorld' if to in V.FRAMES else 'Kanto' + loc_name(to), 'warp-location': f'{loc_name(by_const[dest])}W{did}'}
             elif dest in EXISTING_DEST and did in EXISTING_DEST[dest][1]:
                 scene, wl = EXISTING_DEST[dest]
                 p = {'warp': scene, 'warp-location': wl[did]}
@@ -1284,14 +1377,21 @@ def main():
                 unresolved.append(f'{loc} W{i} → {dest} #{did} (no target, wire by hand)')
             if (n, i) in falls_down:
                 p['fall'] = True
+            if W.mat_edge(fm, w):
+                continue  # FRLG's mats only work in the middle
             p.update(W.props(d, fm, i))
             o = obj(nxt(), f'{loc}Warp{i}', 'warp', ox + w['x'], oy + w['y'], p)
-            if G.warp_only_if(n, i):
-                o['properties'].append({'name': 'only_if', 'propertytype': 'only-if', 'type': 'class', 'value': G.warp_only_if(n, i)})
+            shut = G.warp_only_if(n, i) or I.warp_only_if(n, i)
+            if shut:
+                o['properties'].append({'name': 'only_if', 'propertytype': 'only-if', 'type': 'class', 'value': shut})
             inter.append(o)
 
         for name, otype, x, y, w, h, p in P.objects(d, n, fm) + Z.objects(n, fm) + Y.objects(n, fm, texts) \
-                + G.objects(n, fm, texts) + X.objects(n, fm, texts):
+                + G.objects(n, fm, texts) + X.objects(n, fm, texts) + M.objects(n, fm) \
+                + Q.objects(n, fm, texts) + (S.objects(n, fm, scripts) if n not in S.OUTDOOR_MAPS else []) \
+                + (frlg_tutors.objects(n, fm, texts) if n not in frlg_tutors.OUTDOOR_MAPS else []) \
+                + V.objects(n, fm, texts, masters['inside']) + I.objects(n, fm, story) \
+                + frlg_league.objects(n, fm, masters['inside'], d.root, story):
             only_if = p.pop('only_if', None)
             o = obj(nxt(), name, otype, ox + x, oy + y, p, w, h)
             if only_if:
@@ -1302,7 +1402,7 @@ def main():
                 for j, gid in enumerate(P.barrier_gids(cat, fm.pair)):
                     layer(m, 'ground')['data'][(oy + fm.pad[1] + y + j) * m['width'] + ox + fm.pad[0] + x] = gid
 
-        for x, y, gid in G.cover(n, cat, fm):
+        for x, y, gid in G.cover(n, cat, fm) + I.cover(n, cat, fm):
             layer(m, 'ground')['data'][(oy + y) * m['width'] + ox + x] = gid
 
         seen = collections.Counter()
@@ -1332,11 +1432,18 @@ def main():
         }
         if n in X.HAUNTED:
             settings['ghosts'] = True
+        if n in X.FOGGY:
+            settings['weather_type'] = 'fog'
         entry = wild.get(fm.const)
         if entry:
             has_grass = any(fm.behavior(x, y) == F.MB_TALL_GRASS for y in range(fm.h) for x in range(fm.w))
             land_slot = 'grass' if has_grass else 'cave'
             settings['encounter-table'] = encounter_table(entry, rates, land_slot)
+            for field, key in (('land_mons', 'encounter-rate'), ('water_mons', 'surf-encounter-rate')):
+                if field in entry:
+                    settings[key] = entry[field]['encounter_rate']
+            if 'TANOBY_RUINS_' in fm.const:
+                settings['encounter-flag'] = 'tanoby_unlocked'  # Unown only once the Tanoby Key is solved
             if 'land_mons' in entry and not has_grass:
                 settings['isCave'] = True
             if 'land_mons' in entry and has_grass:
@@ -1351,7 +1458,7 @@ def main():
             if ms is None:
                 ms = {'name': 'map-settings', 'propertytype': 'map-settings', 'type': 'class', 'value': {}}
                 lo['properties'].insert(0, ms)
-            for k in ('encounter-table', 'isCave'):
+            for k in ('encounter-table', 'encounter-rate', 'surf-encounter-rate', 'encounter-flag', 'isCave'):
                 ms['value'].pop(k, None)
             ms['value'].update(settings)
             continue
@@ -1365,14 +1472,33 @@ def main():
         for name, otype, x, y, w, h, p in Y.slopes(n, d.load_map(n)):
             layer(outdoor_master, 'interactions')['objects'].append(
                 obj(out_id(), name, otype, off[0] + x, off[1] + y, p, w, h))
+    for n, placed in ((N.MAP, N.objects(N.MAP, d.load_map(N.MAP))), *((n, S.objects(n, d.load_map(n), scripts)) for n in S.OUTDOOR_MAPS),
+                      *((n, frlg_tutors.objects(n, d.load_map(n), scripts.text)) for n in frlg_tutors.OUTDOOR_MAPS),
+                      (frlg_cerulean.MAP, frlg_cerulean.objects(scripts.text)), (S.PORT, V.dock()), (U.MAP, U.objects(scripts.text)), ('CinnabarIsland', I.cinnabar(story)), ('PalletTown', I.pallet(story))):
+        off = outdoor.offset(n)
+        for name, otype, x, y, w, h, p in placed:
+            only_if = p.pop('only_if', None)
+            o = obj(out_id(), name, otype, off[0] + x, off[1] + y, p, w, h)
+            if only_if:
+                o['properties'].append({'name': 'only_if', 'propertytype': 'only-if', 'type': 'class', 'value': only_if})
+            layer(outdoor_master, 'interactions')['objects'].append(o)
+
+    lab = next(o for o in layer(masters['inside'], 'maps')['objects'] if o['name'] == 'ProfLab')
+    for name, otype, x, y, w, h, p in I.lab(story):
+        only_if = p.pop('only_if', None)
+        o = obj(ids['inside'](), name, otype, int(lab['x']) // TS + x, int(lab['y']) // TS + y, p, w, h)
+        if only_if:
+            o['properties'].append({'name': 'only_if', 'propertytype': 'only-if', 'type': 'class', 'value': only_if})
+        layer(masters['inside'], 'interactions')['objects'].append(o)
 
     ev = Events(d, extra)
+    ev.story = I.placed(fmaps, story)
     for n in names:
         fm = fmaps[n]
         ox, oy = places[n]
         ev.place(n, masters[which[n]], ids[which[n]], ox, oy, fm.json, fm.w, fm.h, loc_name(n), True)
     for n in sorted(outdoor.locs):
-        if n in outdoor_names and (pathlib.Path(d.root) / 'data' / 'maps' / n / 'map.json').exists():
+        if n in outdoor_names and n not in V.FRAMES and (pathlib.Path(d.root) / 'data' / 'maps' / n / 'map.json').exists():
             off = outdoor.offset(n)
             if off:
                 fm = d.load_map(n)
@@ -1392,7 +1518,7 @@ def main():
             continue
         fm = d.load_map(n)
         ev.place(n, masters[key], ids[key], int(lo['x']) // TS + dx, int(lo['y']) // TS + dy,
-                 fm.json, fm.w, fm.h, lname + variant.capitalize(), False, variant)
+                 fm.json, fm.w, fm.h, lname + variant_name(variant), False, variant)
     ev.report()
 
     print('\nTiles:', {k: dict(c.stats) for k, c in cats.items()}, f'— {extra.added} new {EXTRA_NAME} tiles '
@@ -1412,9 +1538,9 @@ def main():
     extra.save()
     # The FRLG water matches a still frame of the animated water tile; the map build swaps
     # those for the animated tile in the master, so do it here too and a rerun changes nothing.
-    for path, data in ((INSIDE_MASTER, masters['inside']), (DUNGEON_MASTER, masters['dungeons'])):
+    for path, data in ((INSIDE_MASTER, masters['inside']), (DUNGEON_MASTER, masters['dungeons']), (OUTDOOR_MASTER, outdoor_master)):
         lib.animate_water_layer(data, path)
-    for data in (masters['inside'], masters['dungeons'], outdoor_master):
+    for data in masters.values():
         tiled_layout(data)
     for path, data in ((INSIDE_MASTER, masters['inside']), (DUNGEON_MASTER, masters['dungeons']),
                        (OUTDOOR_MASTER, outdoor_master)):

@@ -1,0 +1,10 @@
+[
+  {
+    "propertytype": "cmd-open_shop",
+    "type": "class",
+    "value": {
+      "cmd": "open_shop",
+      "items": "hp_up,protein,iron,calcium,zinc,carbos"
+    }
+  }
+]

@@ -1,0 +1,10 @@
+[
+  {
+    "propertytype": "cmd-braille",
+    "type": "class",
+    "value": {
+      "cmd": "braille",
+      "text": "TUV"
+    }
+  }
+]

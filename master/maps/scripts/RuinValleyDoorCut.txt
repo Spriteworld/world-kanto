@@ -1,0 +1,35 @@
+[
+  {
+    "propertytype": "cmd-play_sound",
+    "type": "class",
+    "value": {
+      "cmd": "play_sound",
+      "key": "cut"
+    }
+  },
+  {
+    "propertytype": "cmd-set_flag",
+    "type": "class",
+    "value": {
+      "cmd": "set_flag",
+      "key": "dotted_hole_open",
+      "value": true
+    }
+  },
+  {
+    "propertytype": "cmd-wait",
+    "type": "class",
+    "value": {
+      "cmd": "wait",
+      "duration": 300
+    }
+  },
+  {
+    "propertytype": "cmd-text",
+    "type": "class",
+    "value": {
+      "cmd": "text",
+      "text": "The door is open."
+    }
+  }
+]

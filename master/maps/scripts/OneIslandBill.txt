@@ -1,0 +1,31 @@
+[
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "else": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "Hmm…\n\nHow about we try this like this…"
+          }
+        }
+      ],
+      "key": "sevii_meteorite_given",
+      "then": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "Oh, hey, {player}!\n\nDid you see?\nWe got the PC working!\n\nI've got a few things to show\nCELIO here.\n\nCan you go out on a stroll or\nsomething for a while more?"
+          }
+        }
+      ],
+      "value": "true"
+    }
+  }
+]

@@ -7,6 +7,7 @@ export default class extends GameMap {
       mapName: 'KantoMtMoonF1',
       map: KantoMtMoonF1Map,
       inside: true,
+      stretchEdges: true, // its scenery is made by hand, with no border that repeats
       active: false,
       visible: false,
     });

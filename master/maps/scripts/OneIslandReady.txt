@@ -1,0 +1,52 @@
+[
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "else": [
+        {
+          "propertytype": "cmd-warp_npc",
+          "type": "class",
+          "value": {
+            "character": "OneIslandBill",
+            "cmd": "warp_npc",
+            "x": 14,
+            "y": 7
+          }
+        },
+        {
+          "propertytype": "cmd-warp_npc",
+          "type": "class",
+          "value": {
+            "character": "OneIslandCelio",
+            "cmd": "warp_npc",
+            "x": 14,
+            "y": 8
+          }
+        },
+        {
+          "propertytype": "cmd-look-npc",
+          "type": "class",
+          "value": {
+            "cmd": "look-npc",
+            "direction": "left",
+            "target": "OneIslandBill"
+          }
+        },
+        {
+          "propertytype": "cmd-look-npc",
+          "type": "class",
+          "value": {
+            "cmd": "look-npc",
+            "direction": "left",
+            "target": "OneIslandCelio"
+          }
+        }
+      ],
+      "key": "sevii_detour_finished",
+      "then": [],
+      "value": "true"
+    }
+  }
+]

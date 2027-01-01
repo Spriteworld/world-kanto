@@ -1,0 +1,169 @@
+[
+  {
+    "propertytype": "cmd-face_char",
+    "type": "class",
+    "value": {
+      "character1": "NavelRockLugia",
+      "character2": "player",
+      "cmd": "face_char"
+    }
+  },
+  {
+    "propertytype": "cmd-play_sound",
+    "type": "class",
+    "value": {
+      "cmd": "play_sound",
+      "key": "thunder2"
+    }
+  },
+  {
+    "propertytype": "cmd-wait",
+    "type": "class",
+    "value": {
+      "cmd": "wait",
+      "duration": 500
+    }
+  },
+  {
+    "propertytype": "cmd-play_sound",
+    "type": "class",
+    "value": {
+      "cmd": "play_sound",
+      "key": "thunder2"
+    }
+  },
+  {
+    "propertytype": "cmd-wait",
+    "type": "class",
+    "value": {
+      "cmd": "wait",
+      "duration": 1000
+    }
+  },
+  {
+    "propertytype": "cmd-cry",
+    "type": "class",
+    "value": {
+      "cmd": "cry",
+      "species": "249"
+    }
+  },
+  {
+    "propertytype": "cmd-wait",
+    "type": "class",
+    "value": {
+      "cmd": "wait",
+      "duration": 1200
+    }
+  },
+  {
+    "propertytype": "cmd-set_flag",
+    "type": "class",
+    "value": {
+      "cmd": "set_flag",
+      "key": "lugia_done",
+      "value": true
+    }
+  },
+  {
+    "propertytype": "cmd-start_battle",
+    "type": "class",
+    "value": {
+      "can_lose": false,
+      "cmd": "start_battle",
+      "team": [
+        {
+          "propertytype": "trainer-pokemon",
+          "type": "class",
+          "value": {
+            "level": 70,
+            "species": 249
+          }
+        }
+      ],
+      "type": "wild"
+    }
+  },
+  {
+    "propertytype": "cmd-remove_npc",
+    "type": "class",
+    "value": {
+      "cmd": "remove_npc",
+      "name": "NavelRockLugia"
+    }
+  },
+  {
+    "propertytype": "cmd-if_var",
+    "type": "class",
+    "value": {
+      "cmd": "if_var",
+      "key": "battle_result",
+      "then": [
+        {
+          "propertytype": "cmd-set_flag",
+          "type": "class",
+          "value": {
+            "cmd": "set_flag",
+            "key": "lugia_done",
+            "value": false
+          }
+        },
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "The LUGIA flew away!"
+          }
+        },
+        {
+          "propertytype": "cmd-set_flag",
+          "type": "class",
+          "value": {
+            "cmd": "set_flag",
+            "key": "lugia_flew",
+            "value": true
+          }
+        }
+      ],
+      "value": "won"
+    }
+  },
+  {
+    "propertytype": "cmd-if_var",
+    "type": "class",
+    "value": {
+      "cmd": "if_var",
+      "key": "battle_result",
+      "then": [
+        {
+          "propertytype": "cmd-set_flag",
+          "type": "class",
+          "value": {
+            "cmd": "set_flag",
+            "key": "lugia_done",
+            "value": false
+          }
+        },
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "The LUGIA flew away!"
+          }
+        },
+        {
+          "propertytype": "cmd-set_flag",
+          "type": "class",
+          "value": {
+            "cmd": "set_flag",
+            "key": "lugia_flew",
+            "value": true
+          }
+        }
+      ],
+      "value": "run"
+    }
+  }
+]

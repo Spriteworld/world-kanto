@@ -3461,7 +3461,21 @@
             {
               "name": "overworld-texture",
               "type": "string",
-              "value": "gentleman"
+              "value": "rocket_grunt_m"
+            },
+            {
+              "name": "post-defeat-script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-text",
+                  "type": "class",
+                  "value": {
+                    "cmd": "text",
+                    "text": "Oh, no!\nI dropped the LIFT KEY!"
+                  }
+                }
+              ]
             },
             {
               "name": "seen-radius",
@@ -3537,7 +3551,7 @@
             {
               "name": "overworld-texture",
               "type": "string",
-              "value": "gentleman"
+              "value": "rocket_grunt_m"
             },
             {
               "name": "seen-radius",
@@ -3621,7 +3635,7 @@
             {
               "name": "overworld-texture",
               "type": "string",
-              "value": "gentleman"
+              "value": "rocket_grunt_m"
             },
             {
               "name": "seen-radius",
@@ -3949,6 +3963,11 @@
               "value": true
             },
             {
+              "name": "invisible",
+              "type": "bool",
+              "value": true
+            },
+            {
               "name": "item",
               "type": "string",
               "value": "nest_ball"
@@ -3974,6 +3993,11 @@
             },
             {
               "name": "hidden",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "invisible",
               "type": "bool",
               "value": true
             },

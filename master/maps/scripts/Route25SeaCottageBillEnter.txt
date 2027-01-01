@@ -1,0 +1,32 @@
+[
+  {
+    "propertytype": "cmd-set_var",
+    "type": "class",
+    "value": {
+      "cmd": "set_var",
+      "key": "bill_in_teleporter",
+      "value": "false"
+    }
+  },
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "else": [],
+      "key": "got_ss_ticket",
+      "then": [
+        {
+          "propertytype": "cmd-set_var",
+          "type": "class",
+          "value": {
+            "cmd": "set_var",
+            "key": "back_after_ticket",
+            "value": "true"
+          }
+        }
+      ],
+      "value": "true"
+    }
+  }
+]

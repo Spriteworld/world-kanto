@@ -1,0 +1,10 @@
+[
+  {
+    "propertytype": "cmd-open_shop",
+    "type": "class",
+    "value": {
+      "cmd": "open_shop",
+      "items": "poke_doll,fire_stone,thunder_stone,water_stone,leaf_stone,link_cable"
+    }
+  }
+]

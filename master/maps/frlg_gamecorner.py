@@ -88,6 +88,11 @@ def scripts(texts):
     }
 
 
+# Our own line, not FRLG's: the trainer card has no prints, so the machine at the wall doesn't work.
+PRINTER = ("It's a POKéMON PRINTER!\nIt must be ancient technology.\n\n"
+           "It doesn't look like it works\nanymore.")
+
+
 def objects(n, fm, texts):
     """[(name, type, x, y, w, h, props)] of the machines, the poster and what it hides, as frlg_puzzles.objects."""
     if n != CORNER:
@@ -107,6 +112,8 @@ def objects(n, fm, texts):
         _c('if_flag', key=HIDEOUT_FLAG, value='true', then=[], **{'else': [
             _c('play_sound', key='movement_blocked'), _c('set_flag', key=HIDEOUT_FLAG, value=True)]})]}))
     out.append((f'{loc}HiddenStairs', 'rockBarrier', px + 15, py + 2, 3, 2, {'flag': HIDEOUT_FLAG}))
+    printer = next(b for b in fm.json['bg_events'] if b.get('script', '').endswith('_PhotoPrinter'))
+    out.append((f'{loc}Printer', 'sign', px + printer['x'], py + printer['y'], 1, 1, {'text': PRINTER}))
     return out
 
 

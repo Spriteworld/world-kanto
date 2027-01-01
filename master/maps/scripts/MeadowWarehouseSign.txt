@@ -1,0 +1,69 @@
+[
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "else": [
+        {
+          "propertytype": "cmd-if_flag",
+          "type": "class",
+          "value": {
+            "cmd": "if_flag",
+            "else": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "{player} entered a password.\n\n“GOLDEEN need log.”\n\n… …  … …  … …\n\nAnother password is needed to\nopen the door…"
+                }
+              }
+            ],
+            "key": "sapphire_stolen",
+            "then": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "{player} entered two passwords.\n\n“GOLDEEN need log.”\n“Yes, nah, CHANSEY.”\n\n… …  … …  … …\n\nThe WAREHOUSE's door opened!"
+                }
+              },
+              {
+                "propertytype": "cmd-play_sound",
+                "type": "class",
+                "value": {
+                  "cmd": "play_sound",
+                  "key": "door_slide"
+                }
+              },
+              {
+                "propertytype": "cmd-set_flag",
+                "type": "class",
+                "value": {
+                  "cmd": "set_flag",
+                  "key": "rocket_warehouse_open",
+                  "value": true
+                }
+              }
+            ],
+            "value": "true"
+          }
+        }
+      ],
+      "key": "rocket_warehouse_open",
+      "then": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "The WAREHOUSE's door is already\nopen."
+          }
+        }
+      ],
+      "value": "true"
+    }
+  }
+]

@@ -2530,7 +2530,7 @@
             {
               "name": "overworld-texture",
               "type": "string",
-              "value": "psychic_f"
+              "value": "channeler"
             },
             {
               "name": "seen-radius",
@@ -2606,7 +2606,7 @@
             {
               "name": "overworld-texture",
               "type": "string",
-              "value": "psychic_f"
+              "value": "channeler"
             },
             {
               "name": "seen-radius",
@@ -2674,7 +2674,7 @@
             {
               "name": "overworld-texture",
               "type": "string",
-              "value": "psychic_f"
+              "value": "channeler"
             },
             {
               "name": "seen-radius",
@@ -3023,7 +3023,8 @@
           }
         ],
         "ghosts": true,
-        "isCave": true
+        "isCave": true,
+        "weather_type": "fog"
       }
     }
   ]

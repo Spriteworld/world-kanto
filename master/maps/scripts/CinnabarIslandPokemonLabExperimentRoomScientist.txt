@@ -1,0 +1,691 @@
+[
+  {
+    "propertytype": "cmd-set_var",
+    "type": "class",
+    "value": {
+      "cmd": "set_var",
+      "key": "reviving",
+      "value": "false"
+    }
+  },
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "else": [],
+      "key": "fossil_ready",
+      "then": [
+        {
+          "propertytype": "cmd-set_var",
+          "type": "class",
+          "value": {
+            "cmd": "set_var",
+            "key": "reviving",
+            "value": "true"
+          }
+        },
+        {
+          "propertytype": "cmd-if_flag",
+          "type": "class",
+          "value": {
+            "cmd": "if_flag",
+            "else": [],
+            "key": "helix_fossil_in_lab",
+            "then": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "You late.\nWhere were you?\n\nYour fossil is back to life!\nIt was OMANYTE like I think!"
+                }
+              },
+              {
+                "propertytype": "cmd-if_flag",
+                "type": "class",
+                "value": {
+                  "cmd": "if_flag",
+                  "else": [
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "There's no more room for any more\nPOK{e}MON, it looks like."
+                      }
+                    }
+                  ],
+                  "key": "pokemon_room",
+                  "then": [
+                    {
+                      "propertytype": "cmd-set_flag",
+                      "type": "class",
+                      "value": {
+                        "cmd": "set_flag",
+                        "key": "helix_fossil_in_lab",
+                        "value": false
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-set_flag",
+                      "type": "class",
+                      "value": {
+                        "cmd": "set_flag",
+                        "key": "fossil_in_lab",
+                        "value": false
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-set_flag",
+                      "type": "class",
+                      "value": {
+                        "cmd": "set_flag",
+                        "key": "fossil_ready",
+                        "value": false
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "{player} received the OMANYTE\nfrom the doctor."
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-give_pokemon",
+                      "type": "class",
+                      "value": {
+                        "cmd": "give_pokemon",
+                        "from": "DOCTOR",
+                        "level": 5,
+                        "species": "omanyte"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-set_flag",
+                      "type": "class",
+                      "value": {
+                        "cmd": "set_flag",
+                        "key": "revived_mt_moon_fossil",
+                        "value": true
+                      }
+                    }
+                  ],
+                  "value": "true"
+                }
+              }
+            ],
+            "value": "true"
+          }
+        },
+        {
+          "propertytype": "cmd-if_flag",
+          "type": "class",
+          "value": {
+            "cmd": "if_flag",
+            "else": [],
+            "key": "dome_fossil_in_lab",
+            "then": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "You late.\nWhere were you?\n\nYour fossil is back to life!\nIt was KABUTO like I think!"
+                }
+              },
+              {
+                "propertytype": "cmd-if_flag",
+                "type": "class",
+                "value": {
+                  "cmd": "if_flag",
+                  "else": [
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "There's no more room for any more\nPOK{e}MON, it looks like."
+                      }
+                    }
+                  ],
+                  "key": "pokemon_room",
+                  "then": [
+                    {
+                      "propertytype": "cmd-set_flag",
+                      "type": "class",
+                      "value": {
+                        "cmd": "set_flag",
+                        "key": "dome_fossil_in_lab",
+                        "value": false
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-set_flag",
+                      "type": "class",
+                      "value": {
+                        "cmd": "set_flag",
+                        "key": "fossil_in_lab",
+                        "value": false
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-set_flag",
+                      "type": "class",
+                      "value": {
+                        "cmd": "set_flag",
+                        "key": "fossil_ready",
+                        "value": false
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "{player} received the KABUTO\nfrom the doctor."
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-give_pokemon",
+                      "type": "class",
+                      "value": {
+                        "cmd": "give_pokemon",
+                        "from": "DOCTOR",
+                        "level": 5,
+                        "species": "kabuto"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-set_flag",
+                      "type": "class",
+                      "value": {
+                        "cmd": "set_flag",
+                        "key": "revived_mt_moon_fossil",
+                        "value": true
+                      }
+                    }
+                  ],
+                  "value": "true"
+                }
+              }
+            ],
+            "value": "true"
+          }
+        },
+        {
+          "propertytype": "cmd-if_flag",
+          "type": "class",
+          "value": {
+            "cmd": "if_flag",
+            "else": [],
+            "key": "old_amber_in_lab",
+            "then": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "You late.\nWhere were you?\n\nYour fossil is back to life!\nIt was AERODACTYL like I think!"
+                }
+              },
+              {
+                "propertytype": "cmd-if_flag",
+                "type": "class",
+                "value": {
+                  "cmd": "if_flag",
+                  "else": [
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "There's no more room for any more\nPOK{e}MON, it looks like."
+                      }
+                    }
+                  ],
+                  "key": "pokemon_room",
+                  "then": [
+                    {
+                      "propertytype": "cmd-set_flag",
+                      "type": "class",
+                      "value": {
+                        "cmd": "set_flag",
+                        "key": "old_amber_in_lab",
+                        "value": false
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-set_flag",
+                      "type": "class",
+                      "value": {
+                        "cmd": "set_flag",
+                        "key": "fossil_in_lab",
+                        "value": false
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-set_flag",
+                      "type": "class",
+                      "value": {
+                        "cmd": "set_flag",
+                        "key": "fossil_ready",
+                        "value": false
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "{player} received the AERODACTYL\nfrom the doctor."
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-give_pokemon",
+                      "type": "class",
+                      "value": {
+                        "cmd": "give_pokemon",
+                        "from": "DOCTOR",
+                        "level": 5,
+                        "species": "aerodactyl"
+                      }
+                    }
+                  ],
+                  "value": "true"
+                }
+              }
+            ],
+            "value": "true"
+          }
+        }
+      ],
+      "value": "true"
+    }
+  },
+  {
+    "propertytype": "cmd-if_var",
+    "type": "class",
+    "value": {
+      "cmd": "if_var",
+      "else": [],
+      "key": "reviving",
+      "then": [
+        {
+          "propertytype": "cmd-if_flag",
+          "type": "class",
+          "value": {
+            "cmd": "if_flag",
+            "else": [
+              {
+                "propertytype": "cmd-set_var",
+                "type": "class",
+                "value": {
+                  "cmd": "set_var",
+                  "key": "holds_any",
+                  "value": "false"
+                }
+              },
+              {
+                "propertytype": "cmd-if_has_item",
+                "type": "class",
+                "value": {
+                  "cmd": "if_has_item",
+                  "else": [],
+                  "item": "helix_fossil",
+                  "then": [
+                    {
+                      "propertytype": "cmd-set_var",
+                      "type": "class",
+                      "value": {
+                        "cmd": "set_var",
+                        "key": "holds_any",
+                        "value": "true"
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "propertytype": "cmd-if_has_item",
+                "type": "class",
+                "value": {
+                  "cmd": "if_has_item",
+                  "else": [],
+                  "item": "dome_fossil",
+                  "then": [
+                    {
+                      "propertytype": "cmd-set_var",
+                      "type": "class",
+                      "value": {
+                        "cmd": "set_var",
+                        "key": "holds_any",
+                        "value": "true"
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "propertytype": "cmd-if_has_item",
+                "type": "class",
+                "value": {
+                  "cmd": "if_has_item",
+                  "else": [],
+                  "item": "old_amber",
+                  "then": [
+                    {
+                      "propertytype": "cmd-set_var",
+                      "type": "class",
+                      "value": {
+                        "cmd": "set_var",
+                        "key": "holds_any",
+                        "value": "true"
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "propertytype": "cmd-if_var",
+                "type": "class",
+                "value": {
+                  "cmd": "if_var",
+                  "else": [
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "Hiya!\n\nI am important doctor.\nYes, very much so, indeed.\n\nHere, I study rare POK{e}MON fossils.\nAll the time, I study.\n\nYou!\nHave you a fossil for me?"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "No!\nIs too bad!"
+                      }
+                    }
+                  ],
+                  "key": "holds_any",
+                  "then": [
+                    {
+                      "propertytype": "cmd-choose_item",
+                      "type": "class",
+                      "value": {
+                        "cmd": "choose_item",
+                        "items": "helix_fossil,dome_fossil,old_amber",
+                        "key": "fossil",
+                        "text": "Hiya!\n\nI am important doctor.\nYes, very much so, indeed.\n\nHere, I study rare POK{e}MON fossils.\nAll the time, I study.\n\nYou!\nHave you a fossil for me?"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-if_var",
+                      "type": "class",
+                      "value": {
+                        "cmd": "if_var",
+                        "else": [],
+                        "key": "fossil",
+                        "then": [
+                          {
+                            "propertytype": "cmd-yes_no",
+                            "type": "class",
+                            "value": {
+                              "cmd": "yes_no",
+                              "no": [
+                                {
+                                  "propertytype": "cmd-text",
+                                  "type": "class",
+                                  "value": {
+                                    "cmd": "text",
+                                    "text": "Aiyah!\nYou come again!"
+                                  }
+                                }
+                              ],
+                              "text": "Oh!\nThat is HELIX FOSSIL, it is!\n\nIt is fossil of OMANYTE,\na POK{e}MON that is already extinct!\n\nMy Resurrection Machine will make\nthat POK{e}MON live again!",
+                              "yes": [
+                                {
+                                  "propertytype": "cmd-text",
+                                  "type": "class",
+                                  "value": {
+                                    "cmd": "text",
+                                    "text": "So!\nYou hurry and give me that!\n\n{player} handed over the\nHELIX FOSSIL to the weird doctor."
+                                  }
+                                },
+                                {
+                                  "propertytype": "cmd-remove_item",
+                                  "type": "class",
+                                  "value": {
+                                    "cmd": "remove_item",
+                                    "item": "helix_fossil"
+                                  }
+                                },
+                                {
+                                  "propertytype": "cmd-set_flag",
+                                  "type": "class",
+                                  "value": {
+                                    "cmd": "set_flag",
+                                    "key": "helix_fossil_in_lab",
+                                    "value": true
+                                  }
+                                },
+                                {
+                                  "propertytype": "cmd-set_flag",
+                                  "type": "class",
+                                  "value": {
+                                    "cmd": "set_flag",
+                                    "key": "fossil_in_lab",
+                                    "value": true
+                                  }
+                                },
+                                {
+                                  "propertytype": "cmd-text",
+                                  "type": "class",
+                                  "value": {
+                                    "cmd": "text",
+                                    "text": "I take a little time!\nYou go for walk a little while!"
+                                  }
+                                }
+                              ]
+                            }
+                          }
+                        ],
+                        "value": "helix_fossil"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-if_var",
+                      "type": "class",
+                      "value": {
+                        "cmd": "if_var",
+                        "else": [],
+                        "key": "fossil",
+                        "then": [
+                          {
+                            "propertytype": "cmd-yes_no",
+                            "type": "class",
+                            "value": {
+                              "cmd": "yes_no",
+                              "no": [
+                                {
+                                  "propertytype": "cmd-text",
+                                  "type": "class",
+                                  "value": {
+                                    "cmd": "text",
+                                    "text": "Aiyah!\nYou come again!"
+                                  }
+                                }
+                              ],
+                              "text": "Oh!\nThat is DOME FOSSIL, it is!\n\nIt is fossil of KABUTO,\na POK{e}MON that is already extinct!\n\nMy Resurrection Machine will make\nthat POK{e}MON live again!",
+                              "yes": [
+                                {
+                                  "propertytype": "cmd-text",
+                                  "type": "class",
+                                  "value": {
+                                    "cmd": "text",
+                                    "text": "So!\nYou hurry and give me that!\n\n{player} handed over the\nDOME FOSSIL to the weird doctor."
+                                  }
+                                },
+                                {
+                                  "propertytype": "cmd-remove_item",
+                                  "type": "class",
+                                  "value": {
+                                    "cmd": "remove_item",
+                                    "item": "dome_fossil"
+                                  }
+                                },
+                                {
+                                  "propertytype": "cmd-set_flag",
+                                  "type": "class",
+                                  "value": {
+                                    "cmd": "set_flag",
+                                    "key": "dome_fossil_in_lab",
+                                    "value": true
+                                  }
+                                },
+                                {
+                                  "propertytype": "cmd-set_flag",
+                                  "type": "class",
+                                  "value": {
+                                    "cmd": "set_flag",
+                                    "key": "fossil_in_lab",
+                                    "value": true
+                                  }
+                                },
+                                {
+                                  "propertytype": "cmd-text",
+                                  "type": "class",
+                                  "value": {
+                                    "cmd": "text",
+                                    "text": "I take a little time!\nYou go for walk a little while!"
+                                  }
+                                }
+                              ]
+                            }
+                          }
+                        ],
+                        "value": "dome_fossil"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-if_var",
+                      "type": "class",
+                      "value": {
+                        "cmd": "if_var",
+                        "else": [],
+                        "key": "fossil",
+                        "then": [
+                          {
+                            "propertytype": "cmd-yes_no",
+                            "type": "class",
+                            "value": {
+                              "cmd": "yes_no",
+                              "no": [
+                                {
+                                  "propertytype": "cmd-text",
+                                  "type": "class",
+                                  "value": {
+                                    "cmd": "text",
+                                    "text": "Aiyah!\nYou come again!"
+                                  }
+                                }
+                              ],
+                              "text": "Oh!\nThat is OLD AMBER, it is!\n\nIt is fossil of AERODACTYL,\na POK{e}MON that is already extinct!\n\nMy Resurrection Machine will make\nthat POK{e}MON live again!",
+                              "yes": [
+                                {
+                                  "propertytype": "cmd-text",
+                                  "type": "class",
+                                  "value": {
+                                    "cmd": "text",
+                                    "text": "So!\nYou hurry and give me that!\n\n{player} handed over the\nOLD AMBER to the weird doctor."
+                                  }
+                                },
+                                {
+                                  "propertytype": "cmd-remove_item",
+                                  "type": "class",
+                                  "value": {
+                                    "cmd": "remove_item",
+                                    "item": "old_amber"
+                                  }
+                                },
+                                {
+                                  "propertytype": "cmd-set_flag",
+                                  "type": "class",
+                                  "value": {
+                                    "cmd": "set_flag",
+                                    "key": "old_amber_in_lab",
+                                    "value": true
+                                  }
+                                },
+                                {
+                                  "propertytype": "cmd-set_flag",
+                                  "type": "class",
+                                  "value": {
+                                    "cmd": "set_flag",
+                                    "key": "fossil_in_lab",
+                                    "value": true
+                                  }
+                                },
+                                {
+                                  "propertytype": "cmd-text",
+                                  "type": "class",
+                                  "value": {
+                                    "cmd": "text",
+                                    "text": "I take a little time!\nYou go for walk a little while!"
+                                  }
+                                }
+                              ]
+                            }
+                          }
+                        ],
+                        "value": "old_amber"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-if_var",
+                      "type": "class",
+                      "value": {
+                        "cmd": "if_var",
+                        "else": [],
+                        "key": "fossil",
+                        "then": [
+                          {
+                            "propertytype": "cmd-text",
+                            "type": "class",
+                            "value": {
+                              "cmd": "text",
+                              "text": "Aiyah!\nYou come again!"
+                            }
+                          }
+                        ],
+                        "value": "none"
+                      }
+                    }
+                  ],
+                  "value": "true"
+                }
+              }
+            ],
+            "key": "fossil_in_lab",
+            "then": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "I take a little time!\nYou go for walk a little while!"
+                }
+              }
+            ],
+            "value": "true"
+          }
+        }
+      ],
+      "value": "false"
+    }
+  }
+]

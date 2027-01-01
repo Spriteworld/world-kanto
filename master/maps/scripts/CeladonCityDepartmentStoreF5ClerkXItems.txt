@@ -1,0 +1,10 @@
+[
+  {
+    "propertytype": "cmd-open_shop",
+    "type": "class",
+    "value": {
+      "cmd": "open_shop",
+      "items": "x_attack,x_defend,x_speed,x_special,x_accuracy,guard_spec,dire_hit"
+    }
+  }
+]

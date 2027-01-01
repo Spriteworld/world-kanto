@@ -1,0 +1,52 @@
+[
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "else": [
+        {
+          "propertytype": "cmd-if_flag",
+          "type": "class",
+          "value": {
+            "cmd": "if_flag",
+            "else": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "Network Machine\nLink Level 0\n\n…POK{e}MON Storage System under\nadjustment…"
+                }
+              }
+            ],
+            "key": "sevii_detour_finished",
+            "then": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "Network Machine\nLink Level 1\n\nLink established with the KANTO\nregion."
+                }
+              }
+            ],
+            "value": "true"
+          }
+        }
+      ],
+      "key": "sevii_linked",
+      "then": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "Network Machine\nLink Level 2\n\nLink established with the KANTO\nand HOENN regions."
+          }
+        }
+      ],
+      "value": "true"
+    }
+  }
+]

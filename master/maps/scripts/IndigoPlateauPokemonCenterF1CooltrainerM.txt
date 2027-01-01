@@ -1,0 +1,10 @@
+[
+  {
+    "propertytype": "cmd-text",
+    "type": "class",
+    "value": {
+      "cmd": "text",
+      "text": "Maybe becoming an ELITE FOUR\nmember is in the blood.\n\nFrom what I've heard, LANCE has\na cousin who's a GYM LEADER\nsomewhere far away."
+    }
+  }
+]

@@ -7,6 +7,8 @@ export default class extends GameMap {
       mapName: 'KantoViridianForest',
       map: KantoViridianForestMap,
       inside: true,
+      rideIn: true,
+      dayNight: true,
       active: false,
       visible: false,
     });

@@ -1,0 +1,10 @@
+[
+  {
+    "propertytype": "cmd-text",
+    "type": "class",
+    "value": {
+      "cmd": "text",
+      "text": "I may not look like much now,\nbut when I was younger…\n\nI flew everywhere, challenging\nTRAINERS wherever I found them.\n\nNow, my only source of enjoyment\nis reminiscing about the past while\nwatching battles."
+    }
+  }
+]

@@ -24,7 +24,10 @@ import frlg_doubles as D  # noqa: E402
 import frlg_events as E  # noqa: E402
 
 # Song → key in worlds/kanto/sounds.json, where it isn't the song's own name.
-KEYS = {'evolution': 'safari_zone', 'vermillion': 'vermilion', 'oak_lab': 'prof_oak_lab', 'hall_of_fame': 'slow_pallet'}
+KEYS = {'evolution': 'safari_zone', 'vermillion': 'vermilion', 'oak_lab': 'prof_oak_lab', 'hall_of_fame': 'slow_pallet',
+        # The Sevii Islands' own songs aren't in bgm/ yet: the nearest we have.
+        'sevii_123': 'pallet', 'sevii_cave': 'mt_moon', 'net_center': 'poke_center',
+        'sevii_45': 'pallet', 'sevii_67': 'pewter', 'sevii_route': 'route3', 'sevii_dungeon': 'mt_moon', 'trainer_tower': 'gym'}
 # Our locations that stand for several of theirs, or for one of another name.
 SAME = {'PokeMart': 'ViridianCity_Mart', 'PokemonCenter': 'ViridianCity_PokemonCenter_1F', 'Route21': 'Route21_North'}
 # Overworld_MusicCanOverrideMapMusic: neither the bike's nor the surf music plays here.
@@ -33,7 +36,7 @@ KEEP = {'MAPSEC_KANTO_VICTORY_ROAD', 'MAPSEC_ROUTE_23', 'MAPSEC_INDIGO_PLATEAU'}
 GIRL = {'FEMALE', 'GIRL', 'TWINS'}
 ROCKET = {'SUSPICIOUS', 'AQUA', 'MAGMA'}
 # Trainers placed by hand under a name of our own: by what they look like.
-GIRL_TEXTURES = {'lass', 'picnicker', 'psychic_f', 'swimmer2_f'}
+GIRL_TEXTURES = {'lass', 'picnicker', 'woman_1', 'woman_2', 'beauty', 'channeler', 'cooltrainer_f', 'crush_girl', 'swimmer2_f'}
 LEADERS = {'brock', 'misty', 'surge', 'erika', 'koga', 'sabrina', 'blaine'}
 
 RIVAL_BATTLES = {'Route22RivalEarly', 'Route22RivalLate', 'CeruleanRival', 'PalletFirstRivalBattle', 'SSAnneRival',
@@ -48,6 +51,8 @@ def map_music(d):
     for n, locations in [*sorted(where.items()), *((n, [l]) for l, n in SAME.items())]:
         j = d.map_json(n)
         song = j['music'].removeprefix('MUS_').lower()
+        if song == 'none':      # Birth Island: only the wind
+            continue
         for l in locations:
             out[l] = (KEYS.get(song, song), j['region_map_section'] in KEEP)
     return out

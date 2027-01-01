@@ -1,0 +1,61 @@
+[
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "else": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "LORELEI: There's something weighing\nheavily on my mind.\n\nIf anything were to happen on\nthe island where I was born…\n\nI wouldn't know about it if I were\nin the POK{e}MON LEAGUE.\n\nI wonder if that would make me\nirresponsible to my home…"
+          }
+        }
+      ],
+      "key": "rocket_warehouse_beaten",
+      "then": [
+        {
+          "propertytype": "cmd-if_flag",
+          "type": "class",
+          "value": {
+            "cmd": "if_flag",
+            "else": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "LORELEI: So, you managed to solve\nall the problems here?\n\nThat's wonderful.\n\nThat means there isn't any reason\nfor me to be here all the time.\n\nThank you…\n\nI'll return to the POK{e}MON LEAGUE\nin a short while."
+                }
+              },
+              {
+                "propertytype": "cmd-set_flag",
+                "type": "class",
+                "value": {
+                  "cmd": "set_flag",
+                  "key": "lorelei_returns",
+                  "value": true
+                }
+              }
+            ],
+            "key": "lorelei_returns",
+            "then": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "I don't know what will happen in\nthe future, but…\n\nI will do what I can here and now.\nThat's all I can do."
+                }
+              }
+            ],
+            "value": "true"
+          }
+        }
+      ],
+      "value": "true"
+    }
+  }
+]

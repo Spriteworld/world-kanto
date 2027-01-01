@@ -1,0 +1,103 @@
+[
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "else": [
+        {
+          "propertytype": "cmd-yes_no",
+          "type": "class",
+          "value": {
+            "cmd": "yes_no",
+            "no": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "Oh…\nBut THUNDER WAVE is convenient…"
+                }
+              }
+            ],
+            "text": "Eeek!\nNo! Stop! Help!\n\nOh, you're not with TEAM ROCKET.\nI'm sorry, I thought…\n\nWill you forgive me if I teach\nyou the THUNDER WAVE technique?",
+            "yes": [
+              {
+                "propertytype": "cmd-yes_no",
+                "type": "class",
+                "value": {
+                  "cmd": "yes_no",
+                  "no": [
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "Oh…\nBut THUNDER WAVE is convenient…"
+                      }
+                    }
+                  ],
+                  "text": "This move can be learned only\nonce. Is that okay?",
+                  "yes": [
+                    {
+                      "propertytype": "cmd-pokemon_service",
+                      "type": "class",
+                      "value": {
+                        "cmd": "pokemon_service",
+                        "flag": "tutor_thunder_wave",
+                        "move": "thunder_wave",
+                        "service": "move_tutor",
+                        "text": "Which POK{e}MON should I teach\nTHUNDER WAVE?"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-if_flag",
+                      "type": "class",
+                      "value": {
+                        "cmd": "if_flag",
+                        "else": [
+                          {
+                            "propertytype": "cmd-text",
+                            "type": "class",
+                            "value": {
+                              "cmd": "text",
+                              "text": "Oh…\nBut THUNDER WAVE is convenient…"
+                            }
+                          }
+                        ],
+                        "key": "tutor_thunder_wave",
+                        "then": [
+                          {
+                            "propertytype": "cmd-text",
+                            "type": "class",
+                            "value": {
+                              "cmd": "text",
+                              "text": "THUNDER WAVE causes paralysis in\nthe target POK{e}MON.\n\nA paralyzed POK{e}MON may be unable\nto move in battle.\n\nIt's an ELECTRIC-type move, so it\nwon't work on some POK{e}MON."
+                            }
+                          }
+                        ],
+                        "value": "true"
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "key": "tutor_thunder_wave",
+      "then": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "THUNDER WAVE causes paralysis in\nthe target POK{e}MON.\n\nA paralyzed POK{e}MON may be unable\nto move in battle.\n\nIt's an ELECTRIC-type move, so it\nwon't work on some POK{e}MON."
+          }
+        }
+      ],
+      "value": "true"
+    }
+  }
+]

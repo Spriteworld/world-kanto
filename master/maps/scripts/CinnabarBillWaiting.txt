@@ -1,0 +1,149 @@
+[
+  {
+    "propertytype": "cmd-yes_no",
+    "type": "class",
+    "value": {
+      "cmd": "yes_no",
+      "no": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "What, are you too busy?\n\nWell, all right.\nThe boat hasn't arrived yet anyway.\n\nI'll be waiting at the POK{e}MON\nCENTER over there.\n\nCome see me when you're done with\nyour business here."
+          }
+        }
+      ],
+      "text": "Look, it's me, BILL.\nLong time no see!\n\nI hope you're still using my\nPC system.\n\nWell, listen, since we met up here,\nhow about spending time with me?\n\nThere's this little island in the far\nsouth called ONE ISLAND.\n\nA friend invited me, so I'm on my\nway out there.\n\nHow about it?\nDo you feel like coming with me?",
+      "yes": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "All right, then.\nLet's go!"
+          }
+        },
+        {
+          "propertytype": "cmd-spawn_npc",
+          "type": "class",
+          "value": {
+            "anchor": "CinnabarShipFrom",
+            "cmd": "spawn_npc",
+            "facing": "down",
+            "name": "CinnabarShipComes",
+            "script": [],
+            "texture": "seagallop"
+          }
+        },
+        {
+          "propertytype": "cmd-move_npc",
+          "type": "class",
+          "value": {
+            "anchor": "CinnabarShipDock",
+            "character": "CinnabarShipComes",
+            "cmd": "move_npc",
+            "noclip": true,
+            "speed": 6,
+            "through_people": true
+          }
+        },
+        {
+          "propertytype": "cmd-wait",
+          "type": "class",
+          "value": {
+            "cmd": "wait",
+            "duration": 300
+          }
+        },
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "Looks like my pal's boat arrived,\ntoo.\n\nHe sent it specially here to\nCINNABAR to pick me up."
+          }
+        },
+        {
+          "propertytype": "cmd-set_flag",
+          "type": "class",
+          "value": {
+            "cmd": "set_flag",
+            "key": "sevii_bill_waiting",
+            "value": false
+          }
+        },
+        {
+          "propertytype": "cmd-set_flag",
+          "type": "class",
+          "value": {
+            "cmd": "set_flag",
+            "key": "sevii_bill_leads",
+            "value": true
+          }
+        },
+        {
+          "propertytype": "cmd-set_flag",
+          "type": "class",
+          "value": {
+            "cmd": "set_flag",
+            "key": "sevii_bill_came",
+            "value": true
+          }
+        },
+        {
+          "propertytype": "cmd-move_npc",
+          "type": "class",
+          "value": {
+            "anchor": "CinnabarBillLeaves",
+            "character": "CinnabarBillWaiting",
+            "cmd": "move_npc",
+            "noclip": true
+          }
+        },
+        {
+          "propertytype": "cmd-remove_npc",
+          "type": "class",
+          "value": {
+            "cmd": "remove_npc",
+            "name": "CinnabarBillWaiting"
+          }
+        },
+        {
+          "propertytype": "cmd-move_player",
+          "type": "class",
+          "value": {
+            "anchor": "CinnabarFerryLanding",
+            "cmd": "move_player"
+          }
+        },
+        {
+          "propertytype": "cmd-play_sound",
+          "type": "class",
+          "value": {
+            "cmd": "play_sound",
+            "key": "ship"
+          }
+        },
+        {
+          "propertytype": "cmd-ferry_ride",
+          "type": "class",
+          "value": {
+            "cmd": "ferry_ride",
+            "direction": "east"
+          }
+        },
+        {
+          "propertytype": "cmd-warp_player",
+          "type": "class",
+          "value": {
+            "anchor": "SeviiHarborFerry",
+            "cmd": "warp_player",
+            "map": "KantoSeviiHarbor",
+            "variant": "one_island"
+          }
+        }
+      ]
+    }
+  }
+]

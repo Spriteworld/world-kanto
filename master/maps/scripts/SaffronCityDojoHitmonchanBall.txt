@@ -1,0 +1,128 @@
+[
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "else": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "Better not get greedy…"
+          }
+        }
+      ],
+      "key": "trainer_defeated_SaffronCityDojoKoichi",
+      "then": [
+        {
+          "propertytype": "cmd-if_flag",
+          "type": "class",
+          "value": {
+            "cmd": "if_flag",
+            "else": [
+              {
+                "propertytype": "cmd-yes_no",
+                "type": "class",
+                "value": {
+                  "cmd": "yes_no",
+                  "no": [],
+                  "text": "You want the piston-punching\nHITMONCHAN?",
+                  "yes": [
+                    {
+                      "propertytype": "cmd-if_flag",
+                      "type": "class",
+                      "value": {
+                        "cmd": "if_flag",
+                        "else": [
+                          {
+                            "propertytype": "cmd-text",
+                            "type": "class",
+                            "value": {
+                              "cmd": "text",
+                              "text": "There's no more room for any more\nPOK{e}MON, it looks like."
+                            }
+                          }
+                        ],
+                        "key": "pokemon_room",
+                        "then": [
+                          {
+                            "propertytype": "cmd-set_flag",
+                            "type": "class",
+                            "value": {
+                              "cmd": "set_flag",
+                              "key": "got_hitmon_from_dojo",
+                              "value": true
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-set_flag",
+                            "type": "class",
+                            "value": {
+                              "cmd": "set_flag",
+                              "key": "got_hitmonchan_from_dojo",
+                              "value": true
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-remove_npc",
+                            "type": "class",
+                            "value": {
+                              "cmd": "remove_npc",
+                              "name": "SaffronCityDojoHitmonchanBall"
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-play_sound",
+                            "type": "class",
+                            "value": {
+                              "cmd": "play_sound",
+                              "key": "item_get"
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-text",
+                            "type": "class",
+                            "value": {
+                              "cmd": "text",
+                              "text": "{player} received the HITMONCHAN\nfrom the KARATE MASTER."
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-give_pokemon",
+                            "type": "class",
+                            "value": {
+                              "cmd": "give_pokemon",
+                              "from": "KOICHI",
+                              "level": 25,
+                              "species": "hitmonchan"
+                            }
+                          }
+                        ],
+                        "value": "true"
+                      }
+                    }
+                  ]
+                }
+              }
+            ],
+            "key": "got_hitmon_from_dojo",
+            "then": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "Better not get greedy…"
+                }
+              }
+            ],
+            "value": "true"
+          }
+        }
+      ],
+      "value": "true"
+    }
+  }
+]

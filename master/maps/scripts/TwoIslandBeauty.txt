@@ -1,0 +1,10 @@
+[
+  {
+    "propertytype": "cmd-text",
+    "type": "class",
+    "value": {
+      "cmd": "text",
+      "text": "Listen, listen.\nDid you know?\n\nA famous TRAINER came to the\nISLAND a little while back.\n\nHe's one of the ELITE FOUR.\nHis name is BRUNO.\n\nHe went away disappointed when he\nfound out that they were all sold\nout of Rage Candybars."
+    }
+  }
+]

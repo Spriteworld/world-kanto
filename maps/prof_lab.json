@@ -27,8 +27,8 @@
         8,
         8,
         8,
-        8,
-        8,
+        3623,
+        3623,
         8,
         8,
         8,
@@ -42,8 +42,8 @@
         12,
         12,
         12,
-        12,
-        12,
+        3624,
+        3624,
         12,
         12,
         12,
@@ -57,56 +57,56 @@
         118,
         118,
         118,
+        118,
+        118,
+        118,
+        118,
+        118,
+        118,
+        118,
+        5,
+        5,
+        3625,
         116,
         116,
         116,
-        118,
-        118,
-        118,
-        118,
+        116,
+        116,
+        116,
+        116,
+        116,
+        116,
+        116,
+        116,
+        116,
+        5,
+        5,
+        3625,
+        3626,
+        3627,
+        116,
+        116,
+        116,
+        116,
+        116,
+        3628,
+        3629,
+        3630,
+        116,
+        116,
         5,
         5,
         115,
+        3631,
+        3632,
         116,
         116,
         116,
         116,
         116,
-        116,
-        116,
-        116,
-        116,
-        116,
-        116,
-        116,
-        5,
-        5,
-        115,
-        116,
-        116,
-        116,
-        116,
-        116,
-        116,
-        116,
-        116,
-        116,
-        116,
-        116,
-        116,
-        5,
-        5,
-        115,
-        116,
-        116,
-        116,
-        116,
-        116,
-        116,
-        116,
-        117,
-        117,
-        117,
+        3633,
+        3634,
+        3635,
         116,
         116,
         5,
@@ -221,9 +221,9 @@
         5,
         5,
         5,
-        5,
-        5,
-        5,
+        97,
+        98,
+        99,
         5,
         5,
         5,
@@ -294,8 +294,8 @@
         0,
         0,
         0,
-        0,
-        0,
+        81,
+        82,
         0,
         0,
         0,
@@ -328,9 +328,6 @@
         0,
         0,
         0,
-        83,
-        88,
-        84,
         0,
         0,
         0,
@@ -343,9 +340,12 @@
         0,
         0,
         0,
-        85,
-        87,
-        86,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
         0,
         0,
         0,
@@ -460,9 +460,9 @@
         0,
         0,
         0,
-        97,
-        98,
-        99,
+        0,
+        0,
+        0,
         0,
         0,
         0,
@@ -505,8 +505,8 @@
         78,
         0,
         0,
-        9,
-        9,
+        0,
+        0,
         17,
         0,
         0,
@@ -520,8 +520,8 @@
         80,
         107,
         108,
-        13,
-        13,
+        0,
+        0,
         21,
         0,
         0,
@@ -533,21 +533,6 @@
         63,
         81,
         82,
-        109,
-        110,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        5,
-        5,
-        65,
-        0,
-        0,
-        0,
         0,
         0,
         0,
@@ -559,9 +544,9 @@
         0,
         5,
         5,
-        65,
-        70,
-        71,
+        0,
+        0,
+        0,
         0,
         0,
         0,
@@ -575,8 +560,23 @@
         5,
         5,
         0,
-        74,
-        75,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5,
+        5,
+        0,
+        0,
+        0,
         0,
         0,
         0,
@@ -1088,19 +1088,19 @@
         0,
         0,
         0,
-        132,
-        132,
-        133,
-        132,
-        133,
+        3636,
+        3636,
+        3637,
+        3636,
+        3637,
         0,
         0,
         0,
-        132,
-        133,
-        132,
-        133,
-        133,
+        3636,
+        3637,
+        3636,
+        3637,
+        3637,
         0,
         0,
         0,
@@ -1249,6 +1249,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "ProfessorLabExit"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "mat_down"
             }
           ],
           "rotation": 0,
@@ -1256,7 +1261,7 @@
           "visible": true,
           "width": 32,
           "x": 224,
-          "y": 448
+          "y": 416
         },
         {
           "height": 32,
@@ -1418,10 +1423,31 @@
                     "key": "got_dexnav",
                     "then": [
                       {
-                        "propertytype": "cmd-text",
+                        "propertytype": "cmd-if_flag",
                         "type": "class",
                         "value": {
-                          "text": "How's the DEXNAV working out?\n\nWhile you have it with you, it can\nlist the wild POK{e}MON nearby on\nyour MENU."
+                          "cmd": "if_flag",
+                          "else": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "text": "How's the DEXNAV working out?\n\nWhile you have it with you, it can\nlist the wild POK{e}MON nearby on\nyour MENU."
+                              }
+                            }
+                          ],
+                          "key": "defeated_rival_champion",
+                          "then": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "Hi, {player}. I bet you've become\ngood friends with your POK{e}MON.\n\nBy the way, did you know about\nDAISY?\n\nIf you show DAISY your POK{e}MON,\nshe can tell how much it likes you.\n\nOccasionally, she will even groom\na POK{e}MON for you.\n\nThis is a secret, so please don't\ntell anyone."
+                              }
+                            }
+                          ],
+                          "value": "true"
                         }
                       }
                     ],
@@ -1461,9 +1487,44 @@
               "value": "scientist"
             },
             {
-              "name": "text",
-              "type": "string",
-              "value": "I study POK{e}MON as PROF. OAK's\nAIDE."
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_flag",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_flag",
+                    "else": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "I study POK{e}MON as PROF. OAK's\nAIDE."
+                        }
+                      }
+                    ],
+                    "key": "defeated_rival_champion",
+                    "then": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "PROF. OAK is going to have his own\nradio show soon.\n\nThe program will be called PROF.\nOAK's POK{e}MON SEMINAR."
+                        }
+                      }
+                    ],
+                    "value": "true"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -1559,7 +1620,12 @@
               "value": true
             },
             {
-              "name": "move-radius",
+              "name": "move-radius-x",
+              "type": "int",
+              "value": 0
+            },
+            {
+              "name": "move-radius-y",
               "type": "int",
               "value": 4
             },
@@ -1571,7 +1637,7 @@
             {
               "name": "overworld-texture",
               "type": "string",
-              "value": "psychic_f"
+              "value": "worker_f"
             },
             {
               "name": "text",
@@ -1632,6 +1698,14 @@
                   }
                 },
                 {
+                  "propertytype": "cmd-look-npc",
+                  "type": "class",
+                  "value": {
+                    "direction": "up",
+                    "target": "player"
+                  }
+                },
+                {
                   "propertytype": "cmd-text",
                   "type": "class",
                   "value": {
@@ -1673,6 +1747,8 @@
                           ],
                           "type": "trainer",
                           "use-ai": "trainer",
+                          "vs-banner-color": "yellow",
+                          "vs-screen": true,
                           "won_fight_text": "Yeah!\nAm I great or what?"
                         }
                       }
@@ -1705,6 +1781,8 @@
                           ],
                           "type": "trainer",
                           "use-ai": "trainer",
+                          "vs-banner-color": "yellow",
+                          "vs-screen": true,
                           "won_fight_text": "Yeah!\nAm I great or what?"
                         }
                       }
@@ -1737,6 +1815,8 @@
                           ],
                           "type": "trainer",
                           "use-ai": "trainer",
+                          "vs-banner-color": "yellow",
+                          "vs-screen": true,
                           "won_fight_text": "Yeah!\nAm I great or what?"
                         }
                       }
@@ -1826,6 +1906,1198 @@
         {
           "height": 32,
           "id": 15,
+          "name": "ProfLabOak",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "down"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "eq",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "defeated_rival_champion"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "professor_oak"
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-text",
+                  "type": "class",
+                  "value": {
+                    "cmd": "text",
+                    "text": "OAK: Good to see you!\nHow is your POK{e}DEX coming along?\n\nHere, let me take a look."
+                  }
+                },
+                {
+                  "propertytype": "cmd-text",
+                  "type": "class",
+                  "value": {
+                    "cmd": "text",
+                    "text": "The amount of progress you've made\non your POK{e}DEX is:\n\n{flag:dex_kanto_seen} POK{e}MON seen and\n{flag:dex_kanto_caught} POK{e}MON owned.\n\nPROF. OAK's rating:"
+                  }
+                },
+                {
+                  "propertytype": "cmd-if_flag",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_flag",
+                    "comparison": "lt",
+                    "else": [
+                      {
+                        "propertytype": "cmd-if_flag",
+                        "type": "class",
+                        "value": {
+                          "cmd": "if_flag",
+                          "comparison": "lt",
+                          "else": [
+                            {
+                              "propertytype": "cmd-if_flag",
+                              "type": "class",
+                              "value": {
+                                "cmd": "if_flag",
+                                "comparison": "lt",
+                                "else": [
+                                  {
+                                    "propertytype": "cmd-if_flag",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "if_flag",
+                                      "comparison": "lt",
+                                      "else": [
+                                        {
+                                          "propertytype": "cmd-if_flag",
+                                          "type": "class",
+                                          "value": {
+                                            "cmd": "if_flag",
+                                            "comparison": "lt",
+                                            "else": [
+                                              {
+                                                "propertytype": "cmd-if_flag",
+                                                "type": "class",
+                                                "value": {
+                                                  "cmd": "if_flag",
+                                                  "comparison": "lt",
+                                                  "else": [
+                                                    {
+                                                      "propertytype": "cmd-if_flag",
+                                                      "type": "class",
+                                                      "value": {
+                                                        "cmd": "if_flag",
+                                                        "comparison": "lt",
+                                                        "else": [
+                                                          {
+                                                            "propertytype": "cmd-if_flag",
+                                                            "type": "class",
+                                                            "value": {
+                                                              "cmd": "if_flag",
+                                                              "comparison": "lt",
+                                                              "else": [
+                                                                {
+                                                                  "propertytype": "cmd-if_flag",
+                                                                  "type": "class",
+                                                                  "value": {
+                                                                    "cmd": "if_flag",
+                                                                    "comparison": "lt",
+                                                                    "else": [
+                                                                      {
+                                                                        "propertytype": "cmd-if_flag",
+                                                                        "type": "class",
+                                                                        "value": {
+                                                                          "cmd": "if_flag",
+                                                                          "comparison": "lt",
+                                                                          "else": [
+                                                                            {
+                                                                              "propertytype": "cmd-if_flag",
+                                                                              "type": "class",
+                                                                              "value": {
+                                                                                "cmd": "if_flag",
+                                                                                "comparison": "lt",
+                                                                                "else": [
+                                                                                  {
+                                                                                    "propertytype": "cmd-if_flag",
+                                                                                    "type": "class",
+                                                                                    "value": {
+                                                                                      "cmd": "if_flag",
+                                                                                      "comparison": "lt",
+                                                                                      "else": [
+                                                                                        {
+                                                                                          "propertytype": "cmd-if_flag",
+                                                                                          "type": "class",
+                                                                                          "value": {
+                                                                                            "cmd": "if_flag",
+                                                                                            "comparison": "lt",
+                                                                                            "else": [
+                                                                                              {
+                                                                                                "propertytype": "cmd-if_flag",
+                                                                                                "type": "class",
+                                                                                                "value": {
+                                                                                                  "cmd": "if_flag",
+                                                                                                  "comparison": "lt",
+                                                                                                  "else": [
+                                                                                                    {
+                                                                                                      "propertytype": "cmd-if_flag",
+                                                                                                      "type": "class",
+                                                                                                      "value": {
+                                                                                                        "cmd": "if_flag",
+                                                                                                        "else": [
+                                                                                                          {
+                                                                                                            "propertytype": "cmd-text",
+                                                                                                            "type": "class",
+                                                                                                            "value": {
+                                                                                                              "cmd": "text",
+                                                                                                              "text": "I have nothing left to say!\nYou're the POK{e}MON PROFESSOR now!"
+                                                                                                            }
+                                                                                                          }
+                                                                                                        ],
+                                                                                                        "key": "dex_kanto_complete",
+                                                                                                        "then": [
+                                                                                                          {
+                                                                                                            "propertytype": "cmd-text",
+                                                                                                            "type": "class",
+                                                                                                            "value": {
+                                                                                                              "cmd": "text",
+                                                                                                              "text": "Your POK{e}DEX is entirely complete!\nCongratulations!!"
+                                                                                                            }
+                                                                                                          }
+                                                                                                        ],
+                                                                                                        "value": "true"
+                                                                                                      }
+                                                                                                    }
+                                                                                                  ],
+                                                                                                  "key": "dex_kanto_caught",
+                                                                                                  "then": [
+                                                                                                    {
+                                                                                                      "propertytype": "cmd-text",
+                                                                                                      "type": "class",
+                                                                                                      "value": {
+                                                                                                        "cmd": "text",
+                                                                                                        "text": "Outstanding!\nYou've become a real pro at this!"
+                                                                                                      }
+                                                                                                    }
+                                                                                                  ],
+                                                                                                  "value": "140"
+                                                                                                }
+                                                                                              }
+                                                                                            ],
+                                                                                            "key": "dex_kanto_caught",
+                                                                                            "then": [
+                                                                                              {
+                                                                                                "propertytype": "cmd-text",
+                                                                                                "type": "class",
+                                                                                                "value": {
+                                                                                                  "cmd": "text",
+                                                                                                  "text": "Excellent! Trade with friends to\nget some more!"
+                                                                                                }
+                                                                                              }
+                                                                                            ],
+                                                                                            "value": "130"
+                                                                                          }
+                                                                                        }
+                                                                                      ],
+                                                                                      "key": "dex_kanto_caught",
+                                                                                      "then": [
+                                                                                        {
+                                                                                          "propertytype": "cmd-text",
+                                                                                          "type": "class",
+                                                                                          "value": {
+                                                                                            "cmd": "text",
+                                                                                            "text": "You even have the evolved forms\nof POK{e}MON! Super!"
+                                                                                          }
+                                                                                        }
+                                                                                      ],
+                                                                                      "value": "120"
+                                                                                    }
+                                                                                  }
+                                                                                ],
+                                                                                "key": "dex_kanto_caught",
+                                                                                "then": [
+                                                                                  {
+                                                                                    "propertytype": "cmd-text",
+                                                                                    "type": "class",
+                                                                                    "value": {
+                                                                                      "cmd": "text",
+                                                                                      "text": "You've finally hit 100 species!\nI can't believe how good you are!"
+                                                                                    }
+                                                                                  }
+                                                                                ],
+                                                                                "value": "110"
+                                                                              }
+                                                                            }
+                                                                          ],
+                                                                          "key": "dex_kanto_caught",
+                                                                          "then": [
+                                                                            {
+                                                                              "propertytype": "cmd-text",
+                                                                              "type": "class",
+                                                                              "value": {
+                                                                                "cmd": "text",
+                                                                                "text": "I'm impressed!\nIt must have been difficult to do!"
+                                                                              }
+                                                                            }
+                                                                          ],
+                                                                          "value": "100"
+                                                                        }
+                                                                      }
+                                                                    ],
+                                                                    "key": "dex_kanto_caught",
+                                                                    "then": [
+                                                                      {
+                                                                        "propertytype": "cmd-text",
+                                                                        "type": "class",
+                                                                        "value": {
+                                                                          "cmd": "text",
+                                                                          "text": "Wonderful! Let me guess\u2026 You\nlike to collect things, don't you?"
+                                                                        }
+                                                                      }
+                                                                    ],
+                                                                    "value": "90"
+                                                                  }
+                                                                }
+                                                              ],
+                                                              "key": "dex_kanto_caught",
+                                                              "then": [
+                                                                {
+                                                                  "propertytype": "cmd-text",
+                                                                  "type": "class",
+                                                                  "value": {
+                                                                    "cmd": "text",
+                                                                    "text": "Very good!\n\nI think you'll collect even more\nPOK{e}MON by going fishing!"
+                                                                  }
+                                                                }
+                                                              ],
+                                                              "value": "80"
+                                                            }
+                                                          }
+                                                        ],
+                                                        "key": "dex_kanto_caught",
+                                                        "then": [
+                                                          {
+                                                            "propertytype": "cmd-text",
+                                                            "type": "class",
+                                                            "value": {
+                                                              "cmd": "text",
+                                                              "text": "Hoho! This is turning into quite the\nrespectable POK{e}DEX!"
+                                                            }
+                                                          }
+                                                        ],
+                                                        "value": "70"
+                                                      }
+                                                    }
+                                                  ],
+                                                  "key": "dex_kanto_caught",
+                                                  "then": [
+                                                    {
+                                                      "propertytype": "cmd-text",
+                                                      "type": "class",
+                                                      "value": {
+                                                        "cmd": "text",
+                                                        "text": "Ah, you've finally topped 50\nspecies!\n\nI've given one of my AIDES an EXP.\nSHARE. Be sure to go get it!"
+                                                      }
+                                                    }
+                                                  ],
+                                                  "value": "60"
+                                                }
+                                              }
+                                            ],
+                                            "key": "dex_kanto_caught",
+                                            "then": [
+                                              {
+                                                "propertytype": "cmd-text",
+                                                "type": "class",
+                                                "value": {
+                                                  "cmd": "text",
+                                                  "text": "Your POK{e}DEX is coming along quite\nwell!\n\nI've given one of my AIDES an\nAMULET COIN. Be sure to get it!"
+                                                }
+                                              }
+                                            ],
+                                            "value": "50"
+                                          }
+                                        }
+                                      ],
+                                      "key": "dex_kanto_caught",
+                                      "then": [
+                                        {
+                                          "propertytype": "cmd-text",
+                                          "type": "class",
+                                          "value": {
+                                            "cmd": "text",
+                                            "text": "Good, it's apparent that you're\ntrying hard!\n\nI've given one of my AIDES an\nITEMFINDER. Be sure to collect it!"
+                                          }
+                                        }
+                                      ],
+                                      "value": "40"
+                                    }
+                                  }
+                                ],
+                                "key": "dex_kanto_caught",
+                                "then": [
+                                  {
+                                    "propertytype": "cmd-text",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "text",
+                                      "text": "Your POK{e}DEX could use a bit more\nvolume still!\n\nTry to catch other species of\nPOK{e}MON!"
+                                    }
+                                  }
+                                ],
+                                "value": "30"
+                              }
+                            }
+                          ],
+                          "key": "dex_kanto_caught",
+                          "then": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "It looks as if you're getting on\nthe right track!\n\nI've given one of my AIDES a FLASH\nHM. Make sure you go get it!"
+                              }
+                            }
+                          ],
+                          "value": "20"
+                        }
+                      }
+                    ],
+                    "key": "dex_kanto_caught",
+                    "then": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "You still have lots to do.\n\nGo into every patch of grass you\nsee and look for POK{e}MON!"
+                        }
+                      }
+                    ],
+                    "value": "10"
+                  }
+                },
+                {
+                  "propertytype": "cmd-if_flag",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_flag",
+                    "key": "national_dex",
+                    "then": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "And your NATIONAL POK{e}DEX is:\n\n{flag:dex_seen} POK{e}MON seen and\n{flag:dex_caught} POK{e}MON owned."
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-if_flag",
+                        "type": "class",
+                        "value": {
+                          "cmd": "if_flag",
+                          "else": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "I'll be looking forward to seeing\nyou fill the NATIONAL POK{e}DEX!"
+                              }
+                            }
+                          ],
+                          "key": "dex_national_complete",
+                          "then": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "Finally\u2026\n\nYou've finally completed the\nPOK{e}DEX!\n\nIt's magnificent!\nTruly, this is a fantastic feat!"
+                              }
+                            }
+                          ],
+                          "value": "true"
+                        }
+                      }
+                    ],
+                    "value": "true"
+                  }
+                },
+                {
+                  "propertytype": "cmd-if_flag",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_flag",
+                    "else": [
+                      {
+                        "propertytype": "cmd-if_flag",
+                        "type": "class",
+                        "value": {
+                          "cmd": "if_flag",
+                          "key": "sevii_started",
+                          "then": [
+                            {
+                              "propertytype": "cmd-if_flag",
+                              "type": "class",
+                              "value": {
+                                "cmd": "if_flag",
+                                "comparison": "gte",
+                                "key": "dex_kanto_caught",
+                                "then": [
+                                  {
+                                    "propertytype": "cmd-text",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "text",
+                                      "text": "Ah, now this is excellent!\n\n{player}, I have another important\nfavor to ask of you.\n\nI need you to listen closely."
+                                    }
+                                  },
+                                  {
+                                    "propertytype": "cmd-move_player",
+                                    "type": "class",
+                                    "value": {
+                                      "anchor": "playerAnchor",
+                                      "cmd": "move_player"
+                                    }
+                                  },
+                                  {
+                                    "propertytype": "cmd-look-npc",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "look-npc",
+                                      "direction": "up",
+                                      "target": "player"
+                                    }
+                                  },
+                                  {
+                                    "propertytype": "cmd-look-npc",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "look-npc",
+                                      "direction": "down",
+                                      "target": "ProfLabOak"
+                                    }
+                                  },
+                                  {
+                                    "propertytype": "cmd-text",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "text",
+                                      "text": "Recently, there have been sightings\nof many rare POK{e}MON species.\n\nI'm talking about POK{e}MON that\nhave never been seen in KANTO.\n\nI would love to go see things for\nmyself, but I'm much too old.\n\nSince I can't do it, {player}, I'd\nlike you to go in my place."
+                                    }
+                                  },
+                                  {
+                                    "propertytype": "cmd-spawn_npc",
+                                    "type": "class",
+                                    "value": {
+                                      "anchor": "PalletTownEntry",
+                                      "cmd": "spawn_npc",
+                                      "facing": "up",
+                                      "name": "DexRival",
+                                      "script": [],
+                                      "texture": "gary"
+                                    }
+                                  },
+                                  {
+                                    "propertytype": "cmd-bgm_start",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "bgm_start",
+                                      "key": "encounter_rival"
+                                    }
+                                  },
+                                  {
+                                    "propertytype": "cmd-move_npc",
+                                    "type": "class",
+                                    "value": {
+                                      "character": "DexRival",
+                                      "cmd": "move_npc",
+                                      "noclip": true,
+                                      "path": [
+                                        "up",
+                                        "up",
+                                        "left",
+                                        "up",
+                                        "up",
+                                        "up",
+                                        "up",
+                                        "up",
+                                        "up"
+                                      ]
+                                    }
+                                  },
+                                  {
+                                    "propertytype": "cmd-look-npc",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "look-npc",
+                                      "direction": "right",
+                                      "target": "DexRival"
+                                    }
+                                  },
+                                  {
+                                    "propertytype": "cmd-look-npc",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "look-npc",
+                                      "direction": "left",
+                                      "target": "player"
+                                    }
+                                  },
+                                  {
+                                    "propertytype": "cmd-text",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "text",
+                                      "text": "{rival}: Hey, I heard that!\n\nGramps, what's with favoring\n{player} over me all the time?\n\nI went and collected more POK{e}MON,\nand faster, too.\n\nYou should just let me handle\neverything."
+                                    }
+                                  },
+                                  {
+                                    "propertytype": "cmd-look-npc",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "look-npc",
+                                      "direction": "up",
+                                      "target": "DexRival"
+                                    }
+                                  },
+                                  {
+                                    "propertytype": "cmd-text",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "text",
+                                      "text": "OAK: I know, I know.\nOf course I need your help, too.\n\nNow, I need to see both your\nPOK{e}DEXES."
+                                    }
+                                  },
+                                  {
+                                    "propertytype": "cmd-look-npc",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "look-npc",
+                                      "direction": "up",
+                                      "target": "player"
+                                    }
+                                  },
+                                  {
+                                    "propertytype": "cmd-text",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "text",
+                                      "text": "PROF. OAK took both POK{e}DEX\nunits."
+                                    }
+                                  },
+                                  {
+                                    "propertytype": "cmd-move_npc",
+                                    "type": "class",
+                                    "value": {
+                                      "character": "ProfLabOak",
+                                      "cmd": "move_npc",
+                                      "noclip": true,
+                                      "path": [
+                                        "left",
+                                        "up"
+                                      ]
+                                    }
+                                  },
+                                  {
+                                    "propertytype": "cmd-look-npc",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "look-npc",
+                                      "direction": "up",
+                                      "target": "ProfLabOak"
+                                    }
+                                  },
+                                  {
+                                    "propertytype": "cmd-show_placeable",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "show_placeable",
+                                      "name": "pokedex1"
+                                    }
+                                  },
+                                  {
+                                    "propertytype": "cmd-show_placeable",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "show_placeable",
+                                      "name": "pokedex2"
+                                    }
+                                  },
+                                  {
+                                    "propertytype": "cmd-wait",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "wait",
+                                      "duration": 1000
+                                    }
+                                  },
+                                  {
+                                    "propertytype": "cmd-text",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "text",
+                                      "text": "\u2026 \u2026 \u2026  \u2026 \u2026 \u2026\n\n\u2026 \u2026 \u2026  \u2026 \u2026 \u2026\n\n\u2026And that's done!\n\nNow these units can record data on\na lot more POK{e}MON."
+                                    }
+                                  },
+                                  {
+                                    "propertytype": "cmd-hide_placeable",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "hide_placeable",
+                                      "name": "pokedex1"
+                                    }
+                                  },
+                                  {
+                                    "propertytype": "cmd-hide_placeable",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "hide_placeable",
+                                      "name": "pokedex2"
+                                    }
+                                  },
+                                  {
+                                    "propertytype": "cmd-move_npc",
+                                    "type": "class",
+                                    "value": {
+                                      "character": "ProfLabOak",
+                                      "cmd": "move_npc",
+                                      "noclip": true,
+                                      "path": [
+                                        "down",
+                                        "right"
+                                      ]
+                                    }
+                                  },
+                                  {
+                                    "propertytype": "cmd-look-npc",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "look-npc",
+                                      "direction": "down",
+                                      "target": "ProfLabOak"
+                                    }
+                                  },
+                                  {
+                                    "propertytype": "cmd-play_sound",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "play_sound",
+                                      "key": "key_item_get"
+                                    }
+                                  },
+                                  {
+                                    "propertytype": "cmd-text",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "text",
+                                      "text": "{player}'s POK{e}DEX was upgraded!"
+                                    }
+                                  },
+                                  {
+                                    "propertytype": "cmd-set_flag",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "set_flag",
+                                      "key": "national_dex",
+                                      "value": true
+                                    }
+                                  },
+                                  {
+                                    "propertytype": "cmd-text",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "text",
+                                      "text": "Now, {player} and {rival}!\n\nThis time, you really must work\ntowards filling your POK{e}DEXES.\n\nI urge you to make them the best\nand the most complete of all time!\n\nTruly, this is a monumentally great\nundertaking in POK{e}MON history!"
+                                    }
+                                  },
+                                  {
+                                    "propertytype": "cmd-text",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "text",
+                                      "text": "{rival}: Gramps, calm down.\nDon't get so excited.\n\nI'll get the POK{e}DEX completed,\ndon't you worry about a thing.\n\nI think I'll try looking around\nONE ISLAND first\u2026\n\nAnyways, I'm outta here!"
+                                    }
+                                  },
+                                  {
+                                    "propertytype": "cmd-bgm_start",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "bgm_start",
+                                      "key": "rival_exit"
+                                    }
+                                  },
+                                  {
+                                    "propertytype": "cmd-move_npc",
+                                    "type": "class",
+                                    "value": {
+                                      "character": "DexRival",
+                                      "cmd": "move_npc",
+                                      "noclip": true,
+                                      "path": [
+                                        "down",
+                                        "down",
+                                        "down",
+                                        "down",
+                                        "down",
+                                        "down",
+                                        "right",
+                                        "down",
+                                        "down"
+                                      ]
+                                    }
+                                  },
+                                  {
+                                    "propertytype": "cmd-remove_npc",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "remove_npc",
+                                      "name": "DexRival"
+                                    }
+                                  },
+                                  {
+                                    "propertytype": "cmd-bgm_start",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "bgm_start",
+                                      "key": "map"
+                                    }
+                                  }
+                                ],
+                                "value": "60"
+                              }
+                            }
+                          ],
+                          "value": "true"
+                        }
+                      }
+                    ],
+                    "key": "national_dex",
+                    "then": [],
+                    "value": "true"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 224,
+          "y": 128
+        },
+        {
+          "height": 32,
+          "id": 16,
+          "name": "ProfLabNationalDex",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "eq",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "oak_leads_to_lab"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-set_flag",
+                  "type": "class",
+                  "value": {
+                    "cmd": "set_flag",
+                    "key": "oak_leads_to_lab",
+                    "value": false
+                  }
+                },
+                {
+                  "propertytype": "cmd-if_flag",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_flag",
+                    "else": [
+                      {
+                        "propertytype": "cmd-move_player",
+                        "type": "class",
+                        "value": {
+                          "anchor": "playerAnchor",
+                          "cmd": "move_player"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-look-npc",
+                        "type": "class",
+                        "value": {
+                          "cmd": "look-npc",
+                          "direction": "up",
+                          "target": "player"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-look-npc",
+                        "type": "class",
+                        "value": {
+                          "cmd": "look-npc",
+                          "direction": "down",
+                          "target": "ProfLabOak"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "Recently, there have been sightings\nof many rare POK{e}MON species.\n\nI'm talking about POK{e}MON that\nhave never been seen in KANTO.\n\nI would love to go see things for\nmyself, but I'm much too old.\n\nSince I can't do it, {player}, I'd\nlike you to go in my place."
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-spawn_npc",
+                        "type": "class",
+                        "value": {
+                          "anchor": "PalletTownEntry",
+                          "cmd": "spawn_npc",
+                          "facing": "up",
+                          "name": "DexRival",
+                          "script": [],
+                          "texture": "gary"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-bgm_start",
+                        "type": "class",
+                        "value": {
+                          "cmd": "bgm_start",
+                          "key": "encounter_rival"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-move_npc",
+                        "type": "class",
+                        "value": {
+                          "character": "DexRival",
+                          "cmd": "move_npc",
+                          "noclip": true,
+                          "path": [
+                            "up",
+                            "up",
+                            "left",
+                            "up",
+                            "up",
+                            "up",
+                            "up",
+                            "up",
+                            "up"
+                          ]
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-look-npc",
+                        "type": "class",
+                        "value": {
+                          "cmd": "look-npc",
+                          "direction": "right",
+                          "target": "DexRival"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-look-npc",
+                        "type": "class",
+                        "value": {
+                          "cmd": "look-npc",
+                          "direction": "left",
+                          "target": "player"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "{rival}: Hey, I heard that!\n\nGramps, what's with favoring\n{player} over me all the time?\n\nI went and collected more POK{e}MON,\nand faster, too.\n\nYou should just let me handle\neverything."
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-look-npc",
+                        "type": "class",
+                        "value": {
+                          "cmd": "look-npc",
+                          "direction": "up",
+                          "target": "DexRival"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "OAK: I know, I know.\nOf course I need your help, too.\n\nNow, I need to see both your\nPOK{e}DEXES."
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-look-npc",
+                        "type": "class",
+                        "value": {
+                          "cmd": "look-npc",
+                          "direction": "up",
+                          "target": "player"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "PROF. OAK took both POK{e}DEX\nunits."
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-move_npc",
+                        "type": "class",
+                        "value": {
+                          "character": "ProfLabOak",
+                          "cmd": "move_npc",
+                          "noclip": true,
+                          "path": [
+                            "left",
+                            "up"
+                          ]
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-look-npc",
+                        "type": "class",
+                        "value": {
+                          "cmd": "look-npc",
+                          "direction": "up",
+                          "target": "ProfLabOak"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-show_placeable",
+                        "type": "class",
+                        "value": {
+                          "cmd": "show_placeable",
+                          "name": "pokedex1"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-show_placeable",
+                        "type": "class",
+                        "value": {
+                          "cmd": "show_placeable",
+                          "name": "pokedex2"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-wait",
+                        "type": "class",
+                        "value": {
+                          "cmd": "wait",
+                          "duration": 1000
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "\u2026 \u2026 \u2026  \u2026 \u2026 \u2026\n\n\u2026 \u2026 \u2026  \u2026 \u2026 \u2026\n\n\u2026And that's done!\n\nNow these units can record data on\na lot more POK{e}MON."
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-hide_placeable",
+                        "type": "class",
+                        "value": {
+                          "cmd": "hide_placeable",
+                          "name": "pokedex1"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-hide_placeable",
+                        "type": "class",
+                        "value": {
+                          "cmd": "hide_placeable",
+                          "name": "pokedex2"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-move_npc",
+                        "type": "class",
+                        "value": {
+                          "character": "ProfLabOak",
+                          "cmd": "move_npc",
+                          "noclip": true,
+                          "path": [
+                            "down",
+                            "right"
+                          ]
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-look-npc",
+                        "type": "class",
+                        "value": {
+                          "cmd": "look-npc",
+                          "direction": "down",
+                          "target": "ProfLabOak"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-play_sound",
+                        "type": "class",
+                        "value": {
+                          "cmd": "play_sound",
+                          "key": "key_item_get"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "{player}'s POK{e}DEX was upgraded!"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-set_flag",
+                        "type": "class",
+                        "value": {
+                          "cmd": "set_flag",
+                          "key": "national_dex",
+                          "value": true
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "Now, {player} and {rival}!\n\nThis time, you really must work\ntowards filling your POK{e}DEXES.\n\nI urge you to make them the best\nand the most complete of all time!\n\nTruly, this is a monumentally great\nundertaking in POK{e}MON history!"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "{rival}: Gramps, calm down.\nDon't get so excited.\n\nI'll get the POK{e}DEX completed,\ndon't you worry about a thing.\n\nI think I'll try looking around\nONE ISLAND first\u2026\n\nAnyways, I'm outta here!"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-bgm_start",
+                        "type": "class",
+                        "value": {
+                          "cmd": "bgm_start",
+                          "key": "rival_exit"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-move_npc",
+                        "type": "class",
+                        "value": {
+                          "character": "DexRival",
+                          "cmd": "move_npc",
+                          "noclip": true,
+                          "path": [
+                            "down",
+                            "down",
+                            "down",
+                            "down",
+                            "down",
+                            "down",
+                            "right",
+                            "down",
+                            "down"
+                          ]
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-remove_npc",
+                        "type": "class",
+                        "value": {
+                          "cmd": "remove_npc",
+                          "name": "DexRival"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-bgm_start",
+                        "type": "class",
+                        "value": {
+                          "cmd": "bgm_start",
+                          "key": "map"
+                        }
+                      }
+                    ],
+                    "key": "national_dex",
+                    "then": [],
+                    "value": "true"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "trigger",
+              "type": "string",
+              "value": "map_enter"
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
+          "visible": true,
+          "width": 32,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "height": 32,
+          "id": 17,
           "name": "ProfLabSign",
           "opacity": 1,
           "properties": [
@@ -1849,7 +3121,7 @@
         },
         {
           "height": 32,
-          "id": 16,
+          "id": 18,
           "name": "ProfLabSign2",
           "opacity": 1,
           "properties": [
@@ -1873,7 +3145,7 @@
         },
         {
           "height": 32,
-          "id": 17,
+          "id": 19,
           "name": "ProfLabSign3",
           "opacity": 1,
           "properties": [
@@ -1897,7 +3169,7 @@
         },
         {
           "height": 32,
-          "id": 18,
+          "id": 20,
           "name": "ProfLabSign4",
           "opacity": 1,
           "properties": [
@@ -1921,7 +3193,7 @@
         },
         {
           "height": 32,
-          "id": 19,
+          "id": 21,
           "name": "ProfLabSign5",
           "opacity": 1,
           "properties": [
@@ -1945,7 +3217,7 @@
         },
         {
           "height": 32,
-          "id": 20,
+          "id": 22,
           "name": "ProfLabSign6",
           "opacity": 1,
           "properties": [
@@ -1986,7 +3258,7 @@
       "objects": [
         {
           "height": 32,
-          "id": 21,
+          "id": 23,
           "name": "pokedex1",
           "opacity": 1,
           "properties": [
@@ -2005,7 +3277,7 @@
         },
         {
           "height": 32,
-          "id": 22,
+          "id": 24,
           "name": "pokedex2",
           "opacity": 1,
           "properties": [
@@ -2026,7 +3298,7 @@
     }
   ],
   "nextlayerid": 8,
-  "nextobjectid": 23,
+  "nextobjectid": 25,
   "orientation": "orthogonal",
   "renderorder": "right-down",
   "tiledversion": "1.12.1",
@@ -2186,447 +3458,450 @@
                     }
                   },
                   {
-                    "propertytype": "cmd-spawn_npc",
-                    "type": "class",
-                    "value": {
-                      "anchor": "garyAnchor",
-                      "facing": "right",
-                      "name": "Gary",
-                      "texture": "gary",
-                      "trigger": {
-                        "script": [
-                          {
-                            "propertytype": "cmd-if_flag",
-                            "type": "class",
-                            "value": {
-                              "else": [
-                                {
-                                  "propertytype": "cmd-text",
-                                  "type": "class",
-                                  "value": {
-                                    "text": "{rival}: Heh, I don't need to be\ngreedy like you. I'm mature!\nGo ahead and choose, {player}!"
-                                  }
-                                }
-                              ],
-                              "key": "has_pokemon",
-                              "then": [
-                                {
-                                  "propertytype": "cmd-text",
-                                  "type": "class",
-                                  "value": {
-                                    "text": "{rival}: My POK{e}MON looks a lot\ntougher than yours."
-                                  }
-                                }
-                              ],
-                              "value": "true"
-                            }
-                          }
-                        ],
-                        "trigger": "interact"
-                      }
-                    }
-                  },
-                  {
-                    "propertytype": "cmd-spawn_npc",
-                    "type": "class",
-                    "value": {
-                      "anchor": "pokeball1",
-                      "name": "pokeball1",
-                      "texture": "pokeball",
-                      "trigger": {
-                        "script": [
-                          {
-                            "propertytype": "cmd-if_flag",
-                            "type": "class",
-                            "value": {
-                              "else": [
-                                {
-                                  "propertytype": "cmd-yes_no",
-                                  "type": "class",
-                                  "value": {
-                                    "text": "Will you choose {starter:1}?",
-                                    "yes": [
-                                      {
-                                        "propertytype": "cmd-remove_npc",
-                                        "type": "class",
-                                        "value": {
-                                          "name": "pokeball1"
-                                        }
-                                      },
-                                      {
-                                        "propertytype": "cmd-text",
-                                        "type": "class",
-                                        "value": {
-                                          "text": "OAK: This POK{e}MON is really quite\nenergetic!"
-                                        }
-                                      },
-                                      {
-                                        "propertytype": "cmd-text",
-                                        "type": "class",
-                                        "value": {
-                                          "text": "{player} received the {starter:1}\nfrom PROF. OAK!"
-                                        }
-                                      },
-                                      {
-                                        "propertytype": "cmd-give_starter",
-                                        "type": "class",
-                                        "value": {
-                                          "index": 1
-                                        }
-                                      },
-                                      {
-                                        "propertytype": "cmd-set_flag",
-                                        "type": "class",
-                                        "value": {
-                                          "key": "has_pokemon",
-                                          "value": true
-                                        }
-                                      },
-                                      {
-                                        "propertytype": "cmd-walk_to_char",
-                                        "type": "class",
-                                        "value": {
-                                          "character1": "Gary",
-                                          "character2": "pokeball3",
-                                          "side": "down"
-                                        }
-                                      },
-                                      {
-                                        "propertytype": "cmd-text",
-                                        "type": "class",
-                                        "value": {
-                                          "text": "{rival}: I'll take this one, then!"
-                                        }
-                                      },
-                                      {
-                                        "propertytype": "cmd-remove_npc",
-                                        "type": "class",
-                                        "value": {
-                                          "name": "pokeball3"
-                                        }
-                                      },
-                                      {
-                                        "propertytype": "cmd-text",
-                                        "type": "class",
-                                        "value": {
-                                          "text": "{rival} received the {starter:3}\nfrom PROF. OAK!"
-                                        }
-                                      },
-                                      {
-                                        "propertytype": "cmd-set_flag",
-                                        "type": "class",
-                                        "value": {
-                                          "key": "rival_has_charmander",
-                                          "value": true
-                                        }
-                                      },
-                                      {
-                                        "propertytype": "cmd-set_var",
-                                        "type": "class",
-                                        "value": {
-                                          "key": "lock_lab",
-                                          "value": "false"
-                                        }
-                                      },
-                                      {
-                                        "propertytype": "cmd-set_var",
-                                        "type": "class",
-                                        "value": {
-                                          "key": "first_battle",
-                                          "value": "true"
-                                        }
-                                      }
-                                    ]
-                                  }
-                                }
-                              ],
-                              "key": "has_pokemon",
-                              "then": [
-                                {
-                                  "propertytype": "cmd-text",
-                                  "type": "class",
-                                  "value": {
-                                    "text": "That's PROF. OAK's last POK{e}MON."
-                                  }
-                                }
-                              ],
-                              "value": "true"
-                            }
-                          }
-                        ],
-                        "trigger": "interact"
-                      }
-                    }
-                  },
-                  {
-                    "propertytype": "cmd-spawn_npc",
-                    "type": "class",
-                    "value": {
-                      "anchor": "pokeball2",
-                      "name": "pokeball2",
-                      "texture": "pokeball",
-                      "trigger": {
-                        "script": [
-                          {
-                            "propertytype": "cmd-if_flag",
-                            "type": "class",
-                            "value": {
-                              "else": [
-                                {
-                                  "propertytype": "cmd-yes_no",
-                                  "type": "class",
-                                  "value": {
-                                    "text": "Will you choose {starter:2}?",
-                                    "yes": [
-                                      {
-                                        "propertytype": "cmd-remove_npc",
-                                        "type": "class",
-                                        "value": {
-                                          "name": "pokeball2"
-                                        }
-                                      },
-                                      {
-                                        "propertytype": "cmd-text",
-                                        "type": "class",
-                                        "value": {
-                                          "text": "OAK: This POK{e}MON is really quite\nenergetic!"
-                                        }
-                                      },
-                                      {
-                                        "propertytype": "cmd-text",
-                                        "type": "class",
-                                        "value": {
-                                          "text": "{player} received the {starter:2}\nfrom PROF. OAK!"
-                                        }
-                                      },
-                                      {
-                                        "propertytype": "cmd-give_starter",
-                                        "type": "class",
-                                        "value": {
-                                          "index": 2
-                                        }
-                                      },
-                                      {
-                                        "propertytype": "cmd-set_flag",
-                                        "type": "class",
-                                        "value": {
-                                          "key": "has_pokemon",
-                                          "value": true
-                                        }
-                                      },
-                                      {
-                                        "propertytype": "cmd-walk_to_char",
-                                        "type": "class",
-                                        "value": {
-                                          "character1": "Gary",
-                                          "character2": "pokeball1",
-                                          "side": "down"
-                                        }
-                                      },
-                                      {
-                                        "propertytype": "cmd-text",
-                                        "type": "class",
-                                        "value": {
-                                          "text": "{rival}: I'll take this one, then!"
-                                        }
-                                      },
-                                      {
-                                        "propertytype": "cmd-remove_npc",
-                                        "type": "class",
-                                        "value": {
-                                          "name": "pokeball1"
-                                        }
-                                      },
-                                      {
-                                        "propertytype": "cmd-text",
-                                        "type": "class",
-                                        "value": {
-                                          "text": "{rival} received the {starter:1}\nfrom PROF. OAK!"
-                                        }
-                                      },
-                                      {
-                                        "propertytype": "cmd-set_flag",
-                                        "type": "class",
-                                        "value": {
-                                          "key": "rival_has_bulbasaur",
-                                          "value": true
-                                        }
-                                      },
-                                      {
-                                        "propertytype": "cmd-set_var",
-                                        "type": "class",
-                                        "value": {
-                                          "key": "lock_lab",
-                                          "value": "false"
-                                        }
-                                      },
-                                      {
-                                        "propertytype": "cmd-set_var",
-                                        "type": "class",
-                                        "value": {
-                                          "key": "first_battle",
-                                          "value": "true"
-                                        }
-                                      }
-                                    ]
-                                  }
-                                }
-                              ],
-                              "key": "has_pokemon",
-                              "then": [
-                                {
-                                  "propertytype": "cmd-text",
-                                  "type": "class",
-                                  "value": {
-                                    "text": "That's PROF. OAK's last POK{e}MON."
-                                  }
-                                }
-                              ],
-                              "value": "true"
-                            }
-                          }
-                        ],
-                        "trigger": "interact"
-                      }
-                    }
-                  },
-                  {
-                    "propertytype": "cmd-spawn_npc",
-                    "type": "class",
-                    "value": {
-                      "anchor": "pokeball3",
-                      "name": "pokeball3",
-                      "texture": "pokeball",
-                      "trigger": {
-                        "script": [
-                          {
-                            "propertytype": "cmd-if_flag",
-                            "type": "class",
-                            "value": {
-                              "else": [
-                                {
-                                  "propertytype": "cmd-yes_no",
-                                  "type": "class",
-                                  "value": {
-                                    "text": "Will you choose {starter:3}?",
-                                    "yes": [
-                                      {
-                                        "propertytype": "cmd-remove_npc",
-                                        "type": "class",
-                                        "value": {
-                                          "name": "pokeball3"
-                                        }
-                                      },
-                                      {
-                                        "propertytype": "cmd-text",
-                                        "type": "class",
-                                        "value": {
-                                          "text": "OAK: This POK{e}MON is really quite\nenergetic!"
-                                        }
-                                      },
-                                      {
-                                        "propertytype": "cmd-text",
-                                        "type": "class",
-                                        "value": {
-                                          "text": "{player} received the {starter:3}\nfrom PROF. OAK!"
-                                        }
-                                      },
-                                      {
-                                        "propertytype": "cmd-give_starter",
-                                        "type": "class",
-                                        "value": {
-                                          "index": 3
-                                        }
-                                      },
-                                      {
-                                        "propertytype": "cmd-set_flag",
-                                        "type": "class",
-                                        "value": {
-                                          "key": "has_pokemon",
-                                          "value": true
-                                        }
-                                      },
-                                      {
-                                        "propertytype": "cmd-walk_to_char",
-                                        "type": "class",
-                                        "value": {
-                                          "character1": "Gary",
-                                          "character2": "pokeball2",
-                                          "side": "down"
-                                        }
-                                      },
-                                      {
-                                        "propertytype": "cmd-text",
-                                        "type": "class",
-                                        "value": {
-                                          "text": "{rival}: I'll take this one, then!"
-                                        }
-                                      },
-                                      {
-                                        "propertytype": "cmd-remove_npc",
-                                        "type": "class",
-                                        "value": {
-                                          "name": "pokeball2"
-                                        }
-                                      },
-                                      {
-                                        "propertytype": "cmd-text",
-                                        "type": "class",
-                                        "value": {
-                                          "text": "{rival} received the {starter:2}\nfrom PROF. OAK!"
-                                        }
-                                      },
-                                      {
-                                        "propertytype": "cmd-set_flag",
-                                        "type": "class",
-                                        "value": {
-                                          "key": "rival_has_squirtle",
-                                          "value": true
-                                        }
-                                      },
-                                      {
-                                        "propertytype": "cmd-set_var",
-                                        "type": "class",
-                                        "value": {
-                                          "key": "lock_lab",
-                                          "value": "false"
-                                        }
-                                      },
-                                      {
-                                        "propertytype": "cmd-set_var",
-                                        "type": "class",
-                                        "value": {
-                                          "key": "first_battle",
-                                          "value": "true"
-                                        }
-                                      }
-                                    ]
-                                  }
-                                }
-                              ],
-                              "key": "has_pokemon",
-                              "then": [
-                                {
-                                  "propertytype": "cmd-text",
-                                  "type": "class",
-                                  "value": {
-                                    "text": "That's PROF. OAK's last POK{e}MON."
-                                  }
-                                }
-                              ],
-                              "value": "true"
-                            }
-                          }
-                        ],
-                        "trigger": "interact"
-                      }
-                    }
-                  },
-                  {
                     "propertytype": "cmd-if_flag",
                     "type": "class",
                     "value": {
                       "else": [
+                        {
+                          "propertytype": "cmd-spawn_npc",
+                          "type": "class",
+                          "value": {
+                            "anchor": "garyAnchor",
+                            "facing": "right",
+                            "name": "Gary",
+                            "texture": "gary",
+                            "trigger": {
+                              "script": [
+                                {
+                                  "propertytype": "cmd-if_flag",
+                                  "type": "class",
+                                  "value": {
+                                    "else": [
+                                      {
+                                        "propertytype": "cmd-text",
+                                        "type": "class",
+                                        "value": {
+                                          "text": "{rival}: Heh, I don't need to be\ngreedy like you. I'm mature!\nGo ahead and choose, {player}!"
+                                        }
+                                      }
+                                    ],
+                                    "key": "has_pokemon",
+                                    "then": [
+                                      {
+                                        "propertytype": "cmd-text",
+                                        "type": "class",
+                                        "value": {
+                                          "text": "{rival}: My POK{e}MON looks a lot\ntougher than yours."
+                                        }
+                                      }
+                                    ],
+                                    "value": "true"
+                                  }
+                                }
+                              ],
+                              "trigger": "interact"
+                            }
+                          }
+                        },
+                        {
+                          "propertytype": "cmd-spawn_npc",
+                          "type": "class",
+                          "value": {
+                            "anchor": "pokeball1",
+                            "name": "pokeball1",
+                            "texture": "pokeball",
+                            "trigger": {
+                              "script": [
+                                {
+                                  "propertytype": "cmd-if_flag",
+                                  "type": "class",
+                                  "value": {
+                                    "else": [
+                                      {
+                                        "propertytype": "cmd-yes_no",
+                                        "type": "class",
+                                        "value": {
+                                          "starter": 1,
+                                          "text": "Will you choose {starter:1}?",
+                                          "yes": [
+                                            {
+                                              "propertytype": "cmd-remove_npc",
+                                              "type": "class",
+                                              "value": {
+                                                "name": "pokeball1"
+                                              }
+                                            },
+                                            {
+                                              "propertytype": "cmd-text",
+                                              "type": "class",
+                                              "value": {
+                                                "text": "OAK: This POK{e}MON is really quite\nenergetic!"
+                                              }
+                                            },
+                                            {
+                                              "propertytype": "cmd-text",
+                                              "type": "class",
+                                              "value": {
+                                                "text": "{player} received the {starter:1}\nfrom PROF. OAK!"
+                                              }
+                                            },
+                                            {
+                                              "propertytype": "cmd-give_starter",
+                                              "type": "class",
+                                              "value": {
+                                                "index": 1
+                                              }
+                                            },
+                                            {
+                                              "propertytype": "cmd-set_flag",
+                                              "type": "class",
+                                              "value": {
+                                                "key": "has_pokemon",
+                                                "value": true
+                                              }
+                                            },
+                                            {
+                                              "propertytype": "cmd-walk_to_char",
+                                              "type": "class",
+                                              "value": {
+                                                "character1": "Gary",
+                                                "character2": "pokeball3",
+                                                "side": "down"
+                                              }
+                                            },
+                                            {
+                                              "propertytype": "cmd-text",
+                                              "type": "class",
+                                              "value": {
+                                                "text": "{rival}: I'll take this one, then!"
+                                              }
+                                            },
+                                            {
+                                              "propertytype": "cmd-remove_npc",
+                                              "type": "class",
+                                              "value": {
+                                                "name": "pokeball3"
+                                              }
+                                            },
+                                            {
+                                              "propertytype": "cmd-text",
+                                              "type": "class",
+                                              "value": {
+                                                "text": "{rival} received the {starter:3}\nfrom PROF. OAK!"
+                                              }
+                                            },
+                                            {
+                                              "propertytype": "cmd-set_flag",
+                                              "type": "class",
+                                              "value": {
+                                                "key": "rival_has_charmander",
+                                                "value": true
+                                              }
+                                            },
+                                            {
+                                              "propertytype": "cmd-set_var",
+                                              "type": "class",
+                                              "value": {
+                                                "key": "lock_lab",
+                                                "value": "false"
+                                              }
+                                            },
+                                            {
+                                              "propertytype": "cmd-set_var",
+                                              "type": "class",
+                                              "value": {
+                                                "key": "first_battle",
+                                                "value": "true"
+                                              }
+                                            }
+                                          ]
+                                        }
+                                      }
+                                    ],
+                                    "key": "has_pokemon",
+                                    "then": [
+                                      {
+                                        "propertytype": "cmd-text",
+                                        "type": "class",
+                                        "value": {
+                                          "text": "That's PROF. OAK's last POK{e}MON."
+                                        }
+                                      }
+                                    ],
+                                    "value": "true"
+                                  }
+                                }
+                              ],
+                              "trigger": "interact"
+                            }
+                          }
+                        },
+                        {
+                          "propertytype": "cmd-spawn_npc",
+                          "type": "class",
+                          "value": {
+                            "anchor": "pokeball2",
+                            "name": "pokeball2",
+                            "texture": "pokeball",
+                            "trigger": {
+                              "script": [
+                                {
+                                  "propertytype": "cmd-if_flag",
+                                  "type": "class",
+                                  "value": {
+                                    "else": [
+                                      {
+                                        "propertytype": "cmd-yes_no",
+                                        "type": "class",
+                                        "value": {
+                                          "starter": 2,
+                                          "text": "Will you choose {starter:2}?",
+                                          "yes": [
+                                            {
+                                              "propertytype": "cmd-remove_npc",
+                                              "type": "class",
+                                              "value": {
+                                                "name": "pokeball2"
+                                              }
+                                            },
+                                            {
+                                              "propertytype": "cmd-text",
+                                              "type": "class",
+                                              "value": {
+                                                "text": "OAK: This POK{e}MON is really quite\nenergetic!"
+                                              }
+                                            },
+                                            {
+                                              "propertytype": "cmd-text",
+                                              "type": "class",
+                                              "value": {
+                                                "text": "{player} received the {starter:2}\nfrom PROF. OAK!"
+                                              }
+                                            },
+                                            {
+                                              "propertytype": "cmd-give_starter",
+                                              "type": "class",
+                                              "value": {
+                                                "index": 2
+                                              }
+                                            },
+                                            {
+                                              "propertytype": "cmd-set_flag",
+                                              "type": "class",
+                                              "value": {
+                                                "key": "has_pokemon",
+                                                "value": true
+                                              }
+                                            },
+                                            {
+                                              "propertytype": "cmd-walk_to_char",
+                                              "type": "class",
+                                              "value": {
+                                                "character1": "Gary",
+                                                "character2": "pokeball1",
+                                                "side": "down"
+                                              }
+                                            },
+                                            {
+                                              "propertytype": "cmd-text",
+                                              "type": "class",
+                                              "value": {
+                                                "text": "{rival}: I'll take this one, then!"
+                                              }
+                                            },
+                                            {
+                                              "propertytype": "cmd-remove_npc",
+                                              "type": "class",
+                                              "value": {
+                                                "name": "pokeball1"
+                                              }
+                                            },
+                                            {
+                                              "propertytype": "cmd-text",
+                                              "type": "class",
+                                              "value": {
+                                                "text": "{rival} received the {starter:1}\nfrom PROF. OAK!"
+                                              }
+                                            },
+                                            {
+                                              "propertytype": "cmd-set_flag",
+                                              "type": "class",
+                                              "value": {
+                                                "key": "rival_has_bulbasaur",
+                                                "value": true
+                                              }
+                                            },
+                                            {
+                                              "propertytype": "cmd-set_var",
+                                              "type": "class",
+                                              "value": {
+                                                "key": "lock_lab",
+                                                "value": "false"
+                                              }
+                                            },
+                                            {
+                                              "propertytype": "cmd-set_var",
+                                              "type": "class",
+                                              "value": {
+                                                "key": "first_battle",
+                                                "value": "true"
+                                              }
+                                            }
+                                          ]
+                                        }
+                                      }
+                                    ],
+                                    "key": "has_pokemon",
+                                    "then": [
+                                      {
+                                        "propertytype": "cmd-text",
+                                        "type": "class",
+                                        "value": {
+                                          "text": "That's PROF. OAK's last POK{e}MON."
+                                        }
+                                      }
+                                    ],
+                                    "value": "true"
+                                  }
+                                }
+                              ],
+                              "trigger": "interact"
+                            }
+                          }
+                        },
+                        {
+                          "propertytype": "cmd-spawn_npc",
+                          "type": "class",
+                          "value": {
+                            "anchor": "pokeball3",
+                            "name": "pokeball3",
+                            "texture": "pokeball",
+                            "trigger": {
+                              "script": [
+                                {
+                                  "propertytype": "cmd-if_flag",
+                                  "type": "class",
+                                  "value": {
+                                    "else": [
+                                      {
+                                        "propertytype": "cmd-yes_no",
+                                        "type": "class",
+                                        "value": {
+                                          "starter": 3,
+                                          "text": "Will you choose {starter:3}?",
+                                          "yes": [
+                                            {
+                                              "propertytype": "cmd-remove_npc",
+                                              "type": "class",
+                                              "value": {
+                                                "name": "pokeball3"
+                                              }
+                                            },
+                                            {
+                                              "propertytype": "cmd-text",
+                                              "type": "class",
+                                              "value": {
+                                                "text": "OAK: This POK{e}MON is really quite\nenergetic!"
+                                              }
+                                            },
+                                            {
+                                              "propertytype": "cmd-text",
+                                              "type": "class",
+                                              "value": {
+                                                "text": "{player} received the {starter:3}\nfrom PROF. OAK!"
+                                              }
+                                            },
+                                            {
+                                              "propertytype": "cmd-give_starter",
+                                              "type": "class",
+                                              "value": {
+                                                "index": 3
+                                              }
+                                            },
+                                            {
+                                              "propertytype": "cmd-set_flag",
+                                              "type": "class",
+                                              "value": {
+                                                "key": "has_pokemon",
+                                                "value": true
+                                              }
+                                            },
+                                            {
+                                              "propertytype": "cmd-walk_to_char",
+                                              "type": "class",
+                                              "value": {
+                                                "character1": "Gary",
+                                                "character2": "pokeball2",
+                                                "side": "down"
+                                              }
+                                            },
+                                            {
+                                              "propertytype": "cmd-text",
+                                              "type": "class",
+                                              "value": {
+                                                "text": "{rival}: I'll take this one, then!"
+                                              }
+                                            },
+                                            {
+                                              "propertytype": "cmd-remove_npc",
+                                              "type": "class",
+                                              "value": {
+                                                "name": "pokeball2"
+                                              }
+                                            },
+                                            {
+                                              "propertytype": "cmd-text",
+                                              "type": "class",
+                                              "value": {
+                                                "text": "{rival} received the {starter:2}\nfrom PROF. OAK!"
+                                              }
+                                            },
+                                            {
+                                              "propertytype": "cmd-set_flag",
+                                              "type": "class",
+                                              "value": {
+                                                "key": "rival_has_squirtle",
+                                                "value": true
+                                              }
+                                            },
+                                            {
+                                              "propertytype": "cmd-set_var",
+                                              "type": "class",
+                                              "value": {
+                                                "key": "lock_lab",
+                                                "value": "false"
+                                              }
+                                            },
+                                            {
+                                              "propertytype": "cmd-set_var",
+                                              "type": "class",
+                                              "value": {
+                                                "key": "first_battle",
+                                                "value": "true"
+                                              }
+                                            }
+                                          ]
+                                        }
+                                      }
+                                    ],
+                                    "key": "has_pokemon",
+                                    "then": [
+                                      {
+                                        "propertytype": "cmd-text",
+                                        "type": "class",
+                                        "value": {
+                                          "text": "That's PROF. OAK's last POK{e}MON."
+                                        }
+                                      }
+                                    ],
+                                    "value": "true"
+                                  }
+                                }
+                              ],
+                              "trigger": "interact"
+                            }
+                          }
+                        },
                         {
                           "propertytype": "cmd-disable_input",
                           "type": "class",
@@ -2789,6 +4064,150 @@
                       ],
                       "key": "has_pokemon",
                       "then": [
+                        {
+                          "propertytype": "cmd-if_var",
+                          "type": "class",
+                          "value": {
+                            "key": "first_battle",
+                            "then": [
+                              {
+                                "propertytype": "cmd-spawn_npc",
+                                "type": "class",
+                                "value": {
+                                  "anchor": "garyAnchor",
+                                  "facing": "right",
+                                  "name": "Gary",
+                                  "texture": "gary",
+                                  "trigger": {
+                                    "script": [
+                                      {
+                                        "propertytype": "cmd-if_flag",
+                                        "type": "class",
+                                        "value": {
+                                          "else": [
+                                            {
+                                              "propertytype": "cmd-text",
+                                              "type": "class",
+                                              "value": {
+                                                "text": "{rival}: Heh, I don't need to be\ngreedy like you. I'm mature!\nGo ahead and choose, {player}!"
+                                              }
+                                            }
+                                          ],
+                                          "key": "has_pokemon",
+                                          "then": [
+                                            {
+                                              "propertytype": "cmd-text",
+                                              "type": "class",
+                                              "value": {
+                                                "text": "{rival}: My POK{e}MON looks a lot\ntougher than yours."
+                                              }
+                                            }
+                                          ],
+                                          "value": "true"
+                                        }
+                                      }
+                                    ],
+                                    "trigger": "interact"
+                                  }
+                                }
+                              }
+                            ],
+                            "value": "true"
+                          }
+                        },
+                        {
+                          "propertytype": "cmd-if_flag",
+                          "type": "class",
+                          "value": {
+                            "key": "rival_has_charmander",
+                            "then": [
+                              {
+                                "propertytype": "cmd-spawn_npc",
+                                "type": "class",
+                                "value": {
+                                  "anchor": "pokeball2",
+                                  "name": "pokeball2",
+                                  "texture": "pokeball",
+                                  "trigger": {
+                                    "script": [
+                                      {
+                                        "propertytype": "cmd-text",
+                                        "type": "class",
+                                        "value": {
+                                          "text": "That's PROF. OAK's last POK{e}MON."
+                                        }
+                                      }
+                                    ],
+                                    "trigger": "interact"
+                                  }
+                                }
+                              }
+                            ],
+                            "value": "true"
+                          }
+                        },
+                        {
+                          "propertytype": "cmd-if_flag",
+                          "type": "class",
+                          "value": {
+                            "key": "rival_has_bulbasaur",
+                            "then": [
+                              {
+                                "propertytype": "cmd-spawn_npc",
+                                "type": "class",
+                                "value": {
+                                  "anchor": "pokeball3",
+                                  "name": "pokeball3",
+                                  "texture": "pokeball",
+                                  "trigger": {
+                                    "script": [
+                                      {
+                                        "propertytype": "cmd-text",
+                                        "type": "class",
+                                        "value": {
+                                          "text": "That's PROF. OAK's last POK{e}MON."
+                                        }
+                                      }
+                                    ],
+                                    "trigger": "interact"
+                                  }
+                                }
+                              }
+                            ],
+                            "value": "true"
+                          }
+                        },
+                        {
+                          "propertytype": "cmd-if_flag",
+                          "type": "class",
+                          "value": {
+                            "key": "rival_has_squirtle",
+                            "then": [
+                              {
+                                "propertytype": "cmd-spawn_npc",
+                                "type": "class",
+                                "value": {
+                                  "anchor": "pokeball1",
+                                  "name": "pokeball1",
+                                  "texture": "pokeball",
+                                  "trigger": {
+                                    "script": [
+                                      {
+                                        "propertytype": "cmd-text",
+                                        "type": "class",
+                                        "value": {
+                                          "text": "That's PROF. OAK's last POK{e}MON."
+                                        }
+                                      }
+                                    ],
+                                    "trigger": "interact"
+                                  }
+                                }
+                              }
+                            ],
+                            "value": "true"
+                          }
+                        },
                         {
                           "propertytype": "cmd-spawn_npc",
                           "type": "class",
@@ -3039,270 +4458,338 @@
               "value": {
                 "then": [
                   {
-                    "propertytype": "cmd-show_placeable",
+                    "propertytype": "cmd-if_flag",
                     "type": "class",
                     "value": {
-                      "name": "pokedex1"
-                    }
-                  },
-                  {
-                    "propertytype": "cmd-show_placeable",
-                    "type": "class",
-                    "value": {
-                      "name": "pokedex2"
-                    }
-                  },
-                  {
-                    "propertytype": "cmd-spawn_npc",
-                    "type": "class",
-                    "value": {
-                      "anchor": "oakAnchor",
-                      "facing": "down",
-                      "name": "Oak",
-                      "texture": "professor_oak"
-                    }
-                  },
-                  {
-                    "propertytype": "cmd-disable_input",
-                    "type": "class",
-                    "value": {}
-                  },
-                  {
-                    "propertytype": "cmd-walk_to_char",
-                    "type": "class",
-                    "value": {
-                      "character1": "player",
-                      "character2": "Oak",
-                      "side": "down"
-                    }
-                  },
-                  {
-                    "propertytype": "cmd-face_char",
-                    "type": "class",
-                    "value": {
-                      "character1": "Oak",
-                      "character2": "player"
-                    }
-                  },
-                  {
-                    "propertytype": "cmd-text",
-                    "type": "class",
-                    "value": {
-                      "text": "OAK: Oh, {player}!\nHow is my old POK{e}MON?\nWell, it seems to like you a lot.\nYou must be talented as a POK{e}MON trainer!"
-                    }
-                  },
-                  {
-                    "propertytype": "cmd-text",
-                    "type": "class",
-                    "value": {
-                      "text": "What? You have something for me?\n...OAK received the parcel!"
-                    }
-                  },
-                  {
-                    "propertytype": "cmd-remove_item",
-                    "type": "class",
-                    "value": {
-                      "item": {
-                        "item": "oaks_parcel"
-                      }
-                    }
-                  },
-                  {
-                    "propertytype": "cmd-quest_complete",
-                    "type": "class",
-                    "value": {
-                      "quest": "oaks_parcel"
-                    }
-                  },
-                  {
-                    "propertytype": "cmd-text",
-                    "type": "class",
-                    "value": {
-                      "text": "OAK: Ah! This is the custom\nPOK{e} BALL I ordered!\nThank you!"
-                    }
-                  },
-                  {
-                    "propertytype": "cmd-spawn_npc",
-                    "type": "class",
-                    "value": {
-                      "anchor": "PalletTownEntry",
-                      "facing": "up",
-                      "name": "Gary",
-                      "texture": "gary"
-                    }
-                  },
-                  {
-                    "propertytype": "cmd-move_npc",
-                    "type": "class",
-                    "value": {
-                      "character": "Gary",
-                      "x": 7,
-                      "y": 7
-                    }
-                  },
-                  {
-                    "propertytype": "cmd-move_npc",
-                    "type": "class",
-                    "value": {
-                      "character": "Gary",
-                      "x": 6,
-                      "y": 7
-                    }
-                  },
-                  {
-                    "propertytype": "cmd-move_npc",
-                    "type": "class",
-                    "value": {
-                      "anchor": "garyAnchor",
-                      "character": "Gary"
-                    }
-                  },
-                  {
-                    "propertytype": "cmd-text",
-                    "type": "class",
-                    "value": {
-                      "text": "{rival}: Gramps!"
-                    }
-                  },
-                  {
-                    "propertytype": "cmd-face_char",
-                    "type": "class",
-                    "value": {
-                      "character1": "Oak",
-                      "character2": "Gary"
-                    }
-                  },
-                  {
-                    "propertytype": "cmd-text",
-                    "type": "class",
-                    "value": {
-                      "text": "OAK: Oh right! I have a request\nfor you two."
-                    }
-                  },
-                  {
-                    "propertytype": "cmd-text",
-                    "type": "class",
-                    "value": {
-                      "text": "On the desk there is my invention,\nPOK{e}DEX!\nIt automatically records data on\nPOK{e}MON you've seen or caught!\nIt's a hi-tech encyclopedia!"
-                    }
-                  },
-                  {
-                    "propertytype": "cmd-text",
-                    "type": "class",
-                    "value": {
-                      "text": "OAK: {player} and {rival}! Take\nthese with you!"
-                    }
-                  },
-                  {
-                    "propertytype": "cmd-hide_placeable",
-                    "type": "class",
-                    "value": {
-                      "name": "pokedex1"
-                    }
-                  },
-                  {
-                    "propertytype": "cmd-hide_placeable",
-                    "type": "class",
-                    "value": {
-                      "name": "pokedex2"
-                    }
-                  },
-                  {
-                    "propertytype": "cmd-text",
-                    "type": "class",
-                    "value": {
-                      "text": "{player} received a POK{e}DEX\nfrom PROF. OAK!"
-                    }
-                  },
-                  {
-                    "propertytype": "cmd-set_flag",
-                    "type": "class",
-                    "value": {
+                      "else": [
+                        {
+                          "propertytype": "cmd-show_placeable",
+                          "type": "class",
+                          "value": {
+                            "name": "pokedex1"
+                          }
+                        },
+                        {
+                          "propertytype": "cmd-show_placeable",
+                          "type": "class",
+                          "value": {
+                            "name": "pokedex2"
+                          }
+                        },
+                        {
+                          "propertytype": "cmd-spawn_npc",
+                          "type": "class",
+                          "value": {
+                            "anchor": "oakAnchor",
+                            "facing": "down",
+                            "name": "Oak",
+                            "texture": "professor_oak",
+                            "trigger": {
+                              "script": [
+                                {
+                                  "propertytype": "cmd-text",
+                                  "type": "class",
+                                  "value": {
+                                    "text": "OAK: How is your POK{e}DEX\ncoming along?\nHere, let me see.\n..."
+                                  }
+                                },
+                                {
+                                  "propertytype": "cmd-text",
+                                  "type": "class",
+                                  "value": {
+                                    "text": "OAK: Good, good! Keep it up\nand try to catch them all!"
+                                  }
+                                }
+                              ],
+                              "trigger": "interact"
+                            }
+                          }
+                        },
+                        {
+                          "propertytype": "cmd-disable_input",
+                          "type": "class",
+                          "value": {}
+                        },
+                        {
+                          "propertytype": "cmd-walk_to_char",
+                          "type": "class",
+                          "value": {
+                            "character1": "player",
+                            "character2": "Oak",
+                            "side": "down"
+                          }
+                        },
+                        {
+                          "propertytype": "cmd-face_char",
+                          "type": "class",
+                          "value": {
+                            "character1": "Oak",
+                            "character2": "player"
+                          }
+                        },
+                        {
+                          "propertytype": "cmd-text",
+                          "type": "class",
+                          "value": {
+                            "text": "OAK: Oh, {player}!\nHow is my old POK{e}MON?\nWell, it seems to like you a lot.\nYou must be talented as a POK{e}MON trainer!"
+                          }
+                        },
+                        {
+                          "propertytype": "cmd-text",
+                          "type": "class",
+                          "value": {
+                            "text": "What? You have something for me?\n...OAK received the parcel!"
+                          }
+                        },
+                        {
+                          "propertytype": "cmd-remove_item",
+                          "type": "class",
+                          "value": {
+                            "item": {
+                              "item": "oaks_parcel"
+                            }
+                          }
+                        },
+                        {
+                          "propertytype": "cmd-quest_complete",
+                          "type": "class",
+                          "value": {
+                            "quest": "oaks_parcel"
+                          }
+                        },
+                        {
+                          "propertytype": "cmd-text",
+                          "type": "class",
+                          "value": {
+                            "text": "OAK: Ah! This is the custom\nPOK{e} BALL I ordered!\nThank you!"
+                          }
+                        },
+                        {
+                          "propertytype": "cmd-spawn_npc",
+                          "type": "class",
+                          "value": {
+                            "anchor": "PalletTownEntry",
+                            "facing": "up",
+                            "name": "Gary",
+                            "texture": "gary"
+                          }
+                        },
+                        {
+                          "propertytype": "cmd-move_npc",
+                          "type": "class",
+                          "value": {
+                            "character": "Gary",
+                            "x": 7,
+                            "y": 7
+                          }
+                        },
+                        {
+                          "propertytype": "cmd-move_npc",
+                          "type": "class",
+                          "value": {
+                            "character": "Gary",
+                            "x": 6,
+                            "y": 7
+                          }
+                        },
+                        {
+                          "propertytype": "cmd-move_npc",
+                          "type": "class",
+                          "value": {
+                            "anchor": "garyAnchor",
+                            "character": "Gary"
+                          }
+                        },
+                        {
+                          "propertytype": "cmd-text",
+                          "type": "class",
+                          "value": {
+                            "text": "{rival}: Gramps!"
+                          }
+                        },
+                        {
+                          "propertytype": "cmd-face_char",
+                          "type": "class",
+                          "value": {
+                            "character1": "Oak",
+                            "character2": "Gary"
+                          }
+                        },
+                        {
+                          "propertytype": "cmd-text",
+                          "type": "class",
+                          "value": {
+                            "text": "OAK: Oh right! I have a request\nfor you two."
+                          }
+                        },
+                        {
+                          "propertytype": "cmd-text",
+                          "type": "class",
+                          "value": {
+                            "text": "On the desk there is my invention,\nPOK{e}DEX!\nIt automatically records data on\nPOK{e}MON you've seen or caught!\nIt's a hi-tech encyclopedia!"
+                          }
+                        },
+                        {
+                          "propertytype": "cmd-text",
+                          "type": "class",
+                          "value": {
+                            "text": "OAK: {player} and {rival}! Take\nthese with you!"
+                          }
+                        },
+                        {
+                          "propertytype": "cmd-hide_placeable",
+                          "type": "class",
+                          "value": {
+                            "name": "pokedex1"
+                          }
+                        },
+                        {
+                          "propertytype": "cmd-hide_placeable",
+                          "type": "class",
+                          "value": {
+                            "name": "pokedex2"
+                          }
+                        },
+                        {
+                          "propertytype": "cmd-text",
+                          "type": "class",
+                          "value": {
+                            "text": "{player} received a POK{e}DEX\nfrom PROF. OAK!"
+                          }
+                        },
+                        {
+                          "propertytype": "cmd-set_flag",
+                          "type": "class",
+                          "value": {
+                            "key": "has_pokedex",
+                            "value": true
+                          }
+                        },
+                        {
+                          "propertytype": "cmd-set_flag",
+                          "type": "class",
+                          "value": {
+                            "key": "got_oaks_parcel",
+                            "value": false
+                          }
+                        },
+                        {
+                          "propertytype": "cmd-look-npc",
+                          "type": "class",
+                          "value": {
+                            "direction": "down",
+                            "target": "Oak"
+                          }
+                        },
+                        {
+                          "propertytype": "cmd-text",
+                          "type": "class",
+                          "value": {
+                            "text": "OAK: To make a complete guide on\nall the POK{e}MON in the world...\nThat was my dream!\nBut, I'm too old!\nI can't do it!\nSo, I want you two to fulfill my\ndream for me!"
+                          }
+                        },
+                        {
+                          "propertytype": "cmd-text",
+                          "type": "class",
+                          "value": {
+                            "text": "OAK: Here, take these, too!"
+                          }
+                        },
+                        {
+                          "propertytype": "cmd-give_item",
+                          "type": "class",
+                          "value": {
+                            "item": {
+                              "item": "poke_ball"
+                            },
+                            "qty": 5
+                          }
+                        },
+                        {
+                          "propertytype": "cmd-text",
+                          "type": "class",
+                          "value": {
+                            "text": "{player} received 5 POK{e} BALLS\nfrom PROF. OAK!"
+                          }
+                        },
+                        {
+                          "propertytype": "cmd-text",
+                          "type": "class",
+                          "value": {
+                            "text": "{rival}: Alright, Gramps!\nLeave it all to me!\n{player}, I hate to say it, but I\ndon't need you to get a complete\nPOK{e}DEX! I'll get it on my own!\nSmell ya later!"
+                          }
+                        },
+                        {
+                          "propertytype": "cmd-move_npc",
+                          "type": "class",
+                          "value": {
+                            "anchor": "PalletTownEntry",
+                            "character": "Gary",
+                            "speed": 6
+                          }
+                        },
+                        {
+                          "propertytype": "cmd-remove_npc",
+                          "type": "class",
+                          "value": {
+                            "name": "Gary"
+                          }
+                        },
+                        {
+                          "propertytype": "cmd-look-npc",
+                          "type": "class",
+                          "value": {
+                            "direction": "down",
+                            "target": "Oak"
+                          }
+                        },
+                        {
+                          "propertytype": "cmd-text",
+                          "type": "class",
+                          "value": {
+                            "text": "OAK: Good luck to you, {player}!"
+                          }
+                        },
+                        {
+                          "propertytype": "cmd-enable_input",
+                          "type": "class",
+                          "value": {}
+                        }
+                      ],
                       "key": "has_pokedex",
-                      "value": true
+                      "then": [
+                        {
+                          "propertytype": "cmd-spawn_npc",
+                          "type": "class",
+                          "value": {
+                            "anchor": "oakAnchor",
+                            "facing": "down",
+                            "name": "Oak",
+                            "texture": "professor_oak",
+                            "trigger": {
+                              "script": [
+                                {
+                                  "propertytype": "cmd-text",
+                                  "type": "class",
+                                  "value": {
+                                    "text": "OAK: How is your POK{e}DEX\ncoming along?\nHere, let me see.\n..."
+                                  }
+                                },
+                                {
+                                  "propertytype": "cmd-text",
+                                  "type": "class",
+                                  "value": {
+                                    "text": "OAK: Good, good! Keep it up\nand try to catch them all!"
+                                  }
+                                }
+                              ],
+                              "trigger": "interact"
+                            }
+                          }
+                        }
+                      ],
+                      "value": "true"
                     }
-                  },
-                  {
-                    "propertytype": "cmd-set_flag",
-                    "type": "class",
-                    "value": {
-                      "key": "got_oaks_parcel",
-                      "value": false
-                    }
-                  },
-                  {
-                    "propertytype": "cmd-text",
-                    "type": "class",
-                    "value": {
-                      "text": "OAK: To make a complete guide on\nall the POK{e}MON in the world...\nThat was my dream!\nBut, I'm too old!\nI can't do it!\nSo, I want you two to fulfill my\ndream for me!"
-                    }
-                  },
-                  {
-                    "propertytype": "cmd-text",
-                    "type": "class",
-                    "value": {
-                      "text": "OAK: Here, take these, too!"
-                    }
-                  },
-                  {
-                    "propertytype": "cmd-give_item",
-                    "type": "class",
-                    "value": {
-                      "item": {
-                        "item": "poke_ball"
-                      },
-                      "qty": 5
-                    }
-                  },
-                  {
-                    "propertytype": "cmd-text",
-                    "type": "class",
-                    "value": {
-                      "text": "{player} received 5 POK{e} BALLS\nfrom PROF. OAK!"
-                    }
-                  },
-                  {
-                    "propertytype": "cmd-text",
-                    "type": "class",
-                    "value": {
-                      "text": "{rival}: Alright, Gramps!\nLeave it all to me!\n{player}, I hate to say it, but I\ndon't need you to get a complete\nPOK{e}DEX! I'll get it on my own!\nSmell ya later!"
-                    }
-                  },
-                  {
-                    "propertytype": "cmd-move_npc",
-                    "type": "class",
-                    "value": {
-                      "anchor": "PalletTownEntry",
-                      "character": "Gary",
-                      "speed": 6
-                    }
-                  },
-                  {
-                    "propertytype": "cmd-remove_npc",
-                    "type": "class",
-                    "value": {
-                      "name": "Gary"
-                    }
-                  },
-                  {
-                    "propertytype": "cmd-face_char",
-                    "type": "class",
-                    "value": {
-                      "character1": "Oak",
-                      "character2": "player"
-                    }
-                  },
-                  {
-                    "propertytype": "cmd-text",
-                    "type": "class",
-                    "value": {
-                      "text": "OAK: Good luck to you, {player}!"
-                    }
-                  },
-                  {
-                    "propertytype": "cmd-enable_input",
-                    "type": "class",
-                    "value": {}
                   }
                 ],
                 "value": "oak_gives_dex"
@@ -3314,32 +4801,43 @@
               "value": {
                 "then": [
                   {
-                    "propertytype": "cmd-spawn_npc",
+                    "propertytype": "cmd-if_flag",
                     "type": "class",
                     "value": {
-                      "anchor": "oakAnchor",
-                      "facing": "down",
-                      "name": "Oak",
-                      "texture": "professor_oak",
-                      "trigger": {
-                        "script": [
-                          {
-                            "propertytype": "cmd-text",
-                            "type": "class",
-                            "value": {
-                              "text": "OAK: How is your POK{e}DEX\ncoming along?\nHere, let me see.\n..."
-                            }
-                          },
-                          {
-                            "propertytype": "cmd-text",
-                            "type": "class",
-                            "value": {
-                              "text": "OAK: Good, good! Keep it up\nand try to catch them all!"
+                      "else": [
+                        {
+                          "propertytype": "cmd-spawn_npc",
+                          "type": "class",
+                          "value": {
+                            "anchor": "oakAnchor",
+                            "facing": "down",
+                            "name": "Oak",
+                            "texture": "professor_oak",
+                            "trigger": {
+                              "script": [
+                                {
+                                  "propertytype": "cmd-text",
+                                  "type": "class",
+                                  "value": {
+                                    "text": "OAK: How is your POK{e}DEX\ncoming along?\nHere, let me see.\n..."
+                                  }
+                                },
+                                {
+                                  "propertytype": "cmd-text",
+                                  "type": "class",
+                                  "value": {
+                                    "text": "OAK: Good, good! Keep it up\nand try to catch them all!"
+                                  }
+                                }
+                              ],
+                              "trigger": "interact"
                             }
                           }
-                        ],
-                        "trigger": "interact"
-                      }
+                        }
+                      ],
+                      "key": "defeated_rival_champion",
+                      "then": [],
+                      "value": "true"
                     }
                   }
                 ],

@@ -4088,9 +4088,25 @@
               "value": "up"
             },
             {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "eq",
+                "key": "hide_saffron_rockets",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "false"
+                  }
+                ]
+              }
+            },
+            {
               "name": "overworld-texture",
               "type": "string",
-              "value": "gentleman"
+              "value": "rocket_grunt_m"
             },
             {
               "name": "seen-radius",
@@ -4146,6 +4162,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "battle-texture",
+              "type": "string",
+              "value": "juggler"
+            },
+            {
               "name": "encounter-music",
               "type": "string",
               "value": "boy"
@@ -4161,9 +4182,25 @@
               "value": "spinner"
             },
             {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "eq",
+                "key": "hide_saffron_rockets",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "false"
+                  }
+                ]
+              }
+            },
+            {
               "name": "overworld-texture",
               "type": "string",
-              "value": "psychic_m"
+              "value": "rocker"
             },
             {
               "name": "seen-radius",
@@ -4240,6 +4277,22 @@
               "name": "facing-direction",
               "type": "string",
               "value": "down"
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "eq",
+                "key": "hide_saffron_rockets",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "false"
+                  }
+                ]
+              }
             },
             {
               "name": "overworld-texture",
@@ -4355,9 +4408,25 @@
               "value": "spinner"
             },
             {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "eq",
+                "key": "hide_saffron_rockets",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "false"
+                  }
+                ]
+              }
+            },
+            {
               "name": "overworld-texture",
               "type": "string",
-              "value": "gentleman"
+              "value": "rocket_grunt_m"
             },
             {
               "name": "seen-radius",
@@ -4425,15 +4494,15 @@
             {
               "name": "warp-dir",
               "type": "string",
-              "value": "down"
+              "value": "right"
             }
           ],
           "rotation": 0,
           "type": "warpLocation",
           "visible": true,
           "width": 32,
-          "x": 896,
-          "y": 96
+          "x": 928,
+          "y": 64
         },
         {
           "height": 32,
@@ -4491,7 +4560,7 @@
           "visible": true,
           "width": 32,
           "x": 480,
-          "y": 256
+          "y": 224
         },
         {
           "height": 32,
@@ -4541,15 +4610,15 @@
             {
               "name": "warp-dir",
               "type": "string",
-              "value": "down"
+              "value": "left"
             }
           ],
           "rotation": 0,
           "type": "warpLocation",
           "visible": true,
           "width": 32,
-          "x": 960,
-          "y": 96
+          "x": 928,
+          "y": 64
         },
         {
           "height": 32,
@@ -4607,7 +4676,7 @@
           "visible": true,
           "width": 32,
           "x": 320,
-          "y": 672
+          "y": 640
         },
         {
           "height": 32,
@@ -4664,7 +4733,7 @@
           "type": "warpLocation",
           "visible": true,
           "width": 32,
-          "x": 32,
+          "x": 64,
           "y": 640
         },
         {
@@ -4723,7 +4792,7 @@
           "visible": true,
           "width": 32,
           "x": 1056,
-          "y": 192
+          "y": 160
         },
         {
           "height": 32,
@@ -4911,6 +4980,11 @@
               "value": true
             },
             {
+              "name": "invisible",
+              "type": "bool",
+              "value": true
+            },
+            {
               "name": "item",
               "type": "string",
               "value": "elixir"
@@ -4936,6 +5010,11 @@
             },
             {
               "name": "hidden",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "invisible",
               "type": "bool",
               "value": true
             },
@@ -4971,7 +5050,7 @@
             {
               "name": "overworld-texture",
               "type": "string",
-              "value": "engineer"
+              "value": "worker_m"
             },
             {
               "name": "spin-rate",
@@ -5008,9 +5087,14 @@
               "value": true
             },
             {
-              "name": "move-radius",
+              "name": "move-radius-x",
               "type": "int",
               "value": 2
+            },
+            {
+              "name": "move-radius-y",
+              "type": "int",
+              "value": 0
             },
             {
               "name": "move-rate",

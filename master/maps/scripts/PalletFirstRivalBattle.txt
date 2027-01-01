@@ -15,6 +15,14 @@
     }
   },
   {
+    "propertytype": "cmd-look-npc",
+    "type": "class",
+    "value": {
+      "direction": "up",
+      "target": "player"
+    }
+  },
+  {
     "propertytype": "cmd-text",
     "type": "class",
     "value": {
@@ -56,6 +64,8 @@
             ],
             "type": "trainer",
             "use-ai": "trainer",
+            "vs-banner-color": "yellow",
+            "vs-screen": true,
             "won_fight_text": "Yeah!\nAm I great or what?"
           }
         }
@@ -88,6 +98,8 @@
             ],
             "type": "trainer",
             "use-ai": "trainer",
+            "vs-banner-color": "yellow",
+            "vs-screen": true,
             "won_fight_text": "Yeah!\nAm I great or what?"
           }
         }
@@ -120,6 +132,8 @@
             ],
             "type": "trainer",
             "use-ai": "trainer",
+            "vs-banner-color": "yellow",
+            "vs-screen": true,
             "won_fight_text": "Yeah!\nAm I great or what?"
           }
         }

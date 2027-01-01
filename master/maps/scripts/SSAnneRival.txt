@@ -59,7 +59,7 @@
                 "propertytype": "cmd-start_battle",
                 "type": "class",
                 "value": {
-                  "battle-texture": "gary",
+                  "battle-texture": "gary_late",
                   "name": "{rival}",
                   "post_defeat_text": "Humph!\n\nAt least you're raising your\nPOK{e}MON!",
                   "team": [
@@ -97,7 +97,9 @@
                     }
                   ],
                   "type": "trainer",
-                  "use-ai": "trainer"
+                  "use-ai": "trainer",
+                  "vs-banner-color": "yellow",
+                  "vs-screen": true
                 }
               }
             ],
@@ -115,7 +117,7 @@
                 "propertytype": "cmd-start_battle",
                 "type": "class",
                 "value": {
-                  "battle-texture": "gary",
+                  "battle-texture": "gary_late",
                   "name": "{rival}",
                   "post_defeat_text": "Humph!\n\nAt least you're raising your\nPOK{e}MON!",
                   "team": [
@@ -153,7 +155,9 @@
                     }
                   ],
                   "type": "trainer",
-                  "use-ai": "trainer"
+                  "use-ai": "trainer",
+                  "vs-banner-color": "yellow",
+                  "vs-screen": true
                 }
               }
             ],
@@ -171,7 +175,7 @@
                 "propertytype": "cmd-start_battle",
                 "type": "class",
                 "value": {
-                  "battle-texture": "gary",
+                  "battle-texture": "gary_late",
                   "name": "{rival}",
                   "post_defeat_text": "Humph!\n\nAt least you're raising your\nPOK{e}MON!",
                   "team": [
@@ -209,7 +213,9 @@
                     }
                   ],
                   "type": "trainer",
-                  "use-ai": "trainer"
+                  "use-ai": "trainer",
+                  "vs-banner-color": "yellow",
+                  "vs-screen": true
                 }
               }
             ],

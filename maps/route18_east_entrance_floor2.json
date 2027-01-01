@@ -887,54 +887,6 @@
         {
           "height": 32,
           "id": 3,
-          "name": "Route18EastEntranceF2Sign",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "Let's see what the binoculars have\nto show\u2026\n\nPALLET TOWN is in the west."
-            }
-          ],
-          "rotation": 0,
-          "type": "sign",
-          "visible": true,
-          "width": 32,
-          "x": 128,
-          "y": 32
-        },
-        {
-          "height": 32,
-          "id": 4,
-          "name": "Route18EastEntranceF2Sign2",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "Let's see what the binoculars have\nto show\u2026\n\nThere are people swimming."
-            }
-          ],
-          "rotation": 0,
-          "type": "sign",
-          "visible": true,
-          "width": 32,
-          "x": 256,
-          "y": 32
-        },
-        {
-          "height": 32,
-          "id": 5,
           "name": "Route18EastEntranceF2Boy",
           "opacity": 1,
           "properties": [
@@ -951,7 +903,7 @@
             {
               "name": "overworld-texture",
               "type": "string",
-              "value": "camper"
+              "value": "boy"
             },
             {
               "name": "script",
@@ -1079,6 +1031,54 @@
           "width": 32,
           "x": 160,
           "y": 96
+        },
+        {
+          "height": 32,
+          "id": 4,
+          "name": "Route18EastEntranceF2Sign",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Let's see what the binoculars have\nto show\u2026\n\nPALLET TOWN is in the west."
+            }
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 128,
+          "y": 32
+        },
+        {
+          "height": 32,
+          "id": 5,
+          "name": "Route18EastEntranceF2Sign2",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Let's see what the binoculars have\nto show\u2026\n\nThere are people swimming."
+            }
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 256,
+          "y": 32
         }
       ]
     },

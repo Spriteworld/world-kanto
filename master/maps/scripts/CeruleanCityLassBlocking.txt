@@ -1,0 +1,99 @@
+[
+  {
+    "propertytype": "cmd-random_var",
+    "type": "class",
+    "value": {
+      "cmd": "random_var",
+      "key": "slowbro_order",
+      "values": [
+        "sonicboom",
+        "punch",
+        "withdraw"
+      ]
+    }
+  },
+  {
+    "propertytype": "cmd-if_var",
+    "type": "class",
+    "value": {
+      "cmd": "if_var",
+      "else": [],
+      "key": "slowbro_order",
+      "then": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "Okay! SLOWBRO!\nUse SONICBOOM!"
+          }
+        },
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "Come on, SLOWBRO, pay attention!"
+          }
+        }
+      ],
+      "value": "sonicboom"
+    }
+  },
+  {
+    "propertytype": "cmd-if_var",
+    "type": "class",
+    "value": {
+      "cmd": "if_var",
+      "else": [],
+      "key": "slowbro_order",
+      "then": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "SLOWBRO, punch!"
+          }
+        },
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "No!\nYou blew it again!"
+          }
+        }
+      ],
+      "value": "punch"
+    }
+  },
+  {
+    "propertytype": "cmd-if_var",
+    "type": "class",
+    "value": {
+      "cmd": "if_var",
+      "else": [],
+      "key": "slowbro_order",
+      "then": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "SLOWBRO, WITHDRAW!"
+          }
+        },
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "No! That's wrong!\nIt's so hard to control POK{e}MON!\n\nYour POK{e}MON's obedience depends\non your abilities as a TRAINER."
+          }
+        }
+      ],
+      "value": "withdraw"
+    }
+  }
+]

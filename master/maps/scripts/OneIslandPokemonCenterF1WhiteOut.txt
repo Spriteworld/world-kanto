@@ -1,0 +1,39 @@
+[
+  {
+    "propertytype": "cmd-text",
+    "type": "class",
+    "value": {
+      "text": "First, you should restore your\nPOK{e}MON to full health."
+    }
+  },
+  {
+    "propertytype": "cmd-heal_party",
+    "type": "class",
+    "value": {
+      "npc": "OneIslandPokemonCenterF1NurseJoy",
+      "style": "nurse"
+    }
+  },
+  {
+    "propertytype": "cmd-text",
+    "type": "class",
+    "value": {
+      "text": "Your POK{e}MON have been healed\nto perfect health."
+    }
+  },
+  {
+    "propertytype": "cmd-text",
+    "type": "class",
+    "value": {
+      "text": "We hope to see you again!"
+    }
+  },
+  {
+    "propertytype": "cmd-look-npc",
+    "type": "class",
+    "value": {
+      "direction": "down",
+      "target": "player"
+    }
+  }
+]

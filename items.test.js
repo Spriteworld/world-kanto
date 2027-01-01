@@ -82,3 +82,74 @@ test('every give_item in a script says which item', () => {
   expect(count).toBeGreaterThan(0);
   expect(bad).toEqual([]);
 });
+
+describe('mart stock', () => {
+  const towns = readdirSync(mapsDir).filter(f => f.endsWith('.json'))
+    .flatMap(f => JSON.parse(readFileSync(resolve(mapsDir, f), 'utf8')).layers ?? []).flatMap(l => l.objects ?? [])
+    .map(o => Object.fromEntries((o.properties ?? []).map(p => [p.name, p.value])))
+    .filter(p => p.warp === 'KantoPokeMart').map(p => p['warp-variant']);
+
+  test('every town\'s mart has its own', () => {
+    expect(towns).toContain('viridian');
+    expect(towns.filter(t => !kantoItems.martStock[t])).toEqual([]);
+  });
+
+  test.each(Object.entries(kantoItems.martStock))('%s sells registered items', (_town, stock) => {
+    expect(stock.filter(id => !itemIds.has(id))).toEqual([]);
+  });
+
+  test('the DEPARTMENT STORE\'s five clerks sell registered items', () => {
+    const sold = {};
+    const walk = layers => layers.forEach((l) => {
+      if (l.layers) walk(l.layers);
+      for (const o of l.objects ?? []) {
+        const items = JSON.stringify(o.properties ?? []).match(/"items":"([^"]+)"/)?.[1];
+        const clerk = o.type === 'npc' && o.name.match(/^CeladonCityDepartmentStore(.*Clerk.*)$/)?.[1];
+        if (clerk && items) sold[clerk] = items.split(',');
+      }
+    });
+    for (const file of readdirSync(mapsDir).filter(f => /^celadon_city_department_store_.*\.json$/.test(f))) {
+      walk(JSON.parse(readFileSync(resolve(mapsDir, file), 'utf8')).layers ?? []);
+    }
+    expect(Object.fromEntries(Object.entries(sold).map(([k, v]) => [k, v.length])))
+      .toEqual({ F2ClerkItems: 13, F2ClerkTMs: 6, F4Clerk: expect.any(Number), F5ClerkXItems: 7, F5ClerkVitamins: 6 });
+    expect(Object.values(sold).flat().filter(id => !itemIds.has(id))).toEqual([]);
+  });
+
+  test('a mart sells all that the marts before it do, in the same order', () => {
+    const { viridian_oaks_parcel: _parcel, ...stock } = kantoItems.martStock;
+    const all = Object.values(stock);
+    for (let i = 1; i < all.length; i++) expect(all[i].filter(id => all[i - 1].includes(id))).toEqual(all[i - 1]);
+    expect(stock.saffron).toEqual(expect.arrayContaining(['poke_ball', 'great_ball', 'potion', 'antidote', 'hyper_potion', 'full_heal']));
+    expect(stock.viridian).not.toContain('great_ball');
+  });
+
+  test('so do the clerks with a list of their own', () => {
+    const sells = (file, name) => JSON.stringify(JSON.parse(readFileSync(resolve(mapsDir, file), 'utf8')).layers
+      .flatMap(l => l.objects ?? []).find(o => o.name === name).properties).match(/"items":"([^"]+)"/)[1].split(',');
+    const { lavender, seven_island: last } = kantoItems.martStock;
+    expect(sells('celadon_city_department_store_floor2.json', 'CeladonCityDepartmentStoreF2ClerkItems')).toEqual(lavender);
+    expect(sells('indigo_plateau_pokemon_center_floor1.json', 'IndigoPlateauPokemonCenterF1Clerk')).toEqual(last);
+    expect(sells('trainer_tower_lobby.json', 'TowerClerk')).toEqual(last);
+  });
+
+  test('Viridian sells no Great Balls', () => {
+    expect(kantoItems.martStock.viridian).toEqual(['poke_ball', 'potion', 'antidote', 'parlyz_heal']);
+  });
+});
+
+test('hidden items aren\'t drawn, as in the games', () => {
+  const hidden = [];
+  const walk = (layers) => layers.forEach((l) => {
+    if (l.layers) walk(l.layers);
+    for (const o of l.objects ?? []) {
+      const props = Object.fromEntries((o.properties ?? []).map(p => [p.name, p.value]));
+      if (o.type === 'item' && props.hidden) hidden.push({ name: o.name, invisible: props.invisible });
+    }
+  });
+  for (const file of readdirSync(mapsDir).filter(f => f.endsWith('.json'))) {
+    walk(JSON.parse(readFileSync(resolve(mapsDir, file), 'utf8')).layers ?? []);
+  }
+  expect(hidden.length).toBeGreaterThanOrEqual(182);
+  expect(hidden.filter(o => o.invisible !== true)).toEqual([]);
+});

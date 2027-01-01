@@ -678,35 +678,6 @@
         {
           "height": 32,
           "id": 2,
-          "name": "LavenderTownVolunteerPokemonHouseWarp0",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "warp",
-              "type": "string",
-              "value": "KantoWorld"
-            },
-            {
-              "name": "warp-location",
-              "type": "string",
-              "value": "LavenderTownVolunteerPokemonHouseW0Out"
-            }
-          ],
-          "rotation": 0,
-          "type": "warp",
-          "visible": true,
-          "width": 32,
-          "x": 96,
-          "y": 224
-        },
-        {
-          "height": 32,
-          "id": 3,
           "name": "LavenderTownVolunteerPokemonHouseW1",
           "opacity": 1,
           "properties": [
@@ -726,11 +697,11 @@
           "visible": true,
           "width": 32,
           "x": 128,
-          "y": 192
+          "y": 224
         },
         {
           "height": 32,
-          "id": 4,
+          "id": 3,
           "name": "LavenderTownVolunteerPokemonHouseWarp1",
           "opacity": 1,
           "properties": [
@@ -748,6 +719,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "LavenderTownVolunteerPokemonHouseW1Out"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "mat_down"
             }
           ],
           "rotation": 0,
@@ -759,7 +735,7 @@
         },
         {
           "height": 32,
-          "id": 5,
+          "id": 4,
           "name": "LavenderTownVolunteerPokemonHouseW2",
           "opacity": 1,
           "properties": [
@@ -783,8 +759,126 @@
         },
         {
           "height": 32,
+          "id": 5,
+          "name": "LavenderTownVolunteerPokemonHouseMrFuji",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "down"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "eq",
+                "key": "rescued_mr_fuji",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "true"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "mr_fuji"
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_flag",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_flag",
+                    "else": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "MR. FUJI: {player}\u2026\n\nYour POK{e}DEX quest is one that\nrequires strong dedication.\n\nWithout deep love for POK{e}MON,\nyour quest may fail.\n\nI'm not sure if this will help you,\nbut I'd like you to have it."
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-give_item",
+                        "type": "class",
+                        "value": {
+                          "cmd": "give_item",
+                          "item": "poke_flute"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "{player} received a POK{e} FLUTE\nfrom MR. FUJI."
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-set_flag",
+                        "type": "class",
+                        "value": {
+                          "cmd": "set_flag",
+                          "key": "got_poke_flute",
+                          "value": true
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "Upon hearing the POK{e} FLUTE,\nsleeping POK{e}MON will spring awake.\n\nTry using it on POK{e}MON that are\nsleeping obstacles."
+                        }
+                      }
+                    ],
+                    "key": "got_poke_flute",
+                    "then": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "MR. FUJI: Has my POK{e} FLUTE\nhelped you?"
+                        }
+                      }
+                    ],
+                    "value": "true"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 96,
+          "y": 96
+        },
+        {
+          "height": 32,
           "id": 6,
-          "name": "LavenderTownVolunteerPokemonHouseWarp2",
+          "name": "LavenderTownVolunteerPokemonHouseYoungster",
           "opacity": 1,
           "properties": [
             {
@@ -793,22 +887,67 @@
               "value": true
             },
             {
-              "name": "warp",
+              "name": "movement-behavior",
               "type": "string",
-              "value": "KantoWorld"
+              "value": "spinner"
             },
             {
-              "name": "warp-location",
+              "name": "overworld-texture",
               "type": "string",
-              "value": "LavenderTownVolunteerPokemonHouseW2Out"
+              "value": "youngster"
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_flag",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_flag",
+                    "else": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "That's odd, MR. FUJI isn't here.\nWhere'd he go?"
+                        }
+                      }
+                    ],
+                    "key": "rescued_mr_fuji",
+                    "then": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "MR. FUJI had been praying alone\nfor CUBONE's mother."
+                        }
+                      }
+                    ],
+                    "value": "true"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "spin-rate",
+              "type": "int",
+              "value": 2000
             }
           ],
           "rotation": 0,
-          "type": "warp",
+          "type": "npc",
           "visible": true,
           "width": 32,
-          "x": 160,
-          "y": 224
+          "x": 96,
+          "y": 160
         },
         {
           "height": 32,
@@ -902,7 +1041,7 @@
             {
               "name": "overworld-texture",
               "type": "string",
-              "value": "youngster"
+              "value": "little_boy"
             },
             {
               "name": "text",
@@ -920,45 +1059,6 @@
         {
           "height": 32,
           "id": 10,
-          "name": "LavenderTownVolunteerPokemonHouseYoungster",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "movement-behavior",
-              "type": "string",
-              "value": "spinner"
-            },
-            {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "youngster"
-            },
-            {
-              "name": "spin-rate",
-              "type": "int",
-              "value": 2000
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "That's odd, MR. FUJI isn't here.\nWhere'd he go?"
-            }
-          ],
-          "rotation": 0,
-          "type": "npc",
-          "visible": true,
-          "width": 32,
-          "x": 96,
-          "y": 160
-        },
-        {
-          "height": 32,
-          "id": 11,
           "name": "LavenderTownVolunteerPokemonHouseLittleGirl",
           "opacity": 1,
           "properties": [
@@ -975,7 +1075,7 @@
             {
               "name": "overworld-texture",
               "type": "string",
-              "value": "lass"
+              "value": "little_girl"
             },
             {
               "name": "spin-rate",
@@ -997,7 +1097,7 @@
         },
         {
           "height": 32,
-          "id": 12,
+          "id": 11,
           "name": "LavenderTownVolunteerPokemonHouseSign",
           "opacity": 1,
           "properties": [
@@ -1021,7 +1121,7 @@
         },
         {
           "height": 32,
-          "id": 13,
+          "id": 12,
           "name": "LavenderTownVolunteerPokemonHouseSign2",
           "opacity": 1,
           "properties": [
@@ -1045,7 +1145,7 @@
         },
         {
           "height": 32,
-          "id": 14,
+          "id": 13,
           "name": "LavenderTownVolunteerPokemonHouseSign3",
           "opacity": 1,
           "properties": [
@@ -1119,7 +1219,7 @@
   "infinite": false,
   "compressionlevel": -1,
   "nextlayerid": 9,
-  "nextobjectid": 15,
+  "nextobjectid": 14,
   "properties": [
     {
       "name": "frlg-gen",

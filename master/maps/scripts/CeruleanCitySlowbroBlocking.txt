@@ -1,0 +1,96 @@
+[
+  {
+    "propertytype": "cmd-random_var",
+    "type": "class",
+    "value": {
+      "cmd": "random_var",
+      "key": "slowbro_mood",
+      "values": [
+        "snooze",
+        "loafing",
+        "turned",
+        "ignored"
+      ]
+    }
+  },
+  {
+    "propertytype": "cmd-if_var",
+    "type": "class",
+    "value": {
+      "cmd": "if_var",
+      "else": [],
+      "key": "slowbro_mood",
+      "then": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "SLOWBRO took a snooze…"
+          }
+        }
+      ],
+      "value": "snooze"
+    }
+  },
+  {
+    "propertytype": "cmd-if_var",
+    "type": "class",
+    "value": {
+      "cmd": "if_var",
+      "else": [],
+      "key": "slowbro_mood",
+      "then": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "SLOWBRO is loafing around…"
+          }
+        }
+      ],
+      "value": "loafing"
+    }
+  },
+  {
+    "propertytype": "cmd-if_var",
+    "type": "class",
+    "value": {
+      "cmd": "if_var",
+      "else": [],
+      "key": "slowbro_mood",
+      "then": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "SLOWBRO turned away…"
+          }
+        }
+      ],
+      "value": "turned"
+    }
+  },
+  {
+    "propertytype": "cmd-if_var",
+    "type": "class",
+    "value": {
+      "cmd": "if_var",
+      "else": [],
+      "key": "slowbro_mood",
+      "then": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "SLOWBRO ignored orders…"
+          }
+        }
+      ],
+      "value": "ignored"
+    }
+  }
+]

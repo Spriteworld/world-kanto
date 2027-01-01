@@ -1,0 +1,10 @@
+[
+  {
+    "propertytype": "cmd-text",
+    "type": "class",
+    "value": {
+      "cmd": "text",
+      "text": "A report with graphs and text is on\nthe PC monitor.\n\n“The Influence of Magnetic Waves\non POK{e}MON Evolution”…\n\n… … … … … …\n\nIt's too difficult to understand…"
+    }
+  }
+]

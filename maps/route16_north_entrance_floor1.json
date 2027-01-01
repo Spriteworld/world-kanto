@@ -1302,7 +1302,7 @@
           "type": "warpLocation",
           "visible": true,
           "width": 32,
-          "x": 64,
+          "x": 32,
           "y": 96
         },
         {
@@ -1325,6 +1325,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "Route16NorthEntranceF1W0Out"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "mat_left"
             }
           ],
           "rotation": 0,
@@ -1355,7 +1360,7 @@
           "type": "warpLocation",
           "visible": true,
           "width": 32,
-          "x": 320,
+          "x": 352,
           "y": 96
         },
         {
@@ -1378,6 +1383,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "Route16NorthEntranceF1W1Out"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "mat_right"
             }
           ],
           "rotation": 0,
@@ -1408,7 +1418,7 @@
           "type": "warpLocation",
           "visible": true,
           "width": 32,
-          "x": 64,
+          "x": 32,
           "y": 384
         },
         {
@@ -1431,6 +1441,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "Route16NorthEntranceF1W2Out"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "mat_left"
             }
           ],
           "rotation": 0,
@@ -1461,7 +1476,7 @@
           "type": "warpLocation",
           "visible": true,
           "width": 32,
-          "x": 320,
+          "x": 352,
           "y": 384
         },
         {
@@ -1484,6 +1499,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "Route16NorthEntranceF1W3Out"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "mat_right"
             }
           ],
           "rotation": 0,
@@ -1554,84 +1574,63 @@
         {
           "height": 32,
           "id": 11,
-          "name": "Route16NorthEntranceF1Policeman",
+          "name": "Route16NorthEntranceF1Counter1",
           "opacity": 1,
           "properties": [
-            {
-              "name": "facing-direction",
-              "type": "string",
-              "value": "down"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
-            },
-            {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "police_man"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "CYCLING ROAD is a downhill course\nby the sea. It's a great ride."
             }
           ],
           "rotation": 0,
-          "type": "npc",
+          "type": "counter",
           "visible": true,
-          "width": 32,
-          "x": 192,
-          "y": 256
+          "width": 288,
+          "x": 64,
+          "y": 288
         },
         {
           "height": 32,
           "id": 12,
-          "name": "Route16NorthEntranceF1OldMan1",
+          "name": "Route16NorthEntranceF1Counter2",
           "opacity": 1,
           "properties": [
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
-            },
-            {
-              "name": "move",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "move-radius",
-              "type": "int",
-              "value": 1
-            },
-            {
-              "name": "move-rate",
-              "type": "int",
-              "value": 1800
-            },
-            {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "old_man"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "How'd you get in?\nGood effort!"
             }
           ],
           "rotation": 0,
-          "type": "npc",
+          "type": "counter",
+          "visible": true,
+          "width": 160,
+          "x": 64,
+          "y": 480
+        },
+        {
+          "height": 64,
+          "id": 13,
+          "name": "Route16NorthEntranceF1Counter3",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "counter",
           "visible": true,
           "width": 32,
           "x": 224,
-          "y": 128
+          "y": 512
         },
         {
           "height": 32,
-          "id": 13,
+          "id": 14,
           "name": "Route16NorthEntranceF1NeedBike1",
           "opacity": 1,
           "properties": [
@@ -1719,7 +1718,7 @@
         },
         {
           "height": 32,
-          "id": 14,
+          "id": 15,
           "name": "Route16NorthEntranceF1NeedBike2",
           "opacity": 1,
           "properties": [
@@ -1816,7 +1815,7 @@
         },
         {
           "height": 32,
-          "id": 15,
+          "id": 16,
           "name": "Route16NorthEntranceF1NeedBike3",
           "opacity": 1,
           "properties": [
@@ -1913,7 +1912,7 @@
         },
         {
           "height": 32,
-          "id": 16,
+          "id": 17,
           "name": "Route16NorthEntranceF1NeedBike4",
           "opacity": 1,
           "properties": [
@@ -2010,7 +2009,7 @@
         },
         {
           "height": 32,
-          "id": 17,
+          "id": 18,
           "name": "Route16NorthEntranceF1NeedBike5",
           "opacity": 1,
           "properties": [
@@ -2107,60 +2106,86 @@
         },
         {
           "height": 32,
-          "id": 18,
-          "name": "Route16NorthEntranceF1Counter1",
+          "id": 19,
+          "name": "Route16NorthEntranceF1Policeman",
           "opacity": 1,
           "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "down"
+            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "police_man"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "CYCLING ROAD is a downhill course\nby the sea. It's a great ride."
             }
           ],
           "rotation": 0,
-          "type": "counter",
+          "type": "npc",
           "visible": true,
-          "width": 288,
-          "x": 64,
-          "y": 288
+          "width": 32,
+          "x": 192,
+          "y": 256
         },
         {
           "height": 32,
-          "id": 19,
-          "name": "Route16NorthEntranceF1Counter2",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            }
-          ],
-          "rotation": 0,
-          "type": "counter",
-          "visible": true,
-          "width": 160,
-          "x": 64,
-          "y": 480
-        },
-        {
-          "height": 64,
           "id": 20,
-          "name": "Route16NorthEntranceF1Counter3",
+          "name": "Route16NorthEntranceF1OldMan1",
           "opacity": 1,
           "properties": [
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "move",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "move-radius-x",
+              "type": "int",
+              "value": 1
+            },
+            {
+              "name": "move-radius-y",
+              "type": "int",
+              "value": 0
+            },
+            {
+              "name": "move-rate",
+              "type": "int",
+              "value": 1800
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "old_man"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "How'd you get in?\nGood effort!"
             }
           ],
           "rotation": 0,
-          "type": "counter",
+          "type": "npc",
           "visible": true,
           "width": 32,
           "x": 224,
-          "y": 512
+          "y": 128
         }
       ]
     },

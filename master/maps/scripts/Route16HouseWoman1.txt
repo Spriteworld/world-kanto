@@ -45,111 +45,16 @@
             "cmd": "text",
             "text": "HM02 is FLY.\nIt's a wonderfully convenient move.\n\nPlease, put it to good use."
           }
-        },
-        {
-          "propertytype": "cmd-text",
-          "type": "class",
-          "value": {
-            "cmd": "text",
-            "text": "Oh, and take this, too.\nIt shows where the winds are kind."
-          }
-        },
-        {
-          "propertytype": "cmd-give_item",
-          "type": "class",
-          "value": {
-            "cmd": "give_item",
-            "item": "sky_chart"
-          }
-        },
-        {
-          "propertytype": "cmd-text",
-          "type": "class",
-          "value": {
-            "cmd": "text",
-            "text": "{player} received a SKY CHART\nfrom the girl."
-          }
-        },
-        {
-          "propertytype": "cmd-set_flag",
-          "type": "class",
-          "value": {
-            "cmd": "set_flag",
-            "key": "got_sky_chart",
-            "value": true
-          }
-        },
-        {
-          "propertytype": "cmd-text",
-          "type": "class",
-          "value": {
-            "cmd": "text",
-            "text": "With it, FLY can set you down\non the routes you have walked,\n\nnot only in the towns."
-          }
         }
       ],
       "key": "has_fly",
       "then": [
         {
-          "propertytype": "cmd-if_flag",
+          "propertytype": "cmd-text",
           "type": "class",
           "value": {
-            "cmd": "if_flag",
-            "else": [
-              {
-                "propertytype": "cmd-text",
-                "type": "class",
-                "value": {
-                  "cmd": "text",
-                  "text": "Oh, and take this, too.\nIt shows where the winds are kind."
-                }
-              },
-              {
-                "propertytype": "cmd-give_item",
-                "type": "class",
-                "value": {
-                  "cmd": "give_item",
-                  "item": "sky_chart"
-                }
-              },
-              {
-                "propertytype": "cmd-text",
-                "type": "class",
-                "value": {
-                  "cmd": "text",
-                  "text": "{player} received a SKY CHART\nfrom the girl."
-                }
-              },
-              {
-                "propertytype": "cmd-set_flag",
-                "type": "class",
-                "value": {
-                  "cmd": "set_flag",
-                  "key": "got_sky_chart",
-                  "value": true
-                }
-              },
-              {
-                "propertytype": "cmd-text",
-                "type": "class",
-                "value": {
-                  "cmd": "text",
-                  "text": "With it, FLY can set you down\non the routes you have walked,\n\nnot only in the towns."
-                }
-              }
-            ],
-            "key": "got_sky_chart",
-            "then": [
-              {
-                "propertytype": "cmd-text",
-                "type": "class",
-                "value": {
-                  "cmd": "text",
-                  "text": "HM02 is FLY.\nIt's a wonderfully convenient move.\n\nPlease, put it to good use."
-                }
-              }
-            ],
-            "value": "true"
+            "cmd": "text",
+            "text": "HM02 is FLY.\nIt's a wonderfully convenient move.\n\nPlease, put it to good use."
           }
         }
       ],

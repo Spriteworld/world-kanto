@@ -1,0 +1,31 @@
+[
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "else": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "That's odd, MR. FUJI isn't here.\nWhere'd he go?"
+          }
+        }
+      ],
+      "key": "rescued_mr_fuji",
+      "then": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "MR. FUJI had been praying alone\nfor CUBONE's mother."
+          }
+        }
+      ],
+      "value": "true"
+    }
+  }
+]

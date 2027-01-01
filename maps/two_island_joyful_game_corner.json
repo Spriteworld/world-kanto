@@ -1,0 +1,1668 @@
+{
+  "height": 10,
+  "width": 12,
+  "tilewidth": 32,
+  "tileheight": 32,
+  "orientation": "orthogonal",
+  "renderorder": "right-down",
+  "tiledversion": "1.11.2",
+  "type": "map",
+  "version": "1.10",
+  "tilesets": [
+    {
+      "firstgid": 1,
+      "source": "../tilesets/kanto_interactables.json"
+    },
+    {
+      "firstgid": 6,
+      "source": "../tilesets/kanto_inside.json"
+    }
+  ],
+  "layers": [
+    {
+      "height": 10,
+      "id": 1,
+      "name": "floor",
+      "opacity": 1,
+      "type": "tilelayer",
+      "visible": true,
+      "width": 12,
+      "x": 0,
+      "y": 0,
+      "data": [
+        3204,
+        3204,
+        3198,
+        3198,
+        3321,
+        3322,
+        3323,
+        3198,
+        3198,
+        3198,
+        3198,
+        3198,
+        3209,
+        3209,
+        3200,
+        3200,
+        3324,
+        627,
+        3325,
+        3200,
+        3200,
+        3200,
+        53,
+        3200,
+        3326,
+        3326,
+        3207,
+        3326,
+        3326,
+        3326,
+        3326,
+        3326,
+        3208,
+        3326,
+        3329,
+        3199,
+        3326,
+        3330,
+        3215,
+        3212,
+        3214,
+        3331,
+        3213,
+        3212,
+        3216,
+        3332,
+        3333,
+        3334,
+        3326,
+        3330,
+        3333,
+        3335,
+        3335,
+        3334,
+        3333,
+        3335,
+        3335,
+        3334,
+        3330,
+        3330,
+        3326,
+        3330,
+        3330,
+        3330,
+        3330,
+        3330,
+        3330,
+        3330,
+        3199,
+        3199,
+        3330,
+        3336,
+        3326,
+        3330,
+        3330,
+        3330,
+        3330,
+        3330,
+        3330,
+        3330,
+        3199,
+        3199,
+        3330,
+        1957,
+        3326,
+        3330,
+        3330,
+        3330,
+        3330,
+        3330,
+        3330,
+        3330,
+        3330,
+        3330,
+        3330,
+        3330,
+        3199,
+        3330,
+        3330,
+        3330,
+        3337,
+        3338,
+        3339,
+        3330,
+        3330,
+        3330,
+        3330,
+        3197,
+        5,
+        5,
+        5,
+        5,
+        97,
+        98,
+        99,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "properties": []
+    },
+    {
+      "height": 10,
+      "id": 2,
+      "name": "water",
+      "opacity": 1,
+      "type": "tilelayer",
+      "visible": true,
+      "width": 12,
+      "x": 0,
+      "y": 0,
+      "data": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "properties": []
+    },
+    {
+      "height": 10,
+      "id": 3,
+      "name": "subground",
+      "opacity": 1,
+      "type": "tilelayer",
+      "visible": true,
+      "width": 12,
+      "x": 0,
+      "y": 0,
+      "data": [
+        0,
+        0,
+        0,
+        3210,
+        0,
+        0,
+        0,
+        3210,
+        0,
+        0,
+        45,
+        0,
+        0,
+        0,
+        3202,
+        3217,
+        0,
+        0,
+        0,
+        3217,
+        3203,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        27,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        29,
+        30,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        34,
+        35,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        27,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        27,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "properties": []
+    },
+    {
+      "height": 10,
+      "id": 4,
+      "name": "ground",
+      "opacity": 1,
+      "type": "tilelayer",
+      "visible": true,
+      "width": 12,
+      "x": 0,
+      "y": 0,
+      "data": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "properties": [
+        {
+          "name": "ge_charLayer",
+          "type": "string",
+          "value": "ground"
+        }
+      ]
+    },
+    {
+      "height": 10,
+      "id": 5,
+      "name": "middle",
+      "opacity": 1,
+      "type": "tilelayer",
+      "visible": true,
+      "width": 12,
+      "x": 0,
+      "y": 0,
+      "data": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "properties": []
+    },
+    {
+      "height": 10,
+      "id": 6,
+      "name": "top",
+      "opacity": 1,
+      "type": "tilelayer",
+      "visible": true,
+      "width": 12,
+      "x": 0,
+      "y": 0,
+      "data": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        24,
+        0,
+        0,
+        0,
+        3206,
+        3327,
+        0,
+        3328,
+        3206,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        24,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        24,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5,
+        5,
+        5,
+        5,
+        0,
+        0,
+        0,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "properties": [
+        {
+          "name": "ge_charLayer",
+          "type": "string",
+          "value": "top"
+        }
+      ]
+    },
+    {
+      "draworder": "topdown",
+      "id": 7,
+      "name": "interactions",
+      "opacity": 1,
+      "type": "objectgroup",
+      "visible": true,
+      "x": 0,
+      "y": 0,
+      "objects": [
+        {
+          "height": 32,
+          "id": 1,
+          "name": "TwoIslandJoyfulGameCornerW0",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
+            }
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 160,
+          "y": 256
+        },
+        {
+          "height": 32,
+          "id": 2,
+          "name": "TwoIslandJoyfulGameCornerWarp0",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "warp",
+              "type": "string",
+              "value": "KantoWorld"
+            },
+            {
+              "name": "warp-location",
+              "type": "string",
+              "value": "TwoIslandW0"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "mat_down"
+            }
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 160,
+          "y": 256
+        },
+        {
+          "height": 64,
+          "id": 3,
+          "name": "TwoIslandJoyfulGameCornerCounter1",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "counter",
+          "visible": true,
+          "width": 32,
+          "x": 64,
+          "y": 64
+        },
+        {
+          "height": 64,
+          "id": 4,
+          "name": "TwoIslandJoyfulGameCornerCounter2",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "counter",
+          "visible": true,
+          "width": 32,
+          "x": 256,
+          "y": 64
+        },
+        {
+          "height": 32,
+          "id": 5,
+          "name": "TwoIslandJoyfulGameCornerCounter3",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "counter",
+          "visible": true,
+          "width": 160,
+          "x": 96,
+          "y": 96
+        },
+        {
+          "height": 32,
+          "id": 6,
+          "name": "JoyfulDaddy",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "right"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "balding_man"
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_flag",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_flag",
+                    "else": [
+                      {
+                        "propertytype": "cmd-if_flag",
+                        "type": "class",
+                        "value": {
+                          "cmd": "if_flag",
+                          "else": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "Hey, but listen! I'm begging you,\nyou have to go to THREE ISLAND.\n\nIf anything were to happen to my\nLOSTELLE\u2026\n\nMy place is the house with the red\nroof on THREE ISLAND.\n\nShe may just show up late here,\nso I can't run off anywhere.\n\nThat's why I have to get you to do\nme this big favor."
+                              }
+                            }
+                          ],
+                          "key": "lostelle_rescued",
+                          "then": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "Oh, what's that?\nYou're saying that this is for me?\n\nHow did you know that I love rare\nrocks and gems?\n\nYou sure know how to make a guy\nhappy."
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "{player} handed the METEORITE\nto LOSTELLE's daddy."
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-remove_item",
+                              "type": "class",
+                              "value": {
+                                "cmd": "remove_item",
+                                "item": "meteorite",
+                                "qty": 1
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "Oh, I see, this is from BILL!\nYou have to thank him for me!\n\nYou know, you've been fantastic.\nI want you to have this."
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-give_item",
+                              "type": "class",
+                              "value": {
+                                "cmd": "give_item",
+                                "item": "moon_stone",
+                                "qty": 1
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-set_flag",
+                              "type": "class",
+                              "value": {
+                                "cmd": "set_flag",
+                                "key": "sevii_meteorite_given",
+                                "value": true
+                              }
+                            }
+                          ],
+                          "value": "true"
+                        }
+                      }
+                    ],
+                    "key": "sevii_meteorite_given",
+                    "then": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "All right, I'll get the GAME CORNER\nrunning right away.\n\nYou have to come visit with a\nfriend."
+                        }
+                      }
+                    ],
+                    "value": "true"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 160,
+          "y": 160
+        },
+        {
+          "height": 32,
+          "id": 7,
+          "name": "JoyfulLostelle",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "left"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "eq",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "lostelle_rescued"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "little_girl"
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-text",
+                  "type": "class",
+                  "value": {
+                    "cmd": "text",
+                    "text": "Listen, listen!\n\nPlease show me you being cool\nagain!"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 192,
+          "y": 160
+        },
+        {
+          "height": 32,
+          "id": 8,
+          "name": "JoyfulInfoMan",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "down"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "man"
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_flag",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_flag",
+                    "else": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "I'm sorry.\nWe're not running any games today."
+                        }
+                      }
+                    ],
+                    "key": "lostelle_rescued",
+                    "then": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "We'll get the games going soon\nfor you!"
+                        }
+                      }
+                    ],
+                    "value": "true"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 128,
+          "y": 64
+        },
+        {
+          "height": 32,
+          "id": 9,
+          "name": "JoyfulBack",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
+            }
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 192,
+          "y": 192
+        },
+        {
+          "height": 32,
+          "id": 10,
+          "name": "JoyfulFirstVisit",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "eq",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "sevii_started"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_flag",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_flag",
+                    "else": [
+                      {
+                        "propertytype": "cmd-move_npc",
+                        "type": "class",
+                        "value": {
+                          "character": "JoyfulDaddy",
+                          "cmd": "move_npc",
+                          "noclip": true,
+                          "path": [
+                            "left",
+                            "right",
+                            "right"
+                          ]
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-look-npc",
+                        "type": "class",
+                        "value": {
+                          "cmd": "look-npc",
+                          "direction": "up",
+                          "target": "JoyfulDaddy"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "Now, where's LOSTELLE gotten to\ntoday?\n\nShe always brings me lunch every\nday right about now\u2026"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-look-npc",
+                        "type": "class",
+                        "value": {
+                          "cmd": "look-npc",
+                          "direction": "down",
+                          "target": "JoyfulDaddy"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-show_exclamation",
+                        "type": "class",
+                        "value": {
+                          "cmd": "show_exclamation",
+                          "target": "JoyfulDaddy"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-wait",
+                        "type": "class",
+                        "value": {
+                          "cmd": "wait",
+                          "duration": 300
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-walk_to_char",
+                        "type": "class",
+                        "value": {
+                          "character1": "JoyfulDaddy",
+                          "character2": "player",
+                          "cmd": "walk_to_char"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-face_char",
+                        "type": "class",
+                        "value": {
+                          "character1": "player",
+                          "character2": "JoyfulDaddy",
+                          "cmd": "face_char"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "Hm? You, there!\nAre you a friend of LOSTELLE's?\n\nHave you seen LOSTELLE around?\nI don't know where she might be.\nShe should've been here long ago.\n\nLOSTELLE's a cutie - she got my\nlooks - so what if someone\u2026\n\nWhat if something's happened to\nmy LOSTELLE?!\n\nPlease, help me find her!\nPlease go search THREE ISLAND!"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-play_sound",
+                        "type": "class",
+                        "value": {
+                          "cmd": "play_sound",
+                          "key": "door"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-move_player",
+                        "type": "class",
+                        "value": {
+                          "cmd": "move_player",
+                          "x": 3,
+                          "y": 7
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-look-npc",
+                        "type": "class",
+                        "value": {
+                          "cmd": "look-npc",
+                          "direction": "right",
+                          "target": "player"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-bgm_start",
+                        "type": "class",
+                        "value": {
+                          "cmd": "bgm_start",
+                          "key": "encounter_boy"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-spawn_npc",
+                        "type": "class",
+                        "value": {
+                          "cmd": "spawn_npc",
+                          "facing": "up",
+                          "name": "JoyfulBiker",
+                          "script": [],
+                          "texture": "biker",
+                          "x": 5,
+                          "y": 7
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-look-npc",
+                        "type": "class",
+                        "value": {
+                          "cmd": "look-npc",
+                          "direction": "left",
+                          "target": "JoyfulBiker"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-wait",
+                        "type": "class",
+                        "value": {
+                          "cmd": "wait",
+                          "duration": 300
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-look-npc",
+                        "type": "class",
+                        "value": {
+                          "cmd": "look-npc",
+                          "direction": "right",
+                          "target": "JoyfulBiker"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-wait",
+                        "type": "class",
+                        "value": {
+                          "cmd": "wait",
+                          "duration": 300
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "Hah? What is this GAME CORNER?\nHow much sadder can this get?\n\nThose clowns\u2026\n\nThey said they'd be waiting on the\nisland, so where are they?\n\nHey, you! Is this the only THREE\nISLAND around here?"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "Try waking up before you crawl out\nof bed, you punk.\n\nThis is TWO ISLAND!\n\nMove it! Get your filthy motorbike\nout of my place!"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "Huh\u2026\nOh, oh, gotcha.\n\nTch\u2026\nThese islands are confusing\u2026"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-look-npc",
+                        "type": "class",
+                        "value": {
+                          "cmd": "look-npc",
+                          "direction": "down",
+                          "target": "JoyfulBiker"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-play_sound",
+                        "type": "class",
+                        "value": {
+                          "cmd": "play_sound",
+                          "key": "door"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-remove_npc",
+                        "type": "class",
+                        "value": {
+                          "cmd": "remove_npc",
+                          "name": "JoyfulBiker"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-bgm_start",
+                        "type": "class",
+                        "value": {
+                          "cmd": "bgm_start",
+                          "key": "map"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-wait",
+                        "type": "class",
+                        "value": {
+                          "cmd": "wait",
+                          "duration": 1000
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "Would you look at that?\nThat punk scuffed up my floor."
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-set_flag",
+                        "type": "class",
+                        "value": {
+                          "cmd": "set_flag",
+                          "key": "lostelle_missing",
+                          "value": true
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-set_flag",
+                        "type": "class",
+                        "value": {
+                          "cmd": "set_flag",
+                          "key": "three_island_bikers",
+                          "value": true
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-set_flag",
+                        "type": "class",
+                        "value": {
+                          "cmd": "set_flag",
+                          "key": "three_island_antibikers",
+                          "value": true
+                        }
+                      }
+                    ],
+                    "key": "lostelle_missing",
+                    "then": [],
+                    "value": "true"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "trigger",
+              "type": "string",
+              "value": "map_enter"
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
+          "visible": true,
+          "width": 32,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "height": 32,
+          "id": 11,
+          "name": "TwoIslandJoyfulGameCornerPC",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "pokecenterComputer",
+          "visible": true,
+          "width": 32,
+          "x": 320,
+          "y": 32
+        }
+      ]
+    },
+    {
+      "draworder": "topdown",
+      "id": 8,
+      "name": "placeables",
+      "opacity": 1,
+      "type": "objectgroup",
+      "visible": true,
+      "x": 0,
+      "y": 0,
+      "objects": [
+        {
+          "height": 32,
+          "id": 1,
+          "name": "player",
+          "rotation": 0,
+          "type": "playerSpawn",
+          "visible": true,
+          "width": 32,
+          "x": 192,
+          "y": 160
+        }
+      ]
+    },
+    {
+      "draworder": "topdown",
+      "id": 9,
+      "name": "scripts",
+      "opacity": 1,
+      "type": "objectgroup",
+      "visible": true,
+      "x": 0,
+      "y": 0,
+      "objects": [
+        {
+          "height": 32,
+          "id": 1,
+          "name": "player",
+          "rotation": 0,
+          "type": "playerSpawn",
+          "visible": true,
+          "width": 32,
+          "x": 192,
+          "y": 160
+        }
+      ]
+    }
+  ],
+  "infinite": false,
+  "compressionlevel": -1,
+  "nextlayerid": 10,
+  "nextobjectid": 12,
+  "properties": [
+    {
+      "name": "frlg-gen",
+      "type": "bool",
+      "value": true
+    },
+    {
+      "name": "map-settings",
+      "propertytype": "map-settings",
+      "type": "class",
+      "value": {
+        "bgm": "game_corner",
+        "can_bike": false,
+        "can_escape": false,
+        "can_run": false,
+        "can_see": true
+      }
+    }
+  ]
+}

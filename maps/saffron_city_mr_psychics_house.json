@@ -633,35 +633,6 @@
         {
           "height": 32,
           "id": 2,
-          "name": "SaffronCityMrPsychicsHouseWarp0",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "warp",
-              "type": "string",
-              "value": "KantoWorld"
-            },
-            {
-              "name": "warp-location",
-              "type": "string",
-              "value": "SaffronCityMrPsychicsHouseW0Out"
-            }
-          ],
-          "rotation": 0,
-          "type": "warp",
-          "visible": true,
-          "width": 32,
-          "x": 96,
-          "y": 224
-        },
-        {
-          "height": 32,
-          "id": 3,
           "name": "SaffronCityMrPsychicsHouseW1",
           "opacity": 1,
           "properties": [
@@ -681,11 +652,11 @@
           "visible": true,
           "width": 32,
           "x": 128,
-          "y": 192
+          "y": 224
         },
         {
           "height": 32,
-          "id": 4,
+          "id": 3,
           "name": "SaffronCityMrPsychicsHouseWarp1",
           "opacity": 1,
           "properties": [
@@ -703,6 +674,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "SaffronCityMrPsychicsHouseW1Out"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "mat_down"
             }
           ],
           "rotation": 0,
@@ -714,7 +690,7 @@
         },
         {
           "height": 32,
-          "id": 5,
+          "id": 4,
           "name": "SaffronCityMrPsychicsHouseW2",
           "opacity": 1,
           "properties": [
@@ -738,32 +714,105 @@
         },
         {
           "height": 32,
-          "id": 6,
-          "name": "SaffronCityMrPsychicsHouseWarp2",
+          "id": 5,
+          "name": "SaffronCityMrPsychicsHouseBaldingMan",
           "opacity": 1,
           "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "left"
+            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
             },
             {
-              "name": "warp",
+              "name": "overworld-texture",
               "type": "string",
-              "value": "KantoWorld"
+              "value": "balding_man"
             },
             {
-              "name": "warp-location",
-              "type": "string",
-              "value": "SaffronCityMrPsychicsHouseW2Out"
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_flag",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_flag",
+                    "else": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "\u2026Wait! Don't say a word!\n\nYou wanted this!"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-give_item",
+                        "type": "class",
+                        "value": {
+                          "cmd": "give_item",
+                          "item": "tm29_psychic"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "{player} received TM29\nfrom MR. PSYCHIC."
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-set_flag",
+                        "type": "class",
+                        "value": {
+                          "cmd": "set_flag",
+                          "key": "got_tm29_from_mr_psychic",
+                          "value": true
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "You already know, don't you?\nTM29 is PSYCHIC.\n\nIt's an attack that may also lower\nthe target's special stats."
+                        }
+                      }
+                    ],
+                    "key": "got_tm29_from_mr_psychic",
+                    "then": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "You already know, don't you?\nTM29 is PSYCHIC.\n\nIt's an attack that may also lower\nthe target's special stats."
+                        }
+                      }
+                    ],
+                    "value": "true"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
-          "type": "warp",
+          "type": "npc",
           "visible": true,
           "width": 32,
-          "x": 160,
-          "y": 224
+          "x": 224,
+          "y": 128
         }
       ]
     },
@@ -817,7 +866,7 @@
   "infinite": false,
   "compressionlevel": -1,
   "nextlayerid": 9,
-  "nextobjectid": 7,
+  "nextobjectid": 6,
   "properties": [
     {
       "name": "frlg-gen",

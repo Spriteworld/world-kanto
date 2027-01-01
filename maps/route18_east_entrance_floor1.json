@@ -912,7 +912,7 @@
           "type": "warpLocation",
           "visible": true,
           "width": 32,
-          "x": 64,
+          "x": 32,
           "y": 192
         },
         {
@@ -935,6 +935,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "Route18EastEntranceF1W0Out"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "mat_left"
             }
           ],
           "rotation": 0,
@@ -965,7 +970,7 @@
           "type": "warpLocation",
           "visible": true,
           "width": 32,
-          "x": 320,
+          "x": 352,
           "y": 192
         },
         {
@@ -988,6 +993,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "Route18EastEntranceF1W1Out"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "mat_right"
             }
           ],
           "rotation": 0,
@@ -1058,40 +1068,63 @@
         {
           "height": 32,
           "id": 7,
-          "name": "Route18EastEntranceF1Policeman",
+          "name": "Route18EastEntranceF1Counter1",
           "opacity": 1,
           "properties": [
-            {
-              "name": "facing-direction",
-              "type": "string",
-              "value": "down"
-            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
-            },
-            {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "police_man"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "CYCLING ROAD is all uphill from\nhere."
             }
           ],
           "rotation": 0,
-          "type": "npc",
+          "type": "counter",
           "visible": true,
-          "width": 32,
-          "x": 192,
-          "y": 64
+          "width": 224,
+          "x": 96,
+          "y": 96
         },
         {
           "height": 32,
           "id": 8,
+          "name": "Route18EastEntranceF1Counter2",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "counter",
+          "visible": true,
+          "width": 160,
+          "x": 64,
+          "y": 288
+        },
+        {
+          "height": 64,
+          "id": 9,
+          "name": "Route18EastEntranceF1Counter3",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "counter",
+          "visible": true,
+          "width": 32,
+          "x": 224,
+          "y": 320
+        },
+        {
+          "height": 32,
+          "id": 10,
           "name": "Route18EastEntranceF1NeedBike1",
           "opacity": 1,
           "properties": [
@@ -1179,7 +1212,7 @@
         },
         {
           "height": 32,
-          "id": 9,
+          "id": 11,
           "name": "Route18EastEntranceF1NeedBike2",
           "opacity": 1,
           "properties": [
@@ -1276,7 +1309,7 @@
         },
         {
           "height": 32,
-          "id": 10,
+          "id": 12,
           "name": "Route18EastEntranceF1NeedBike3",
           "opacity": 1,
           "properties": [
@@ -1373,7 +1406,7 @@
         },
         {
           "height": 32,
-          "id": 11,
+          "id": 13,
           "name": "Route18EastEntranceF1NeedBike4",
           "opacity": 1,
           "properties": [
@@ -1470,7 +1503,7 @@
         },
         {
           "height": 32,
-          "id": 12,
+          "id": 14,
           "name": "Route18EastEntranceF1NeedBike5",
           "opacity": 1,
           "properties": [
@@ -1567,60 +1600,37 @@
         },
         {
           "height": 32,
-          "id": 13,
-          "name": "Route18EastEntranceF1Counter1",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            }
-          ],
-          "rotation": 0,
-          "type": "counter",
-          "visible": true,
-          "width": 224,
-          "x": 96,
-          "y": 96
-        },
-        {
-          "height": 32,
-          "id": 14,
-          "name": "Route18EastEntranceF1Counter2",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            }
-          ],
-          "rotation": 0,
-          "type": "counter",
-          "visible": true,
-          "width": 160,
-          "x": 64,
-          "y": 288
-        },
-        {
-          "height": 64,
           "id": 15,
-          "name": "Route18EastEntranceF1Counter3",
+          "name": "Route18EastEntranceF1Policeman",
           "opacity": 1,
           "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "down"
+            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "police_man"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "CYCLING ROAD is all uphill from\nhere."
             }
           ],
           "rotation": 0,
-          "type": "counter",
+          "type": "npc",
           "visible": true,
           "width": 32,
-          "x": 224,
-          "y": 320
+          "x": 192,
+          "y": 64
         }
       ]
     },

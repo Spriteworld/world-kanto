@@ -1,0 +1,10 @@
+[
+  {
+    "propertytype": "cmd-text",
+    "type": "class",
+    "value": {
+      "cmd": "text",
+      "text": "Hyahoo!\n\nFrom this day on, this island\nbelongs to us!"
+    }
+  }
+]

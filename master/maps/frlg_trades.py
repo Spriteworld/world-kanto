@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 The nine people of mainland Kanto who trade a Pokémon, the NAME RATER (Lavender Town) and the MOVE DELETER (Fuchsia
-City). The MOVE MANIAC is on Two Island, which has no map; he is on the Test map.
+City). The MOVE MANIAC's trade is on the Test map.
 
 Their texts come from the decomp and the flow is our commands (docs/scriptables.md); the Pokémon are FireRed's
 (`src/data/ingame_trades.h`). `did_<nickname>_trade` is FRLG's FLAG_DID_<NICKNAME>_TRADE.

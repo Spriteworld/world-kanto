@@ -1,0 +1,377 @@
+[
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "else": [
+        {
+          "propertytype": "cmd-if_flag",
+          "type": "class",
+          "value": {
+            "cmd": "if_flag",
+            "else": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "You travel all over the place,\ndon't you?\n\nYou're not driving your POK{e}MON\ntoo harshly, are you?\n\nLet me take a look.\n… … …   … … …"
+                }
+              },
+              {
+                "propertytype": "cmd-if_party_has",
+                "type": "class",
+                "value": {
+                  "cmd": "if_party_has",
+                  "else": [
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "Ah, hmm…\nI see, I see…"
+                      }
+                    }
+                  ],
+                  "filter": {
+                    "minFriendship": 255
+                  },
+                  "lead": true,
+                  "then": [
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "Oh, impressive.\nYou treat your POK{e}MON right.\n\nI think you can be entrusted with\nthis.\n\nPlease, I'd like you to have this."
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-set_var",
+                      "type": "class",
+                      "value": {
+                        "cmd": "set_var",
+                        "key": "egg_given",
+                        "value": "yes"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-give_egg",
+                      "type": "class",
+                      "value": {
+                        "cmd": "give_egg",
+                        "else": [
+                          {
+                            "propertytype": "cmd-set_var",
+                            "type": "class",
+                            "value": {
+                              "cmd": "set_var",
+                              "key": "egg_given",
+                              "value": "no"
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-set_flag",
+                            "type": "class",
+                            "value": {
+                              "cmd": "set_flag",
+                              "key": "togepi_no_room",
+                              "value": true
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-text",
+                            "type": "class",
+                            "value": {
+                              "cmd": "text",
+                              "text": "…Unfortunately, you don't have\nspace for this in your party.\n\nYou'd better come back for it\nanother time."
+                            }
+                          }
+                        ],
+                        "species": "togepi"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-if_var",
+                      "type": "class",
+                      "value": {
+                        "cmd": "if_var",
+                        "key": "egg_given",
+                        "then": [
+                          {
+                            "propertytype": "cmd-text",
+                            "type": "class",
+                            "value": {
+                              "cmd": "text",
+                              "text": "{player} received an EGG\nfrom the man!"
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-set_flag",
+                            "type": "class",
+                            "value": {
+                              "cmd": "set_flag",
+                              "key": "got_togepi_egg",
+                              "value": true
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-if_party_has",
+                            "type": "class",
+                            "value": {
+                              "cmd": "if_party_has",
+                              "else": [
+                                {
+                                  "propertytype": "cmd-if_party_has",
+                                  "type": "class",
+                                  "value": {
+                                    "cmd": "if_party_has",
+                                    "else": [
+                                      {
+                                        "propertytype": "cmd-text",
+                                        "type": "class",
+                                        "value": {
+                                          "cmd": "text",
+                                          "text": "I received that EGG while I was\ntraveling.\n\nI'm glad I met someone like you."
+                                        }
+                                      }
+                                    ],
+                                    "filter": {
+                                      "species": 176
+                                    },
+                                    "then": [
+                                      {
+                                        "propertytype": "cmd-text",
+                                        "type": "class",
+                                        "value": {
+                                          "cmd": "text",
+                                          "text": "Oh, hello.\nThat's a cute TOGETIC.\n\nSeeing it reminds me of a sweet \nlittle girl I met while traveling.\n\nShe was gently grooming POK{e}MON…\nShe was a little angel.\n\nThat little girl's name…\nI think it was DAISY."
+                                        }
+                                      }
+                                    ]
+                                  }
+                                }
+                              ],
+                              "filter": {
+                                "species": 175
+                              },
+                              "then": [
+                                {
+                                  "propertytype": "cmd-text",
+                                  "type": "class",
+                                  "value": {
+                                    "cmd": "text",
+                                    "text": "Oh, hello.\nThat's a cute TOGEPI.\n\nSeeing it reminds me of a sweet \nlittle girl I met while traveling.\n\nShe was gently grooming POK{e}MON…\nShe was a little angel.\n\nThat little girl's name…\nI think it was DAISY."
+                                  }
+                                }
+                              ]
+                            }
+                          }
+                        ],
+                        "value": "yes"
+                      }
+                    }
+                  ]
+                }
+              }
+            ],
+            "key": "togepi_no_room",
+            "then": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "Oh, impressive.\nYou treat your POK{e}MON right.\n\nI think you can be entrusted with\nthis.\n\nPlease, I'd like you to have this."
+                }
+              },
+              {
+                "propertytype": "cmd-set_var",
+                "type": "class",
+                "value": {
+                  "cmd": "set_var",
+                  "key": "egg_given",
+                  "value": "yes"
+                }
+              },
+              {
+                "propertytype": "cmd-give_egg",
+                "type": "class",
+                "value": {
+                  "cmd": "give_egg",
+                  "else": [
+                    {
+                      "propertytype": "cmd-set_var",
+                      "type": "class",
+                      "value": {
+                        "cmd": "set_var",
+                        "key": "egg_given",
+                        "value": "no"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-set_flag",
+                      "type": "class",
+                      "value": {
+                        "cmd": "set_flag",
+                        "key": "togepi_no_room",
+                        "value": true
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "…Unfortunately, you don't have\nspace for this in your party.\n\nYou'd better come back for it\nanother time."
+                      }
+                    }
+                  ],
+                  "species": "togepi"
+                }
+              },
+              {
+                "propertytype": "cmd-if_var",
+                "type": "class",
+                "value": {
+                  "cmd": "if_var",
+                  "key": "egg_given",
+                  "then": [
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "{player} received an EGG\nfrom the man!"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-set_flag",
+                      "type": "class",
+                      "value": {
+                        "cmd": "set_flag",
+                        "key": "got_togepi_egg",
+                        "value": true
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-if_party_has",
+                      "type": "class",
+                      "value": {
+                        "cmd": "if_party_has",
+                        "else": [
+                          {
+                            "propertytype": "cmd-if_party_has",
+                            "type": "class",
+                            "value": {
+                              "cmd": "if_party_has",
+                              "else": [
+                                {
+                                  "propertytype": "cmd-text",
+                                  "type": "class",
+                                  "value": {
+                                    "cmd": "text",
+                                    "text": "I received that EGG while I was\ntraveling.\n\nI'm glad I met someone like you."
+                                  }
+                                }
+                              ],
+                              "filter": {
+                                "species": 176
+                              },
+                              "then": [
+                                {
+                                  "propertytype": "cmd-text",
+                                  "type": "class",
+                                  "value": {
+                                    "cmd": "text",
+                                    "text": "Oh, hello.\nThat's a cute TOGETIC.\n\nSeeing it reminds me of a sweet \nlittle girl I met while traveling.\n\nShe was gently grooming POK{e}MON…\nShe was a little angel.\n\nThat little girl's name…\nI think it was DAISY."
+                                  }
+                                }
+                              ]
+                            }
+                          }
+                        ],
+                        "filter": {
+                          "species": 175
+                        },
+                        "then": [
+                          {
+                            "propertytype": "cmd-text",
+                            "type": "class",
+                            "value": {
+                              "cmd": "text",
+                              "text": "Oh, hello.\nThat's a cute TOGEPI.\n\nSeeing it reminds me of a sweet \nlittle girl I met while traveling.\n\nShe was gently grooming POK{e}MON…\nShe was a little angel.\n\nThat little girl's name…\nI think it was DAISY."
+                            }
+                          }
+                        ]
+                      }
+                    }
+                  ],
+                  "value": "yes"
+                }
+              }
+            ],
+            "value": "true"
+          }
+        }
+      ],
+      "key": "got_togepi_egg",
+      "then": [
+        {
+          "propertytype": "cmd-if_party_has",
+          "type": "class",
+          "value": {
+            "cmd": "if_party_has",
+            "else": [
+              {
+                "propertytype": "cmd-if_party_has",
+                "type": "class",
+                "value": {
+                  "cmd": "if_party_has",
+                  "else": [
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "I received that EGG while I was\ntraveling.\n\nI'm glad I met someone like you."
+                      }
+                    }
+                  ],
+                  "filter": {
+                    "species": 176
+                  },
+                  "then": [
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "Oh, hello.\nThat's a cute TOGETIC.\n\nSeeing it reminds me of a sweet \nlittle girl I met while traveling.\n\nShe was gently grooming POK{e}MON…\nShe was a little angel.\n\nThat little girl's name…\nI think it was DAISY."
+                      }
+                    }
+                  ]
+                }
+              }
+            ],
+            "filter": {
+              "species": 175
+            },
+            "then": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "Oh, hello.\nThat's a cute TOGEPI.\n\nSeeing it reminds me of a sweet \nlittle girl I met while traveling.\n\nShe was gently grooming POK{e}MON…\nShe was a little angel.\n\nThat little girl's name…\nI think it was DAISY."
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "value": "true"
+    }
+  }
+]

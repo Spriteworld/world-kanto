@@ -633,35 +633,6 @@
         {
           "height": 32,
           "id": 2,
-          "name": "CeladonCityHouse1Warp0",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "warp",
-              "type": "string",
-              "value": "KantoWorld"
-            },
-            {
-              "name": "warp-location",
-              "type": "string",
-              "value": "CeladonCityHouse1W0Out"
-            }
-          ],
-          "rotation": 0,
-          "type": "warp",
-          "visible": true,
-          "width": 32,
-          "x": 96,
-          "y": 224
-        },
-        {
-          "height": 32,
-          "id": 3,
           "name": "CeladonCityHouse1W1",
           "opacity": 1,
           "properties": [
@@ -681,11 +652,11 @@
           "visible": true,
           "width": 32,
           "x": 128,
-          "y": 192
+          "y": 224
         },
         {
           "height": 32,
-          "id": 4,
+          "id": 3,
           "name": "CeladonCityHouse1Warp1",
           "opacity": 1,
           "properties": [
@@ -703,6 +674,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "CeladonCityHouse1W1Out"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "mat_down"
             }
           ],
           "rotation": 0,
@@ -714,7 +690,7 @@
         },
         {
           "height": 32,
-          "id": 5,
+          "id": 4,
           "name": "CeladonCityHouse1W2",
           "opacity": 1,
           "properties": [
@@ -738,36 +714,7 @@
         },
         {
           "height": 32,
-          "id": 6,
-          "name": "CeladonCityHouse1Warp2",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "warp",
-              "type": "string",
-              "value": "KantoWorld"
-            },
-            {
-              "name": "warp-location",
-              "type": "string",
-              "value": "CeladonCityHouse1W2Out"
-            }
-          ],
-          "rotation": 0,
-          "type": "warp",
-          "visible": true,
-          "width": 32,
-          "x": 160,
-          "y": 224
-        },
-        {
-          "height": 32,
-          "id": 7,
+          "id": 5,
           "name": "CeladonCityHouse1OldMan2",
           "opacity": 1,
           "properties": [
@@ -784,7 +731,7 @@
             {
               "name": "overworld-texture",
               "type": "string",
-              "value": "old_man"
+              "value": "old_man_2"
             },
             {
               "name": "text",
@@ -801,7 +748,7 @@
         },
         {
           "height": 32,
-          "id": 8,
+          "id": 6,
           "name": "CeladonCityHouse1RocketM",
           "opacity": 1,
           "properties": [
@@ -816,7 +763,12 @@
               "value": true
             },
             {
-              "name": "move-radius",
+              "name": "move-radius-x",
+              "type": "int",
+              "value": 0
+            },
+            {
+              "name": "move-radius-y",
               "type": "int",
               "value": 5
             },
@@ -828,7 +780,7 @@
             {
               "name": "overworld-texture",
               "type": "string",
-              "value": "gentleman"
+              "value": "rocket_grunt_m"
             },
             {
               "name": "text",
@@ -845,7 +797,7 @@
         },
         {
           "height": 32,
-          "id": 9,
+          "id": 7,
           "name": "CeladonCityHouse1RocketM2",
           "opacity": 1,
           "properties": [
@@ -860,7 +812,12 @@
               "value": true
             },
             {
-              "name": "move-radius",
+              "name": "move-radius-x",
+              "type": "int",
+              "value": 0
+            },
+            {
+              "name": "move-radius-y",
               "type": "int",
               "value": 5
             },
@@ -872,7 +829,7 @@
             {
               "name": "overworld-texture",
               "type": "string",
-              "value": "gentleman"
+              "value": "rocket_grunt_m"
             },
             {
               "name": "text",
@@ -939,7 +896,7 @@
   "infinite": false,
   "compressionlevel": -1,
   "nextlayerid": 9,
-  "nextobjectid": 10,
+  "nextobjectid": 8,
   "properties": [
     {
       "name": "frlg-gen",

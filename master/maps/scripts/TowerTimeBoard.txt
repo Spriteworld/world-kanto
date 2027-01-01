@@ -1,0 +1,10 @@
+[
+  {
+    "propertytype": "cmd-text",
+    "type": "class",
+    "value": {
+      "cmd": "text",
+      "text": "TIME BOARD\n\nSINGLE  {time:tower_record_single}\nDOUBLE  {time:tower_record_double}\n\nKNOCKOUT  {time:tower_record_knockout}\nMIXED  {time:tower_record_mixed}"
+    }
+  }
+]

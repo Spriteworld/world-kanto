@@ -1,0 +1,180 @@
+[
+  {
+    "propertytype": "cmd-text",
+    "type": "class",
+    "value": {
+      "cmd": "text",
+      "text": "LOSTELLE: Whimper… Sniff…\nOh! Please, help!\n\nA scary POK{e}MON appeared there\na little while ago.\n\nIt kept scaring.\nIt made LOSTELLE scared.\n\nI'm too scared to move!\nBut I want to go home…"
+    }
+  },
+  {
+    "propertytype": "cmd-show_exclamation",
+    "type": "class",
+    "value": {
+      "cmd": "show_exclamation",
+      "target": "BerryForestLostelle"
+    }
+  },
+  {
+    "propertytype": "cmd-look-npc",
+    "type": "class",
+    "value": {
+      "cmd": "look-npc",
+      "direction": "left",
+      "target": "BerryForestLostelle"
+    }
+  },
+  {
+    "propertytype": "cmd-wait",
+    "type": "class",
+    "value": {
+      "cmd": "wait",
+      "duration": 300
+    }
+  },
+  {
+    "propertytype": "cmd-look-npc",
+    "type": "class",
+    "value": {
+      "cmd": "look-npc",
+      "direction": "right",
+      "target": "BerryForestLostelle"
+    }
+  },
+  {
+    "propertytype": "cmd-wait",
+    "type": "class",
+    "value": {
+      "cmd": "wait",
+      "duration": 300
+    }
+  },
+  {
+    "propertytype": "cmd-text",
+    "type": "class",
+    "value": {
+      "cmd": "text",
+      "text": "Oh! Here it comes again!\nNo! Go away! It's scaring me!\n\nWaaaaaaah!\nI want my daddy!"
+    }
+  },
+  {
+    "propertytype": "cmd-cry",
+    "type": "class",
+    "value": {
+      "cmd": "cry",
+      "species": "97"
+    }
+  },
+  {
+    "propertytype": "cmd-wait",
+    "type": "class",
+    "value": {
+      "cmd": "wait",
+      "duration": 600
+    }
+  },
+  {
+    "propertytype": "cmd-start_battle",
+    "type": "class",
+    "value": {
+      "cmd": "start_battle",
+      "team": [
+        {
+          "propertytype": "trainer-pokemon",
+          "type": "class",
+          "value": {
+            "level": 30,
+            "species": 97
+          }
+        }
+      ],
+      "type": "wild"
+    }
+  },
+  {
+    "propertytype": "cmd-face_char",
+    "type": "class",
+    "value": {
+      "character1": "BerryForestLostelle",
+      "character2": "player",
+      "cmd": "face_char"
+    }
+  },
+  {
+    "propertytype": "cmd-text",
+    "type": "class",
+    "value": {
+      "cmd": "text",
+      "text": "Ohh! That was so scary!\nThank you!\n\nLOSTELLE came to pick some\nBERRIES.\n\nYou can have this!"
+    }
+  },
+  {
+    "propertytype": "cmd-give_item",
+    "type": "class",
+    "value": {
+      "cmd": "give_item",
+      "item": "iapapa_berry",
+      "qty": 1
+    }
+  },
+  {
+    "propertytype": "cmd-text",
+    "type": "class",
+    "value": {
+      "cmd": "text",
+      "text": "What's your name?\n\nLOSTELLE's scared, so can I go\nwith you to my daddy's house?\n\nOkay!\nLet's go home!"
+    }
+  },
+  {
+    "propertytype": "cmd-set_flag",
+    "type": "class",
+    "value": {
+      "cmd": "set_flag",
+      "key": "lostelle_rescued",
+      "value": true
+    }
+  },
+  {
+    "propertytype": "cmd-set_flag",
+    "type": "class",
+    "value": {
+      "cmd": "set_flag",
+      "key": "three_island_antibikers",
+      "value": false
+    }
+  },
+  {
+    "propertytype": "cmd-warp_player",
+    "type": "class",
+    "value": {
+      "anchor": "JoyfulBack",
+      "cmd": "warp_player",
+      "map": "KantoTwoIslandJoyfulGameCorner"
+    }
+  },
+  {
+    "propertytype": "cmd-text",
+    "type": "class",
+    "value": {
+      "cmd": "text",
+      "text": "So you rescued LOSTELLE?\nHow can I thank you?\n\nLOSTELLE, darling, forgive me!\n\nDaddy didn't know you were scared\nand in trouble!"
+    }
+  },
+  {
+    "propertytype": "cmd-text",
+    "type": "class",
+    "value": {
+      "cmd": "text",
+      "text": "LOSTELLE: It's okay, Daddy.\nI got to be friends with {player}!"
+    }
+  },
+  {
+    "propertytype": "cmd-look-npc",
+    "type": "class",
+    "value": {
+      "cmd": "look-npc",
+      "direction": "down",
+      "target": "JoyfulLostelle"
+    }
+  }
+]

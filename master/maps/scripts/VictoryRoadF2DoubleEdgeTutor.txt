@@ -1,0 +1,103 @@
+[
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "else": [
+        {
+          "propertytype": "cmd-yes_no",
+          "type": "class",
+          "value": {
+            "cmd": "yes_no",
+            "no": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "I'll teach you the technique\nanytime."
+                }
+              }
+            ],
+            "text": "You should be proud of yourself,\nhaving battled your way through\nVICTORY ROAD so courageously.\n\nIn recognition of your feat,\nI'll teach you DOUBLE-EDGE.\n\nWould you like me to teach that\ntechnique?",
+            "yes": [
+              {
+                "propertytype": "cmd-yes_no",
+                "type": "class",
+                "value": {
+                  "cmd": "yes_no",
+                  "no": [
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "I'll teach you the technique\nanytime."
+                      }
+                    }
+                  ],
+                  "text": "This move can be learned only\nonce. Is that okay?",
+                  "yes": [
+                    {
+                      "propertytype": "cmd-pokemon_service",
+                      "type": "class",
+                      "value": {
+                        "cmd": "pokemon_service",
+                        "flag": "tutor_double_edge",
+                        "move": "double_edge",
+                        "service": "move_tutor",
+                        "text": "Which POK{e}MON should I teach\nDOUBLE-EDGE?"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-if_flag",
+                      "type": "class",
+                      "value": {
+                        "cmd": "if_flag",
+                        "else": [
+                          {
+                            "propertytype": "cmd-text",
+                            "type": "class",
+                            "value": {
+                              "cmd": "text",
+                              "text": "I'll teach you the technique\nanytime."
+                            }
+                          }
+                        ],
+                        "key": "tutor_double_edge",
+                        "then": [
+                          {
+                            "propertytype": "cmd-text",
+                            "type": "class",
+                            "value": {
+                              "cmd": "text",
+                              "text": "Keep that drive going for the\nPOK{e}MON LEAGUE!\n\nTake a run at them and knock 'em\nout!"
+                            }
+                          }
+                        ],
+                        "value": "true"
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "key": "tutor_double_edge",
+      "then": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "Keep that drive going for the\nPOK{e}MON LEAGUE!\n\nTake a run at them and knock 'em\nout!"
+          }
+        }
+      ],
+      "value": "true"
+    }
+  }
+]

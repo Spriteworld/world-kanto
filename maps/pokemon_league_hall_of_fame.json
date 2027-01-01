@@ -870,6 +870,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "PokemonLeagueChampionsRoomW1"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "mat_down"
             }
           ],
           "rotation": 0,
@@ -878,6 +883,230 @@
           "width": 32,
           "x": 160,
           "y": 384
+        },
+        {
+          "height": 32,
+          "id": 3,
+          "name": "HallOfFameOak",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "down"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "professor_oak"
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 192,
+          "y": 128
+        },
+        {
+          "height": 32,
+          "id": 4,
+          "name": "HallOfFameCeremony",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-set_flag",
+                  "type": "class",
+                  "value": {
+                    "cmd": "set_flag",
+                    "key": "lugia_flew",
+                    "value": false
+                  }
+                },
+                {
+                  "propertytype": "cmd-set_flag",
+                  "type": "class",
+                  "value": {
+                    "cmd": "set_flag",
+                    "key": "ho_oh_flew",
+                    "value": false
+                  }
+                },
+                {
+                  "propertytype": "cmd-set_flag",
+                  "type": "class",
+                  "value": {
+                    "cmd": "set_flag",
+                    "key": "deoxys_flew",
+                    "value": false
+                  }
+                },
+                {
+                  "propertytype": "cmd-look-npc",
+                  "type": "class",
+                  "value": {
+                    "cmd": "look-npc",
+                    "direction": "up",
+                    "target": "player"
+                  }
+                },
+                {
+                  "propertytype": "cmd-move_player",
+                  "type": "class",
+                  "value": {
+                    "cmd": "move_player",
+                    "path": [
+                      "up",
+                      "up",
+                      "up",
+                      "up",
+                      "up",
+                      "up",
+                      "up"
+                    ]
+                  }
+                },
+                {
+                  "propertytype": "cmd-look-npc",
+                  "type": "class",
+                  "value": {
+                    "cmd": "look-npc",
+                    "direction": "left",
+                    "target": "HallOfFameOak"
+                  }
+                },
+                {
+                  "propertytype": "cmd-look-npc",
+                  "type": "class",
+                  "value": {
+                    "cmd": "look-npc",
+                    "direction": "right",
+                    "target": "player"
+                  }
+                },
+                {
+                  "propertytype": "cmd-wait",
+                  "type": "class",
+                  "value": {
+                    "cmd": "wait",
+                    "duration": 300
+                  }
+                },
+                {
+                  "propertytype": "cmd-text",
+                  "type": "class",
+                  "value": {
+                    "cmd": "text",
+                    "text": "OAK: Er-hem!\nCongratulations, {player}!\n\nThis floor is the POK{e}MON HALL OF\nFAME.\n\nPOK{e}MON LEAGUE CHAMPIONS are\nhonored for their exploits here.\n\nTheir POK{e}MON are also recorded in\nthe HALL OF FAME.\n\n{player}!\n\nYou have worked hard to become\nthe new LEAGUE CHAMPION.\n\nCongratulations, {player}, you and\nyour POK{e}MON are HALL OF FAMERS!"
+                  }
+                },
+                {
+                  "propertytype": "cmd-look-npc",
+                  "type": "class",
+                  "value": {
+                    "cmd": "look-npc",
+                    "direction": "up",
+                    "target": "HallOfFameOak"
+                  }
+                },
+                {
+                  "propertytype": "cmd-look-npc",
+                  "type": "class",
+                  "value": {
+                    "cmd": "look-npc",
+                    "direction": "up",
+                    "target": "player"
+                  }
+                },
+                {
+                  "propertytype": "cmd-wait",
+                  "type": "class",
+                  "value": {
+                    "cmd": "wait",
+                    "duration": 330
+                  }
+                },
+                {
+                  "propertytype": "cmd-hall_of_fame_machine",
+                  "type": "class",
+                  "value": {
+                    "cmd": "hall_of_fame_machine"
+                  }
+                },
+                {
+                  "propertytype": "cmd-wait",
+                  "type": "class",
+                  "value": {
+                    "cmd": "wait",
+                    "duration": 670
+                  }
+                },
+                {
+                  "propertytype": "cmd-record_hall_of_fame",
+                  "type": "class",
+                  "value": {
+                    "cmd": "record_hall_of_fame"
+                  }
+                },
+                {
+                  "propertytype": "cmd-fade_out",
+                  "type": "class",
+                  "value": {
+                    "cmd": "fade_out",
+                    "duration": 800
+                  }
+                },
+                {
+                  "propertytype": "cmd-hall_of_fame",
+                  "type": "class",
+                  "value": {
+                    "cmd": "hall_of_fame"
+                  }
+                },
+                {
+                  "propertytype": "cmd-warp_player",
+                  "type": "class",
+                  "value": {
+                    "cmd": "warp_player",
+                    "layer": "ground",
+                    "map": "KantoHeroHouseF1",
+                    "x": 8,
+                    "y": 6
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "trigger",
+              "type": "string",
+              "value": "map_enter"
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
+          "visible": true,
+          "width": 32,
+          "x": 0,
+          "y": 0
         }
       ]
     },
@@ -931,7 +1160,7 @@
   "infinite": false,
   "compressionlevel": -1,
   "nextlayerid": 9,
-  "nextobjectid": 3,
+  "nextobjectid": 5,
   "properties": [
     {
       "name": "frlg-gen",

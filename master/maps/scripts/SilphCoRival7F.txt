@@ -56,7 +56,7 @@
           "propertytype": "cmd-start_battle",
           "type": "class",
           "value": {
-            "battle-texture": "gary",
+            "battle-texture": "gary_late",
             "name": "{rival}",
             "post_defeat_text": "Oh, man!\nSo, you are ready for BOSS\nROCKET!",
             "team": [
@@ -102,7 +102,9 @@
               }
             ],
             "type": "trainer",
-            "use-ai": "trainer"
+            "use-ai": "trainer",
+            "vs-banner-color": "yellow",
+            "vs-screen": true
           }
         }
       ],
@@ -120,7 +122,7 @@
           "propertytype": "cmd-start_battle",
           "type": "class",
           "value": {
-            "battle-texture": "gary",
+            "battle-texture": "gary_late",
             "name": "{rival}",
             "post_defeat_text": "Oh, man!\nSo, you are ready for BOSS\nROCKET!",
             "team": [
@@ -166,7 +168,9 @@
               }
             ],
             "type": "trainer",
-            "use-ai": "trainer"
+            "use-ai": "trainer",
+            "vs-banner-color": "yellow",
+            "vs-screen": true
           }
         }
       ],
@@ -184,7 +188,7 @@
           "propertytype": "cmd-start_battle",
           "type": "class",
           "value": {
-            "battle-texture": "gary",
+            "battle-texture": "gary_late",
             "name": "{rival}",
             "post_defeat_text": "Oh, man!\nSo, you are ready for BOSS\nROCKET!",
             "team": [
@@ -230,7 +234,9 @@
               }
             ],
             "type": "trainer",
-            "use-ai": "trainer"
+            "use-ai": "trainer",
+            "vs-banner-color": "yellow",
+            "vs-screen": true
           }
         }
       ],
@@ -266,6 +272,20 @@
     "value": {
       "anchor": "SilphCoRivalExit",
       "character": "SilphCoRival"
+    }
+  },
+  {
+    "propertytype": "cmd-wait",
+    "type": "class",
+    "value": {
+      "duration": 267
+    }
+  },
+  {
+    "propertytype": "cmd-play_sound",
+    "type": "class",
+    "value": {
+      "key": "warp_in"
     }
   },
   {

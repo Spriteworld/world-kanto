@@ -901,7 +901,12 @@
               "value": true
             },
             {
-              "name": "move-radius",
+              "name": "move-radius-x",
+              "type": "int",
+              "value": 1
+            },
+            {
+              "name": "move-radius-y",
               "type": "int",
               "value": 1
             },
@@ -913,7 +918,7 @@
             {
               "name": "overworld-texture",
               "type": "string",
-              "value": "youngster"
+              "value": "little_boy"
             },
             {
               "name": "text",
@@ -945,7 +950,12 @@
               "value": true
             },
             {
-              "name": "move-radius",
+              "name": "move-radius-x",
+              "type": "int",
+              "value": 1
+            },
+            {
+              "name": "move-radius-y",
               "type": "int",
               "value": 1
             },
@@ -957,7 +967,7 @@
             {
               "name": "overworld-texture",
               "type": "string",
-              "value": "lass"
+              "value": "little_girl"
             },
             {
               "name": "text",
@@ -975,54 +985,6 @@
         {
           "height": 32,
           "id": 5,
-          "name": "Route16NorthEntranceF2Sign",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "Let's see what the binoculars have\nto show\u2026\n\nIt's the CELADON DEPT. STORE!"
-            }
-          ],
-          "rotation": 0,
-          "type": "sign",
-          "visible": true,
-          "width": 32,
-          "x": 128,
-          "y": 32
-        },
-        {
-          "height": 32,
-          "id": 6,
-          "name": "Route16NorthEntranceF2Sign2",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "Let's see what the binoculars have\nto show\u2026\n\nThere's a long path over water far\naway."
-            }
-          ],
-          "rotation": 0,
-          "type": "sign",
-          "visible": true,
-          "width": 32,
-          "x": 256,
-          "y": 32
-        },
-        {
-          "height": 32,
-          "id": 7,
           "name": "Route16NorthEntranceF2Scientist",
           "opacity": 1,
           "properties": [
@@ -1064,6 +1026,14 @@
                                 "cmd": "text",
                                 "text": "\u2026Oh. I see.\n\nWhen you get 40 kinds of POK{e}MON,\ncome back for the AMULET COIN."
                               }
+                            },
+                            {
+                              "propertytype": "cmd-quest_start",
+                              "type": "class",
+                              "value": {
+                                "cmd": "quest_start",
+                                "quest": "aide_amulet_coin"
+                              }
                             }
                           ],
                           "text": "Hi! Remember me?\nI'm one of PROF. OAK's AIDES.\n\nIf your POK{e}DEX has complete data\non 40 species, I'm supposed to\ngive you a reward.\n\nPROF. OAK entrusted me with an\nAMULET COIN for you.\n\nSo, {player}, let me ask you.\n\nHave you gathered data on at least\n40 kinds of POK{e}MON?",
@@ -1081,6 +1051,14 @@
                                     "value": {
                                       "cmd": "text",
                                       "text": "Let's see\u2026\nUh-oh! You have caught only\n{flag:dex_caught} kinds of POK{e}MON!\n\nYou need 40 kinds\nif you want the AMULET COIN."
+                                    }
+                                  },
+                                  {
+                                    "propertytype": "cmd-quest_start",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "quest_start",
+                                      "quest": "aide_amulet_coin"
                                     }
                                   }
                                 ],
@@ -1163,6 +1141,54 @@
           "width": 32,
           "x": 320,
           "y": 192
+        },
+        {
+          "height": 32,
+          "id": 6,
+          "name": "Route16NorthEntranceF2Sign",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Let's see what the binoculars have\nto show\u2026\n\nIt's the CELADON DEPT. STORE!"
+            }
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 128,
+          "y": 32
+        },
+        {
+          "height": 32,
+          "id": 7,
+          "name": "Route16NorthEntranceF2Sign2",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Let's see what the binoculars have\nto show\u2026\n\nThere's a long path over water far\naway."
+            }
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 256,
+          "y": 32
         }
       ]
     },

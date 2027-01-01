@@ -1,0 +1,194 @@
+[
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "else": [
+        {
+          "propertytype": "cmd-if_flag",
+          "type": "class",
+          "value": {
+            "cmd": "if_flag",
+            "else": [
+              {
+                "propertytype": "cmd-look-npc",
+                "type": "class",
+                "value": {
+                  "cmd": "look-npc",
+                  "direction": "up",
+                  "target": "player"
+                }
+              },
+              {
+                "propertytype": "cmd-wait",
+                "type": "class",
+                "value": {
+                  "cmd": "wait",
+                  "duration": 600
+                }
+              },
+              {
+                "propertytype": "cmd-cry",
+                "type": "class",
+                "value": {
+                  "cmd": "cry",
+                  "species": "250"
+                }
+              },
+              {
+                "propertytype": "cmd-wait",
+                "type": "class",
+                "value": {
+                  "cmd": "wait",
+                  "duration": 1200
+                }
+              },
+              {
+                "propertytype": "cmd-move_npc",
+                "type": "class",
+                "value": {
+                  "character": "NavelRockHoOh",
+                  "cmd": "move_npc",
+                  "noclip": true,
+                  "path": [
+                    "down",
+                    "down",
+                    "down",
+                    "down",
+                    "down"
+                  ],
+                  "speed": 2
+                }
+              },
+              {
+                "propertytype": "cmd-wait",
+                "type": "class",
+                "value": {
+                  "cmd": "wait",
+                  "duration": 300
+                }
+              },
+              {
+                "propertytype": "cmd-set_flag",
+                "type": "class",
+                "value": {
+                  "cmd": "set_flag",
+                  "key": "ho_oh_done",
+                  "value": true
+                }
+              },
+              {
+                "propertytype": "cmd-start_battle",
+                "type": "class",
+                "value": {
+                  "can_lose": false,
+                  "cmd": "start_battle",
+                  "team": [
+                    {
+                      "propertytype": "trainer-pokemon",
+                      "type": "class",
+                      "value": {
+                        "level": 70,
+                        "species": 250
+                      }
+                    }
+                  ],
+                  "type": "wild"
+                }
+              },
+              {
+                "propertytype": "cmd-remove_npc",
+                "type": "class",
+                "value": {
+                  "cmd": "remove_npc",
+                  "name": "NavelRockHoOh"
+                }
+              },
+              {
+                "propertytype": "cmd-if_var",
+                "type": "class",
+                "value": {
+                  "cmd": "if_var",
+                  "key": "battle_result",
+                  "then": [
+                    {
+                      "propertytype": "cmd-set_flag",
+                      "type": "class",
+                      "value": {
+                        "cmd": "set_flag",
+                        "key": "ho_oh_done",
+                        "value": false
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "The HO-OH flew away!"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-set_flag",
+                      "type": "class",
+                      "value": {
+                        "cmd": "set_flag",
+                        "key": "ho_oh_flew",
+                        "value": true
+                      }
+                    }
+                  ],
+                  "value": "won"
+                }
+              },
+              {
+                "propertytype": "cmd-if_var",
+                "type": "class",
+                "value": {
+                  "cmd": "if_var",
+                  "key": "battle_result",
+                  "then": [
+                    {
+                      "propertytype": "cmd-set_flag",
+                      "type": "class",
+                      "value": {
+                        "cmd": "set_flag",
+                        "key": "ho_oh_done",
+                        "value": false
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "The HO-OH flew away!"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-set_flag",
+                      "type": "class",
+                      "value": {
+                        "cmd": "set_flag",
+                        "key": "ho_oh_flew",
+                        "value": true
+                      }
+                    }
+                  ],
+                  "value": "run"
+                }
+              }
+            ],
+            "key": "ho_oh_flew",
+            "then": [],
+            "value": "true"
+          }
+        }
+      ],
+      "key": "ho_oh_done",
+      "then": [],
+      "value": "true"
+    }
+  }
+]

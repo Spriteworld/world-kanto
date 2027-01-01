@@ -1,0 +1,2095 @@
+[
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "else": [
+        {
+          "propertytype": "cmd-if_var",
+          "type": "class",
+          "value": {
+            "cmd": "if_var",
+            "else": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "I perfected the ultimate move of\nits type…\n\nBut will no one take it for\nfuture use?\n\n…Hm? Hmmm!\n\nY-you…\nTh-that {lead}…"
+                }
+              },
+              {
+                "propertytype": "cmd-if_party_has",
+                "type": "class",
+                "value": {
+                  "cmd": "if_party_has",
+                  "else": [
+                    {
+                      "propertytype": "cmd-if_party_has",
+                      "type": "class",
+                      "value": {
+                        "cmd": "if_party_has",
+                        "else": [
+                          {
+                            "propertytype": "cmd-if_party_has",
+                            "type": "class",
+                            "value": {
+                              "cmd": "if_party_has",
+                              "else": [
+                                {
+                                  "propertytype": "cmd-text",
+                                  "type": "class",
+                                  "value": {
+                                    "cmd": "text",
+                                    "text": "…No…\nI was just mistaken."
+                                  }
+                                }
+                              ],
+                              "filter": {
+                                "minFriendship": 255,
+                                "species": 3
+                              },
+                              "lead": true,
+                              "then": [
+                                {
+                                  "propertytype": "cmd-if_flag",
+                                  "type": "class",
+                                  "value": {
+                                    "cmd": "if_flag",
+                                    "else": [
+                                      {
+                                        "propertytype": "cmd-yes_no",
+                                        "type": "class",
+                                        "value": {
+                                          "cmd": "yes_no",
+                                          "no": [
+                                            {
+                                              "propertytype": "cmd-text",
+                                              "type": "class",
+                                              "value": {
+                                                "cmd": "text",
+                                                "text": "Gaah! You reject it?\nNo, I won't be dissuaded!"
+                                              }
+                                            }
+                                          ],
+                                          "text": "Oh! This is the one!\nThis is the POK{e}MON!\n\nThis VENUSAUR is worthy of\nlearning my ultimate move!\n\nWill you allow it?\n\nWill you allow your VENUSAUR to\nlearn my FRENZY PLANT?",
+                                          "yes": [
+                                            {
+                                              "propertytype": "cmd-yes_no",
+                                              "type": "class",
+                                              "value": {
+                                                "cmd": "yes_no",
+                                                "no": [
+                                                  {
+                                                    "propertytype": "cmd-text",
+                                                    "type": "class",
+                                                    "value": {
+                                                      "cmd": "text",
+                                                      "text": "Gaah! You reject it?\nNo, I won't be dissuaded!"
+                                                    }
+                                                  }
+                                                ],
+                                                "text": "This move can be learned only\nonce. Is that okay?",
+                                                "yes": [
+                                                  {
+                                                    "propertytype": "cmd-text",
+                                                    "type": "class",
+                                                    "value": {
+                                                      "cmd": "text",
+                                                      "text": "You will allow it?\n\nThen, let me confer my ultimate\nFRENZY PLANT on your VENUSAUR.\n\nGgggrah-awooo!"
+                                                    }
+                                                  },
+                                                  {
+                                                    "propertytype": "cmd-pokemon_service",
+                                                    "type": "class",
+                                                    "value": {
+                                                      "cmd": "pokemon_service",
+                                                      "flag": "tutor_frenzy_plant",
+                                                      "move": "Frenzy Plant",
+                                                      "service": "move_tutor",
+                                                      "text": "Teach FRENZY PLANT to VENUSAUR."
+                                                    }
+                                                  },
+                                                  {
+                                                    "propertytype": "cmd-if_flag",
+                                                    "type": "class",
+                                                    "value": {
+                                                      "cmd": "if_flag",
+                                                      "else": [
+                                                        {
+                                                          "propertytype": "cmd-text",
+                                                          "type": "class",
+                                                          "value": {
+                                                            "cmd": "text",
+                                                            "text": "Gaah! You reject it?\nNo, I won't be dissuaded!"
+                                                          }
+                                                        }
+                                                      ],
+                                                      "key": "tutor_frenzy_plant",
+                                                      "then": [
+                                                        {
+                                                          "propertytype": "cmd-if_flag",
+                                                          "type": "class",
+                                                          "value": {
+                                                            "cmd": "if_flag",
+                                                            "else": [
+                                                              {
+                                                                "propertytype": "cmd-text",
+                                                                "type": "class",
+                                                                "value": {
+                                                                  "cmd": "text",
+                                                                  "text": "Gasp, gasp, gasp…\n\nI didn't think I could teach that\nmove while I still lived…"
+                                                                }
+                                                              },
+                                                              {
+                                                                "propertytype": "cmd-set_var",
+                                                                "type": "class",
+                                                                "value": {
+                                                                  "cmd": "set_var",
+                                                                  "key": "tutor_just_taught",
+                                                                  "value": "yes"
+                                                                }
+                                                              }
+                                                            ],
+                                                            "key": "tutor_frenzy_plant",
+                                                            "then": [
+                                                              {
+                                                                "propertytype": "cmd-if_flag",
+                                                                "type": "class",
+                                                                "value": {
+                                                                  "cmd": "if_flag",
+                                                                  "else": [
+                                                                    {
+                                                                      "propertytype": "cmd-text",
+                                                                      "type": "class",
+                                                                      "value": {
+                                                                        "cmd": "text",
+                                                                        "text": "Gasp, gasp, gasp…\n\nI didn't think I could teach that\nmove while I still lived…"
+                                                                      }
+                                                                    },
+                                                                    {
+                                                                      "propertytype": "cmd-set_var",
+                                                                      "type": "class",
+                                                                      "value": {
+                                                                        "cmd": "set_var",
+                                                                        "key": "tutor_just_taught",
+                                                                        "value": "yes"
+                                                                      }
+                                                                    }
+                                                                  ],
+                                                                  "key": "tutor_blast_burn",
+                                                                  "then": [
+                                                                    {
+                                                                      "propertytype": "cmd-if_flag",
+                                                                      "type": "class",
+                                                                      "value": {
+                                                                        "cmd": "if_flag",
+                                                                        "else": [
+                                                                          {
+                                                                            "propertytype": "cmd-text",
+                                                                            "type": "class",
+                                                                            "value": {
+                                                                              "cmd": "text",
+                                                                              "text": "Gasp, gasp, gasp…\n\nI didn't think I could teach that\nmove while I still lived…"
+                                                                            }
+                                                                          },
+                                                                          {
+                                                                            "propertytype": "cmd-set_var",
+                                                                            "type": "class",
+                                                                            "value": {
+                                                                              "cmd": "set_var",
+                                                                              "key": "tutor_just_taught",
+                                                                              "value": "yes"
+                                                                            }
+                                                                          }
+                                                                        ],
+                                                                        "key": "tutor_hydro_cannon",
+                                                                        "then": [
+                                                                          {
+                                                                            "propertytype": "cmd-text",
+                                                                            "type": "class",
+                                                                            "value": {
+                                                                              "cmd": "text",
+                                                                              "text": "Gasp, gasp, gasp…\n\nI have no regrets now.\nI've passed on everything I know.\n\nNow I can live out my life knowing\nmy work is done."
+                                                                            }
+                                                                          }
+                                                                        ],
+                                                                        "value": "true"
+                                                                      }
+                                                                    }
+                                                                  ],
+                                                                  "value": "true"
+                                                                }
+                                                              }
+                                                            ],
+                                                            "value": "true"
+                                                          }
+                                                        }
+                                                      ],
+                                                      "value": "true"
+                                                    }
+                                                  }
+                                                ]
+                                              }
+                                            }
+                                          ]
+                                        }
+                                      }
+                                    ],
+                                    "key": "tutor_frenzy_plant",
+                                    "then": [
+                                      {
+                                        "propertytype": "cmd-text",
+                                        "type": "class",
+                                        "value": {
+                                          "cmd": "text",
+                                          "text": "…No…\nI was just mistaken."
+                                        }
+                                      }
+                                    ],
+                                    "value": "true"
+                                  }
+                                }
+                              ]
+                            }
+                          }
+                        ],
+                        "filter": {
+                          "minFriendship": 255,
+                          "species": 6
+                        },
+                        "lead": true,
+                        "then": [
+                          {
+                            "propertytype": "cmd-if_flag",
+                            "type": "class",
+                            "value": {
+                              "cmd": "if_flag",
+                              "else": [
+                                {
+                                  "propertytype": "cmd-yes_no",
+                                  "type": "class",
+                                  "value": {
+                                    "cmd": "yes_no",
+                                    "no": [
+                                      {
+                                        "propertytype": "cmd-text",
+                                        "type": "class",
+                                        "value": {
+                                          "cmd": "text",
+                                          "text": "Gaah! You reject it?\nNo, I won't be dissuaded!"
+                                        }
+                                      }
+                                    ],
+                                    "text": "Oh! This is the one!\nThis is the POK{e}MON!\n\nThis CHARIZARD is worthy of\nlearning my ultimate move!\n\nWill you allow it?\n\nWill you allow your CHARIZARD to\nlearn my BLAST BURN?",
+                                    "yes": [
+                                      {
+                                        "propertytype": "cmd-yes_no",
+                                        "type": "class",
+                                        "value": {
+                                          "cmd": "yes_no",
+                                          "no": [
+                                            {
+                                              "propertytype": "cmd-text",
+                                              "type": "class",
+                                              "value": {
+                                                "cmd": "text",
+                                                "text": "Gaah! You reject it?\nNo, I won't be dissuaded!"
+                                              }
+                                            }
+                                          ],
+                                          "text": "This move can be learned only\nonce. Is that okay?",
+                                          "yes": [
+                                            {
+                                              "propertytype": "cmd-text",
+                                              "type": "class",
+                                              "value": {
+                                                "cmd": "text",
+                                                "text": "You will allow it?\n\nThen, let me confer my ultimate\nBLAST BURN on your CHARIZARD.\n\nGgggrah-awooo!"
+                                              }
+                                            },
+                                            {
+                                              "propertytype": "cmd-pokemon_service",
+                                              "type": "class",
+                                              "value": {
+                                                "cmd": "pokemon_service",
+                                                "flag": "tutor_blast_burn",
+                                                "move": "Blast Burn",
+                                                "service": "move_tutor",
+                                                "text": "Teach BLAST BURN to CHARIZARD."
+                                              }
+                                            },
+                                            {
+                                              "propertytype": "cmd-if_flag",
+                                              "type": "class",
+                                              "value": {
+                                                "cmd": "if_flag",
+                                                "else": [
+                                                  {
+                                                    "propertytype": "cmd-text",
+                                                    "type": "class",
+                                                    "value": {
+                                                      "cmd": "text",
+                                                      "text": "Gaah! You reject it?\nNo, I won't be dissuaded!"
+                                                    }
+                                                  }
+                                                ],
+                                                "key": "tutor_blast_burn",
+                                                "then": [
+                                                  {
+                                                    "propertytype": "cmd-if_flag",
+                                                    "type": "class",
+                                                    "value": {
+                                                      "cmd": "if_flag",
+                                                      "else": [
+                                                        {
+                                                          "propertytype": "cmd-text",
+                                                          "type": "class",
+                                                          "value": {
+                                                            "cmd": "text",
+                                                            "text": "Gasp, gasp, gasp…\n\nI didn't think I could teach that\nmove while I still lived…"
+                                                          }
+                                                        },
+                                                        {
+                                                          "propertytype": "cmd-set_var",
+                                                          "type": "class",
+                                                          "value": {
+                                                            "cmd": "set_var",
+                                                            "key": "tutor_just_taught",
+                                                            "value": "yes"
+                                                          }
+                                                        }
+                                                      ],
+                                                      "key": "tutor_frenzy_plant",
+                                                      "then": [
+                                                        {
+                                                          "propertytype": "cmd-if_flag",
+                                                          "type": "class",
+                                                          "value": {
+                                                            "cmd": "if_flag",
+                                                            "else": [
+                                                              {
+                                                                "propertytype": "cmd-text",
+                                                                "type": "class",
+                                                                "value": {
+                                                                  "cmd": "text",
+                                                                  "text": "Gasp, gasp, gasp…\n\nI didn't think I could teach that\nmove while I still lived…"
+                                                                }
+                                                              },
+                                                              {
+                                                                "propertytype": "cmd-set_var",
+                                                                "type": "class",
+                                                                "value": {
+                                                                  "cmd": "set_var",
+                                                                  "key": "tutor_just_taught",
+                                                                  "value": "yes"
+                                                                }
+                                                              }
+                                                            ],
+                                                            "key": "tutor_blast_burn",
+                                                            "then": [
+                                                              {
+                                                                "propertytype": "cmd-if_flag",
+                                                                "type": "class",
+                                                                "value": {
+                                                                  "cmd": "if_flag",
+                                                                  "else": [
+                                                                    {
+                                                                      "propertytype": "cmd-text",
+                                                                      "type": "class",
+                                                                      "value": {
+                                                                        "cmd": "text",
+                                                                        "text": "Gasp, gasp, gasp…\n\nI didn't think I could teach that\nmove while I still lived…"
+                                                                      }
+                                                                    },
+                                                                    {
+                                                                      "propertytype": "cmd-set_var",
+                                                                      "type": "class",
+                                                                      "value": {
+                                                                        "cmd": "set_var",
+                                                                        "key": "tutor_just_taught",
+                                                                        "value": "yes"
+                                                                      }
+                                                                    }
+                                                                  ],
+                                                                  "key": "tutor_hydro_cannon",
+                                                                  "then": [
+                                                                    {
+                                                                      "propertytype": "cmd-text",
+                                                                      "type": "class",
+                                                                      "value": {
+                                                                        "cmd": "text",
+                                                                        "text": "Gasp, gasp, gasp…\n\nI have no regrets now.\nI've passed on everything I know.\n\nNow I can live out my life knowing\nmy work is done."
+                                                                      }
+                                                                    }
+                                                                  ],
+                                                                  "value": "true"
+                                                                }
+                                                              }
+                                                            ],
+                                                            "value": "true"
+                                                          }
+                                                        }
+                                                      ],
+                                                      "value": "true"
+                                                    }
+                                                  }
+                                                ],
+                                                "value": "true"
+                                              }
+                                            }
+                                          ]
+                                        }
+                                      }
+                                    ]
+                                  }
+                                }
+                              ],
+                              "key": "tutor_blast_burn",
+                              "then": [
+                                {
+                                  "propertytype": "cmd-text",
+                                  "type": "class",
+                                  "value": {
+                                    "cmd": "text",
+                                    "text": "…No…\nI was just mistaken."
+                                  }
+                                }
+                              ],
+                              "value": "true"
+                            }
+                          }
+                        ]
+                      }
+                    }
+                  ],
+                  "filter": {
+                    "minFriendship": 255,
+                    "species": 9
+                  },
+                  "lead": true,
+                  "then": [
+                    {
+                      "propertytype": "cmd-if_flag",
+                      "type": "class",
+                      "value": {
+                        "cmd": "if_flag",
+                        "else": [
+                          {
+                            "propertytype": "cmd-yes_no",
+                            "type": "class",
+                            "value": {
+                              "cmd": "yes_no",
+                              "no": [
+                                {
+                                  "propertytype": "cmd-text",
+                                  "type": "class",
+                                  "value": {
+                                    "cmd": "text",
+                                    "text": "Gaah! You reject it?\nNo, I won't be dissuaded!"
+                                  }
+                                }
+                              ],
+                              "text": "Oh! This is the one!\nThis is the POK{e}MON!\n\nThis BLASTOISE is worthy of\nlearning my ultimate move!\n\nWill you allow it?\n\nWill you allow your BLASTOISE to\nlearn my HYDRO CANNON?",
+                              "yes": [
+                                {
+                                  "propertytype": "cmd-yes_no",
+                                  "type": "class",
+                                  "value": {
+                                    "cmd": "yes_no",
+                                    "no": [
+                                      {
+                                        "propertytype": "cmd-text",
+                                        "type": "class",
+                                        "value": {
+                                          "cmd": "text",
+                                          "text": "Gaah! You reject it?\nNo, I won't be dissuaded!"
+                                        }
+                                      }
+                                    ],
+                                    "text": "This move can be learned only\nonce. Is that okay?",
+                                    "yes": [
+                                      {
+                                        "propertytype": "cmd-text",
+                                        "type": "class",
+                                        "value": {
+                                          "cmd": "text",
+                                          "text": "You will allow it?\n\nThen, let me confer my ultimate\nHYDRO CANNON on your BLASTOISE.\n\nGgggrah-awooo!"
+                                        }
+                                      },
+                                      {
+                                        "propertytype": "cmd-pokemon_service",
+                                        "type": "class",
+                                        "value": {
+                                          "cmd": "pokemon_service",
+                                          "flag": "tutor_hydro_cannon",
+                                          "move": "Hydro Cannon",
+                                          "service": "move_tutor",
+                                          "text": "Teach HYDRO CANNON to BLASTOISE."
+                                        }
+                                      },
+                                      {
+                                        "propertytype": "cmd-if_flag",
+                                        "type": "class",
+                                        "value": {
+                                          "cmd": "if_flag",
+                                          "else": [
+                                            {
+                                              "propertytype": "cmd-text",
+                                              "type": "class",
+                                              "value": {
+                                                "cmd": "text",
+                                                "text": "Gaah! You reject it?\nNo, I won't be dissuaded!"
+                                              }
+                                            }
+                                          ],
+                                          "key": "tutor_hydro_cannon",
+                                          "then": [
+                                            {
+                                              "propertytype": "cmd-if_flag",
+                                              "type": "class",
+                                              "value": {
+                                                "cmd": "if_flag",
+                                                "else": [
+                                                  {
+                                                    "propertytype": "cmd-text",
+                                                    "type": "class",
+                                                    "value": {
+                                                      "cmd": "text",
+                                                      "text": "Gasp, gasp, gasp…\n\nI didn't think I could teach that\nmove while I still lived…"
+                                                    }
+                                                  },
+                                                  {
+                                                    "propertytype": "cmd-set_var",
+                                                    "type": "class",
+                                                    "value": {
+                                                      "cmd": "set_var",
+                                                      "key": "tutor_just_taught",
+                                                      "value": "yes"
+                                                    }
+                                                  }
+                                                ],
+                                                "key": "tutor_frenzy_plant",
+                                                "then": [
+                                                  {
+                                                    "propertytype": "cmd-if_flag",
+                                                    "type": "class",
+                                                    "value": {
+                                                      "cmd": "if_flag",
+                                                      "else": [
+                                                        {
+                                                          "propertytype": "cmd-text",
+                                                          "type": "class",
+                                                          "value": {
+                                                            "cmd": "text",
+                                                            "text": "Gasp, gasp, gasp…\n\nI didn't think I could teach that\nmove while I still lived…"
+                                                          }
+                                                        },
+                                                        {
+                                                          "propertytype": "cmd-set_var",
+                                                          "type": "class",
+                                                          "value": {
+                                                            "cmd": "set_var",
+                                                            "key": "tutor_just_taught",
+                                                            "value": "yes"
+                                                          }
+                                                        }
+                                                      ],
+                                                      "key": "tutor_blast_burn",
+                                                      "then": [
+                                                        {
+                                                          "propertytype": "cmd-if_flag",
+                                                          "type": "class",
+                                                          "value": {
+                                                            "cmd": "if_flag",
+                                                            "else": [
+                                                              {
+                                                                "propertytype": "cmd-text",
+                                                                "type": "class",
+                                                                "value": {
+                                                                  "cmd": "text",
+                                                                  "text": "Gasp, gasp, gasp…\n\nI didn't think I could teach that\nmove while I still lived…"
+                                                                }
+                                                              },
+                                                              {
+                                                                "propertytype": "cmd-set_var",
+                                                                "type": "class",
+                                                                "value": {
+                                                                  "cmd": "set_var",
+                                                                  "key": "tutor_just_taught",
+                                                                  "value": "yes"
+                                                                }
+                                                              }
+                                                            ],
+                                                            "key": "tutor_hydro_cannon",
+                                                            "then": [
+                                                              {
+                                                                "propertytype": "cmd-text",
+                                                                "type": "class",
+                                                                "value": {
+                                                                  "cmd": "text",
+                                                                  "text": "Gasp, gasp, gasp…\n\nI have no regrets now.\nI've passed on everything I know.\n\nNow I can live out my life knowing\nmy work is done."
+                                                                }
+                                                              }
+                                                            ],
+                                                            "value": "true"
+                                                          }
+                                                        }
+                                                      ],
+                                                      "value": "true"
+                                                    }
+                                                  }
+                                                ],
+                                                "value": "true"
+                                              }
+                                            }
+                                          ],
+                                          "value": "true"
+                                        }
+                                      }
+                                    ]
+                                  }
+                                }
+                              ]
+                            }
+                          }
+                        ],
+                        "key": "tutor_hydro_cannon",
+                        "then": [
+                          {
+                            "propertytype": "cmd-text",
+                            "type": "class",
+                            "value": {
+                              "cmd": "text",
+                              "text": "…No…\nI was just mistaken."
+                            }
+                          }
+                        ],
+                        "value": "true"
+                      }
+                    }
+                  ]
+                }
+              }
+            ],
+            "key": "tutor_just_taught",
+            "then": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "I implore you to make the best\nuse of that move and gain power!"
+                }
+              }
+            ],
+            "value": "yes"
+          }
+        }
+      ],
+      "key": "tutor_frenzy_plant",
+      "then": [
+        {
+          "propertytype": "cmd-if_flag",
+          "type": "class",
+          "value": {
+            "cmd": "if_flag",
+            "else": [
+              {
+                "propertytype": "cmd-if_var",
+                "type": "class",
+                "value": {
+                  "cmd": "if_var",
+                  "else": [
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "I perfected the ultimate move of\nits type…\n\nBut will no one take it for\nfuture use?\n\n…Hm? Hmmm!\n\nY-you…\nTh-that {lead}…"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-if_party_has",
+                      "type": "class",
+                      "value": {
+                        "cmd": "if_party_has",
+                        "else": [
+                          {
+                            "propertytype": "cmd-if_party_has",
+                            "type": "class",
+                            "value": {
+                              "cmd": "if_party_has",
+                              "else": [
+                                {
+                                  "propertytype": "cmd-if_party_has",
+                                  "type": "class",
+                                  "value": {
+                                    "cmd": "if_party_has",
+                                    "else": [
+                                      {
+                                        "propertytype": "cmd-text",
+                                        "type": "class",
+                                        "value": {
+                                          "cmd": "text",
+                                          "text": "…No…\nI was just mistaken."
+                                        }
+                                      }
+                                    ],
+                                    "filter": {
+                                      "minFriendship": 255,
+                                      "species": 3
+                                    },
+                                    "lead": true,
+                                    "then": [
+                                      {
+                                        "propertytype": "cmd-if_flag",
+                                        "type": "class",
+                                        "value": {
+                                          "cmd": "if_flag",
+                                          "else": [
+                                            {
+                                              "propertytype": "cmd-yes_no",
+                                              "type": "class",
+                                              "value": {
+                                                "cmd": "yes_no",
+                                                "no": [
+                                                  {
+                                                    "propertytype": "cmd-text",
+                                                    "type": "class",
+                                                    "value": {
+                                                      "cmd": "text",
+                                                      "text": "Gaah! You reject it?\nNo, I won't be dissuaded!"
+                                                    }
+                                                  }
+                                                ],
+                                                "text": "Oh! This is the one!\nThis is the POK{e}MON!\n\nThis VENUSAUR is worthy of\nlearning my ultimate move!\n\nWill you allow it?\n\nWill you allow your VENUSAUR to\nlearn my FRENZY PLANT?",
+                                                "yes": [
+                                                  {
+                                                    "propertytype": "cmd-yes_no",
+                                                    "type": "class",
+                                                    "value": {
+                                                      "cmd": "yes_no",
+                                                      "no": [
+                                                        {
+                                                          "propertytype": "cmd-text",
+                                                          "type": "class",
+                                                          "value": {
+                                                            "cmd": "text",
+                                                            "text": "Gaah! You reject it?\nNo, I won't be dissuaded!"
+                                                          }
+                                                        }
+                                                      ],
+                                                      "text": "This move can be learned only\nonce. Is that okay?",
+                                                      "yes": [
+                                                        {
+                                                          "propertytype": "cmd-text",
+                                                          "type": "class",
+                                                          "value": {
+                                                            "cmd": "text",
+                                                            "text": "You will allow it?\n\nThen, let me confer my ultimate\nFRENZY PLANT on your VENUSAUR.\n\nGgggrah-awooo!"
+                                                          }
+                                                        },
+                                                        {
+                                                          "propertytype": "cmd-pokemon_service",
+                                                          "type": "class",
+                                                          "value": {
+                                                            "cmd": "pokemon_service",
+                                                            "flag": "tutor_frenzy_plant",
+                                                            "move": "Frenzy Plant",
+                                                            "service": "move_tutor",
+                                                            "text": "Teach FRENZY PLANT to VENUSAUR."
+                                                          }
+                                                        },
+                                                        {
+                                                          "propertytype": "cmd-if_flag",
+                                                          "type": "class",
+                                                          "value": {
+                                                            "cmd": "if_flag",
+                                                            "else": [
+                                                              {
+                                                                "propertytype": "cmd-text",
+                                                                "type": "class",
+                                                                "value": {
+                                                                  "cmd": "text",
+                                                                  "text": "Gaah! You reject it?\nNo, I won't be dissuaded!"
+                                                                }
+                                                              }
+                                                            ],
+                                                            "key": "tutor_frenzy_plant",
+                                                            "then": [
+                                                              {
+                                                                "propertytype": "cmd-if_flag",
+                                                                "type": "class",
+                                                                "value": {
+                                                                  "cmd": "if_flag",
+                                                                  "else": [
+                                                                    {
+                                                                      "propertytype": "cmd-text",
+                                                                      "type": "class",
+                                                                      "value": {
+                                                                        "cmd": "text",
+                                                                        "text": "Gasp, gasp, gasp…\n\nI didn't think I could teach that\nmove while I still lived…"
+                                                                      }
+                                                                    },
+                                                                    {
+                                                                      "propertytype": "cmd-set_var",
+                                                                      "type": "class",
+                                                                      "value": {
+                                                                        "cmd": "set_var",
+                                                                        "key": "tutor_just_taught",
+                                                                        "value": "yes"
+                                                                      }
+                                                                    }
+                                                                  ],
+                                                                  "key": "tutor_frenzy_plant",
+                                                                  "then": [
+                                                                    {
+                                                                      "propertytype": "cmd-if_flag",
+                                                                      "type": "class",
+                                                                      "value": {
+                                                                        "cmd": "if_flag",
+                                                                        "else": [
+                                                                          {
+                                                                            "propertytype": "cmd-text",
+                                                                            "type": "class",
+                                                                            "value": {
+                                                                              "cmd": "text",
+                                                                              "text": "Gasp, gasp, gasp…\n\nI didn't think I could teach that\nmove while I still lived…"
+                                                                            }
+                                                                          },
+                                                                          {
+                                                                            "propertytype": "cmd-set_var",
+                                                                            "type": "class",
+                                                                            "value": {
+                                                                              "cmd": "set_var",
+                                                                              "key": "tutor_just_taught",
+                                                                              "value": "yes"
+                                                                            }
+                                                                          }
+                                                                        ],
+                                                                        "key": "tutor_blast_burn",
+                                                                        "then": [
+                                                                          {
+                                                                            "propertytype": "cmd-if_flag",
+                                                                            "type": "class",
+                                                                            "value": {
+                                                                              "cmd": "if_flag",
+                                                                              "else": [
+                                                                                {
+                                                                                  "propertytype": "cmd-text",
+                                                                                  "type": "class",
+                                                                                  "value": {
+                                                                                    "cmd": "text",
+                                                                                    "text": "Gasp, gasp, gasp…\n\nI didn't think I could teach that\nmove while I still lived…"
+                                                                                  }
+                                                                                },
+                                                                                {
+                                                                                  "propertytype": "cmd-set_var",
+                                                                                  "type": "class",
+                                                                                  "value": {
+                                                                                    "cmd": "set_var",
+                                                                                    "key": "tutor_just_taught",
+                                                                                    "value": "yes"
+                                                                                  }
+                                                                                }
+                                                                              ],
+                                                                              "key": "tutor_hydro_cannon",
+                                                                              "then": [
+                                                                                {
+                                                                                  "propertytype": "cmd-text",
+                                                                                  "type": "class",
+                                                                                  "value": {
+                                                                                    "cmd": "text",
+                                                                                    "text": "Gasp, gasp, gasp…\n\nI have no regrets now.\nI've passed on everything I know.\n\nNow I can live out my life knowing\nmy work is done."
+                                                                                  }
+                                                                                }
+                                                                              ],
+                                                                              "value": "true"
+                                                                            }
+                                                                          }
+                                                                        ],
+                                                                        "value": "true"
+                                                                      }
+                                                                    }
+                                                                  ],
+                                                                  "value": "true"
+                                                                }
+                                                              }
+                                                            ],
+                                                            "value": "true"
+                                                          }
+                                                        }
+                                                      ]
+                                                    }
+                                                  }
+                                                ]
+                                              }
+                                            }
+                                          ],
+                                          "key": "tutor_frenzy_plant",
+                                          "then": [
+                                            {
+                                              "propertytype": "cmd-text",
+                                              "type": "class",
+                                              "value": {
+                                                "cmd": "text",
+                                                "text": "…No…\nI was just mistaken."
+                                              }
+                                            }
+                                          ],
+                                          "value": "true"
+                                        }
+                                      }
+                                    ]
+                                  }
+                                }
+                              ],
+                              "filter": {
+                                "minFriendship": 255,
+                                "species": 6
+                              },
+                              "lead": true,
+                              "then": [
+                                {
+                                  "propertytype": "cmd-if_flag",
+                                  "type": "class",
+                                  "value": {
+                                    "cmd": "if_flag",
+                                    "else": [
+                                      {
+                                        "propertytype": "cmd-yes_no",
+                                        "type": "class",
+                                        "value": {
+                                          "cmd": "yes_no",
+                                          "no": [
+                                            {
+                                              "propertytype": "cmd-text",
+                                              "type": "class",
+                                              "value": {
+                                                "cmd": "text",
+                                                "text": "Gaah! You reject it?\nNo, I won't be dissuaded!"
+                                              }
+                                            }
+                                          ],
+                                          "text": "Oh! This is the one!\nThis is the POK{e}MON!\n\nThis CHARIZARD is worthy of\nlearning my ultimate move!\n\nWill you allow it?\n\nWill you allow your CHARIZARD to\nlearn my BLAST BURN?",
+                                          "yes": [
+                                            {
+                                              "propertytype": "cmd-yes_no",
+                                              "type": "class",
+                                              "value": {
+                                                "cmd": "yes_no",
+                                                "no": [
+                                                  {
+                                                    "propertytype": "cmd-text",
+                                                    "type": "class",
+                                                    "value": {
+                                                      "cmd": "text",
+                                                      "text": "Gaah! You reject it?\nNo, I won't be dissuaded!"
+                                                    }
+                                                  }
+                                                ],
+                                                "text": "This move can be learned only\nonce. Is that okay?",
+                                                "yes": [
+                                                  {
+                                                    "propertytype": "cmd-text",
+                                                    "type": "class",
+                                                    "value": {
+                                                      "cmd": "text",
+                                                      "text": "You will allow it?\n\nThen, let me confer my ultimate\nBLAST BURN on your CHARIZARD.\n\nGgggrah-awooo!"
+                                                    }
+                                                  },
+                                                  {
+                                                    "propertytype": "cmd-pokemon_service",
+                                                    "type": "class",
+                                                    "value": {
+                                                      "cmd": "pokemon_service",
+                                                      "flag": "tutor_blast_burn",
+                                                      "move": "Blast Burn",
+                                                      "service": "move_tutor",
+                                                      "text": "Teach BLAST BURN to CHARIZARD."
+                                                    }
+                                                  },
+                                                  {
+                                                    "propertytype": "cmd-if_flag",
+                                                    "type": "class",
+                                                    "value": {
+                                                      "cmd": "if_flag",
+                                                      "else": [
+                                                        {
+                                                          "propertytype": "cmd-text",
+                                                          "type": "class",
+                                                          "value": {
+                                                            "cmd": "text",
+                                                            "text": "Gaah! You reject it?\nNo, I won't be dissuaded!"
+                                                          }
+                                                        }
+                                                      ],
+                                                      "key": "tutor_blast_burn",
+                                                      "then": [
+                                                        {
+                                                          "propertytype": "cmd-if_flag",
+                                                          "type": "class",
+                                                          "value": {
+                                                            "cmd": "if_flag",
+                                                            "else": [
+                                                              {
+                                                                "propertytype": "cmd-text",
+                                                                "type": "class",
+                                                                "value": {
+                                                                  "cmd": "text",
+                                                                  "text": "Gasp, gasp, gasp…\n\nI didn't think I could teach that\nmove while I still lived…"
+                                                                }
+                                                              },
+                                                              {
+                                                                "propertytype": "cmd-set_var",
+                                                                "type": "class",
+                                                                "value": {
+                                                                  "cmd": "set_var",
+                                                                  "key": "tutor_just_taught",
+                                                                  "value": "yes"
+                                                                }
+                                                              }
+                                                            ],
+                                                            "key": "tutor_frenzy_plant",
+                                                            "then": [
+                                                              {
+                                                                "propertytype": "cmd-if_flag",
+                                                                "type": "class",
+                                                                "value": {
+                                                                  "cmd": "if_flag",
+                                                                  "else": [
+                                                                    {
+                                                                      "propertytype": "cmd-text",
+                                                                      "type": "class",
+                                                                      "value": {
+                                                                        "cmd": "text",
+                                                                        "text": "Gasp, gasp, gasp…\n\nI didn't think I could teach that\nmove while I still lived…"
+                                                                      }
+                                                                    },
+                                                                    {
+                                                                      "propertytype": "cmd-set_var",
+                                                                      "type": "class",
+                                                                      "value": {
+                                                                        "cmd": "set_var",
+                                                                        "key": "tutor_just_taught",
+                                                                        "value": "yes"
+                                                                      }
+                                                                    }
+                                                                  ],
+                                                                  "key": "tutor_blast_burn",
+                                                                  "then": [
+                                                                    {
+                                                                      "propertytype": "cmd-if_flag",
+                                                                      "type": "class",
+                                                                      "value": {
+                                                                        "cmd": "if_flag",
+                                                                        "else": [
+                                                                          {
+                                                                            "propertytype": "cmd-text",
+                                                                            "type": "class",
+                                                                            "value": {
+                                                                              "cmd": "text",
+                                                                              "text": "Gasp, gasp, gasp…\n\nI didn't think I could teach that\nmove while I still lived…"
+                                                                            }
+                                                                          },
+                                                                          {
+                                                                            "propertytype": "cmd-set_var",
+                                                                            "type": "class",
+                                                                            "value": {
+                                                                              "cmd": "set_var",
+                                                                              "key": "tutor_just_taught",
+                                                                              "value": "yes"
+                                                                            }
+                                                                          }
+                                                                        ],
+                                                                        "key": "tutor_hydro_cannon",
+                                                                        "then": [
+                                                                          {
+                                                                            "propertytype": "cmd-text",
+                                                                            "type": "class",
+                                                                            "value": {
+                                                                              "cmd": "text",
+                                                                              "text": "Gasp, gasp, gasp…\n\nI have no regrets now.\nI've passed on everything I know.\n\nNow I can live out my life knowing\nmy work is done."
+                                                                            }
+                                                                          }
+                                                                        ],
+                                                                        "value": "true"
+                                                                      }
+                                                                    }
+                                                                  ],
+                                                                  "value": "true"
+                                                                }
+                                                              }
+                                                            ],
+                                                            "value": "true"
+                                                          }
+                                                        }
+                                                      ],
+                                                      "value": "true"
+                                                    }
+                                                  }
+                                                ]
+                                              }
+                                            }
+                                          ]
+                                        }
+                                      }
+                                    ],
+                                    "key": "tutor_blast_burn",
+                                    "then": [
+                                      {
+                                        "propertytype": "cmd-text",
+                                        "type": "class",
+                                        "value": {
+                                          "cmd": "text",
+                                          "text": "…No…\nI was just mistaken."
+                                        }
+                                      }
+                                    ],
+                                    "value": "true"
+                                  }
+                                }
+                              ]
+                            }
+                          }
+                        ],
+                        "filter": {
+                          "minFriendship": 255,
+                          "species": 9
+                        },
+                        "lead": true,
+                        "then": [
+                          {
+                            "propertytype": "cmd-if_flag",
+                            "type": "class",
+                            "value": {
+                              "cmd": "if_flag",
+                              "else": [
+                                {
+                                  "propertytype": "cmd-yes_no",
+                                  "type": "class",
+                                  "value": {
+                                    "cmd": "yes_no",
+                                    "no": [
+                                      {
+                                        "propertytype": "cmd-text",
+                                        "type": "class",
+                                        "value": {
+                                          "cmd": "text",
+                                          "text": "Gaah! You reject it?\nNo, I won't be dissuaded!"
+                                        }
+                                      }
+                                    ],
+                                    "text": "Oh! This is the one!\nThis is the POK{e}MON!\n\nThis BLASTOISE is worthy of\nlearning my ultimate move!\n\nWill you allow it?\n\nWill you allow your BLASTOISE to\nlearn my HYDRO CANNON?",
+                                    "yes": [
+                                      {
+                                        "propertytype": "cmd-yes_no",
+                                        "type": "class",
+                                        "value": {
+                                          "cmd": "yes_no",
+                                          "no": [
+                                            {
+                                              "propertytype": "cmd-text",
+                                              "type": "class",
+                                              "value": {
+                                                "cmd": "text",
+                                                "text": "Gaah! You reject it?\nNo, I won't be dissuaded!"
+                                              }
+                                            }
+                                          ],
+                                          "text": "This move can be learned only\nonce. Is that okay?",
+                                          "yes": [
+                                            {
+                                              "propertytype": "cmd-text",
+                                              "type": "class",
+                                              "value": {
+                                                "cmd": "text",
+                                                "text": "You will allow it?\n\nThen, let me confer my ultimate\nHYDRO CANNON on your BLASTOISE.\n\nGgggrah-awooo!"
+                                              }
+                                            },
+                                            {
+                                              "propertytype": "cmd-pokemon_service",
+                                              "type": "class",
+                                              "value": {
+                                                "cmd": "pokemon_service",
+                                                "flag": "tutor_hydro_cannon",
+                                                "move": "Hydro Cannon",
+                                                "service": "move_tutor",
+                                                "text": "Teach HYDRO CANNON to BLASTOISE."
+                                              }
+                                            },
+                                            {
+                                              "propertytype": "cmd-if_flag",
+                                              "type": "class",
+                                              "value": {
+                                                "cmd": "if_flag",
+                                                "else": [
+                                                  {
+                                                    "propertytype": "cmd-text",
+                                                    "type": "class",
+                                                    "value": {
+                                                      "cmd": "text",
+                                                      "text": "Gaah! You reject it?\nNo, I won't be dissuaded!"
+                                                    }
+                                                  }
+                                                ],
+                                                "key": "tutor_hydro_cannon",
+                                                "then": [
+                                                  {
+                                                    "propertytype": "cmd-if_flag",
+                                                    "type": "class",
+                                                    "value": {
+                                                      "cmd": "if_flag",
+                                                      "else": [
+                                                        {
+                                                          "propertytype": "cmd-text",
+                                                          "type": "class",
+                                                          "value": {
+                                                            "cmd": "text",
+                                                            "text": "Gasp, gasp, gasp…\n\nI didn't think I could teach that\nmove while I still lived…"
+                                                          }
+                                                        },
+                                                        {
+                                                          "propertytype": "cmd-set_var",
+                                                          "type": "class",
+                                                          "value": {
+                                                            "cmd": "set_var",
+                                                            "key": "tutor_just_taught",
+                                                            "value": "yes"
+                                                          }
+                                                        }
+                                                      ],
+                                                      "key": "tutor_frenzy_plant",
+                                                      "then": [
+                                                        {
+                                                          "propertytype": "cmd-if_flag",
+                                                          "type": "class",
+                                                          "value": {
+                                                            "cmd": "if_flag",
+                                                            "else": [
+                                                              {
+                                                                "propertytype": "cmd-text",
+                                                                "type": "class",
+                                                                "value": {
+                                                                  "cmd": "text",
+                                                                  "text": "Gasp, gasp, gasp…\n\nI didn't think I could teach that\nmove while I still lived…"
+                                                                }
+                                                              },
+                                                              {
+                                                                "propertytype": "cmd-set_var",
+                                                                "type": "class",
+                                                                "value": {
+                                                                  "cmd": "set_var",
+                                                                  "key": "tutor_just_taught",
+                                                                  "value": "yes"
+                                                                }
+                                                              }
+                                                            ],
+                                                            "key": "tutor_blast_burn",
+                                                            "then": [
+                                                              {
+                                                                "propertytype": "cmd-if_flag",
+                                                                "type": "class",
+                                                                "value": {
+                                                                  "cmd": "if_flag",
+                                                                  "else": [
+                                                                    {
+                                                                      "propertytype": "cmd-text",
+                                                                      "type": "class",
+                                                                      "value": {
+                                                                        "cmd": "text",
+                                                                        "text": "Gasp, gasp, gasp…\n\nI didn't think I could teach that\nmove while I still lived…"
+                                                                      }
+                                                                    },
+                                                                    {
+                                                                      "propertytype": "cmd-set_var",
+                                                                      "type": "class",
+                                                                      "value": {
+                                                                        "cmd": "set_var",
+                                                                        "key": "tutor_just_taught",
+                                                                        "value": "yes"
+                                                                      }
+                                                                    }
+                                                                  ],
+                                                                  "key": "tutor_hydro_cannon",
+                                                                  "then": [
+                                                                    {
+                                                                      "propertytype": "cmd-text",
+                                                                      "type": "class",
+                                                                      "value": {
+                                                                        "cmd": "text",
+                                                                        "text": "Gasp, gasp, gasp…\n\nI have no regrets now.\nI've passed on everything I know.\n\nNow I can live out my life knowing\nmy work is done."
+                                                                      }
+                                                                    }
+                                                                  ],
+                                                                  "value": "true"
+                                                                }
+                                                              }
+                                                            ],
+                                                            "value": "true"
+                                                          }
+                                                        }
+                                                      ],
+                                                      "value": "true"
+                                                    }
+                                                  }
+                                                ],
+                                                "value": "true"
+                                              }
+                                            }
+                                          ]
+                                        }
+                                      }
+                                    ]
+                                  }
+                                }
+                              ],
+                              "key": "tutor_hydro_cannon",
+                              "then": [
+                                {
+                                  "propertytype": "cmd-text",
+                                  "type": "class",
+                                  "value": {
+                                    "cmd": "text",
+                                    "text": "…No…\nI was just mistaken."
+                                  }
+                                }
+                              ],
+                              "value": "true"
+                            }
+                          }
+                        ]
+                      }
+                    }
+                  ],
+                  "key": "tutor_just_taught",
+                  "then": [
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "I implore you to make the best\nuse of that move and gain power!"
+                      }
+                    }
+                  ],
+                  "value": "yes"
+                }
+              }
+            ],
+            "key": "tutor_blast_burn",
+            "then": [
+              {
+                "propertytype": "cmd-if_flag",
+                "type": "class",
+                "value": {
+                  "cmd": "if_flag",
+                  "else": [
+                    {
+                      "propertytype": "cmd-if_var",
+                      "type": "class",
+                      "value": {
+                        "cmd": "if_var",
+                        "else": [
+                          {
+                            "propertytype": "cmd-text",
+                            "type": "class",
+                            "value": {
+                              "cmd": "text",
+                              "text": "I perfected the ultimate move of\nits type…\n\nBut will no one take it for\nfuture use?\n\n…Hm? Hmmm!\n\nY-you…\nTh-that {lead}…"
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-if_party_has",
+                            "type": "class",
+                            "value": {
+                              "cmd": "if_party_has",
+                              "else": [
+                                {
+                                  "propertytype": "cmd-if_party_has",
+                                  "type": "class",
+                                  "value": {
+                                    "cmd": "if_party_has",
+                                    "else": [
+                                      {
+                                        "propertytype": "cmd-if_party_has",
+                                        "type": "class",
+                                        "value": {
+                                          "cmd": "if_party_has",
+                                          "else": [
+                                            {
+                                              "propertytype": "cmd-text",
+                                              "type": "class",
+                                              "value": {
+                                                "cmd": "text",
+                                                "text": "…No…\nI was just mistaken."
+                                              }
+                                            }
+                                          ],
+                                          "filter": {
+                                            "minFriendship": 255,
+                                            "species": 3
+                                          },
+                                          "lead": true,
+                                          "then": [
+                                            {
+                                              "propertytype": "cmd-if_flag",
+                                              "type": "class",
+                                              "value": {
+                                                "cmd": "if_flag",
+                                                "else": [
+                                                  {
+                                                    "propertytype": "cmd-yes_no",
+                                                    "type": "class",
+                                                    "value": {
+                                                      "cmd": "yes_no",
+                                                      "no": [
+                                                        {
+                                                          "propertytype": "cmd-text",
+                                                          "type": "class",
+                                                          "value": {
+                                                            "cmd": "text",
+                                                            "text": "Gaah! You reject it?\nNo, I won't be dissuaded!"
+                                                          }
+                                                        }
+                                                      ],
+                                                      "text": "Oh! This is the one!\nThis is the POK{e}MON!\n\nThis VENUSAUR is worthy of\nlearning my ultimate move!\n\nWill you allow it?\n\nWill you allow your VENUSAUR to\nlearn my FRENZY PLANT?",
+                                                      "yes": [
+                                                        {
+                                                          "propertytype": "cmd-yes_no",
+                                                          "type": "class",
+                                                          "value": {
+                                                            "cmd": "yes_no",
+                                                            "no": [
+                                                              {
+                                                                "propertytype": "cmd-text",
+                                                                "type": "class",
+                                                                "value": {
+                                                                  "cmd": "text",
+                                                                  "text": "Gaah! You reject it?\nNo, I won't be dissuaded!"
+                                                                }
+                                                              }
+                                                            ],
+                                                            "text": "This move can be learned only\nonce. Is that okay?",
+                                                            "yes": [
+                                                              {
+                                                                "propertytype": "cmd-text",
+                                                                "type": "class",
+                                                                "value": {
+                                                                  "cmd": "text",
+                                                                  "text": "You will allow it?\n\nThen, let me confer my ultimate\nFRENZY PLANT on your VENUSAUR.\n\nGgggrah-awooo!"
+                                                                }
+                                                              },
+                                                              {
+                                                                "propertytype": "cmd-pokemon_service",
+                                                                "type": "class",
+                                                                "value": {
+                                                                  "cmd": "pokemon_service",
+                                                                  "flag": "tutor_frenzy_plant",
+                                                                  "move": "Frenzy Plant",
+                                                                  "service": "move_tutor",
+                                                                  "text": "Teach FRENZY PLANT to VENUSAUR."
+                                                                }
+                                                              },
+                                                              {
+                                                                "propertytype": "cmd-if_flag",
+                                                                "type": "class",
+                                                                "value": {
+                                                                  "cmd": "if_flag",
+                                                                  "else": [
+                                                                    {
+                                                                      "propertytype": "cmd-text",
+                                                                      "type": "class",
+                                                                      "value": {
+                                                                        "cmd": "text",
+                                                                        "text": "Gaah! You reject it?\nNo, I won't be dissuaded!"
+                                                                      }
+                                                                    }
+                                                                  ],
+                                                                  "key": "tutor_frenzy_plant",
+                                                                  "then": [
+                                                                    {
+                                                                      "propertytype": "cmd-if_flag",
+                                                                      "type": "class",
+                                                                      "value": {
+                                                                        "cmd": "if_flag",
+                                                                        "else": [
+                                                                          {
+                                                                            "propertytype": "cmd-text",
+                                                                            "type": "class",
+                                                                            "value": {
+                                                                              "cmd": "text",
+                                                                              "text": "Gasp, gasp, gasp…\n\nI didn't think I could teach that\nmove while I still lived…"
+                                                                            }
+                                                                          },
+                                                                          {
+                                                                            "propertytype": "cmd-set_var",
+                                                                            "type": "class",
+                                                                            "value": {
+                                                                              "cmd": "set_var",
+                                                                              "key": "tutor_just_taught",
+                                                                              "value": "yes"
+                                                                            }
+                                                                          }
+                                                                        ],
+                                                                        "key": "tutor_frenzy_plant",
+                                                                        "then": [
+                                                                          {
+                                                                            "propertytype": "cmd-if_flag",
+                                                                            "type": "class",
+                                                                            "value": {
+                                                                              "cmd": "if_flag",
+                                                                              "else": [
+                                                                                {
+                                                                                  "propertytype": "cmd-text",
+                                                                                  "type": "class",
+                                                                                  "value": {
+                                                                                    "cmd": "text",
+                                                                                    "text": "Gasp, gasp, gasp…\n\nI didn't think I could teach that\nmove while I still lived…"
+                                                                                  }
+                                                                                },
+                                                                                {
+                                                                                  "propertytype": "cmd-set_var",
+                                                                                  "type": "class",
+                                                                                  "value": {
+                                                                                    "cmd": "set_var",
+                                                                                    "key": "tutor_just_taught",
+                                                                                    "value": "yes"
+                                                                                  }
+                                                                                }
+                                                                              ],
+                                                                              "key": "tutor_blast_burn",
+                                                                              "then": [
+                                                                                {
+                                                                                  "propertytype": "cmd-if_flag",
+                                                                                  "type": "class",
+                                                                                  "value": {
+                                                                                    "cmd": "if_flag",
+                                                                                    "else": [
+                                                                                      {
+                                                                                        "propertytype": "cmd-text",
+                                                                                        "type": "class",
+                                                                                        "value": {
+                                                                                          "cmd": "text",
+                                                                                          "text": "Gasp, gasp, gasp…\n\nI didn't think I could teach that\nmove while I still lived…"
+                                                                                        }
+                                                                                      },
+                                                                                      {
+                                                                                        "propertytype": "cmd-set_var",
+                                                                                        "type": "class",
+                                                                                        "value": {
+                                                                                          "cmd": "set_var",
+                                                                                          "key": "tutor_just_taught",
+                                                                                          "value": "yes"
+                                                                                        }
+                                                                                      }
+                                                                                    ],
+                                                                                    "key": "tutor_hydro_cannon",
+                                                                                    "then": [
+                                                                                      {
+                                                                                        "propertytype": "cmd-text",
+                                                                                        "type": "class",
+                                                                                        "value": {
+                                                                                          "cmd": "text",
+                                                                                          "text": "Gasp, gasp, gasp…\n\nI have no regrets now.\nI've passed on everything I know.\n\nNow I can live out my life knowing\nmy work is done."
+                                                                                        }
+                                                                                      }
+                                                                                    ],
+                                                                                    "value": "true"
+                                                                                  }
+                                                                                }
+                                                                              ],
+                                                                              "value": "true"
+                                                                            }
+                                                                          }
+                                                                        ],
+                                                                        "value": "true"
+                                                                      }
+                                                                    }
+                                                                  ],
+                                                                  "value": "true"
+                                                                }
+                                                              }
+                                                            ]
+                                                          }
+                                                        }
+                                                      ]
+                                                    }
+                                                  }
+                                                ],
+                                                "key": "tutor_frenzy_plant",
+                                                "then": [
+                                                  {
+                                                    "propertytype": "cmd-text",
+                                                    "type": "class",
+                                                    "value": {
+                                                      "cmd": "text",
+                                                      "text": "…No…\nI was just mistaken."
+                                                    }
+                                                  }
+                                                ],
+                                                "value": "true"
+                                              }
+                                            }
+                                          ]
+                                        }
+                                      }
+                                    ],
+                                    "filter": {
+                                      "minFriendship": 255,
+                                      "species": 6
+                                    },
+                                    "lead": true,
+                                    "then": [
+                                      {
+                                        "propertytype": "cmd-if_flag",
+                                        "type": "class",
+                                        "value": {
+                                          "cmd": "if_flag",
+                                          "else": [
+                                            {
+                                              "propertytype": "cmd-yes_no",
+                                              "type": "class",
+                                              "value": {
+                                                "cmd": "yes_no",
+                                                "no": [
+                                                  {
+                                                    "propertytype": "cmd-text",
+                                                    "type": "class",
+                                                    "value": {
+                                                      "cmd": "text",
+                                                      "text": "Gaah! You reject it?\nNo, I won't be dissuaded!"
+                                                    }
+                                                  }
+                                                ],
+                                                "text": "Oh! This is the one!\nThis is the POK{e}MON!\n\nThis CHARIZARD is worthy of\nlearning my ultimate move!\n\nWill you allow it?\n\nWill you allow your CHARIZARD to\nlearn my BLAST BURN?",
+                                                "yes": [
+                                                  {
+                                                    "propertytype": "cmd-yes_no",
+                                                    "type": "class",
+                                                    "value": {
+                                                      "cmd": "yes_no",
+                                                      "no": [
+                                                        {
+                                                          "propertytype": "cmd-text",
+                                                          "type": "class",
+                                                          "value": {
+                                                            "cmd": "text",
+                                                            "text": "Gaah! You reject it?\nNo, I won't be dissuaded!"
+                                                          }
+                                                        }
+                                                      ],
+                                                      "text": "This move can be learned only\nonce. Is that okay?",
+                                                      "yes": [
+                                                        {
+                                                          "propertytype": "cmd-text",
+                                                          "type": "class",
+                                                          "value": {
+                                                            "cmd": "text",
+                                                            "text": "You will allow it?\n\nThen, let me confer my ultimate\nBLAST BURN on your CHARIZARD.\n\nGgggrah-awooo!"
+                                                          }
+                                                        },
+                                                        {
+                                                          "propertytype": "cmd-pokemon_service",
+                                                          "type": "class",
+                                                          "value": {
+                                                            "cmd": "pokemon_service",
+                                                            "flag": "tutor_blast_burn",
+                                                            "move": "Blast Burn",
+                                                            "service": "move_tutor",
+                                                            "text": "Teach BLAST BURN to CHARIZARD."
+                                                          }
+                                                        },
+                                                        {
+                                                          "propertytype": "cmd-if_flag",
+                                                          "type": "class",
+                                                          "value": {
+                                                            "cmd": "if_flag",
+                                                            "else": [
+                                                              {
+                                                                "propertytype": "cmd-text",
+                                                                "type": "class",
+                                                                "value": {
+                                                                  "cmd": "text",
+                                                                  "text": "Gaah! You reject it?\nNo, I won't be dissuaded!"
+                                                                }
+                                                              }
+                                                            ],
+                                                            "key": "tutor_blast_burn",
+                                                            "then": [
+                                                              {
+                                                                "propertytype": "cmd-if_flag",
+                                                                "type": "class",
+                                                                "value": {
+                                                                  "cmd": "if_flag",
+                                                                  "else": [
+                                                                    {
+                                                                      "propertytype": "cmd-text",
+                                                                      "type": "class",
+                                                                      "value": {
+                                                                        "cmd": "text",
+                                                                        "text": "Gasp, gasp, gasp…\n\nI didn't think I could teach that\nmove while I still lived…"
+                                                                      }
+                                                                    },
+                                                                    {
+                                                                      "propertytype": "cmd-set_var",
+                                                                      "type": "class",
+                                                                      "value": {
+                                                                        "cmd": "set_var",
+                                                                        "key": "tutor_just_taught",
+                                                                        "value": "yes"
+                                                                      }
+                                                                    }
+                                                                  ],
+                                                                  "key": "tutor_frenzy_plant",
+                                                                  "then": [
+                                                                    {
+                                                                      "propertytype": "cmd-if_flag",
+                                                                      "type": "class",
+                                                                      "value": {
+                                                                        "cmd": "if_flag",
+                                                                        "else": [
+                                                                          {
+                                                                            "propertytype": "cmd-text",
+                                                                            "type": "class",
+                                                                            "value": {
+                                                                              "cmd": "text",
+                                                                              "text": "Gasp, gasp, gasp…\n\nI didn't think I could teach that\nmove while I still lived…"
+                                                                            }
+                                                                          },
+                                                                          {
+                                                                            "propertytype": "cmd-set_var",
+                                                                            "type": "class",
+                                                                            "value": {
+                                                                              "cmd": "set_var",
+                                                                              "key": "tutor_just_taught",
+                                                                              "value": "yes"
+                                                                            }
+                                                                          }
+                                                                        ],
+                                                                        "key": "tutor_blast_burn",
+                                                                        "then": [
+                                                                          {
+                                                                            "propertytype": "cmd-if_flag",
+                                                                            "type": "class",
+                                                                            "value": {
+                                                                              "cmd": "if_flag",
+                                                                              "else": [
+                                                                                {
+                                                                                  "propertytype": "cmd-text",
+                                                                                  "type": "class",
+                                                                                  "value": {
+                                                                                    "cmd": "text",
+                                                                                    "text": "Gasp, gasp, gasp…\n\nI didn't think I could teach that\nmove while I still lived…"
+                                                                                  }
+                                                                                },
+                                                                                {
+                                                                                  "propertytype": "cmd-set_var",
+                                                                                  "type": "class",
+                                                                                  "value": {
+                                                                                    "cmd": "set_var",
+                                                                                    "key": "tutor_just_taught",
+                                                                                    "value": "yes"
+                                                                                  }
+                                                                                }
+                                                                              ],
+                                                                              "key": "tutor_hydro_cannon",
+                                                                              "then": [
+                                                                                {
+                                                                                  "propertytype": "cmd-text",
+                                                                                  "type": "class",
+                                                                                  "value": {
+                                                                                    "cmd": "text",
+                                                                                    "text": "Gasp, gasp, gasp…\n\nI have no regrets now.\nI've passed on everything I know.\n\nNow I can live out my life knowing\nmy work is done."
+                                                                                  }
+                                                                                }
+                                                                              ],
+                                                                              "value": "true"
+                                                                            }
+                                                                          }
+                                                                        ],
+                                                                        "value": "true"
+                                                                      }
+                                                                    }
+                                                                  ],
+                                                                  "value": "true"
+                                                                }
+                                                              }
+                                                            ],
+                                                            "value": "true"
+                                                          }
+                                                        }
+                                                      ]
+                                                    }
+                                                  }
+                                                ]
+                                              }
+                                            }
+                                          ],
+                                          "key": "tutor_blast_burn",
+                                          "then": [
+                                            {
+                                              "propertytype": "cmd-text",
+                                              "type": "class",
+                                              "value": {
+                                                "cmd": "text",
+                                                "text": "…No…\nI was just mistaken."
+                                              }
+                                            }
+                                          ],
+                                          "value": "true"
+                                        }
+                                      }
+                                    ]
+                                  }
+                                }
+                              ],
+                              "filter": {
+                                "minFriendship": 255,
+                                "species": 9
+                              },
+                              "lead": true,
+                              "then": [
+                                {
+                                  "propertytype": "cmd-if_flag",
+                                  "type": "class",
+                                  "value": {
+                                    "cmd": "if_flag",
+                                    "else": [
+                                      {
+                                        "propertytype": "cmd-yes_no",
+                                        "type": "class",
+                                        "value": {
+                                          "cmd": "yes_no",
+                                          "no": [
+                                            {
+                                              "propertytype": "cmd-text",
+                                              "type": "class",
+                                              "value": {
+                                                "cmd": "text",
+                                                "text": "Gaah! You reject it?\nNo, I won't be dissuaded!"
+                                              }
+                                            }
+                                          ],
+                                          "text": "Oh! This is the one!\nThis is the POK{e}MON!\n\nThis BLASTOISE is worthy of\nlearning my ultimate move!\n\nWill you allow it?\n\nWill you allow your BLASTOISE to\nlearn my HYDRO CANNON?",
+                                          "yes": [
+                                            {
+                                              "propertytype": "cmd-yes_no",
+                                              "type": "class",
+                                              "value": {
+                                                "cmd": "yes_no",
+                                                "no": [
+                                                  {
+                                                    "propertytype": "cmd-text",
+                                                    "type": "class",
+                                                    "value": {
+                                                      "cmd": "text",
+                                                      "text": "Gaah! You reject it?\nNo, I won't be dissuaded!"
+                                                    }
+                                                  }
+                                                ],
+                                                "text": "This move can be learned only\nonce. Is that okay?",
+                                                "yes": [
+                                                  {
+                                                    "propertytype": "cmd-text",
+                                                    "type": "class",
+                                                    "value": {
+                                                      "cmd": "text",
+                                                      "text": "You will allow it?\n\nThen, let me confer my ultimate\nHYDRO CANNON on your BLASTOISE.\n\nGgggrah-awooo!"
+                                                    }
+                                                  },
+                                                  {
+                                                    "propertytype": "cmd-pokemon_service",
+                                                    "type": "class",
+                                                    "value": {
+                                                      "cmd": "pokemon_service",
+                                                      "flag": "tutor_hydro_cannon",
+                                                      "move": "Hydro Cannon",
+                                                      "service": "move_tutor",
+                                                      "text": "Teach HYDRO CANNON to BLASTOISE."
+                                                    }
+                                                  },
+                                                  {
+                                                    "propertytype": "cmd-if_flag",
+                                                    "type": "class",
+                                                    "value": {
+                                                      "cmd": "if_flag",
+                                                      "else": [
+                                                        {
+                                                          "propertytype": "cmd-text",
+                                                          "type": "class",
+                                                          "value": {
+                                                            "cmd": "text",
+                                                            "text": "Gaah! You reject it?\nNo, I won't be dissuaded!"
+                                                          }
+                                                        }
+                                                      ],
+                                                      "key": "tutor_hydro_cannon",
+                                                      "then": [
+                                                        {
+                                                          "propertytype": "cmd-if_flag",
+                                                          "type": "class",
+                                                          "value": {
+                                                            "cmd": "if_flag",
+                                                            "else": [
+                                                              {
+                                                                "propertytype": "cmd-text",
+                                                                "type": "class",
+                                                                "value": {
+                                                                  "cmd": "text",
+                                                                  "text": "Gasp, gasp, gasp…\n\nI didn't think I could teach that\nmove while I still lived…"
+                                                                }
+                                                              },
+                                                              {
+                                                                "propertytype": "cmd-set_var",
+                                                                "type": "class",
+                                                                "value": {
+                                                                  "cmd": "set_var",
+                                                                  "key": "tutor_just_taught",
+                                                                  "value": "yes"
+                                                                }
+                                                              }
+                                                            ],
+                                                            "key": "tutor_frenzy_plant",
+                                                            "then": [
+                                                              {
+                                                                "propertytype": "cmd-if_flag",
+                                                                "type": "class",
+                                                                "value": {
+                                                                  "cmd": "if_flag",
+                                                                  "else": [
+                                                                    {
+                                                                      "propertytype": "cmd-text",
+                                                                      "type": "class",
+                                                                      "value": {
+                                                                        "cmd": "text",
+                                                                        "text": "Gasp, gasp, gasp…\n\nI didn't think I could teach that\nmove while I still lived…"
+                                                                      }
+                                                                    },
+                                                                    {
+                                                                      "propertytype": "cmd-set_var",
+                                                                      "type": "class",
+                                                                      "value": {
+                                                                        "cmd": "set_var",
+                                                                        "key": "tutor_just_taught",
+                                                                        "value": "yes"
+                                                                      }
+                                                                    }
+                                                                  ],
+                                                                  "key": "tutor_blast_burn",
+                                                                  "then": [
+                                                                    {
+                                                                      "propertytype": "cmd-if_flag",
+                                                                      "type": "class",
+                                                                      "value": {
+                                                                        "cmd": "if_flag",
+                                                                        "else": [
+                                                                          {
+                                                                            "propertytype": "cmd-text",
+                                                                            "type": "class",
+                                                                            "value": {
+                                                                              "cmd": "text",
+                                                                              "text": "Gasp, gasp, gasp…\n\nI didn't think I could teach that\nmove while I still lived…"
+                                                                            }
+                                                                          },
+                                                                          {
+                                                                            "propertytype": "cmd-set_var",
+                                                                            "type": "class",
+                                                                            "value": {
+                                                                              "cmd": "set_var",
+                                                                              "key": "tutor_just_taught",
+                                                                              "value": "yes"
+                                                                            }
+                                                                          }
+                                                                        ],
+                                                                        "key": "tutor_hydro_cannon",
+                                                                        "then": [
+                                                                          {
+                                                                            "propertytype": "cmd-text",
+                                                                            "type": "class",
+                                                                            "value": {
+                                                                              "cmd": "text",
+                                                                              "text": "Gasp, gasp, gasp…\n\nI have no regrets now.\nI've passed on everything I know.\n\nNow I can live out my life knowing\nmy work is done."
+                                                                            }
+                                                                          }
+                                                                        ],
+                                                                        "value": "true"
+                                                                      }
+                                                                    }
+                                                                  ],
+                                                                  "value": "true"
+                                                                }
+                                                              }
+                                                            ],
+                                                            "value": "true"
+                                                          }
+                                                        }
+                                                      ],
+                                                      "value": "true"
+                                                    }
+                                                  }
+                                                ]
+                                              }
+                                            }
+                                          ]
+                                        }
+                                      }
+                                    ],
+                                    "key": "tutor_hydro_cannon",
+                                    "then": [
+                                      {
+                                        "propertytype": "cmd-text",
+                                        "type": "class",
+                                        "value": {
+                                          "cmd": "text",
+                                          "text": "…No…\nI was just mistaken."
+                                        }
+                                      }
+                                    ],
+                                    "value": "true"
+                                  }
+                                }
+                              ]
+                            }
+                          }
+                        ],
+                        "key": "tutor_just_taught",
+                        "then": [
+                          {
+                            "propertytype": "cmd-text",
+                            "type": "class",
+                            "value": {
+                              "cmd": "text",
+                              "text": "I implore you to make the best\nuse of that move and gain power!"
+                            }
+                          }
+                        ],
+                        "value": "yes"
+                      }
+                    }
+                  ],
+                  "key": "tutor_hydro_cannon",
+                  "then": [
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "After I passed on my knowledge to\nyou, I felt so much relief.\n\nIn fact, I feel rejuvenated,\nas if I were younger again!"
+                      }
+                    }
+                  ],
+                  "value": "true"
+                }
+              }
+            ],
+            "value": "true"
+          }
+        }
+      ],
+      "value": "true"
+    }
+  }
+]

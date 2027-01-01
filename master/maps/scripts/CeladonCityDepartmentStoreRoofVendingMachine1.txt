@@ -1,0 +1,215 @@
+[
+  {
+    "propertytype": "cmd-show_money",
+    "type": "class",
+    "value": {
+      "cmd": "show_money"
+    }
+  },
+  {
+    "propertytype": "cmd-choose_item",
+    "type": "class",
+    "value": {
+      "cmd": "choose_item",
+      "items": "fresh_water,soda_pop,lemonade",
+      "key": "can",
+      "prices": "200,300,350",
+      "text": "A vending machine!\nWhat does it have?"
+    }
+  },
+  {
+    "propertytype": "cmd-if_var",
+    "type": "class",
+    "value": {
+      "cmd": "if_var",
+      "else": [],
+      "key": "can",
+      "then": [
+        {
+          "propertytype": "cmd-if_money",
+          "type": "class",
+          "value": {
+            "amount": 200,
+            "cmd": "if_money",
+            "else": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "Oops, not enough money!"
+                }
+              }
+            ],
+            "then": [
+              {
+                "propertytype": "cmd-take_money",
+                "type": "class",
+                "value": {
+                  "amount": 200,
+                  "cmd": "take_money"
+                }
+              },
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "A can of FRESH WATER popped out!"
+                }
+              },
+              {
+                "propertytype": "cmd-give_item",
+                "type": "class",
+                "value": {
+                  "cmd": "give_item",
+                  "item": "fresh_water"
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "value": "fresh_water"
+    }
+  },
+  {
+    "propertytype": "cmd-if_var",
+    "type": "class",
+    "value": {
+      "cmd": "if_var",
+      "else": [],
+      "key": "can",
+      "then": [
+        {
+          "propertytype": "cmd-if_money",
+          "type": "class",
+          "value": {
+            "amount": 300,
+            "cmd": "if_money",
+            "else": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "Oops, not enough money!"
+                }
+              }
+            ],
+            "then": [
+              {
+                "propertytype": "cmd-take_money",
+                "type": "class",
+                "value": {
+                  "amount": 300,
+                  "cmd": "take_money"
+                }
+              },
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "A can of SODA POP popped out!"
+                }
+              },
+              {
+                "propertytype": "cmd-give_item",
+                "type": "class",
+                "value": {
+                  "cmd": "give_item",
+                  "item": "soda_pop"
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "value": "soda_pop"
+    }
+  },
+  {
+    "propertytype": "cmd-if_var",
+    "type": "class",
+    "value": {
+      "cmd": "if_var",
+      "else": [],
+      "key": "can",
+      "then": [
+        {
+          "propertytype": "cmd-if_money",
+          "type": "class",
+          "value": {
+            "amount": 350,
+            "cmd": "if_money",
+            "else": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "Oops, not enough money!"
+                }
+              }
+            ],
+            "then": [
+              {
+                "propertytype": "cmd-take_money",
+                "type": "class",
+                "value": {
+                  "amount": 350,
+                  "cmd": "take_money"
+                }
+              },
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "A can of LEMONADE popped out!"
+                }
+              },
+              {
+                "propertytype": "cmd-give_item",
+                "type": "class",
+                "value": {
+                  "cmd": "give_item",
+                  "item": "lemonade"
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "value": "lemonade"
+    }
+  },
+  {
+    "propertytype": "cmd-if_var",
+    "type": "class",
+    "value": {
+      "cmd": "if_var",
+      "else": [],
+      "key": "can",
+      "then": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "Not thirsty!"
+          }
+        }
+      ],
+      "value": "none"
+    }
+  },
+  {
+    "propertytype": "cmd-hide_money",
+    "type": "class",
+    "value": {
+      "cmd": "hide_money"
+    }
+  }
+]

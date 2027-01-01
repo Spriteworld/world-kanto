@@ -1,0 +1,47 @@
+[
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "else": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "Scrub, scrub…"
+          }
+        },
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "Hello…\nYour POK{e}MON look healthy…"
+          }
+        },
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "This is where I buried my ONIX…\nIt was named TECTONIX…"
+          }
+        }
+      ],
+      "key": "tectonix_lemonade",
+      "then": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "Scrub, scrub…\n\n… … …\nTECTONIX…"
+          }
+        }
+      ],
+      "value": "true"
+    }
+  }
+]

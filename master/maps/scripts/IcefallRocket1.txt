@@ -1,0 +1,10 @@
+[
+  {
+    "propertytype": "cmd-text",
+    "type": "class",
+    "value": {
+      "cmd": "text",
+      "text": "Aww, shut it, lady, and leave\nus be.\n\nDon't let your glasses get all\nsteamed up!"
+    }
+  }
+]

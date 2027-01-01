@@ -8,6 +8,15 @@
     }
   },
   {
+    "propertytype": "cmd-play_sound",
+    "type": "class",
+    "value": {
+      "cmd": "play_sound",
+      "key": "poke_flute",
+      "wait": true
+    }
+  },
+  {
     "propertytype": "cmd-text",
     "type": "class",
     "value": {
@@ -51,11 +60,23 @@
       "key": "battle_result",
       "then": [
         {
-          "propertytype": "cmd-text",
+          "propertytype": "cmd-if_var",
           "type": "class",
           "value": {
-            "cmd": "text",
-            "text": "SNORLAX calmed down.\n\nIt gave a huge yawn and returned to the mountains."
+            "cmd": "if_var",
+            "comparison": "neq",
+            "key": "battle_result",
+            "then": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "SNORLAX calmed down.\n\nIt gave a huge yawn and returned to the mountains."
+                }
+              }
+            ],
+            "value": "caught"
           }
         },
         {
@@ -68,11 +89,25 @@
           }
         },
         {
+          "propertytype": "cmd-fade_out",
+          "type": "class",
+          "value": {
+            "cmd": "fade_out"
+          }
+        },
+        {
           "propertytype": "cmd-remove_npc",
           "type": "class",
           "value": {
             "cmd": "remove_npc",
             "name": "Route16Snorlax"
+          }
+        },
+        {
+          "propertytype": "cmd-fade_in",
+          "type": "class",
+          "value": {
+            "cmd": "fade_in"
           }
         }
       ],

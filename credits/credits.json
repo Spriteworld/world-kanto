@@ -1,0 +1,534 @@
+{
+ "title": "Pokémon FireRed Version\nStaff",
+ "script": [
+  {
+   "map": "route23",
+   "frames": 16
+  },
+  {
+   "page": [
+    "\n\nDirector\n\n\n\n",
+    "\n\n\nJunichi Masuda\n\n\n"
+   ],
+   "frames": 300
+  },
+  {
+   "page": [
+    "\nArt Director\n\nBattle Director\n\n\n",
+    "\n\nKen Sugimori\n\nShigeki Morimoto\n\n"
+   ],
+   "frames": 300
+  },
+  {
+   "page": [
+    "Program Leader\n\nPlanning Leader\n\nGraphic Design Leader\n\n",
+    "\nTetsuya Watanabe\n\nKoji Nishino\n\nTakao Unno\n"
+   ],
+   "frames": 300
+  },
+  {
+   "page": [
+    "",
+    ""
+   ],
+   "frames": 60
+  },
+  {
+   "map": "viridian_city",
+   "frames": 0
+  },
+  {
+   "page": [
+    "Programmers\n\n\n\n\n",
+    "\nHiroyuki Nakamura\nMasao Taya\nSatoshi Nohara\nMiyuki Iwasawa\nDaisuke Goto\n"
+   ],
+   "frames": 211
+  },
+  {
+   "page": [
+    "System Programmers\n\n\n\n\n\n",
+    "\nTetsuya Watanabe\nAkito Mori\nHisashi Sogabe\nSousuke Tamada\n\n"
+   ],
+   "frames": 211
+  },
+  {
+   "page": [
+    "Graphic Designers\n\n\n\n\n\n",
+    "\nTakao Unno\nAsuka Iwashita\nKanako Eo\nHiroki Fuchino\n\n"
+   ],
+   "frames": 211
+  },
+  {
+   "map": "pewter_city",
+   "frames": 0
+  },
+  {
+   "page": [
+    "\nGraphic Designers\n\n\n\n\n",
+    "\n\nKen Sugimori\nHironobu Yoshida\n\n\n"
+   ],
+   "frames": 211
+  },
+  {
+   "page": [
+    "\nMusic Composition\n\n\n\n\n",
+    "\n\nGo Ichinose\nJunichi Masuda\n\n\n"
+   ],
+   "frames": 210
+  },
+  {
+   "page": [
+    "\n\nSound Effects\n\n\n\n",
+    "\n\n\nGo Ichinose\n\n\n"
+   ],
+   "frames": 210
+  },
+  {
+   "mon": "charizard"
+  },
+  {
+   "map": "cerulean_city",
+   "frames": 16
+  },
+  {
+   "page": [
+    "\nGame Designers\n\n\n\n\n",
+    "\n\nJunichi Masuda\nKoji Nishino\nTetsuji Ohta\n\n"
+   ],
+   "frames": 211
+  },
+  {
+   "page": [
+    "\nGame Designers\n\n\n\n\n",
+    "\n\nHitomi Sato\nShigeru Ohmori\nTadashi Takahashi\n\n"
+   ],
+   "frames": 210
+  },
+  {
+   "page": [
+    "\nGame Scenario\n\n\n\n\n",
+    "\n\nHitomi Sato\nSatoshi Tajiri\n\n\n"
+   ],
+   "frames": 210
+  },
+  {
+   "map": "route25",
+   "frames": 16
+  },
+  {
+   "page": [
+    "\nScript Designer\n\nMap Designer\n\n\n",
+    "\n\nSatoshi Nohara\n\nShigeru Ohmori\n\n"
+   ],
+   "frames": 211
+  },
+  {
+   "page": [
+    "\nParametric Designers\n\n\n\n\n",
+    "\n\nKoji Nishino\nTetsuji Ohta\nShigeki Morimoto\n\n"
+   ],
+   "frames": 210
+  },
+  {
+   "page": [
+    "\n\nPOKéDEX Text\n\n\n\n",
+    "\n\n\nKenji Matsushima\n\n\n"
+   ],
+   "frames": 210
+  },
+  {
+   "map": "vermilion_city",
+   "frames": 16
+  },
+  {
+   "page": [
+    "POKéMON Designers\n\n\n\n\n\n",
+    "\nKen Sugimori\nMotofumi Fujiwara\nShigeki Morimoto\nHironobu Yoshida\n\n"
+   ],
+   "frames": 211
+  },
+  {
+   "page": [
+    "POKéMON Designers\n\n\n\n\n\n",
+    "\nSatoshi Ohta\nAsuka Iwashita\nTakao Unno\nKanako Eo\nAimi Tomita\n"
+   ],
+   "frames": 210
+  },
+  {
+   "page": [
+    "POKéMON Designers\n\n\n\n\n\n",
+    "\nAtsuko Nishida\nMuneo Saito\nRena Yoshikawa\nJun Okutani\n\n"
+   ],
+   "frames": 210
+  },
+  {
+   "mon": "venusaur"
+  },
+  {
+   "map": "route10",
+   "frames": 16
+  },
+  {
+   "page": [
+    "Supporting Programmers\n\n\n\n",
+    "\nTeruyuki Yoshioka\nTakao Nakano\n\nSatoshi Mitsuhara\nDaisuke Hoshino\n"
+   ],
+   "frames": 211
+  },
+  {
+   "page": [
+    "\n\nNCL Product Testing\n\n\n\n",
+    "\n\n\nNCL Super Mario Club\n\n\n"
+   ],
+   "frames": 210
+  },
+  {
+   "page": [
+    "Special Thanks\n\n\n\n\n\n",
+    "\nHiro Nakamura\nHiroyuki Uesugi\nTeruki Murakawa\n\nKazuya Suyama\n"
+   ],
+   "frames": 210
+  },
+  {
+   "map": "celadon_city",
+   "frames": 16
+  },
+  {
+   "page": [
+    "Special Thanks\n\n\n\n\n\n",
+    "\nKenji Tominaga\n\nKenjiro Ito\nTomotaka Komura\nMichiko Takizawa\n"
+   ],
+   "frames": 221
+  },
+  {
+   "page": [
+    "Special Thanks\n\n\n\n\n\n",
+    "\nMakiko Takada\nMikiko Ohashi\nShusaku Egami\nTakanao Kondo\nRui Kawaguchi\n"
+   ],
+   "frames": 221
+  },
+  {
+   "page": [
+    "\n\nBraille Code Check\n\n\n\n",
+    "\n\n\nJapan Braille Library\n\n\n"
+   ],
+   "frames": 221
+  },
+  {
+   "page": [
+    "Information Supervisors\n\n\n\n\n\n",
+    "\nHiroki Enomoto\nKazuyuki Terada\nYuri Sakurai\nYumi Funasaka\nNaoko Yanase\n"
+   ],
+   "frames": 221
+  },
+  {
+   "page": [
+    "",
+    ""
+   ],
+   "frames": 51
+  },
+  {
+   "map": "saffron_city",
+   "frames": 16
+  },
+  {
+   "page": [
+    "Coordinators\n\n\n\n\n\n",
+    "\nAzusa Tajima\nAkira Kinashi\nKazuki Yoshihara\n\nRetsuji Nomoto\n"
+   ],
+   "frames": 211
+  },
+  {
+   "page": [
+    "\nTask Managers\n\n\n\n\n",
+    "\n\nHitoshi Yamagami\nGakuji Nomoto\n\n\n"
+   ],
+   "frames": 210
+  },
+  {
+   "page": [
+    "\nProducers\n\n\n\n\n",
+    "\n\nHiroyuki Jinnai\nTakehiro Izushi\nHiroaki Tsuru\n\n"
+   ],
+   "frames": 210
+  },
+  {
+   "mon": "blastoise"
+  },
+  {
+   "map": "route17",
+   "frames": 16
+  },
+  {
+   "page": [
+    "\n\nExecutive Director\n\n\n\n",
+    "\n\n\nSatoshi Tajiri\n\n\n"
+   ],
+   "frames": 331
+  },
+  {
+   "page": [
+    "\n\nExecutive Producer\n\n\n\n",
+    "\n\n\nSatoru Iwata\n\n\n"
+   ],
+   "frames": 331
+  },
+  {
+   "page": [
+    "\n\nExecutive Producer\n\n\n\n",
+    "\n\n\nTsunekaz Ishihara\n\n\n"
+   ],
+   "frames": 331
+  },
+  {
+   "map": "fuchsia_city",
+   "frames": 16
+  },
+  {
+   "page": [
+    "\nEnglish Version Coordinators\n\n\n\n\n",
+    "\n\nHiro Nakamura\nSeth McMahill\n\n\n"
+   ],
+   "frames": 221
+  },
+  {
+   "page": [
+    "\nTranslator\n\nText Editor\n\n\n",
+    "\n\nNob Ogasawara\n\nTeresa Lillygren\n\n"
+   ],
+   "frames": 221
+  },
+  {
+   "page": [
+    "Programmers\n\n\n\n\n\n",
+    "\nTeruki Murakawa\nSouichi Yamamoto\nYuichiro Ito\nAkira Kinashi\n\n"
+   ],
+   "frames": 221
+  },
+  {
+   "page": [
+    "\nEnvironment & Tool Programmers\n\n\n\n\n",
+    "\n\nTeruki Murakawa\nSouichi Yamamoto\nKimiko Nakamichi\n\n"
+   ],
+   "frames": 221
+  },
+  {
+   "page": [
+    "",
+    ""
+   ],
+   "frames": 52
+  },
+  {
+   "map": "cinnabar_island",
+   "frames": 16
+  },
+  {
+   "page": [
+    "\n\nGraphic Designer\n\n\n\n",
+    "\n\n\nAkira Kinashi\n\n\n"
+   ],
+   "frames": 210
+  },
+  {
+   "page": [
+    "NOA Product Testing\n\n\n\n\n\n",
+    "\nThomas Hertzog\nKathy Huguenard\nMika Kurosawa\n\n\n"
+   ],
+   "frames": 210
+  },
+  {
+   "page": [
+    "Braille Code Check\n\n\n\n\n\n",
+    "\nNational Federation\nof the Blind\nPatricia A. Maurer\nJapan Braille Library\nEuropean Blind Union\n"
+   ],
+   "frames": 211
+  },
+  {
+   "mon": "pikachu"
+  },
+  {
+   "map": "route21_north",
+   "frames": 16
+  },
+  {
+   "page": [
+    "\nBraille Code Check\n\n\n\n\n",
+    "\n\nNational Information Library\nService\nMargaret Campion\n\n"
+   ],
+   "frames": 221
+  },
+  {
+   "page": [
+    "\nBraille Code Check\n\n\n\n\n",
+    "\n\nThe Royal New Zealand\nFoundation of the Blind\nGreg Moran\n\n"
+   ],
+   "frames": 221
+  },
+  {
+   "page": [
+    "Special Thanks\n\n\n\n\n\n",
+    "\nTakehiro Izushi\nMotoyasu Tojima\nHitoshi Yamagami\nHiroyuki Uesugi\n\n"
+   ],
+   "frames": 221
+  },
+  {
+   "page": [
+    "Special Thanks\n\n\n\n\n\n",
+    "\nNicola Pratt-Barlow\nShellie Dow\nAnthony Howitt\nNaoko Saeki\nKyoko Onishi\n"
+   ],
+   "frames": 221
+  },
+  {
+   "page": [
+    "",
+    ""
+   ],
+   "frames": 52
+  },
+  {
+   "end": "copyright",
+   "frames": 224
+  },
+  {
+   "end": "the_end",
+   "frames": 240
+  },
+  {
+   "wait": 600
+  }
+ ],
+ "maps": {
+  "route23": {
+   "from": [
+    0,
+    0
+   ],
+   "way": [
+    0,
+    1
+   ]
+  },
+  "viridian_city": {
+   "from": [
+    0,
+    368
+   ],
+   "way": [
+    0,
+    -1
+   ]
+  },
+  "pewter_city": {
+   "from": [
+    0,
+    367
+   ],
+   "way": [
+    0,
+    -1
+   ]
+  },
+  "cerulean_city": {
+   "from": [
+    0,
+    0
+   ],
+   "way": [
+    1,
+    1
+   ]
+  },
+  "route25": {
+   "from": [
+    0,
+    0
+   ],
+   "way": [
+    1,
+    0
+   ]
+  },
+  "vermilion_city": {
+   "from": [
+    0,
+    0
+   ],
+   "way": [
+    1,
+    1
+   ]
+  },
+  "route10": {
+   "from": [
+    0,
+    0
+   ],
+   "way": [
+    0,
+    1
+   ]
+  },
+  "celadon_city": {
+   "from": [
+    561,
+    0
+   ],
+   "way": [
+    -1,
+    0
+   ]
+  },
+  "saffron_city": {
+   "from": [
+    0,
+    0
+   ],
+   "way": [
+    0,
+    1
+   ]
+  },
+  "route17": {
+   "from": [
+    0,
+    0
+   ],
+   "way": [
+    0,
+    1
+   ]
+  },
+  "fuchsia_city": {
+   "from": [
+    0,
+    0
+   ],
+   "way": [
+    0,
+    1
+   ]
+  },
+  "cinnabar_island": {
+   "from": [
+    0,
+    375
+   ],
+   "way": [
+    0,
+    -1
+   ]
+  },
+  "route21_north": {
+   "from": [
+    0,
+    562
+   ],
+   "way": [
+    0,
+    -1
+   ]
+  }
+ }
+}

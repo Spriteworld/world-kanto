@@ -1,0 +1,135 @@
+[
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "else": [
+        {
+          "propertytype": "cmd-if_npc_at",
+          "type": "class",
+          "value": {
+            "anchor": "FourIslandW6",
+            "cmd": "if_npc_at",
+            "name": "player",
+            "then": [
+              {
+                "propertytype": "cmd-spawn_npc",
+                "type": "class",
+                "value": {
+                  "anchor": "FourIslandRivalSpot",
+                  "cmd": "spawn_npc",
+                  "facing": "down",
+                  "name": "FourIslandRival",
+                  "script": [],
+                  "texture": "gary"
+                }
+              },
+              {
+                "propertytype": "cmd-bgm_start",
+                "type": "class",
+                "value": {
+                  "cmd": "bgm_start",
+                  "key": "encounter_rival"
+                }
+              },
+              {
+                "propertytype": "cmd-show_exclamation",
+                "type": "class",
+                "value": {
+                  "cmd": "show_exclamation",
+                  "target": "FourIslandRival"
+                }
+              },
+              {
+                "propertytype": "cmd-wait",
+                "type": "class",
+                "value": {
+                  "cmd": "wait",
+                  "duration": 600
+                }
+              },
+              {
+                "propertytype": "cmd-walk_to_char",
+                "type": "class",
+                "value": {
+                  "character1": "FourIslandRival",
+                  "character2": "player",
+                  "cmd": "walk_to_char"
+                }
+              },
+              {
+                "propertytype": "cmd-face_char",
+                "type": "class",
+                "value": {
+                  "character1": "player",
+                  "character2": "FourIslandRival",
+                  "cmd": "face_char"
+                }
+              },
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "{rival}: Hey!\n{player}!\n\nWhat are you doing here in the\nSEVII ISLANDS?\n\nYou should quit copying me,\nyou know?\n\nAnyways, I already got my POK{e}MON\nEGG, so I'm done with this island.\n\nHeh, I bet you don't even know\nabout POK{e}MON EGGS.\n\nYou'll never fill your NATIONAL\nPOK{e}DEX that way.\n\nBy the way, I saw someone we both\nknow on this island.\n\nWhy don't you go look around if\nit makes you curious?\n\nMe, I don't have the time to\nwaste.\n\nBe smelling ya!"
+                }
+              },
+              {
+                "propertytype": "cmd-move_npc",
+                "type": "class",
+                "value": {
+                  "character": "FourIslandRival",
+                  "cmd": "move_npc",
+                  "noclip": true,
+                  "path": [
+                    "left",
+                    "left",
+                    "left",
+                    "down"
+                  ]
+                }
+              },
+              {
+                "propertytype": "cmd-play_sound",
+                "type": "class",
+                "value": {
+                  "cmd": "play_sound",
+                  "key": "door"
+                }
+              },
+              {
+                "propertytype": "cmd-remove_npc",
+                "type": "class",
+                "value": {
+                  "cmd": "remove_npc",
+                  "name": "FourIslandRival"
+                }
+              },
+              {
+                "propertytype": "cmd-bgm_start",
+                "type": "class",
+                "value": {
+                  "cmd": "bgm_start",
+                  "key": "map"
+                }
+              },
+              {
+                "propertytype": "cmd-set_flag",
+                "type": "class",
+                "value": {
+                  "cmd": "set_flag",
+                  "key": "sevii_rival_four",
+                  "value": true
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "key": "sevii_rival_four",
+      "then": [],
+      "value": "true"
+    }
+  }
+]

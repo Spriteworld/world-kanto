@@ -3,12 +3,30 @@
     "propertytype": "cmd-if_flag",
     "type": "class",
     "value": {
+      "cmd": "if_flag",
       "else": [
         {
           "propertytype": "cmd-text",
           "type": "class",
           "value": {
-            "text": "You can pass here only if you have\nthe CASCADEBADGE.\n\nYou don't have the CASCADEBADGE\nyet.\n\nYou have to have it to get to\nthe POK{e}MON LEAGUE."
+            "cmd": "text",
+            "text": "You can pass here only if you have\nthe CASCADEBADGE."
+          }
+        },
+        {
+          "propertytype": "cmd-play_sound",
+          "type": "class",
+          "value": {
+            "cmd": "play_sound",
+            "key": "boo"
+          }
+        },
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "You don't have the CASCADEBADGE\nyet.\n\nYou have to have it to get to\nthe POK{e}MON LEAGUE."
           }
         }
       ],
@@ -18,7 +36,33 @@
           "propertytype": "cmd-text",
           "type": "class",
           "value": {
-            "text": "You can pass here only if you have\nthe CASCADEBADGE.\n\nOh! That is the CASCADEBADGE!\n\nOkay, then.\nPlease, go right ahead."
+            "cmd": "text",
+            "text": "You can pass here only if you have\nthe CASCADEBADGE."
+          }
+        },
+        {
+          "propertytype": "cmd-play_sound",
+          "type": "class",
+          "value": {
+            "cmd": "play_sound",
+            "key": "level_up"
+          }
+        },
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "Oh! That is the CASCADEBADGE!\n\nOkay, then.\nPlease, go right ahead."
+          }
+        },
+        {
+          "propertytype": "cmd-set_flag",
+          "type": "class",
+          "value": {
+            "cmd": "set_flag",
+            "key": "shown_cascadebadge",
+            "value": true
           }
         }
       ],

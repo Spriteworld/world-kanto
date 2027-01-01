@@ -1,0 +1,64 @@
+[
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "else": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "MR. FUJI: {player}…\n\nYour POK{e}DEX quest is one that\nrequires strong dedication.\n\nWithout deep love for POK{e}MON,\nyour quest may fail.\n\nI'm not sure if this will help you,\nbut I'd like you to have it."
+          }
+        },
+        {
+          "propertytype": "cmd-give_item",
+          "type": "class",
+          "value": {
+            "cmd": "give_item",
+            "item": "poke_flute"
+          }
+        },
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "{player} received a POK{e} FLUTE\nfrom MR. FUJI."
+          }
+        },
+        {
+          "propertytype": "cmd-set_flag",
+          "type": "class",
+          "value": {
+            "cmd": "set_flag",
+            "key": "got_poke_flute",
+            "value": true
+          }
+        },
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "Upon hearing the POK{e} FLUTE,\nsleeping POK{e}MON will spring awake.\n\nTry using it on POK{e}MON that are\nsleeping obstacles."
+          }
+        }
+      ],
+      "key": "got_poke_flute",
+      "then": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "MR. FUJI: Has my POK{e} FLUTE\nhelped you?"
+          }
+        }
+      ],
+      "value": "true"
+    }
+  }
+]

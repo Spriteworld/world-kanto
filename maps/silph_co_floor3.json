@@ -4088,9 +4088,25 @@
               "value": "left"
             },
             {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "eq",
+                "key": "hide_saffron_rockets",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "false"
+                  }
+                ]
+              }
+            },
+            {
               "name": "overworld-texture",
               "type": "string",
-              "value": "gentleman"
+              "value": "rocket_grunt_m"
             },
             {
               "name": "seen-radius",
@@ -4177,6 +4193,22 @@
               "value": "spinner"
             },
             {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "eq",
+                "key": "hide_saffron_rockets",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "false"
+                  }
+                ]
+              }
+            },
+            {
               "name": "overworld-texture",
               "type": "string",
               "value": "scientist"
@@ -4258,15 +4290,15 @@
             {
               "name": "warp-dir",
               "type": "string",
-              "value": "down"
+              "value": "right"
             }
           ],
           "rotation": 0,
           "type": "warpLocation",
           "visible": true,
           "width": 32,
-          "x": 896,
-          "y": 96
+          "x": 928,
+          "y": 64
         },
         {
           "height": 32,
@@ -4324,7 +4356,7 @@
           "visible": true,
           "width": 32,
           "x": 128,
-          "y": 224
+          "y": 192
         },
         {
           "height": 32,
@@ -4382,7 +4414,7 @@
           "visible": true,
           "width": 32,
           "x": 416,
-          "y": 480
+          "y": 448
         },
         {
           "height": 32,
@@ -4432,15 +4464,15 @@
             {
               "name": "warp-dir",
               "type": "string",
-              "value": "down"
+              "value": "left"
             }
           ],
           "rotation": 0,
           "type": "warpLocation",
           "visible": true,
           "width": 32,
-          "x": 960,
-          "y": 96
+          "x": 928,
+          "y": 64
         },
         {
           "height": 32,
@@ -4498,7 +4530,7 @@
           "visible": true,
           "width": 32,
           "x": 64,
-          "y": 480
+          "y": 448
         },
         {
           "height": 32,
@@ -4556,7 +4588,7 @@
           "visible": true,
           "width": 32,
           "x": 96,
-          "y": 672
+          "y": 640
         },
         {
           "height": 32,
@@ -4614,7 +4646,7 @@
           "visible": true,
           "width": 32,
           "x": 928,
-          "y": 480
+          "y": 448
         },
         {
           "height": 32,
@@ -4672,7 +4704,7 @@
           "visible": true,
           "width": 32,
           "x": 1024,
-          "y": 672
+          "y": 640
         },
         {
           "height": 32,
@@ -4730,7 +4762,7 @@
           "visible": true,
           "width": 32,
           "x": 1056,
-          "y": 192
+          "y": 160
         },
         {
           "height": 32,
@@ -4870,6 +4902,11 @@
               "value": true
             },
             {
+              "name": "invisible",
+              "type": "bool",
+              "value": true
+            },
+            {
               "name": "item",
               "type": "string",
               "value": "protein"
@@ -4901,7 +4938,7 @@
             {
               "name": "overworld-texture",
               "type": "string",
-              "value": "engineer"
+              "value": "worker_m"
             },
             {
               "name": "spin-rate",

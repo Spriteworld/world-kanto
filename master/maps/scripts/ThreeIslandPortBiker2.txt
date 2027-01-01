@@ -1,0 +1,10 @@
+[
+  {
+    "propertytype": "cmd-text",
+    "type": "class",
+    "value": {
+      "cmd": "text",
+      "text": "Hey, hey, lady!\nFork over some spending money!"
+    }
+  }
+]

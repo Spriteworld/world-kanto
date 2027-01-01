@@ -1,0 +1,10 @@
+[
+  {
+    "propertytype": "cmd-text",
+    "type": "class",
+    "value": {
+      "cmd": "text",
+      "text": "BILL: Here we are!\nThis is ONE ISLAND.\n\nThere are several islands around\nhere, and this is one of them.\n\nMy friend CELIO sent the boat to\nfetch me here.\n\nHe's in charge of the island's PC\nnetwork by his lonesome.\n\n…Why am I telling you this now?\nLet's just go see CELIO!"
+    }
+  }
+]

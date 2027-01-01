@@ -887,6 +887,144 @@
         {
           "height": 32,
           "id": 3,
+          "name": "Route12NorthEntranceF2Lass",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "move",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "move-radius-x",
+              "type": "int",
+              "value": 1
+            },
+            {
+              "name": "move-radius-y",
+              "type": "int",
+              "value": 1
+            },
+            {
+              "name": "move-rate",
+              "type": "int",
+              "value": 1800
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "lass"
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_flag",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_flag",
+                    "else": [
+                      {
+                        "propertytype": "cmd-if_flag",
+                        "type": "class",
+                        "value": {
+                          "cmd": "if_flag",
+                          "else": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "My POK{e}MON's ashes are stored in\nPOK{e}MON TOWER.\n\nYou can have this TM.\nI don't need it anymore\u2026"
+                              }
+                            }
+                          ],
+                          "key": "player_gender",
+                          "then": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "My POK{e}MON's ashes are stored in\nPOK{e}MON TOWER.\n\nYou can have this TM.\nI don't need it anymore\u2026"
+                              }
+                            }
+                          ],
+                          "value": "female"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-give_item",
+                        "type": "class",
+                        "value": {
+                          "cmd": "give_item",
+                          "item": "tm27_return"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "{player} received TM27\nfrom the little girl."
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-set_flag",
+                        "type": "class",
+                        "value": {
+                          "cmd": "set_flag",
+                          "key": "got_tm27",
+                          "value": true
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "TM27 is a move called RETURN\u2026\n\nIf you treat your POK{e}MON good,\nit will return your love by working\nits hardest in battle."
+                        }
+                      }
+                    ],
+                    "key": "got_tm27",
+                    "then": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "TM27 is a move called RETURN\u2026\n\nIf you treat your POK{e}MON good,\nit will return your love by working\nits hardest in battle."
+                        }
+                      }
+                    ],
+                    "value": "true"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 224,
+          "y": 160
+        },
+        {
+          "height": 32,
+          "id": 4,
           "name": "Route12NorthEntranceF2Sign",
           "opacity": 1,
           "properties": [
@@ -910,7 +1048,7 @@
         },
         {
           "height": 32,
-          "id": 4,
+          "id": 5,
           "name": "Route12NorthEntranceF2Sign2",
           "opacity": 1,
           "properties": [
@@ -984,7 +1122,7 @@
   "infinite": false,
   "compressionlevel": -1,
   "nextlayerid": 9,
-  "nextobjectid": 5,
+  "nextobjectid": 6,
   "properties": [
     {
       "name": "frlg-gen",

@@ -1,0 +1,104 @@
+[
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "else": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "“Here lies TECTONIX” is engraved\non a boulder.\n\nThere is a LEMONADE placed as an\noffering in front of the grave."
+          }
+        },
+        {
+          "propertytype": "cmd-if_has_item",
+          "type": "class",
+          "value": {
+            "cmd": "if_has_item",
+            "item": "lemonade",
+            "qty": 1,
+            "then": [
+              {
+                "propertytype": "cmd-yes_no",
+                "type": "class",
+                "value": {
+                  "cmd": "yes_no",
+                  "no": [],
+                  "text": "Would you like to leave another\nLEMONADE as an offering?",
+                  "yes": [
+                    {
+                      "propertytype": "cmd-remove_item",
+                      "type": "class",
+                      "value": {
+                        "cmd": "remove_item",
+                        "item": "lemonade",
+                        "qty": 1
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "{player} placed a can of LEMONADE\nin front of the grave."
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "Th-thank you…\n\nThat was my TECTONIX's favorite\ndrink…\n\nI don't even know you, but your\nact of kindness…\n\nIt's uplifted me a little.\n\nCan you please take this as my\nthanks?"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-give_item",
+                      "type": "class",
+                      "value": {
+                        "cmd": "give_item",
+                        "item": "tm42_facade",
+                        "qty": 1
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "Please be good to your POK{e}MON,\ntoo."
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-set_flag",
+                      "type": "class",
+                      "value": {
+                        "cmd": "set_flag",
+                        "key": "tectonix_lemonade",
+                        "value": true
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "key": "tectonix_lemonade",
+      "then": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "Boulders and rocks are neatly piled\nup as a cairn.\n\n“Here lies TECTONIX” is engraved\non a boulder."
+          }
+        }
+      ],
+      "value": "true"
+    }
+  }
+]

@@ -1,0 +1,10 @@
+[
+  {
+    "propertytype": "cmd-text",
+    "type": "class",
+    "value": {
+      "cmd": "text",
+      "text": "This is a POK{e}MON JOURNAL from\nyears ago…\n\nPOK{e}MON JOURNAL\nCONTEST Special!\n\nThe Spring POK{e}MON CONTEST's\nGrand Champion is DAISY OAK of\nPALLET TOWN!"
+    }
+  }
+]

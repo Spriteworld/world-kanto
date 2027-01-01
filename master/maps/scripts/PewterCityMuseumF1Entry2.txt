@@ -1,0 +1,123 @@
+[
+  {
+    "propertytype": "cmd-look-npc",
+    "type": "class",
+    "value": {
+      "cmd": "look",
+      "direction": "right",
+      "target": "player"
+    }
+  },
+  {
+    "propertytype": "cmd-yes_no",
+    "type": "class",
+    "value": {
+      "cmd": "yes_no",
+      "no": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "Come again!"
+          }
+        },
+        {
+          "propertytype": "cmd-move_player",
+          "type": "class",
+          "value": {
+            "cmd": "move_player",
+            "path": [
+              "down"
+            ]
+          }
+        }
+      ],
+      "text": "Yes, yes.\nIt's ¥50 for a child's ticket.\n\nWould you like to come in?",
+      "yes": [
+        {
+          "propertytype": "cmd-if_money",
+          "type": "class",
+          "value": {
+            "amount": 50,
+            "cmd": "if_money",
+            "else": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "You don't have enough money."
+                }
+              },
+              {
+                "propertytype": "cmd-move_player",
+                "type": "class",
+                "value": {
+                  "cmd": "move_player",
+                  "path": [
+                    "down"
+                  ]
+                }
+              }
+            ],
+            "then": [
+              {
+                "propertytype": "cmd-move_player",
+                "type": "class",
+                "value": {
+                  "cmd": "move_player",
+                  "path": [
+                    "right"
+                  ]
+                }
+              },
+              {
+                "propertytype": "cmd-look-npc",
+                "type": "class",
+                "value": {
+                  "cmd": "look",
+                  "direction": "right",
+                  "target": "player"
+                }
+              },
+              {
+                "propertytype": "cmd-play_sound",
+                "type": "class",
+                "value": {
+                  "cmd": "play_sound",
+                  "key": "shop"
+                }
+              },
+              {
+                "propertytype": "cmd-take_money",
+                "type": "class",
+                "value": {
+                  "amount": 50,
+                  "cmd": "take_money"
+                }
+              },
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "Right, ¥50!\nThank you!"
+                }
+              },
+              {
+                "propertytype": "cmd-set_flag",
+                "type": "class",
+                "value": {
+                  "cmd": "set_flag",
+                  "key": "pewter_museum_ticket",
+                  "value": true
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,442 @@
+[
+  {
+    "propertytype": "cmd-if_var",
+    "type": "class",
+    "value": {
+      "cmd": "if_var",
+      "else": [
+        {
+          "propertytype": "cmd-if_flag",
+          "type": "class",
+          "value": {
+            "cmd": "if_flag",
+            "else": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "SELPHY: Oh?\nDo I know you from somewhere?\n\nOh, but that doesn't matter.\n\nI am exquisitely bored.\nPlease, hear my wish."
+                }
+              },
+              {
+                "propertytype": "cmd-random_seen_species",
+                "type": "class",
+                "value": {
+                  "cmd": "random_seen_species",
+                  "key": "selphy_wish"
+                }
+              },
+              {
+                "propertytype": "cmd-set_flag",
+                "type": "class",
+                "value": {
+                  "cmd": "set_flag",
+                  "key": "selphy_waits",
+                  "value": true
+                }
+              },
+              {
+                "propertytype": "cmd-count_start",
+                "type": "class",
+                "value": {
+                  "cmd": "count_start",
+                  "key": "selphy_steps",
+                  "of": "steps"
+                }
+              },
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "I wish to see a POK{e}MON.\nA darling {species_var:selphy_wish}.\n\nI want to see one right away.\nPlease, make my wish come true."
+                }
+              }
+            ],
+            "key": "selphy_waits",
+            "then": [
+              {
+                "propertytype": "cmd-count_read",
+                "type": "class",
+                "value": {
+                  "cmd": "count_read",
+                  "key": "selphy_steps",
+                  "of": "steps",
+                  "to": "selphy_waited"
+                }
+              },
+              {
+                "propertytype": "cmd-if_var",
+                "type": "class",
+                "value": {
+                  "cmd": "if_var",
+                  "comparison": "gte",
+                  "else": [
+                    {
+                      "propertytype": "cmd-if_party_has",
+                      "type": "class",
+                      "value": {
+                        "cmd": "if_party_has",
+                        "else": [
+                          {
+                            "propertytype": "cmd-text",
+                            "type": "class",
+                            "value": {
+                              "cmd": "text",
+                              "text": "I wish to see a POK{e}MON.\nA darling {species_var:selphy_wish}.\n\nI want to see one right away.\nPlease, make my wish come true."
+                            }
+                          }
+                        ],
+                        "species_var": "selphy_wish",
+                        "then": [
+                          {
+                            "propertytype": "cmd-text",
+                            "type": "class",
+                            "value": {
+                              "cmd": "text",
+                              "text": "SELPHY: Oh, hello, there.\n\nOh, my gracious. That must be the\n{species_var:selphy_wish} you caught for me.\n\nGiggle…\nI see a resemblance to you.\n\nThank you so kindly.\n\n… …  … …  … …\nIs something the matter?\n\nYou may leave.\n\n… …  … …  … …\nOh, fine. I understand now.\n\nSEBASTIAN!\nI need you here this instant!"
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-set_flag",
+                            "type": "class",
+                            "value": {
+                              "cmd": "set_flag",
+                              "key": "selphy_waits",
+                              "value": false
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-set_var",
+                            "type": "class",
+                            "value": {
+                              "cmd": "set_var",
+                              "key": "selphy_done",
+                              "value": "yes"
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-spawn_npc",
+                            "type": "class",
+                            "value": {
+                              "cmd": "spawn_npc",
+                              "facing": "down",
+                              "name": "ResortButler",
+                              "script": [
+                                {
+                                  "propertytype": "cmd-text",
+                                  "type": "class",
+                                  "value": {
+                                    "cmd": "text",
+                                    "text": "Butler: The smile of Lady SELPHY\nhas the brilliance of the sun.\n\nPlease, I beg you to bring joy\nto Lady SELPHY."
+                                  }
+                                }
+                              ],
+                              "texture": "gentleman",
+                              "x": 6,
+                              "y": 2
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-text",
+                            "type": "class",
+                            "value": {
+                              "cmd": "text",
+                              "text": "Butler: Yes, my lady."
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-look-npc",
+                            "type": "class",
+                            "value": {
+                              "cmd": "look-npc",
+                              "direction": "up",
+                              "target": "ResortSelphy"
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-text",
+                            "type": "class",
+                            "value": {
+                              "cmd": "text",
+                              "text": "SELPHY: See to it that this person\nis given a token of appreciation."
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-text",
+                            "type": "class",
+                            "value": {
+                              "cmd": "text",
+                              "text": "Butler: I shall do as you bid,\nmy lady."
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-walk_to_char",
+                            "type": "class",
+                            "value": {
+                              "character1": "ResortButler",
+                              "character2": "player",
+                              "cmd": "walk_to_char"
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-face_char",
+                            "type": "class",
+                            "value": {
+                              "character1": "player",
+                              "character2": "ResortButler",
+                              "cmd": "face_char"
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-text",
+                            "type": "class",
+                            "value": {
+                              "cmd": "text",
+                              "text": "Butler: I sincerely thank you for\npleasing Lady SELPHY.\n\nPlease accept this as her thanks…"
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-random_var",
+                            "type": "class",
+                            "value": {
+                              "cmd": "random_var",
+                              "key": "selphy_gift",
+                              "values": [
+                                "luxury_ball",
+                                "luxury_ball",
+                                "luxury_ball",
+                                "luxury_ball",
+                                "luxury_ball",
+                                "luxury_ball",
+                                "luxury_ball",
+                                "luxury_ball",
+                                "luxury_ball",
+                                "luxury_ball",
+                                "luxury_ball",
+                                "luxury_ball",
+                                "luxury_ball",
+                                "luxury_ball",
+                                "big_pearl",
+                                "pearl",
+                                "stardust",
+                                "star_piece",
+                                "nugget",
+                                "rare_candy"
+                              ]
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-if_var",
+                            "type": "class",
+                            "value": {
+                              "cmd": "if_var",
+                              "key": "selphy_gift",
+                              "then": [
+                                {
+                                  "propertytype": "cmd-give_item",
+                                  "type": "class",
+                                  "value": {
+                                    "cmd": "give_item",
+                                    "item": "luxury_ball",
+                                    "qty": 1
+                                  }
+                                }
+                              ],
+                              "value": "luxury_ball"
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-if_var",
+                            "type": "class",
+                            "value": {
+                              "cmd": "if_var",
+                              "key": "selphy_gift",
+                              "then": [
+                                {
+                                  "propertytype": "cmd-give_item",
+                                  "type": "class",
+                                  "value": {
+                                    "cmd": "give_item",
+                                    "item": "big_pearl",
+                                    "qty": 1
+                                  }
+                                }
+                              ],
+                              "value": "big_pearl"
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-if_var",
+                            "type": "class",
+                            "value": {
+                              "cmd": "if_var",
+                              "key": "selphy_gift",
+                              "then": [
+                                {
+                                  "propertytype": "cmd-give_item",
+                                  "type": "class",
+                                  "value": {
+                                    "cmd": "give_item",
+                                    "item": "pearl",
+                                    "qty": 1
+                                  }
+                                }
+                              ],
+                              "value": "pearl"
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-if_var",
+                            "type": "class",
+                            "value": {
+                              "cmd": "if_var",
+                              "key": "selphy_gift",
+                              "then": [
+                                {
+                                  "propertytype": "cmd-give_item",
+                                  "type": "class",
+                                  "value": {
+                                    "cmd": "give_item",
+                                    "item": "stardust",
+                                    "qty": 1
+                                  }
+                                }
+                              ],
+                              "value": "stardust"
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-if_var",
+                            "type": "class",
+                            "value": {
+                              "cmd": "if_var",
+                              "key": "selphy_gift",
+                              "then": [
+                                {
+                                  "propertytype": "cmd-give_item",
+                                  "type": "class",
+                                  "value": {
+                                    "cmd": "give_item",
+                                    "item": "star_piece",
+                                    "qty": 1
+                                  }
+                                }
+                              ],
+                              "value": "star_piece"
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-if_var",
+                            "type": "class",
+                            "value": {
+                              "cmd": "if_var",
+                              "key": "selphy_gift",
+                              "then": [
+                                {
+                                  "propertytype": "cmd-give_item",
+                                  "type": "class",
+                                  "value": {
+                                    "cmd": "give_item",
+                                    "item": "nugget",
+                                    "qty": 1
+                                  }
+                                }
+                              ],
+                              "value": "nugget"
+                            }
+                          },
+                          {
+                            "propertytype": "cmd-if_var",
+                            "type": "class",
+                            "value": {
+                              "cmd": "if_var",
+                              "key": "selphy_gift",
+                              "then": [
+                                {
+                                  "propertytype": "cmd-give_item",
+                                  "type": "class",
+                                  "value": {
+                                    "cmd": "give_item",
+                                    "item": "rare_candy",
+                                    "qty": 1
+                                  }
+                                }
+                              ],
+                              "value": "rare_candy"
+                            }
+                          }
+                        ]
+                      }
+                    }
+                  ],
+                  "key": "selphy_waited",
+                  "scope": "game",
+                  "then": [
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "SELPHY: Oh, I'm tired of this.\nI'm tired of waiting for you.\n\nI'll forgive you this time, but\nplease don't fail me next time."
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-random_seen_species",
+                      "type": "class",
+                      "value": {
+                        "cmd": "random_seen_species",
+                        "key": "selphy_wish"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-set_flag",
+                      "type": "class",
+                      "value": {
+                        "cmd": "set_flag",
+                        "key": "selphy_waits",
+                        "value": true
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-count_start",
+                      "type": "class",
+                      "value": {
+                        "cmd": "count_start",
+                        "key": "selphy_steps",
+                        "of": "steps"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "I wish to see a POK{e}MON.\nA darling {species_var:selphy_wish}.\n\nI want to see one right away.\nPlease, make my wish come true."
+                      }
+                    }
+                  ],
+                  "value": "250"
+                }
+              }
+            ],
+            "value": "true"
+          }
+        }
+      ],
+      "key": "selphy_done",
+      "then": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "SELPHY: I wish you the best of\nluck."
+          }
+        }
+      ],
+      "value": "yes"
+    }
+  }
+]

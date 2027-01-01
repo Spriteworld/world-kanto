@@ -1496,7 +1496,7 @@
             {
               "name": "overworld-texture",
               "type": "string",
-              "value": "gentleman"
+              "value": "rocket_grunt_m"
             },
             {
               "name": "post-defeat-script",
@@ -1645,7 +1645,7 @@
           "visible": true,
           "width": 32,
           "x": 288,
-          "y": 384
+          "y": 416
         },
         {
           "height": 32,
@@ -1667,6 +1667,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "CeladonCityGameCornerW0Out"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "mat_down"
             }
           ],
           "rotation": 0,
@@ -1703,35 +1708,6 @@
         {
           "height": 32,
           "id": 5,
-          "name": "CeladonCityGameCornerWarp1",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "warp",
-              "type": "string",
-              "value": "KantoWorld"
-            },
-            {
-              "name": "warp-location",
-              "type": "string",
-              "value": "CeladonCityGameCornerW1Out"
-            }
-          ],
-          "rotation": 0,
-          "type": "warp",
-          "visible": true,
-          "width": 32,
-          "x": 320,
-          "y": 416
-        },
-        {
-          "height": 32,
-          "id": 6,
           "name": "CeladonCityGameCornerW2",
           "opacity": 1,
           "properties": [
@@ -1755,36 +1731,7 @@
         },
         {
           "height": 32,
-          "id": 7,
-          "name": "CeladonCityGameCornerWarp2",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "warp",
-              "type": "string",
-              "value": "KantoWorld"
-            },
-            {
-              "name": "warp-location",
-              "type": "string",
-              "value": "CeladonCityGameCornerW2Out"
-            }
-          ],
-          "rotation": 0,
-          "type": "warp",
-          "visible": true,
-          "width": 32,
-          "x": 352,
-          "y": 416
-        },
-        {
-          "height": 32,
-          "id": 8,
+          "id": 6,
           "name": "CeladonCityGameCornerW3",
           "opacity": 1,
           "properties": [
@@ -1808,7 +1755,7 @@
         },
         {
           "height": 32,
-          "id": 9,
+          "id": 7,
           "name": "CeladonCityGameCornerWarp3",
           "opacity": 1,
           "properties": [
@@ -1857,8 +1804,2025 @@
           "y": 64
         },
         {
+          "height": 64,
+          "id": 8,
+          "name": "CeladonCityGameCornerCounter1",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "counter",
+          "visible": true,
+          "width": 32,
+          "x": 32,
+          "y": 32
+        },
+        {
+          "height": 64,
+          "id": 9,
+          "name": "CeladonCityGameCornerCounter2",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "counter",
+          "visible": true,
+          "width": 32,
+          "x": 288,
+          "y": 32
+        },
+        {
           "height": 32,
           "id": 10,
+          "name": "CeladonCityGameCornerCounter3",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "counter",
+          "visible": true,
+          "width": 224,
+          "x": 64,
+          "y": 96
+        },
+        {
+          "height": 32,
+          "id": 11,
+          "name": "CeladonCityGameCornerSlots1",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_facing",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_facing",
+                    "direction": "left",
+                    "else": [],
+                    "then": [
+                      {
+                        "propertytype": "cmd-if_has_item",
+                        "type": "class",
+                        "value": {
+                          "cmd": "if_has_item",
+                          "else": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "A COIN CASE is required\u2026"
+                              }
+                            }
+                          ],
+                          "item": "coin_case",
+                          "then": [
+                            {
+                              "propertytype": "cmd-yes_no",
+                              "type": "class",
+                              "value": {
+                                "cmd": "yes_no",
+                                "no": [],
+                                "text": "A slot machine!\nWant to play?",
+                                "yes": [
+                                  {
+                                    "propertytype": "cmd-slot_machine",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "slot_machine"
+                                    }
+                                  }
+                                ]
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
+          "visible": true,
+          "width": 32,
+          "x": 0,
+          "y": 224
+        },
+        {
+          "height": 32,
+          "id": 12,
+          "name": "CeladonCityGameCornerSlots2",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_facing",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_facing",
+                    "direction": "left",
+                    "else": [],
+                    "then": [
+                      {
+                        "propertytype": "cmd-if_has_item",
+                        "type": "class",
+                        "value": {
+                          "cmd": "if_has_item",
+                          "else": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "A COIN CASE is required\u2026"
+                              }
+                            }
+                          ],
+                          "item": "coin_case",
+                          "then": [
+                            {
+                              "propertytype": "cmd-yes_no",
+                              "type": "class",
+                              "value": {
+                                "cmd": "yes_no",
+                                "no": [],
+                                "text": "A slot machine!\nWant to play?",
+                                "yes": [
+                                  {
+                                    "propertytype": "cmd-slot_machine",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "slot_machine"
+                                    }
+                                  }
+                                ]
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
+          "visible": true,
+          "width": 32,
+          "x": 0,
+          "y": 288
+        },
+        {
+          "height": 32,
+          "id": 13,
+          "name": "CeladonCityGameCornerSlots3",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_facing",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_facing",
+                    "direction": "left",
+                    "else": [],
+                    "then": [
+                      {
+                        "propertytype": "cmd-if_has_item",
+                        "type": "class",
+                        "value": {
+                          "cmd": "if_has_item",
+                          "else": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "A COIN CASE is required\u2026"
+                              }
+                            }
+                          ],
+                          "item": "coin_case",
+                          "then": [
+                            {
+                              "propertytype": "cmd-yes_no",
+                              "type": "class",
+                              "value": {
+                                "cmd": "yes_no",
+                                "no": [],
+                                "text": "A slot machine!\nWant to play?",
+                                "yes": [
+                                  {
+                                    "propertytype": "cmd-slot_machine",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "slot_machine"
+                                    }
+                                  }
+                                ]
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
+          "visible": true,
+          "width": 32,
+          "x": 0,
+          "y": 320
+        },
+        {
+          "height": 32,
+          "id": 14,
+          "name": "CeladonCityGameCornerSlots4",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_facing",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_facing",
+                    "direction": "right",
+                    "else": [],
+                    "then": [
+                      {
+                        "propertytype": "cmd-if_has_item",
+                        "type": "class",
+                        "value": {
+                          "cmd": "if_has_item",
+                          "else": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "A COIN CASE is required\u2026"
+                              }
+                            }
+                          ],
+                          "item": "coin_case",
+                          "then": [
+                            {
+                              "propertytype": "cmd-yes_no",
+                              "type": "class",
+                              "value": {
+                                "cmd": "yes_no",
+                                "no": [],
+                                "text": "A slot machine!\nWant to play?",
+                                "yes": [
+                                  {
+                                    "propertytype": "cmd-slot_machine",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "slot_machine"
+                                    }
+                                  }
+                                ]
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
+          "visible": true,
+          "width": 32,
+          "x": 160,
+          "y": 192
+        },
+        {
+          "height": 32,
+          "id": 15,
+          "name": "CeladonCityGameCornerSlots5",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_facing",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_facing",
+                    "direction": "right",
+                    "else": [],
+                    "then": [
+                      {
+                        "propertytype": "cmd-if_has_item",
+                        "type": "class",
+                        "value": {
+                          "cmd": "if_has_item",
+                          "else": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "A COIN CASE is required\u2026"
+                              }
+                            }
+                          ],
+                          "item": "coin_case",
+                          "then": [
+                            {
+                              "propertytype": "cmd-yes_no",
+                              "type": "class",
+                              "value": {
+                                "cmd": "yes_no",
+                                "no": [],
+                                "text": "A slot machine!\nWant to play?",
+                                "yes": [
+                                  {
+                                    "propertytype": "cmd-slot_machine",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "slot_machine"
+                                    }
+                                  }
+                                ]
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
+          "visible": true,
+          "width": 32,
+          "x": 160,
+          "y": 288
+        },
+        {
+          "height": 32,
+          "id": 16,
+          "name": "CeladonCityGameCornerSlots6",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_facing",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_facing",
+                    "direction": "right",
+                    "else": [],
+                    "then": [
+                      {
+                        "propertytype": "cmd-if_has_item",
+                        "type": "class",
+                        "value": {
+                          "cmd": "if_has_item",
+                          "else": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "A COIN CASE is required\u2026"
+                              }
+                            }
+                          ],
+                          "item": "coin_case",
+                          "then": [
+                            {
+                              "propertytype": "cmd-yes_no",
+                              "type": "class",
+                              "value": {
+                                "cmd": "yes_no",
+                                "no": [],
+                                "text": "A slot machine!\nWant to play?",
+                                "yes": [
+                                  {
+                                    "propertytype": "cmd-slot_machine",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "slot_machine"
+                                    }
+                                  }
+                                ]
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
+          "visible": true,
+          "width": 32,
+          "x": 160,
+          "y": 320
+        },
+        {
+          "height": 32,
+          "id": 17,
+          "name": "CeladonCityGameCornerSlots7",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_facing",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_facing",
+                    "direction": "left",
+                    "else": [],
+                    "then": [
+                      {
+                        "propertytype": "cmd-if_has_item",
+                        "type": "class",
+                        "value": {
+                          "cmd": "if_has_item",
+                          "else": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "A COIN CASE is required\u2026"
+                              }
+                            }
+                          ],
+                          "item": "coin_case",
+                          "then": [
+                            {
+                              "propertytype": "cmd-yes_no",
+                              "type": "class",
+                              "value": {
+                                "cmd": "yes_no",
+                                "no": [],
+                                "text": "A slot machine!\nWant to play?",
+                                "yes": [
+                                  {
+                                    "propertytype": "cmd-slot_machine",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "slot_machine"
+                                    }
+                                  }
+                                ]
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
+          "visible": true,
+          "width": 32,
+          "x": 192,
+          "y": 192
+        },
+        {
+          "height": 32,
+          "id": 18,
+          "name": "CeladonCityGameCornerSlots8",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_facing",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_facing",
+                    "direction": "left",
+                    "else": [],
+                    "then": [
+                      {
+                        "propertytype": "cmd-if_has_item",
+                        "type": "class",
+                        "value": {
+                          "cmd": "if_has_item",
+                          "else": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "A COIN CASE is required\u2026"
+                              }
+                            }
+                          ],
+                          "item": "coin_case",
+                          "then": [
+                            {
+                              "propertytype": "cmd-yes_no",
+                              "type": "class",
+                              "value": {
+                                "cmd": "yes_no",
+                                "no": [],
+                                "text": "A slot machine!\nWant to play?",
+                                "yes": [
+                                  {
+                                    "propertytype": "cmd-slot_machine",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "slot_machine"
+                                    }
+                                  }
+                                ]
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
+          "visible": true,
+          "width": 32,
+          "x": 192,
+          "y": 224
+        },
+        {
+          "height": 32,
+          "id": 19,
+          "name": "CeladonCityGameCornerSlots9",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_facing",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_facing",
+                    "direction": "left",
+                    "else": [],
+                    "then": [
+                      {
+                        "propertytype": "cmd-if_has_item",
+                        "type": "class",
+                        "value": {
+                          "cmd": "if_has_item",
+                          "else": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "A COIN CASE is required\u2026"
+                              }
+                            }
+                          ],
+                          "item": "coin_case",
+                          "then": [
+                            {
+                              "propertytype": "cmd-yes_no",
+                              "type": "class",
+                              "value": {
+                                "cmd": "yes_no",
+                                "no": [],
+                                "text": "A slot machine!\nWant to play?",
+                                "yes": [
+                                  {
+                                    "propertytype": "cmd-slot_machine",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "slot_machine"
+                                    }
+                                  }
+                                ]
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
+          "visible": true,
+          "width": 32,
+          "x": 192,
+          "y": 288
+        },
+        {
+          "height": 32,
+          "id": 20,
+          "name": "CeladonCityGameCornerSlots10",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_facing",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_facing",
+                    "direction": "right",
+                    "else": [],
+                    "then": [
+                      {
+                        "propertytype": "cmd-if_has_item",
+                        "type": "class",
+                        "value": {
+                          "cmd": "if_has_item",
+                          "else": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "A COIN CASE is required\u2026"
+                              }
+                            }
+                          ],
+                          "item": "coin_case",
+                          "then": [
+                            {
+                              "propertytype": "cmd-yes_no",
+                              "type": "class",
+                              "value": {
+                                "cmd": "yes_no",
+                                "no": [],
+                                "text": "A slot machine!\nWant to play?",
+                                "yes": [
+                                  {
+                                    "propertytype": "cmd-slot_machine",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "slot_machine"
+                                    }
+                                  }
+                                ]
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
+          "visible": true,
+          "width": 32,
+          "x": 352,
+          "y": 192
+        },
+        {
+          "height": 32,
+          "id": 21,
+          "name": "CeladonCityGameCornerSlots11",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_facing",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_facing",
+                    "direction": "right",
+                    "else": [],
+                    "then": [
+                      {
+                        "propertytype": "cmd-if_has_item",
+                        "type": "class",
+                        "value": {
+                          "cmd": "if_has_item",
+                          "else": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "A COIN CASE is required\u2026"
+                              }
+                            }
+                          ],
+                          "item": "coin_case",
+                          "then": [
+                            {
+                              "propertytype": "cmd-yes_no",
+                              "type": "class",
+                              "value": {
+                                "cmd": "yes_no",
+                                "no": [],
+                                "text": "A slot machine!\nWant to play?",
+                                "yes": [
+                                  {
+                                    "propertytype": "cmd-slot_machine",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "slot_machine"
+                                    }
+                                  }
+                                ]
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
+          "visible": true,
+          "width": 32,
+          "x": 352,
+          "y": 224
+        },
+        {
+          "height": 32,
+          "id": 22,
+          "name": "CeladonCityGameCornerSlots12",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_facing",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_facing",
+                    "direction": "right",
+                    "else": [],
+                    "then": [
+                      {
+                        "propertytype": "cmd-if_has_item",
+                        "type": "class",
+                        "value": {
+                          "cmd": "if_has_item",
+                          "else": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "A COIN CASE is required\u2026"
+                              }
+                            }
+                          ],
+                          "item": "coin_case",
+                          "then": [
+                            {
+                              "propertytype": "cmd-yes_no",
+                              "type": "class",
+                              "value": {
+                                "cmd": "yes_no",
+                                "no": [],
+                                "text": "A slot machine!\nWant to play?",
+                                "yes": [
+                                  {
+                                    "propertytype": "cmd-slot_machine",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "slot_machine"
+                                    }
+                                  }
+                                ]
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
+          "visible": true,
+          "width": 32,
+          "x": 352,
+          "y": 256
+        },
+        {
+          "height": 32,
+          "id": 23,
+          "name": "CeladonCityGameCornerSlots13",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_facing",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_facing",
+                    "direction": "right",
+                    "else": [],
+                    "then": [
+                      {
+                        "propertytype": "cmd-if_has_item",
+                        "type": "class",
+                        "value": {
+                          "cmd": "if_has_item",
+                          "else": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "A COIN CASE is required\u2026"
+                              }
+                            }
+                          ],
+                          "item": "coin_case",
+                          "then": [
+                            {
+                              "propertytype": "cmd-yes_no",
+                              "type": "class",
+                              "value": {
+                                "cmd": "yes_no",
+                                "no": [],
+                                "text": "A slot machine!\nWant to play?",
+                                "yes": [
+                                  {
+                                    "propertytype": "cmd-slot_machine",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "slot_machine"
+                                    }
+                                  }
+                                ]
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
+          "visible": true,
+          "width": 32,
+          "x": 352,
+          "y": 320
+        },
+        {
+          "height": 32,
+          "id": 24,
+          "name": "CeladonCityGameCornerSlots14",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_facing",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_facing",
+                    "direction": "left",
+                    "else": [],
+                    "then": [
+                      {
+                        "propertytype": "cmd-if_has_item",
+                        "type": "class",
+                        "value": {
+                          "cmd": "if_has_item",
+                          "else": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "A COIN CASE is required\u2026"
+                              }
+                            }
+                          ],
+                          "item": "coin_case",
+                          "then": [
+                            {
+                              "propertytype": "cmd-yes_no",
+                              "type": "class",
+                              "value": {
+                                "cmd": "yes_no",
+                                "no": [],
+                                "text": "A slot machine!\nWant to play?",
+                                "yes": [
+                                  {
+                                    "propertytype": "cmd-slot_machine",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "slot_machine"
+                                    }
+                                  }
+                                ]
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
+          "visible": true,
+          "width": 32,
+          "x": 384,
+          "y": 192
+        },
+        {
+          "height": 32,
+          "id": 25,
+          "name": "CeladonCityGameCornerSlots15",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_facing",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_facing",
+                    "direction": "left",
+                    "else": [],
+                    "then": [
+                      {
+                        "propertytype": "cmd-if_has_item",
+                        "type": "class",
+                        "value": {
+                          "cmd": "if_has_item",
+                          "else": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "A COIN CASE is required\u2026"
+                              }
+                            }
+                          ],
+                          "item": "coin_case",
+                          "then": [
+                            {
+                              "propertytype": "cmd-yes_no",
+                              "type": "class",
+                              "value": {
+                                "cmd": "yes_no",
+                                "no": [],
+                                "text": "A slot machine!\nWant to play?",
+                                "yes": [
+                                  {
+                                    "propertytype": "cmd-slot_machine",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "slot_machine"
+                                    }
+                                  }
+                                ]
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
+          "visible": true,
+          "width": 32,
+          "x": 384,
+          "y": 288
+        },
+        {
+          "height": 32,
+          "id": 26,
+          "name": "CeladonCityGameCornerSlots16",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_facing",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_facing",
+                    "direction": "left",
+                    "else": [],
+                    "then": [
+                      {
+                        "propertytype": "cmd-if_has_item",
+                        "type": "class",
+                        "value": {
+                          "cmd": "if_has_item",
+                          "else": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "A COIN CASE is required\u2026"
+                              }
+                            }
+                          ],
+                          "item": "coin_case",
+                          "then": [
+                            {
+                              "propertytype": "cmd-yes_no",
+                              "type": "class",
+                              "value": {
+                                "cmd": "yes_no",
+                                "no": [],
+                                "text": "A slot machine!\nWant to play?",
+                                "yes": [
+                                  {
+                                    "propertytype": "cmd-slot_machine",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "slot_machine"
+                                    }
+                                  }
+                                ]
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
+          "visible": true,
+          "width": 32,
+          "x": 384,
+          "y": 320
+        },
+        {
+          "height": 32,
+          "id": 27,
+          "name": "CeladonCityGameCornerSlots17",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_facing",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_facing",
+                    "direction": "right",
+                    "else": [],
+                    "then": [
+                      {
+                        "propertytype": "cmd-if_has_item",
+                        "type": "class",
+                        "value": {
+                          "cmd": "if_has_item",
+                          "else": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "A COIN CASE is required\u2026"
+                              }
+                            }
+                          ],
+                          "item": "coin_case",
+                          "then": [
+                            {
+                              "propertytype": "cmd-yes_no",
+                              "type": "class",
+                              "value": {
+                                "cmd": "yes_no",
+                                "no": [],
+                                "text": "A slot machine!\nWant to play?",
+                                "yes": [
+                                  {
+                                    "propertytype": "cmd-slot_machine",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "slot_machine"
+                                    }
+                                  }
+                                ]
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
+          "visible": true,
+          "width": 32,
+          "x": 544,
+          "y": 224
+        },
+        {
+          "height": 32,
+          "id": 28,
+          "name": "CeladonCityGameCornerSlots18",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_facing",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_facing",
+                    "direction": "right",
+                    "else": [],
+                    "then": [
+                      {
+                        "propertytype": "cmd-if_has_item",
+                        "type": "class",
+                        "value": {
+                          "cmd": "if_has_item",
+                          "else": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "A COIN CASE is required\u2026"
+                              }
+                            }
+                          ],
+                          "item": "coin_case",
+                          "then": [
+                            {
+                              "propertytype": "cmd-yes_no",
+                              "type": "class",
+                              "value": {
+                                "cmd": "yes_no",
+                                "no": [],
+                                "text": "A slot machine!\nWant to play?",
+                                "yes": [
+                                  {
+                                    "propertytype": "cmd-slot_machine",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "slot_machine"
+                                    }
+                                  }
+                                ]
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
+          "visible": true,
+          "width": 32,
+          "x": 544,
+          "y": 256
+        },
+        {
+          "height": 32,
+          "id": 29,
+          "name": "CeladonCityGameCornerSlots19",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_facing",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_facing",
+                    "direction": "right",
+                    "else": [],
+                    "then": [
+                      {
+                        "propertytype": "cmd-if_has_item",
+                        "type": "class",
+                        "value": {
+                          "cmd": "if_has_item",
+                          "else": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "A COIN CASE is required\u2026"
+                              }
+                            }
+                          ],
+                          "item": "coin_case",
+                          "then": [
+                            {
+                              "propertytype": "cmd-yes_no",
+                              "type": "class",
+                              "value": {
+                                "cmd": "yes_no",
+                                "no": [],
+                                "text": "A slot machine!\nWant to play?",
+                                "yes": [
+                                  {
+                                    "propertytype": "cmd-slot_machine",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "slot_machine"
+                                    }
+                                  }
+                                ]
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
+          "visible": true,
+          "width": 32,
+          "x": 544,
+          "y": 288
+        },
+        {
+          "height": 32,
+          "id": 30,
+          "name": "CeladonCityGameCornerPoster",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-text",
+                  "type": "class",
+                  "value": {
+                    "cmd": "text",
+                    "text": "Hey!\n\nA switch behind the poster!?\nLet's push it!"
+                  }
+                },
+                {
+                  "propertytype": "cmd-if_flag",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_flag",
+                    "else": [
+                      {
+                        "propertytype": "cmd-play_sound",
+                        "type": "class",
+                        "value": {
+                          "cmd": "play_sound",
+                          "key": "movement_blocked"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-set_flag",
+                        "type": "class",
+                        "value": {
+                          "cmd": "set_flag",
+                          "key": "opened_rocket_hideout",
+                          "value": true
+                        }
+                      }
+                    ],
+                    "key": "opened_rocket_hideout",
+                    "then": [],
+                    "value": "true"
+                  }
+                }
+              ]
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
+          "visible": true,
+          "width": 32,
+          "x": 352,
+          "y": 32
+        },
+        {
+          "height": 64,
+          "id": 31,
+          "name": "CeladonCityGameCornerHiddenStairs",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "flag",
+              "type": "string",
+              "value": "opened_rocket_hideout"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "rockBarrier",
+          "visible": true,
+          "width": 96,
+          "x": 480,
+          "y": 64
+        },
+        {
+          "height": 32,
+          "id": 32,
+          "name": "CeladonCityGameCornerHiddenCoins",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "hidden",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "invisible",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "item",
+              "type": "string",
+              "value": "coins"
+            },
+            {
+              "name": "quantity",
+              "type": "int",
+              "value": 10
+            }
+          ],
+          "rotation": 0,
+          "type": "item",
+          "visible": true,
+          "width": 32,
+          "x": 64,
+          "y": 128
+        },
+        {
+          "height": 32,
+          "id": 33,
+          "name": "CeladonCityGameCornerHiddenCoins2",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "hidden",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "invisible",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "item",
+              "type": "string",
+              "value": "coins"
+            },
+            {
+              "name": "quantity",
+              "type": "int",
+              "value": 10
+            }
+          ],
+          "rotation": 0,
+          "type": "item",
+          "visible": true,
+          "width": 32,
+          "x": 96,
+          "y": 256
+        },
+        {
+          "height": 32,
+          "id": 34,
+          "name": "CeladonCityGameCornerHiddenCoins3",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "hidden",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "invisible",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "item",
+              "type": "string",
+              "value": "coins"
+            },
+            {
+              "name": "quantity",
+              "type": "int",
+              "value": 20
+            }
+          ],
+          "rotation": 0,
+          "type": "item",
+          "visible": true,
+          "width": 32,
+          "x": 64,
+          "y": 352
+        },
+        {
+          "height": 32,
+          "id": 35,
+          "name": "CeladonCityGameCornerHiddenCoins4",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "hidden",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "invisible",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "item",
+              "type": "string",
+              "value": "coins"
+            },
+            {
+              "name": "quantity",
+              "type": "int",
+              "value": 10
+            }
+          ],
+          "rotation": 0,
+          "type": "item",
+          "visible": true,
+          "width": 32,
+          "x": 192,
+          "y": 384
+        },
+        {
+          "height": 32,
+          "id": 36,
+          "name": "CeladonCityGameCornerHiddenCoins5",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "hidden",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "invisible",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "item",
+              "type": "string",
+              "value": "coins"
+            },
+            {
+              "name": "quantity",
+              "type": "int",
+              "value": 10
+            }
+          ],
+          "rotation": 0,
+          "type": "item",
+          "visible": true,
+          "width": 32,
+          "x": 288,
+          "y": 288
+        },
+        {
+          "height": 32,
+          "id": 37,
+          "name": "CeladonCityGameCornerHiddenCoins6",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "hidden",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "invisible",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "item",
+              "type": "string",
+              "value": "coins"
+            },
+            {
+              "name": "quantity",
+              "type": "int",
+              "value": 20
+            }
+          ],
+          "rotation": 0,
+          "type": "item",
+          "visible": true,
+          "width": 32,
+          "x": 256,
+          "y": 160
+        },
+        {
+          "height": 32,
+          "id": 38,
+          "name": "CeladonCityGameCornerHiddenCoins7",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "hidden",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "invisible",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "item",
+              "type": "string",
+              "value": "coins"
+            },
+            {
+              "name": "quantity",
+              "type": "int",
+              "value": 10
+            }
+          ],
+          "rotation": 0,
+          "type": "item",
+          "visible": true,
+          "width": 32,
+          "x": 320,
+          "y": 128
+        },
+        {
+          "height": 32,
+          "id": 39,
+          "name": "CeladonCityGameCornerHiddenCoins8",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "hidden",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "invisible",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "item",
+              "type": "string",
+              "value": "coins"
+            },
+            {
+              "name": "quantity",
+              "type": "int",
+              "value": 10
+            }
+          ],
+          "rotation": 0,
+          "type": "item",
+          "visible": true,
+          "width": 32,
+          "x": 416,
+          "y": 96
+        },
+        {
+          "height": 32,
+          "id": 40,
+          "name": "CeladonCityGameCornerHiddenCoins9",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "hidden",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "invisible",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "item",
+              "type": "string",
+              "value": "coins"
+            },
+            {
+              "name": "quantity",
+              "type": "int",
+              "value": 10
+            }
+          ],
+          "rotation": 0,
+          "type": "item",
+          "visible": true,
+          "width": 32,
+          "x": 480,
+          "y": 160
+        },
+        {
+          "height": 32,
+          "id": 41,
+          "name": "CeladonCityGameCornerHiddenCoins10",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "hidden",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "invisible",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "item",
+              "type": "string",
+              "value": "coins"
+            },
+            {
+              "name": "quantity",
+              "type": "int",
+              "value": 40
+            }
+          ],
+          "rotation": 0,
+          "type": "item",
+          "visible": true,
+          "width": 32,
+          "x": 544,
+          "y": 160
+        },
+        {
+          "height": 32,
+          "id": 42,
+          "name": "CeladonCityGameCornerHiddenCoins11",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "hidden",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "invisible",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "item",
+              "type": "string",
+              "value": "coins"
+            },
+            {
+              "name": "quantity",
+              "type": "int",
+              "value": 100
+            }
+          ],
+          "rotation": 0,
+          "type": "item",
+          "visible": true,
+          "width": 32,
+          "x": 480,
+          "y": 416
+        },
+        {
+          "height": 32,
+          "id": 43,
+          "name": "CeladonCityGameCornerHiddenCoins12",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "hidden",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "invisible",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "item",
+              "type": "string",
+              "value": "coins"
+            },
+            {
+              "name": "quantity",
+              "type": "int",
+              "value": 10
+            }
+          ],
+          "rotation": 0,
+          "type": "item",
+          "visible": true,
+          "width": 32,
+          "x": 384,
+          "y": 384
+        },
+        {
+          "height": 32,
+          "id": 44,
           "name": "CeladonCityGameCornerWorkerF",
           "opacity": 1,
           "properties": [
@@ -1875,7 +3839,7 @@
             {
               "name": "overworld-texture",
               "type": "string",
-              "value": "psychic_f"
+              "value": "worker_f"
             },
             {
               "name": "text",
@@ -1892,7 +3856,54 @@
         },
         {
           "height": 32,
-          "id": 11,
+          "id": 45,
+          "name": "CeladonCityGameCornerWorkerM",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "down"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "worker_m"
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-coin_clerk",
+                  "type": "class",
+                  "value": {
+                    "cmd": "coin_clerk"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 192,
+          "y": 64
+        },
+        {
+          "height": 32,
+          "id": 46,
           "name": "CeladonCityGameCornerBaldingMan",
           "opacity": 1,
           "properties": [
@@ -1909,7 +3920,7 @@
             {
               "name": "overworld-texture",
               "type": "string",
-              "value": "gentleman"
+              "value": "balding_man"
             },
             {
               "name": "text",
@@ -1926,7 +3937,7 @@
         },
         {
           "height": 32,
-          "id": 12,
+          "id": 47,
           "name": "CeladonCityGameCornerWoman2",
           "opacity": 1,
           "properties": [
@@ -1943,7 +3954,7 @@
             {
               "name": "overworld-texture",
               "type": "string",
-              "value": "psychic_f"
+              "value": "woman_2"
             },
             {
               "name": "text",
@@ -1960,7 +3971,7 @@
         },
         {
           "height": 32,
-          "id": 13,
+          "id": 48,
           "name": "CeladonCityGameCornerFisher",
           "opacity": 1,
           "properties": [
@@ -2103,7 +4114,7 @@
         },
         {
           "height": 32,
-          "id": 14,
+          "id": 49,
           "name": "CeladonCityGameCornerGymGuy",
           "opacity": 1,
           "properties": [
@@ -2120,7 +4131,7 @@
             {
               "name": "overworld-texture",
               "type": "string",
-              "value": "fat_man"
+              "value": "gym_guy"
             },
             {
               "name": "script",
@@ -2172,7 +4183,7 @@
         },
         {
           "height": 32,
-          "id": 15,
+          "id": 50,
           "name": "CeladonCityGameCornerWoman1",
           "opacity": 1,
           "properties": [
@@ -2189,7 +4200,7 @@
             {
               "name": "overworld-texture",
               "type": "string",
-              "value": "psychic_f"
+              "value": "woman_1"
             },
             {
               "name": "text",
@@ -2206,7 +4217,7 @@
         },
         {
           "height": 32,
-          "id": 16,
+          "id": 51,
           "name": "CeladonCityGameCornerOldMan2",
           "opacity": 1,
           "properties": [
@@ -2223,7 +4234,7 @@
             {
               "name": "overworld-texture",
               "type": "string",
-              "value": "old_man"
+              "value": "old_man_2"
             },
             {
               "name": "text",
@@ -2240,7 +4251,7 @@
         },
         {
           "height": 32,
-          "id": 17,
+          "id": 52,
           "name": "CeladonCityGameCornerScientist",
           "opacity": 1,
           "properties": [
@@ -2383,7 +4394,7 @@
         },
         {
           "height": 32,
-          "id": 18,
+          "id": 53,
           "name": "CeladonCityGameCornerGentleman",
           "opacity": 1,
           "properties": [
@@ -2526,7 +4537,7 @@
         },
         {
           "height": 32,
-          "id": 19,
+          "id": 54,
           "name": "CeladonCityGameCornerSign",
           "opacity": 1,
           "properties": [
@@ -2555,7 +4566,7 @@
         },
         {
           "height": 32,
-          "id": 20,
+          "id": 55,
           "name": "CeladonCityGameCornerSign2",
           "opacity": 1,
           "properties": [
@@ -2584,7 +4595,7 @@
         },
         {
           "height": 32,
-          "id": 21,
+          "id": 56,
           "name": "CeladonCityGameCornerSign3",
           "opacity": 1,
           "properties": [
@@ -2613,2007 +4624,32 @@
         },
         {
           "height": 32,
-          "id": 22,
-          "name": "CeladonCityGameCornerWorkerM",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "facing-direction",
-              "type": "string",
-              "value": "down"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "engineer"
-            },
-            {
-              "name": "script",
-              "type": "list",
-              "value": [
-                {
-                  "propertytype": "cmd-coin_clerk",
-                  "type": "class",
-                  "value": {
-                    "cmd": "coin_clerk"
-                  }
-                }
-              ]
-            },
-            {
-              "name": "script-repeatable",
-              "type": "bool",
-              "value": true
-            }
-          ],
-          "rotation": 0,
-          "type": "npc",
-          "visible": true,
-          "width": 32,
-          "x": 192,
-          "y": 64
-        },
-        {
-          "height": 32,
-          "id": 23,
-          "name": "CeladonCityGameCornerSlots1",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "script",
-              "type": "list",
-              "value": [
-                {
-                  "propertytype": "cmd-if_facing",
-                  "type": "class",
-                  "value": {
-                    "cmd": "if_facing",
-                    "direction": "left",
-                    "else": [],
-                    "then": [
-                      {
-                        "propertytype": "cmd-if_has_item",
-                        "type": "class",
-                        "value": {
-                          "cmd": "if_has_item",
-                          "else": [
-                            {
-                              "propertytype": "cmd-text",
-                              "type": "class",
-                              "value": {
-                                "cmd": "text",
-                                "text": "A COIN CASE is required\u2026"
-                              }
-                            }
-                          ],
-                          "item": "coin_case",
-                          "then": [
-                            {
-                              "propertytype": "cmd-yes_no",
-                              "type": "class",
-                              "value": {
-                                "cmd": "yes_no",
-                                "no": [],
-                                "text": "A slot machine!\nWant to play?",
-                                "yes": [
-                                  {
-                                    "propertytype": "cmd-slot_machine",
-                                    "type": "class",
-                                    "value": {
-                                      "cmd": "slot_machine"
-                                    }
-                                  }
-                                ]
-                              }
-                            }
-                          ]
-                        }
-                      }
-                    ]
-                  }
-                }
-              ]
-            }
-          ],
-          "rotation": 0,
-          "type": "trigger",
-          "visible": true,
-          "width": 32,
-          "x": 0,
-          "y": 224
-        },
-        {
-          "height": 32,
-          "id": 24,
-          "name": "CeladonCityGameCornerSlots2",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "script",
-              "type": "list",
-              "value": [
-                {
-                  "propertytype": "cmd-if_facing",
-                  "type": "class",
-                  "value": {
-                    "cmd": "if_facing",
-                    "direction": "left",
-                    "else": [],
-                    "then": [
-                      {
-                        "propertytype": "cmd-if_has_item",
-                        "type": "class",
-                        "value": {
-                          "cmd": "if_has_item",
-                          "else": [
-                            {
-                              "propertytype": "cmd-text",
-                              "type": "class",
-                              "value": {
-                                "cmd": "text",
-                                "text": "A COIN CASE is required\u2026"
-                              }
-                            }
-                          ],
-                          "item": "coin_case",
-                          "then": [
-                            {
-                              "propertytype": "cmd-yes_no",
-                              "type": "class",
-                              "value": {
-                                "cmd": "yes_no",
-                                "no": [],
-                                "text": "A slot machine!\nWant to play?",
-                                "yes": [
-                                  {
-                                    "propertytype": "cmd-slot_machine",
-                                    "type": "class",
-                                    "value": {
-                                      "cmd": "slot_machine"
-                                    }
-                                  }
-                                ]
-                              }
-                            }
-                          ]
-                        }
-                      }
-                    ]
-                  }
-                }
-              ]
-            }
-          ],
-          "rotation": 0,
-          "type": "trigger",
-          "visible": true,
-          "width": 32,
-          "x": 0,
-          "y": 288
-        },
-        {
-          "height": 32,
-          "id": 25,
-          "name": "CeladonCityGameCornerSlots3",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "script",
-              "type": "list",
-              "value": [
-                {
-                  "propertytype": "cmd-if_facing",
-                  "type": "class",
-                  "value": {
-                    "cmd": "if_facing",
-                    "direction": "left",
-                    "else": [],
-                    "then": [
-                      {
-                        "propertytype": "cmd-if_has_item",
-                        "type": "class",
-                        "value": {
-                          "cmd": "if_has_item",
-                          "else": [
-                            {
-                              "propertytype": "cmd-text",
-                              "type": "class",
-                              "value": {
-                                "cmd": "text",
-                                "text": "A COIN CASE is required\u2026"
-                              }
-                            }
-                          ],
-                          "item": "coin_case",
-                          "then": [
-                            {
-                              "propertytype": "cmd-yes_no",
-                              "type": "class",
-                              "value": {
-                                "cmd": "yes_no",
-                                "no": [],
-                                "text": "A slot machine!\nWant to play?",
-                                "yes": [
-                                  {
-                                    "propertytype": "cmd-slot_machine",
-                                    "type": "class",
-                                    "value": {
-                                      "cmd": "slot_machine"
-                                    }
-                                  }
-                                ]
-                              }
-                            }
-                          ]
-                        }
-                      }
-                    ]
-                  }
-                }
-              ]
-            }
-          ],
-          "rotation": 0,
-          "type": "trigger",
-          "visible": true,
-          "width": 32,
-          "x": 0,
-          "y": 320
-        },
-        {
-          "height": 32,
-          "id": 26,
-          "name": "CeladonCityGameCornerSlots4",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "script",
-              "type": "list",
-              "value": [
-                {
-                  "propertytype": "cmd-if_facing",
-                  "type": "class",
-                  "value": {
-                    "cmd": "if_facing",
-                    "direction": "right",
-                    "else": [],
-                    "then": [
-                      {
-                        "propertytype": "cmd-if_has_item",
-                        "type": "class",
-                        "value": {
-                          "cmd": "if_has_item",
-                          "else": [
-                            {
-                              "propertytype": "cmd-text",
-                              "type": "class",
-                              "value": {
-                                "cmd": "text",
-                                "text": "A COIN CASE is required\u2026"
-                              }
-                            }
-                          ],
-                          "item": "coin_case",
-                          "then": [
-                            {
-                              "propertytype": "cmd-yes_no",
-                              "type": "class",
-                              "value": {
-                                "cmd": "yes_no",
-                                "no": [],
-                                "text": "A slot machine!\nWant to play?",
-                                "yes": [
-                                  {
-                                    "propertytype": "cmd-slot_machine",
-                                    "type": "class",
-                                    "value": {
-                                      "cmd": "slot_machine"
-                                    }
-                                  }
-                                ]
-                              }
-                            }
-                          ]
-                        }
-                      }
-                    ]
-                  }
-                }
-              ]
-            }
-          ],
-          "rotation": 0,
-          "type": "trigger",
-          "visible": true,
-          "width": 32,
-          "x": 160,
-          "y": 192
-        },
-        {
-          "height": 32,
-          "id": 27,
-          "name": "CeladonCityGameCornerSlots5",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "script",
-              "type": "list",
-              "value": [
-                {
-                  "propertytype": "cmd-if_facing",
-                  "type": "class",
-                  "value": {
-                    "cmd": "if_facing",
-                    "direction": "right",
-                    "else": [],
-                    "then": [
-                      {
-                        "propertytype": "cmd-if_has_item",
-                        "type": "class",
-                        "value": {
-                          "cmd": "if_has_item",
-                          "else": [
-                            {
-                              "propertytype": "cmd-text",
-                              "type": "class",
-                              "value": {
-                                "cmd": "text",
-                                "text": "A COIN CASE is required\u2026"
-                              }
-                            }
-                          ],
-                          "item": "coin_case",
-                          "then": [
-                            {
-                              "propertytype": "cmd-yes_no",
-                              "type": "class",
-                              "value": {
-                                "cmd": "yes_no",
-                                "no": [],
-                                "text": "A slot machine!\nWant to play?",
-                                "yes": [
-                                  {
-                                    "propertytype": "cmd-slot_machine",
-                                    "type": "class",
-                                    "value": {
-                                      "cmd": "slot_machine"
-                                    }
-                                  }
-                                ]
-                              }
-                            }
-                          ]
-                        }
-                      }
-                    ]
-                  }
-                }
-              ]
-            }
-          ],
-          "rotation": 0,
-          "type": "trigger",
-          "visible": true,
-          "width": 32,
-          "x": 160,
-          "y": 288
-        },
-        {
-          "height": 32,
-          "id": 28,
-          "name": "CeladonCityGameCornerSlots6",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "script",
-              "type": "list",
-              "value": [
-                {
-                  "propertytype": "cmd-if_facing",
-                  "type": "class",
-                  "value": {
-                    "cmd": "if_facing",
-                    "direction": "right",
-                    "else": [],
-                    "then": [
-                      {
-                        "propertytype": "cmd-if_has_item",
-                        "type": "class",
-                        "value": {
-                          "cmd": "if_has_item",
-                          "else": [
-                            {
-                              "propertytype": "cmd-text",
-                              "type": "class",
-                              "value": {
-                                "cmd": "text",
-                                "text": "A COIN CASE is required\u2026"
-                              }
-                            }
-                          ],
-                          "item": "coin_case",
-                          "then": [
-                            {
-                              "propertytype": "cmd-yes_no",
-                              "type": "class",
-                              "value": {
-                                "cmd": "yes_no",
-                                "no": [],
-                                "text": "A slot machine!\nWant to play?",
-                                "yes": [
-                                  {
-                                    "propertytype": "cmd-slot_machine",
-                                    "type": "class",
-                                    "value": {
-                                      "cmd": "slot_machine"
-                                    }
-                                  }
-                                ]
-                              }
-                            }
-                          ]
-                        }
-                      }
-                    ]
-                  }
-                }
-              ]
-            }
-          ],
-          "rotation": 0,
-          "type": "trigger",
-          "visible": true,
-          "width": 32,
-          "x": 160,
-          "y": 320
-        },
-        {
-          "height": 32,
-          "id": 29,
-          "name": "CeladonCityGameCornerSlots7",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "script",
-              "type": "list",
-              "value": [
-                {
-                  "propertytype": "cmd-if_facing",
-                  "type": "class",
-                  "value": {
-                    "cmd": "if_facing",
-                    "direction": "left",
-                    "else": [],
-                    "then": [
-                      {
-                        "propertytype": "cmd-if_has_item",
-                        "type": "class",
-                        "value": {
-                          "cmd": "if_has_item",
-                          "else": [
-                            {
-                              "propertytype": "cmd-text",
-                              "type": "class",
-                              "value": {
-                                "cmd": "text",
-                                "text": "A COIN CASE is required\u2026"
-                              }
-                            }
-                          ],
-                          "item": "coin_case",
-                          "then": [
-                            {
-                              "propertytype": "cmd-yes_no",
-                              "type": "class",
-                              "value": {
-                                "cmd": "yes_no",
-                                "no": [],
-                                "text": "A slot machine!\nWant to play?",
-                                "yes": [
-                                  {
-                                    "propertytype": "cmd-slot_machine",
-                                    "type": "class",
-                                    "value": {
-                                      "cmd": "slot_machine"
-                                    }
-                                  }
-                                ]
-                              }
-                            }
-                          ]
-                        }
-                      }
-                    ]
-                  }
-                }
-              ]
-            }
-          ],
-          "rotation": 0,
-          "type": "trigger",
-          "visible": true,
-          "width": 32,
-          "x": 192,
-          "y": 192
-        },
-        {
-          "height": 32,
-          "id": 30,
-          "name": "CeladonCityGameCornerSlots8",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "script",
-              "type": "list",
-              "value": [
-                {
-                  "propertytype": "cmd-if_facing",
-                  "type": "class",
-                  "value": {
-                    "cmd": "if_facing",
-                    "direction": "left",
-                    "else": [],
-                    "then": [
-                      {
-                        "propertytype": "cmd-if_has_item",
-                        "type": "class",
-                        "value": {
-                          "cmd": "if_has_item",
-                          "else": [
-                            {
-                              "propertytype": "cmd-text",
-                              "type": "class",
-                              "value": {
-                                "cmd": "text",
-                                "text": "A COIN CASE is required\u2026"
-                              }
-                            }
-                          ],
-                          "item": "coin_case",
-                          "then": [
-                            {
-                              "propertytype": "cmd-yes_no",
-                              "type": "class",
-                              "value": {
-                                "cmd": "yes_no",
-                                "no": [],
-                                "text": "A slot machine!\nWant to play?",
-                                "yes": [
-                                  {
-                                    "propertytype": "cmd-slot_machine",
-                                    "type": "class",
-                                    "value": {
-                                      "cmd": "slot_machine"
-                                    }
-                                  }
-                                ]
-                              }
-                            }
-                          ]
-                        }
-                      }
-                    ]
-                  }
-                }
-              ]
-            }
-          ],
-          "rotation": 0,
-          "type": "trigger",
-          "visible": true,
-          "width": 32,
-          "x": 192,
-          "y": 224
-        },
-        {
-          "height": 32,
-          "id": 31,
-          "name": "CeladonCityGameCornerSlots9",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "script",
-              "type": "list",
-              "value": [
-                {
-                  "propertytype": "cmd-if_facing",
-                  "type": "class",
-                  "value": {
-                    "cmd": "if_facing",
-                    "direction": "left",
-                    "else": [],
-                    "then": [
-                      {
-                        "propertytype": "cmd-if_has_item",
-                        "type": "class",
-                        "value": {
-                          "cmd": "if_has_item",
-                          "else": [
-                            {
-                              "propertytype": "cmd-text",
-                              "type": "class",
-                              "value": {
-                                "cmd": "text",
-                                "text": "A COIN CASE is required\u2026"
-                              }
-                            }
-                          ],
-                          "item": "coin_case",
-                          "then": [
-                            {
-                              "propertytype": "cmd-yes_no",
-                              "type": "class",
-                              "value": {
-                                "cmd": "yes_no",
-                                "no": [],
-                                "text": "A slot machine!\nWant to play?",
-                                "yes": [
-                                  {
-                                    "propertytype": "cmd-slot_machine",
-                                    "type": "class",
-                                    "value": {
-                                      "cmd": "slot_machine"
-                                    }
-                                  }
-                                ]
-                              }
-                            }
-                          ]
-                        }
-                      }
-                    ]
-                  }
-                }
-              ]
-            }
-          ],
-          "rotation": 0,
-          "type": "trigger",
-          "visible": true,
-          "width": 32,
-          "x": 192,
-          "y": 288
-        },
-        {
-          "height": 32,
-          "id": 32,
-          "name": "CeladonCityGameCornerSlots10",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "script",
-              "type": "list",
-              "value": [
-                {
-                  "propertytype": "cmd-if_facing",
-                  "type": "class",
-                  "value": {
-                    "cmd": "if_facing",
-                    "direction": "right",
-                    "else": [],
-                    "then": [
-                      {
-                        "propertytype": "cmd-if_has_item",
-                        "type": "class",
-                        "value": {
-                          "cmd": "if_has_item",
-                          "else": [
-                            {
-                              "propertytype": "cmd-text",
-                              "type": "class",
-                              "value": {
-                                "cmd": "text",
-                                "text": "A COIN CASE is required\u2026"
-                              }
-                            }
-                          ],
-                          "item": "coin_case",
-                          "then": [
-                            {
-                              "propertytype": "cmd-yes_no",
-                              "type": "class",
-                              "value": {
-                                "cmd": "yes_no",
-                                "no": [],
-                                "text": "A slot machine!\nWant to play?",
-                                "yes": [
-                                  {
-                                    "propertytype": "cmd-slot_machine",
-                                    "type": "class",
-                                    "value": {
-                                      "cmd": "slot_machine"
-                                    }
-                                  }
-                                ]
-                              }
-                            }
-                          ]
-                        }
-                      }
-                    ]
-                  }
-                }
-              ]
-            }
-          ],
-          "rotation": 0,
-          "type": "trigger",
-          "visible": true,
-          "width": 32,
-          "x": 352,
-          "y": 192
-        },
-        {
-          "height": 32,
-          "id": 33,
-          "name": "CeladonCityGameCornerSlots11",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "script",
-              "type": "list",
-              "value": [
-                {
-                  "propertytype": "cmd-if_facing",
-                  "type": "class",
-                  "value": {
-                    "cmd": "if_facing",
-                    "direction": "right",
-                    "else": [],
-                    "then": [
-                      {
-                        "propertytype": "cmd-if_has_item",
-                        "type": "class",
-                        "value": {
-                          "cmd": "if_has_item",
-                          "else": [
-                            {
-                              "propertytype": "cmd-text",
-                              "type": "class",
-                              "value": {
-                                "cmd": "text",
-                                "text": "A COIN CASE is required\u2026"
-                              }
-                            }
-                          ],
-                          "item": "coin_case",
-                          "then": [
-                            {
-                              "propertytype": "cmd-yes_no",
-                              "type": "class",
-                              "value": {
-                                "cmd": "yes_no",
-                                "no": [],
-                                "text": "A slot machine!\nWant to play?",
-                                "yes": [
-                                  {
-                                    "propertytype": "cmd-slot_machine",
-                                    "type": "class",
-                                    "value": {
-                                      "cmd": "slot_machine"
-                                    }
-                                  }
-                                ]
-                              }
-                            }
-                          ]
-                        }
-                      }
-                    ]
-                  }
-                }
-              ]
-            }
-          ],
-          "rotation": 0,
-          "type": "trigger",
-          "visible": true,
-          "width": 32,
-          "x": 352,
-          "y": 224
-        },
-        {
-          "height": 32,
-          "id": 34,
-          "name": "CeladonCityGameCornerSlots12",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "script",
-              "type": "list",
-              "value": [
-                {
-                  "propertytype": "cmd-if_facing",
-                  "type": "class",
-                  "value": {
-                    "cmd": "if_facing",
-                    "direction": "right",
-                    "else": [],
-                    "then": [
-                      {
-                        "propertytype": "cmd-if_has_item",
-                        "type": "class",
-                        "value": {
-                          "cmd": "if_has_item",
-                          "else": [
-                            {
-                              "propertytype": "cmd-text",
-                              "type": "class",
-                              "value": {
-                                "cmd": "text",
-                                "text": "A COIN CASE is required\u2026"
-                              }
-                            }
-                          ],
-                          "item": "coin_case",
-                          "then": [
-                            {
-                              "propertytype": "cmd-yes_no",
-                              "type": "class",
-                              "value": {
-                                "cmd": "yes_no",
-                                "no": [],
-                                "text": "A slot machine!\nWant to play?",
-                                "yes": [
-                                  {
-                                    "propertytype": "cmd-slot_machine",
-                                    "type": "class",
-                                    "value": {
-                                      "cmd": "slot_machine"
-                                    }
-                                  }
-                                ]
-                              }
-                            }
-                          ]
-                        }
-                      }
-                    ]
-                  }
-                }
-              ]
-            }
-          ],
-          "rotation": 0,
-          "type": "trigger",
-          "visible": true,
-          "width": 32,
-          "x": 352,
-          "y": 256
-        },
-        {
-          "height": 32,
-          "id": 35,
-          "name": "CeladonCityGameCornerSlots13",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "script",
-              "type": "list",
-              "value": [
-                {
-                  "propertytype": "cmd-if_facing",
-                  "type": "class",
-                  "value": {
-                    "cmd": "if_facing",
-                    "direction": "right",
-                    "else": [],
-                    "then": [
-                      {
-                        "propertytype": "cmd-if_has_item",
-                        "type": "class",
-                        "value": {
-                          "cmd": "if_has_item",
-                          "else": [
-                            {
-                              "propertytype": "cmd-text",
-                              "type": "class",
-                              "value": {
-                                "cmd": "text",
-                                "text": "A COIN CASE is required\u2026"
-                              }
-                            }
-                          ],
-                          "item": "coin_case",
-                          "then": [
-                            {
-                              "propertytype": "cmd-yes_no",
-                              "type": "class",
-                              "value": {
-                                "cmd": "yes_no",
-                                "no": [],
-                                "text": "A slot machine!\nWant to play?",
-                                "yes": [
-                                  {
-                                    "propertytype": "cmd-slot_machine",
-                                    "type": "class",
-                                    "value": {
-                                      "cmd": "slot_machine"
-                                    }
-                                  }
-                                ]
-                              }
-                            }
-                          ]
-                        }
-                      }
-                    ]
-                  }
-                }
-              ]
-            }
-          ],
-          "rotation": 0,
-          "type": "trigger",
-          "visible": true,
-          "width": 32,
-          "x": 352,
-          "y": 320
-        },
-        {
-          "height": 32,
-          "id": 36,
-          "name": "CeladonCityGameCornerSlots14",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "script",
-              "type": "list",
-              "value": [
-                {
-                  "propertytype": "cmd-if_facing",
-                  "type": "class",
-                  "value": {
-                    "cmd": "if_facing",
-                    "direction": "left",
-                    "else": [],
-                    "then": [
-                      {
-                        "propertytype": "cmd-if_has_item",
-                        "type": "class",
-                        "value": {
-                          "cmd": "if_has_item",
-                          "else": [
-                            {
-                              "propertytype": "cmd-text",
-                              "type": "class",
-                              "value": {
-                                "cmd": "text",
-                                "text": "A COIN CASE is required\u2026"
-                              }
-                            }
-                          ],
-                          "item": "coin_case",
-                          "then": [
-                            {
-                              "propertytype": "cmd-yes_no",
-                              "type": "class",
-                              "value": {
-                                "cmd": "yes_no",
-                                "no": [],
-                                "text": "A slot machine!\nWant to play?",
-                                "yes": [
-                                  {
-                                    "propertytype": "cmd-slot_machine",
-                                    "type": "class",
-                                    "value": {
-                                      "cmd": "slot_machine"
-                                    }
-                                  }
-                                ]
-                              }
-                            }
-                          ]
-                        }
-                      }
-                    ]
-                  }
-                }
-              ]
-            }
-          ],
-          "rotation": 0,
-          "type": "trigger",
-          "visible": true,
-          "width": 32,
-          "x": 384,
-          "y": 192
-        },
-        {
-          "height": 32,
-          "id": 37,
-          "name": "CeladonCityGameCornerSlots15",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "script",
-              "type": "list",
-              "value": [
-                {
-                  "propertytype": "cmd-if_facing",
-                  "type": "class",
-                  "value": {
-                    "cmd": "if_facing",
-                    "direction": "left",
-                    "else": [],
-                    "then": [
-                      {
-                        "propertytype": "cmd-if_has_item",
-                        "type": "class",
-                        "value": {
-                          "cmd": "if_has_item",
-                          "else": [
-                            {
-                              "propertytype": "cmd-text",
-                              "type": "class",
-                              "value": {
-                                "cmd": "text",
-                                "text": "A COIN CASE is required\u2026"
-                              }
-                            }
-                          ],
-                          "item": "coin_case",
-                          "then": [
-                            {
-                              "propertytype": "cmd-yes_no",
-                              "type": "class",
-                              "value": {
-                                "cmd": "yes_no",
-                                "no": [],
-                                "text": "A slot machine!\nWant to play?",
-                                "yes": [
-                                  {
-                                    "propertytype": "cmd-slot_machine",
-                                    "type": "class",
-                                    "value": {
-                                      "cmd": "slot_machine"
-                                    }
-                                  }
-                                ]
-                              }
-                            }
-                          ]
-                        }
-                      }
-                    ]
-                  }
-                }
-              ]
-            }
-          ],
-          "rotation": 0,
-          "type": "trigger",
-          "visible": true,
-          "width": 32,
-          "x": 384,
-          "y": 288
-        },
-        {
-          "height": 32,
-          "id": 38,
-          "name": "CeladonCityGameCornerSlots16",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "script",
-              "type": "list",
-              "value": [
-                {
-                  "propertytype": "cmd-if_facing",
-                  "type": "class",
-                  "value": {
-                    "cmd": "if_facing",
-                    "direction": "left",
-                    "else": [],
-                    "then": [
-                      {
-                        "propertytype": "cmd-if_has_item",
-                        "type": "class",
-                        "value": {
-                          "cmd": "if_has_item",
-                          "else": [
-                            {
-                              "propertytype": "cmd-text",
-                              "type": "class",
-                              "value": {
-                                "cmd": "text",
-                                "text": "A COIN CASE is required\u2026"
-                              }
-                            }
-                          ],
-                          "item": "coin_case",
-                          "then": [
-                            {
-                              "propertytype": "cmd-yes_no",
-                              "type": "class",
-                              "value": {
-                                "cmd": "yes_no",
-                                "no": [],
-                                "text": "A slot machine!\nWant to play?",
-                                "yes": [
-                                  {
-                                    "propertytype": "cmd-slot_machine",
-                                    "type": "class",
-                                    "value": {
-                                      "cmd": "slot_machine"
-                                    }
-                                  }
-                                ]
-                              }
-                            }
-                          ]
-                        }
-                      }
-                    ]
-                  }
-                }
-              ]
-            }
-          ],
-          "rotation": 0,
-          "type": "trigger",
-          "visible": true,
-          "width": 32,
-          "x": 384,
-          "y": 320
-        },
-        {
-          "height": 32,
-          "id": 39,
-          "name": "CeladonCityGameCornerSlots17",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "script",
-              "type": "list",
-              "value": [
-                {
-                  "propertytype": "cmd-if_facing",
-                  "type": "class",
-                  "value": {
-                    "cmd": "if_facing",
-                    "direction": "right",
-                    "else": [],
-                    "then": [
-                      {
-                        "propertytype": "cmd-if_has_item",
-                        "type": "class",
-                        "value": {
-                          "cmd": "if_has_item",
-                          "else": [
-                            {
-                              "propertytype": "cmd-text",
-                              "type": "class",
-                              "value": {
-                                "cmd": "text",
-                                "text": "A COIN CASE is required\u2026"
-                              }
-                            }
-                          ],
-                          "item": "coin_case",
-                          "then": [
-                            {
-                              "propertytype": "cmd-yes_no",
-                              "type": "class",
-                              "value": {
-                                "cmd": "yes_no",
-                                "no": [],
-                                "text": "A slot machine!\nWant to play?",
-                                "yes": [
-                                  {
-                                    "propertytype": "cmd-slot_machine",
-                                    "type": "class",
-                                    "value": {
-                                      "cmd": "slot_machine"
-                                    }
-                                  }
-                                ]
-                              }
-                            }
-                          ]
-                        }
-                      }
-                    ]
-                  }
-                }
-              ]
-            }
-          ],
-          "rotation": 0,
-          "type": "trigger",
-          "visible": true,
-          "width": 32,
-          "x": 544,
-          "y": 224
-        },
-        {
-          "height": 32,
-          "id": 40,
-          "name": "CeladonCityGameCornerSlots18",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "script",
-              "type": "list",
-              "value": [
-                {
-                  "propertytype": "cmd-if_facing",
-                  "type": "class",
-                  "value": {
-                    "cmd": "if_facing",
-                    "direction": "right",
-                    "else": [],
-                    "then": [
-                      {
-                        "propertytype": "cmd-if_has_item",
-                        "type": "class",
-                        "value": {
-                          "cmd": "if_has_item",
-                          "else": [
-                            {
-                              "propertytype": "cmd-text",
-                              "type": "class",
-                              "value": {
-                                "cmd": "text",
-                                "text": "A COIN CASE is required\u2026"
-                              }
-                            }
-                          ],
-                          "item": "coin_case",
-                          "then": [
-                            {
-                              "propertytype": "cmd-yes_no",
-                              "type": "class",
-                              "value": {
-                                "cmd": "yes_no",
-                                "no": [],
-                                "text": "A slot machine!\nWant to play?",
-                                "yes": [
-                                  {
-                                    "propertytype": "cmd-slot_machine",
-                                    "type": "class",
-                                    "value": {
-                                      "cmd": "slot_machine"
-                                    }
-                                  }
-                                ]
-                              }
-                            }
-                          ]
-                        }
-                      }
-                    ]
-                  }
-                }
-              ]
-            }
-          ],
-          "rotation": 0,
-          "type": "trigger",
-          "visible": true,
-          "width": 32,
-          "x": 544,
-          "y": 256
-        },
-        {
-          "height": 32,
-          "id": 41,
-          "name": "CeladonCityGameCornerSlots19",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "script",
-              "type": "list",
-              "value": [
-                {
-                  "propertytype": "cmd-if_facing",
-                  "type": "class",
-                  "value": {
-                    "cmd": "if_facing",
-                    "direction": "right",
-                    "else": [],
-                    "then": [
-                      {
-                        "propertytype": "cmd-if_has_item",
-                        "type": "class",
-                        "value": {
-                          "cmd": "if_has_item",
-                          "else": [
-                            {
-                              "propertytype": "cmd-text",
-                              "type": "class",
-                              "value": {
-                                "cmd": "text",
-                                "text": "A COIN CASE is required\u2026"
-                              }
-                            }
-                          ],
-                          "item": "coin_case",
-                          "then": [
-                            {
-                              "propertytype": "cmd-yes_no",
-                              "type": "class",
-                              "value": {
-                                "cmd": "yes_no",
-                                "no": [],
-                                "text": "A slot machine!\nWant to play?",
-                                "yes": [
-                                  {
-                                    "propertytype": "cmd-slot_machine",
-                                    "type": "class",
-                                    "value": {
-                                      "cmd": "slot_machine"
-                                    }
-                                  }
-                                ]
-                              }
-                            }
-                          ]
-                        }
-                      }
-                    ]
-                  }
-                }
-              ]
-            }
-          ],
-          "rotation": 0,
-          "type": "trigger",
-          "visible": true,
-          "width": 32,
-          "x": 544,
-          "y": 288
-        },
-        {
-          "height": 32,
-          "id": 42,
-          "name": "CeladonCityGameCornerPoster",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "script",
-              "type": "list",
-              "value": [
-                {
-                  "propertytype": "cmd-text",
-                  "type": "class",
-                  "value": {
-                    "cmd": "text",
-                    "text": "Hey!\n\nA switch behind the poster!?\nLet's push it!"
-                  }
-                },
-                {
-                  "propertytype": "cmd-if_flag",
-                  "type": "class",
-                  "value": {
-                    "cmd": "if_flag",
-                    "else": [
-                      {
-                        "propertytype": "cmd-play_sound",
-                        "type": "class",
-                        "value": {
-                          "cmd": "play_sound",
-                          "key": "movement_blocked"
-                        }
-                      },
-                      {
-                        "propertytype": "cmd-set_flag",
-                        "type": "class",
-                        "value": {
-                          "cmd": "set_flag",
-                          "key": "opened_rocket_hideout",
-                          "value": true
-                        }
-                      }
-                    ],
-                    "key": "opened_rocket_hideout",
-                    "then": [],
-                    "value": "true"
-                  }
-                }
-              ]
-            }
-          ],
-          "rotation": 0,
-          "type": "trigger",
-          "visible": true,
-          "width": 32,
-          "x": 352,
-          "y": 32
-        },
-        {
-          "height": 64,
-          "id": 43,
-          "name": "CeladonCityGameCornerHiddenStairs",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "flag",
-              "type": "string",
-              "value": "opened_rocket_hideout"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            }
-          ],
-          "rotation": 0,
-          "type": "rockBarrier",
-          "visible": true,
-          "width": 96,
-          "x": 480,
-          "y": 64
-        },
-        {
-          "height": 32,
-          "id": 44,
-          "name": "CeladonCityGameCornerHiddenCoins",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "hidden",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "item",
-              "type": "string",
-              "value": "coins"
-            },
-            {
-              "name": "quantity",
-              "type": "int",
-              "value": 10
-            }
-          ],
-          "rotation": 0,
-          "type": "item",
-          "visible": true,
-          "width": 32,
-          "x": 64,
-          "y": 128
-        },
-        {
-          "height": 32,
-          "id": 45,
-          "name": "CeladonCityGameCornerHiddenCoins2",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "hidden",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "item",
-              "type": "string",
-              "value": "coins"
-            },
-            {
-              "name": "quantity",
-              "type": "int",
-              "value": 10
-            }
-          ],
-          "rotation": 0,
-          "type": "item",
-          "visible": true,
-          "width": 32,
-          "x": 96,
-          "y": 256
-        },
-        {
-          "height": 32,
-          "id": 46,
-          "name": "CeladonCityGameCornerHiddenCoins3",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "hidden",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "item",
-              "type": "string",
-              "value": "coins"
-            },
-            {
-              "name": "quantity",
-              "type": "int",
-              "value": 20
-            }
-          ],
-          "rotation": 0,
-          "type": "item",
-          "visible": true,
-          "width": 32,
-          "x": 64,
-          "y": 352
-        },
-        {
-          "height": 32,
-          "id": 47,
-          "name": "CeladonCityGameCornerHiddenCoins4",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "hidden",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "item",
-              "type": "string",
-              "value": "coins"
-            },
-            {
-              "name": "quantity",
-              "type": "int",
-              "value": 10
-            }
-          ],
-          "rotation": 0,
-          "type": "item",
-          "visible": true,
-          "width": 32,
-          "x": 192,
-          "y": 384
-        },
-        {
-          "height": 32,
-          "id": 48,
-          "name": "CeladonCityGameCornerHiddenCoins5",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "hidden",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "item",
-              "type": "string",
-              "value": "coins"
-            },
-            {
-              "name": "quantity",
-              "type": "int",
-              "value": 10
-            }
-          ],
-          "rotation": 0,
-          "type": "item",
-          "visible": true,
-          "width": 32,
-          "x": 288,
-          "y": 288
-        },
-        {
-          "height": 32,
-          "id": 49,
-          "name": "CeladonCityGameCornerHiddenCoins6",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "hidden",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "item",
-              "type": "string",
-              "value": "coins"
-            },
-            {
-              "name": "quantity",
-              "type": "int",
-              "value": 20
-            }
-          ],
-          "rotation": 0,
-          "type": "item",
-          "visible": true,
-          "width": 32,
-          "x": 256,
-          "y": 160
-        },
-        {
-          "height": 32,
-          "id": 50,
-          "name": "CeladonCityGameCornerHiddenCoins7",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "hidden",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "item",
-              "type": "string",
-              "value": "coins"
-            },
-            {
-              "name": "quantity",
-              "type": "int",
-              "value": 10
-            }
-          ],
-          "rotation": 0,
-          "type": "item",
-          "visible": true,
-          "width": 32,
-          "x": 320,
-          "y": 128
-        },
-        {
-          "height": 32,
-          "id": 51,
-          "name": "CeladonCityGameCornerHiddenCoins8",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "hidden",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "item",
-              "type": "string",
-              "value": "coins"
-            },
-            {
-              "name": "quantity",
-              "type": "int",
-              "value": 10
-            }
-          ],
-          "rotation": 0,
-          "type": "item",
-          "visible": true,
-          "width": 32,
-          "x": 416,
-          "y": 96
-        },
-        {
-          "height": 32,
-          "id": 52,
-          "name": "CeladonCityGameCornerHiddenCoins9",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "hidden",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "item",
-              "type": "string",
-              "value": "coins"
-            },
-            {
-              "name": "quantity",
-              "type": "int",
-              "value": 10
-            }
-          ],
-          "rotation": 0,
-          "type": "item",
-          "visible": true,
-          "width": 32,
-          "x": 480,
-          "y": 160
-        },
-        {
-          "height": 32,
-          "id": 53,
-          "name": "CeladonCityGameCornerHiddenCoins10",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "hidden",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "item",
-              "type": "string",
-              "value": "coins"
-            },
-            {
-              "name": "quantity",
-              "type": "int",
-              "value": 40
-            }
-          ],
-          "rotation": 0,
-          "type": "item",
-          "visible": true,
-          "width": 32,
-          "x": 544,
-          "y": 160
-        },
-        {
-          "height": 32,
-          "id": 54,
-          "name": "CeladonCityGameCornerHiddenCoins11",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "hidden",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "item",
-              "type": "string",
-              "value": "coins"
-            },
-            {
-              "name": "quantity",
-              "type": "int",
-              "value": 100
-            }
-          ],
-          "rotation": 0,
-          "type": "item",
-          "visible": true,
-          "width": 32,
-          "x": 480,
-          "y": 416
-        },
-        {
-          "height": 32,
-          "id": 55,
-          "name": "CeladonCityGameCornerHiddenCoins12",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "hidden",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "item",
-              "type": "string",
-              "value": "coins"
-            },
-            {
-              "name": "quantity",
-              "type": "int",
-              "value": 10
-            }
-          ],
-          "rotation": 0,
-          "type": "item",
-          "visible": true,
-          "width": 32,
-          "x": 384,
-          "y": 384
-        },
-        {
-          "height": 64,
-          "id": 56,
-          "name": "CeladonCityGameCornerCounter1",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            }
-          ],
-          "rotation": 0,
-          "type": "counter",
-          "visible": true,
-          "width": 32,
-          "x": 32,
-          "y": 32
-        },
-        {
-          "height": 64,
           "id": 57,
-          "name": "CeladonCityGameCornerCounter2",
+          "name": "CeladonCityGameCornerPrinter",
           "opacity": 1,
           "properties": [
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
+            },
+            {
+              "name": "player-facing",
+              "type": "string",
+              "value": "right"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "It's a POK\u00e9MON PRINTER!\nIt must be ancient technology.\n\nIt doesn't look like it works\nanymore."
             }
           ],
           "rotation": 0,
-          "type": "counter",
+          "type": "sign",
           "visible": true,
           "width": 32,
-          "x": 288,
-          "y": 32
-        },
-        {
-          "height": 32,
-          "id": 58,
-          "name": "CeladonCityGameCornerCounter3",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            }
-          ],
-          "rotation": 0,
-          "type": "counter",
-          "visible": true,
-          "width": 224,
-          "x": 64,
-          "y": 96
+          "x": 544,
+          "y": 416
         }
       ]
     },
@@ -4667,7 +4703,7 @@
   "infinite": false,
   "compressionlevel": -1,
   "nextlayerid": 9,
-  "nextobjectid": 59,
+  "nextobjectid": 58,
   "properties": [
     {
       "name": "frlg-gen",

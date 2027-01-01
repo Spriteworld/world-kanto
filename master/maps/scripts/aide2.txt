@@ -1,0 +1,31 @@
+[
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "else": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "I study POK{e}MON as PROF. OAK's\nAIDE."
+          }
+        }
+      ],
+      "key": "defeated_rival_champion",
+      "then": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "PROF. OAK is going to have his own\nradio show soon.\n\nThe program will be called PROF.\nOAK's POK{e}MON SEMINAR."
+          }
+        }
+      ],
+      "value": "true"
+    }
+  }
+]

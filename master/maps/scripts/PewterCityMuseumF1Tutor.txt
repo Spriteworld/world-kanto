@@ -1,0 +1,103 @@
+[
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "else": [
+        {
+          "propertytype": "cmd-yes_no",
+          "type": "class",
+          "value": {
+            "cmd": "yes_no",
+            "no": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "Is that so?\nI'm sure you'll be back for it."
+                }
+              }
+            ],
+            "text": "The secrets of space…\nThe mysteries of earth…\n\nThere are so many things about\nwhich we know so little.\n\nBut that should spur us to study\nharder, not toss in the towel.\n\nThe only thing you should toss…\n\nWell, how about SEISMIC TOSS?\nShould I teach that to a POK{e}MON?",
+            "yes": [
+              {
+                "propertytype": "cmd-yes_no",
+                "type": "class",
+                "value": {
+                  "cmd": "yes_no",
+                  "no": [
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "Is that so?\nI'm sure you'll be back for it."
+                      }
+                    }
+                  ],
+                  "text": "This move can be learned only\nonce. Is that okay?",
+                  "yes": [
+                    {
+                      "propertytype": "cmd-pokemon_service",
+                      "type": "class",
+                      "value": {
+                        "cmd": "pokemon_service",
+                        "flag": "tutor_seismic_toss",
+                        "move": "Seismic Toss",
+                        "service": "move_tutor",
+                        "text": "Which POK{e}MON wants to learn\nSEISMIC TOSS?"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-if_flag",
+                      "type": "class",
+                      "value": {
+                        "cmd": "if_flag",
+                        "else": [
+                          {
+                            "propertytype": "cmd-text",
+                            "type": "class",
+                            "value": {
+                              "cmd": "text",
+                              "text": "Is that so?\nI'm sure you'll be back for it."
+                            }
+                          }
+                        ],
+                        "key": "tutor_seismic_toss",
+                        "then": [
+                          {
+                            "propertytype": "cmd-text",
+                            "type": "class",
+                            "value": {
+                              "cmd": "text",
+                              "text": "I hope you won't toss in the towel.\nKeep it up."
+                            }
+                          }
+                        ],
+                        "value": "true"
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "key": "tutor_seismic_toss",
+      "then": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "I hope you won't toss in the towel.\nKeep it up."
+          }
+        }
+      ],
+      "value": "true"
+    }
+  }
+]

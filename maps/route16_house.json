@@ -633,35 +633,6 @@
         {
           "height": 32,
           "id": 2,
-          "name": "Route16HouseWarp0",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "warp",
-              "type": "string",
-              "value": "KantoWorld"
-            },
-            {
-              "name": "warp-location",
-              "type": "string",
-              "value": "Route16HouseW0Out"
-            }
-          ],
-          "rotation": 0,
-          "type": "warp",
-          "visible": true,
-          "width": 32,
-          "x": 96,
-          "y": 224
-        },
-        {
-          "height": 32,
-          "id": 3,
           "name": "Route16HouseW1",
           "opacity": 1,
           "properties": [
@@ -681,11 +652,11 @@
           "visible": true,
           "width": 32,
           "x": 128,
-          "y": 192
+          "y": 224
         },
         {
           "height": 32,
-          "id": 4,
+          "id": 3,
           "name": "Route16HouseWarp1",
           "opacity": 1,
           "properties": [
@@ -703,6 +674,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "Route16HouseW1Out"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "mat_down"
             }
           ],
           "rotation": 0,
@@ -714,7 +690,7 @@
         },
         {
           "height": 32,
-          "id": 5,
+          "id": 4,
           "name": "Route16HouseW2",
           "opacity": 1,
           "properties": [
@@ -738,80 +714,7 @@
         },
         {
           "height": 32,
-          "id": 6,
-          "name": "Route16HouseWarp2",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "warp",
-              "type": "string",
-              "value": "KantoWorld"
-            },
-            {
-              "name": "warp-location",
-              "type": "string",
-              "value": "Route16HouseW2Out"
-            }
-          ],
-          "rotation": 0,
-          "type": "warp",
-          "visible": true,
-          "width": 32,
-          "x": 160,
-          "y": 224
-        },
-        {
-          "height": 32,
-          "id": 7,
-          "name": "Route16HouseFearow",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "move",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "move-radius",
-              "type": "int",
-              "value": 1
-            },
-            {
-              "name": "move-rate",
-              "type": "int",
-              "value": 1800
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "FEAROW: Kyueen!"
-            },
-            {
-              "name": "texture",
-              "type": "string",
-              "value": "22"
-            }
-          ],
-          "rotation": 0,
-          "type": "pkmn",
-          "visible": true,
-          "width": 32,
-          "x": 288,
-          "y": 96
-        },
-        {
-          "height": 32,
-          "id": 8,
+          "id": 5,
           "name": "Route16HouseWoman1",
           "opacity": 1,
           "properties": [
@@ -826,7 +729,12 @@
               "value": true
             },
             {
-              "name": "move-radius",
+              "name": "move-radius-x",
+              "type": "int",
+              "value": 1
+            },
+            {
+              "name": "move-radius-y",
               "type": "int",
               "value": 1
             },
@@ -838,7 +746,7 @@
             {
               "name": "overworld-texture",
               "type": "string",
-              "value": "psychic_f"
+              "value": "woman_1"
             },
             {
               "name": "script",
@@ -890,111 +798,16 @@
                           "cmd": "text",
                           "text": "HM02 is FLY.\nIt's a wonderfully convenient move.\n\nPlease, put it to good use."
                         }
-                      },
-                      {
-                        "propertytype": "cmd-text",
-                        "type": "class",
-                        "value": {
-                          "cmd": "text",
-                          "text": "Oh, and take this, too.\nIt shows where the winds are kind."
-                        }
-                      },
-                      {
-                        "propertytype": "cmd-give_item",
-                        "type": "class",
-                        "value": {
-                          "cmd": "give_item",
-                          "item": "sky_chart"
-                        }
-                      },
-                      {
-                        "propertytype": "cmd-text",
-                        "type": "class",
-                        "value": {
-                          "cmd": "text",
-                          "text": "{player} received a SKY CHART\nfrom the girl."
-                        }
-                      },
-                      {
-                        "propertytype": "cmd-set_flag",
-                        "type": "class",
-                        "value": {
-                          "cmd": "set_flag",
-                          "key": "got_sky_chart",
-                          "value": true
-                        }
-                      },
-                      {
-                        "propertytype": "cmd-text",
-                        "type": "class",
-                        "value": {
-                          "cmd": "text",
-                          "text": "With it, FLY can set you down\non the routes you have walked,\n\nnot only in the towns."
-                        }
                       }
                     ],
                     "key": "has_fly",
                     "then": [
                       {
-                        "propertytype": "cmd-if_flag",
+                        "propertytype": "cmd-text",
                         "type": "class",
                         "value": {
-                          "cmd": "if_flag",
-                          "else": [
-                            {
-                              "propertytype": "cmd-text",
-                              "type": "class",
-                              "value": {
-                                "cmd": "text",
-                                "text": "Oh, and take this, too.\nIt shows where the winds are kind."
-                              }
-                            },
-                            {
-                              "propertytype": "cmd-give_item",
-                              "type": "class",
-                              "value": {
-                                "cmd": "give_item",
-                                "item": "sky_chart"
-                              }
-                            },
-                            {
-                              "propertytype": "cmd-text",
-                              "type": "class",
-                              "value": {
-                                "cmd": "text",
-                                "text": "{player} received a SKY CHART\nfrom the girl."
-                              }
-                            },
-                            {
-                              "propertytype": "cmd-set_flag",
-                              "type": "class",
-                              "value": {
-                                "cmd": "set_flag",
-                                "key": "got_sky_chart",
-                                "value": true
-                              }
-                            },
-                            {
-                              "propertytype": "cmd-text",
-                              "type": "class",
-                              "value": {
-                                "cmd": "text",
-                                "text": "With it, FLY can set you down\non the routes you have walked,\n\nnot only in the towns."
-                              }
-                            }
-                          ],
-                          "key": "got_sky_chart",
-                          "then": [
-                            {
-                              "propertytype": "cmd-text",
-                              "type": "class",
-                              "value": {
-                                "cmd": "text",
-                                "text": "HM02 is FLY.\nIt's a wonderfully convenient move.\n\nPlease, put it to good use."
-                              }
-                            }
-                          ],
-                          "value": "true"
+                          "cmd": "text",
+                          "text": "HM02 is FLY.\nIt's a wonderfully convenient move.\n\nPlease, put it to good use."
                         }
                       }
                     ],
@@ -1015,6 +828,55 @@
           "width": 32,
           "x": 128,
           "y": 64
+        },
+        {
+          "height": 32,
+          "id": 6,
+          "name": "Route16HouseFearow",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "move",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "move-radius-x",
+              "type": "int",
+              "value": 1
+            },
+            {
+              "name": "move-radius-y",
+              "type": "int",
+              "value": 1
+            },
+            {
+              "name": "move-rate",
+              "type": "int",
+              "value": 1800
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "FEAROW: Kyueen!"
+            },
+            {
+              "name": "texture",
+              "type": "string",
+              "value": "22"
+            }
+          ],
+          "rotation": 0,
+          "type": "pkmn",
+          "visible": true,
+          "width": 32,
+          "x": 288,
+          "y": 96
         }
       ]
     },
@@ -1068,7 +930,7 @@
   "infinite": false,
   "compressionlevel": -1,
   "nextlayerid": 9,
-  "nextobjectid": 9,
+  "nextobjectid": 7,
   "properties": [
     {
       "name": "frlg-gen",

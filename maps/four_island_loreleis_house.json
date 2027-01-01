@@ -1,0 +1,1584 @@
+{
+  "height": 9,
+  "width": 11,
+  "tilewidth": 32,
+  "tileheight": 32,
+  "orientation": "orthogonal",
+  "renderorder": "right-down",
+  "tiledversion": "1.11.2",
+  "type": "map",
+  "version": "1.10",
+  "tilesets": [
+    {
+      "firstgid": 1,
+      "source": "../tilesets/kanto_interactables.json"
+    },
+    {
+      "firstgid": 6,
+      "source": "../tilesets/kanto_inside.json"
+    }
+  ],
+  "layers": [
+    {
+      "height": 9,
+      "id": 1,
+      "name": "floor",
+      "opacity": 1,
+      "type": "tilelayer",
+      "visible": true,
+      "width": 11,
+      "x": 0,
+      "y": 0,
+      "data": [
+        1579,
+        1579,
+        1579,
+        1579,
+        1579,
+        3052,
+        3053,
+        1579,
+        1579,
+        1579,
+        1579,
+        1581,
+        1581,
+        1581,
+        1581,
+        3054,
+        3055,
+        3056,
+        1581,
+        1581,
+        1581,
+        47,
+        3350,
+        3351,
+        3352,
+        3353,
+        3354,
+        2866,
+        2866,
+        2866,
+        3355,
+        3356,
+        3357,
+        3358,
+        1237,
+        3359,
+        3360,
+        3361,
+        3361,
+        3361,
+        3361,
+        3362,
+        1580,
+        1580,
+        3363,
+        2125,
+        2125,
+        3364,
+        657,
+        3365,
+        3366,
+        3367,
+        3368,
+        3195,
+        3196,
+        3363,
+        2125,
+        2125,
+        3364,
+        657,
+        3369,
+        3370,
+        657,
+        3368,
+        3371,
+        3372,
+        3363,
+        2125,
+        2125,
+        3373,
+        3374,
+        3374,
+        3374,
+        3374,
+        3375,
+        2125,
+        2125,
+        3363,
+        2125,
+        2125,
+        3376,
+        3377,
+        3378,
+        2125,
+        2125,
+        2125,
+        2125,
+        2125,
+        5,
+        5,
+        5,
+        97,
+        98,
+        99,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "properties": []
+    },
+    {
+      "height": 9,
+      "id": 2,
+      "name": "water",
+      "opacity": 1,
+      "type": "tilelayer",
+      "visible": true,
+      "width": 11,
+      "x": 0,
+      "y": 0,
+      "data": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "properties": []
+    },
+    {
+      "height": 9,
+      "id": 3,
+      "name": "subground",
+      "opacity": 1,
+      "type": "tilelayer",
+      "visible": true,
+      "width": 11,
+      "x": 0,
+      "y": 0,
+      "data": [
+        0,
+        0,
+        0,
+        43,
+        44,
+        0,
+        0,
+        0,
+        0,
+        38,
+        39,
+        0,
+        0,
+        0,
+        51,
+        0,
+        0,
+        0,
+        0,
+        61,
+        46,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3193,
+        3194,
+        0,
+        0,
+        0,
+        0,
+        3122,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "properties": []
+    },
+    {
+      "height": 9,
+      "id": 4,
+      "name": "ground",
+      "opacity": 1,
+      "type": "tilelayer",
+      "visible": true,
+      "width": 11,
+      "x": 0,
+      "y": 0,
+      "data": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "properties": [
+        {
+          "name": "ge_charLayer",
+          "type": "string",
+          "value": "ground"
+        }
+      ]
+    },
+    {
+      "height": 9,
+      "id": 5,
+      "name": "middle",
+      "opacity": 1,
+      "type": "tilelayer",
+      "visible": true,
+      "width": 11,
+      "x": 0,
+      "y": 0,
+      "data": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "properties": []
+    },
+    {
+      "height": 9,
+      "id": 6,
+      "name": "top",
+      "opacity": 1,
+      "type": "tilelayer",
+      "visible": true,
+      "width": 11,
+      "x": 0,
+      "y": 0,
+      "data": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1998,
+        2002,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5,
+        5,
+        5,
+        0,
+        0,
+        0,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "properties": [
+        {
+          "name": "ge_charLayer",
+          "type": "string",
+          "value": "top"
+        }
+      ]
+    },
+    {
+      "draworder": "topdown",
+      "id": 7,
+      "name": "interactions",
+      "opacity": 1,
+      "type": "objectgroup",
+      "visible": true,
+      "x": 0,
+      "y": 0,
+      "objects": [
+        {
+          "height": 32,
+          "id": 1,
+          "name": "FourIslandLoreleisHouseW0",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "warp-dir",
+              "type": "string",
+              "value": "up"
+            }
+          ],
+          "rotation": 0,
+          "type": "warpLocation",
+          "visible": true,
+          "width": 32,
+          "x": 128,
+          "y": 224
+        },
+        {
+          "height": 32,
+          "id": 2,
+          "name": "FourIslandLoreleisHouseWarp0",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "warp",
+              "type": "string",
+              "value": "KantoWorld"
+            },
+            {
+              "name": "warp-location",
+              "type": "string",
+              "value": "FourIslandW4"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "mat_down"
+            }
+          ],
+          "rotation": 0,
+          "type": "warp",
+          "visible": true,
+          "width": 32,
+          "x": 128,
+          "y": 224
+        },
+        {
+          "height": 32,
+          "id": 3,
+          "name": "LoreleiHome",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "left"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "eq",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "icefall_rockets_gone"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "lorelei"
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_flag",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_flag",
+                    "else": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "LORELEI: There's something weighing\nheavily on my mind.\n\nIf anything were to happen on\nthe island where I was born\u2026\n\nI wouldn't know about it if I were\nin the POK{e}MON LEAGUE.\n\nI wonder if that would make me\nirresponsible to my home\u2026"
+                        }
+                      }
+                    ],
+                    "key": "rocket_warehouse_beaten",
+                    "then": [
+                      {
+                        "propertytype": "cmd-if_flag",
+                        "type": "class",
+                        "value": {
+                          "cmd": "if_flag",
+                          "else": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "LORELEI: So, you managed to solve\nall the problems here?\n\nThat's wonderful.\n\nThat means there isn't any reason\nfor me to be here all the time.\n\nThank you\u2026\n\nI'll return to the POK{e}MON LEAGUE\nin a short while."
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-set_flag",
+                              "type": "class",
+                              "value": {
+                                "cmd": "set_flag",
+                                "key": "lorelei_returns",
+                                "value": true
+                              }
+                            }
+                          ],
+                          "key": "lorelei_returns",
+                          "then": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "I don't know what will happen in\nthe future, but\u2026\n\nI will do what I can here and now.\nThat's all I can do."
+                              }
+                            }
+                          ],
+                          "value": "true"
+                        }
+                      }
+                    ],
+                    "value": "true"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 224,
+          "y": 128
+        },
+        {
+          "height": 32,
+          "id": 4,
+          "name": "LoreleiPrizeDoll1",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "down"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "gte",
+                "key": "hall_of_fame_count",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "25"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Stuffed POK{e}MON dolls galore!"
+            },
+            {
+              "name": "texture",
+              "type": "string",
+              "value": "52"
+            }
+          ],
+          "rotation": 0,
+          "type": "pkmn",
+          "visible": true,
+          "width": 32,
+          "x": 288,
+          "y": 128
+        },
+        {
+          "height": 32,
+          "id": 5,
+          "name": "LoreleiPrizeDoll2",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "down"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "gte",
+                "key": "hall_of_fame_count",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "50"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Stuffed POK{e}MON dolls galore!"
+            },
+            {
+              "name": "texture",
+              "type": "string",
+              "value": "113"
+            }
+          ],
+          "rotation": 0,
+          "type": "pkmn",
+          "visible": true,
+          "width": 32,
+          "x": 320,
+          "y": 128
+        },
+        {
+          "height": 32,
+          "id": 6,
+          "name": "LoreleiPrizeDoll3",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "down"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "gte",
+                "key": "hall_of_fame_count",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "75"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Stuffed POK{e}MON dolls galore!"
+            },
+            {
+              "name": "texture",
+              "type": "string",
+              "value": "29"
+            }
+          ],
+          "rotation": 0,
+          "type": "pkmn",
+          "visible": true,
+          "width": 32,
+          "x": 0,
+          "y": 160
+        },
+        {
+          "height": 32,
+          "id": 7,
+          "name": "LoreleiPrizeDoll4",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "down"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "gte",
+                "key": "hall_of_fame_count",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "100"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Stuffed POK{e}MON dolls galore!"
+            },
+            {
+              "name": "texture",
+              "type": "string",
+              "value": "39"
+            }
+          ],
+          "rotation": 0,
+          "type": "pkmn",
+          "visible": true,
+          "width": 32,
+          "x": 0,
+          "y": 96
+        },
+        {
+          "height": 32,
+          "id": 8,
+          "name": "LoreleiPrizeDoll5",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "down"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "gte",
+                "key": "hall_of_fame_count",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "125"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Stuffed POK{e}MON dolls galore!"
+            },
+            {
+              "name": "texture",
+              "type": "string",
+              "value": "32"
+            }
+          ],
+          "rotation": 0,
+          "type": "pkmn",
+          "visible": true,
+          "width": 32,
+          "x": 32,
+          "y": 160
+        },
+        {
+          "height": 32,
+          "id": 9,
+          "name": "LoreleiPrizeDoll6",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "down"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "gte",
+                "key": "hall_of_fame_count",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "150"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Stuffed POK{e}MON dolls galore!"
+            },
+            {
+              "name": "texture",
+              "type": "string",
+              "value": "22"
+            }
+          ],
+          "rotation": 0,
+          "type": "pkmn",
+          "visible": true,
+          "width": 32,
+          "x": 320,
+          "y": 0
+        },
+        {
+          "height": 32,
+          "id": 10,
+          "name": "LoreleiPrizeDoll7",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "down"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "gte",
+                "key": "hall_of_fame_count",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "175"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Stuffed POK{e}MON dolls galore!"
+            },
+            {
+              "name": "texture",
+              "type": "string",
+              "value": "18"
+            }
+          ],
+          "rotation": 0,
+          "type": "pkmn",
+          "visible": true,
+          "width": 32,
+          "x": 288,
+          "y": 0
+        },
+        {
+          "height": 32,
+          "id": 11,
+          "name": "LoreleiPrizeDoll8",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "down"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "gte",
+                "key": "hall_of_fame_count",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "200"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "lapras_doll"
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-text",
+                  "type": "class",
+                  "value": {
+                    "cmd": "text",
+                    "text": "Stuffed POK{e}MON dolls galore!"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 288,
+          "y": 192
+        },
+        {
+          "height": 32,
+          "id": 12,
+          "name": "LoreleiDoll1",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "down"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Stuffed POK{e}MON dolls galore!"
+            },
+            {
+              "name": "texture",
+              "type": "string",
+              "value": "40"
+            }
+          ],
+          "rotation": 0,
+          "type": "pkmn",
+          "visible": true,
+          "width": 32,
+          "x": 0,
+          "y": 64
+        },
+        {
+          "height": 32,
+          "id": 13,
+          "name": "LoreleiDoll2",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "down"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Stuffed POK{e}MON dolls galore!"
+            },
+            {
+              "name": "texture",
+              "type": "string",
+              "value": "86"
+            }
+          ],
+          "rotation": 0,
+          "type": "pkmn",
+          "visible": true,
+          "width": 32,
+          "x": 320,
+          "y": 96
+        },
+        {
+          "height": 32,
+          "id": 14,
+          "name": "LoreleiDoll3",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "down"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Stuffed POK{e}MON dolls galore!"
+            },
+            {
+              "name": "texture",
+              "type": "string",
+              "value": "25"
+            }
+          ],
+          "rotation": 0,
+          "type": "pkmn",
+          "visible": true,
+          "width": 32,
+          "x": 288,
+          "y": 96
+        },
+        {
+          "height": 32,
+          "id": 15,
+          "name": "LoreleiDoll4",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "down"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Stuffed POK{e}MON dolls galore!"
+            },
+            {
+              "name": "texture",
+              "type": "string",
+              "value": "79"
+            }
+          ],
+          "rotation": 0,
+          "type": "pkmn",
+          "visible": true,
+          "width": 32,
+          "x": 224,
+          "y": 64
+        },
+        {
+          "height": 32,
+          "id": 16,
+          "name": "LoreleiDoll5",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "down"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Stuffed POK{e}MON dolls galore!"
+            },
+            {
+              "name": "texture",
+              "type": "string",
+              "value": "80"
+            }
+          ],
+          "rotation": 0,
+          "type": "pkmn",
+          "visible": true,
+          "width": 32,
+          "x": 192,
+          "y": 64
+        },
+        {
+          "height": 32,
+          "id": 17,
+          "name": "LoreleiDoll6",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "down"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Stuffed POK{e}MON dolls galore!"
+            },
+            {
+              "name": "texture",
+              "type": "string",
+              "value": "54"
+            }
+          ],
+          "rotation": 0,
+          "type": "pkmn",
+          "visible": true,
+          "width": 32,
+          "x": 192,
+          "y": 128
+        }
+      ]
+    },
+    {
+      "draworder": "topdown",
+      "id": 8,
+      "name": "placeables",
+      "opacity": 1,
+      "type": "objectgroup",
+      "visible": true,
+      "x": 0,
+      "y": 0,
+      "objects": [
+        {
+          "height": 32,
+          "id": 1,
+          "name": "player",
+          "rotation": 0,
+          "type": "playerSpawn",
+          "visible": true,
+          "width": 32,
+          "x": 160,
+          "y": 128
+        }
+      ]
+    },
+    {
+      "draworder": "topdown",
+      "id": 9,
+      "name": "scripts",
+      "opacity": 1,
+      "type": "objectgroup",
+      "visible": true,
+      "x": 0,
+      "y": 0,
+      "objects": [
+        {
+          "height": 32,
+          "id": 1,
+          "name": "player",
+          "rotation": 0,
+          "type": "playerSpawn",
+          "visible": true,
+          "width": 32,
+          "x": 160,
+          "y": 128
+        }
+      ]
+    }
+  ],
+  "infinite": false,
+  "compressionlevel": -1,
+  "nextlayerid": 10,
+  "nextobjectid": 18,
+  "properties": [
+    {
+      "name": "frlg-gen",
+      "type": "bool",
+      "value": true
+    },
+    {
+      "name": "map-settings",
+      "propertytype": "map-settings",
+      "type": "class",
+      "value": {
+        "bgm": "pallet",
+        "can_bike": false,
+        "can_escape": false,
+        "can_run": false,
+        "can_see": true
+      }
+    }
+  ]
+}

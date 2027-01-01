@@ -49,7 +49,7 @@
         2135,
         2134,
         2136,
-        2137,
+        3567,
         2139,
         2135,
         2134,
@@ -62,7 +62,7 @@
         2141,
         2140,
         2142,
-        2143,
+        627,
         2144,
         2141,
         2140,
@@ -415,6 +415,7 @@
         0,
         0,
         0,
+        2137,
         0,
         0,
         0,
@@ -427,6 +428,7 @@
         0,
         0,
         0,
+        2143,
         0,
         0,
         0,
@@ -542,6 +544,9 @@
         0,
         0,
         0,
+        2135,
+        3568,
+        2134,
         0,
         0,
         0,
@@ -552,14 +557,9 @@
         0,
         0,
         0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
+        2141,
+        3569,
+        2140,
         0,
         0,
         0,
@@ -963,6 +963,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "beaten-flag",
+              "type": "string",
+              "value": "league_lorelei_beaten"
+            },
+            {
               "name": "encounter-music",
               "type": "string",
               "value": "gym_leader"
@@ -975,7 +980,96 @@
             {
               "name": "overworld-texture",
               "type": "string",
-              "value": "glacia"
+              "value": "lorelei"
+            },
+            {
+              "name": "rematch-teams",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "rematch-team",
+                  "type": "class",
+                  "value": {
+                    "only_if": {
+                      "key": "sevii_linked",
+                      "value": [
+                        {
+                          "type": "string",
+                          "value": "true"
+                        }
+                      ]
+                    },
+                    "pokemon": [
+                      {
+                        "propertytype": "trainer-pokemon",
+                        "type": "class",
+                        "value": {
+                          "level": 64,
+                          "move1": "Ice Beam",
+                          "move2": "Surf",
+                          "move3": "Signal Beam",
+                          "move4": "Double Team",
+                          "species": "dewgong"
+                        }
+                      },
+                      {
+                        "propertytype": "trainer-pokemon",
+                        "type": "class",
+                        "value": {
+                          "level": 63,
+                          "move1": "Ice Beam",
+                          "move2": "Surf",
+                          "move3": "Supersonic",
+                          "move4": "Rain Dance",
+                          "species": "cloyster"
+                        }
+                      },
+                      {
+                        "propertytype": "trainer-pokemon",
+                        "type": "class",
+                        "value": {
+                          "level": 63,
+                          "move1": "Blizzard",
+                          "move2": "Earthquake",
+                          "move3": "Double Edge",
+                          "move4": "Rock Slide",
+                          "species": "piloswine"
+                        }
+                      },
+                      {
+                        "propertytype": "trainer-pokemon",
+                        "type": "class",
+                        "value": {
+                          "level": 66,
+                          "move1": "Ice Beam",
+                          "move2": "Psychic",
+                          "move3": "Lovely Kiss",
+                          "move4": "Attract",
+                          "species": "jynx"
+                        }
+                      },
+                      {
+                        "propertytype": "trainer-pokemon",
+                        "type": "class",
+                        "value": {
+                          "item": "cheri_berry",
+                          "level": 66,
+                          "move1": "Ice Beam",
+                          "move2": "Surf",
+                          "move3": "Psychic",
+                          "move4": "Thunder",
+                          "species": "lapras"
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "name": "says-post-defeat",
+              "type": "bool",
+              "value": true
             },
             {
               "name": "seen-radius",
@@ -996,6 +1090,11 @@
               "name": "text-post-defeat",
               "type": "string",
               "value": "You're better than I thought.\nGo on ahead.\n\nYou only got a taste of the\nPOK{e}MON LEAGUE's power."
+            },
+            {
+              "name": "text-rematch-intro",
+              "type": "string",
+              "value": "Welcome to the POK{e}MON LEAGUE.\n\nI, LORELEI of the ELITE FOUR,\nhave returned!\n\nYou know how it goes.\nNo one can best me when it comes\nto icy POK{e}MON.\n\nFreezing moves are powerful.\n\nYour POK{e}MON will be at my mercy\nwhen they are frozen solid.\n\nHahaha!\nAre you ready?"
             },
             {
               "name": "trainer-items",
@@ -1087,6 +1186,17 @@
               "name": "use-ai",
               "type": "string",
               "value": "elite_four"
+            },
+            {
+              "name": "vs-banner-color",
+              "propertytype": "vs-banner-color",
+              "type": "string",
+              "value": "purple"
+            },
+            {
+              "name": "vs-screen",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
@@ -1185,6 +1295,21 @@
               "value": true
             },
             {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "eq",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "league_lorelei_beaten"
+                  }
+                ]
+              }
+            },
+            {
               "name": "warp",
               "type": "string",
               "value": "KantoPokemonLeagueBrunosRoom"
@@ -1201,6 +1326,96 @@
           "width": 32,
           "x": 192,
           "y": 64
+        },
+        {
+          "height": 32,
+          "id": 6,
+          "name": "PokemonLeagueLoreleisRoomWalkIn",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "nin",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "league_lorelei_entered"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_npc_at",
+                  "type": "class",
+                  "value": {
+                    "anchor": "PokemonLeagueLoreleisRoomW0",
+                    "cmd": "if_npc_at",
+                    "name": "player",
+                    "then": [
+                      {
+                        "propertytype": "cmd-move_player",
+                        "type": "class",
+                        "value": {
+                          "cmd": "move_player",
+                          "path": [
+                            "up",
+                            "up",
+                            "up"
+                          ]
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-play_sound",
+                        "type": "class",
+                        "value": {
+                          "cmd": "play_sound",
+                          "key": "unlock"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-set_flag",
+                        "type": "class",
+                        "value": {
+                          "cmd": "set_flag",
+                          "key": "league_lorelei_entered",
+                          "value": true
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "trigger",
+              "type": "string",
+              "value": "map_enter"
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
+          "visible": true,
+          "width": 32,
+          "x": 0,
+          "y": 0
         }
       ]
     },
@@ -1215,15 +1430,116 @@
       "y": 0,
       "objects": [
         {
-          "height": 32,
-          "id": 1,
-          "name": "player",
+          "height": 64,
+          "id": 7,
+          "name": "PokemonLeagueLoreleisRoomExit",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "hidden_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "eq",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "league_lorelei_beaten"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "hide-sound",
+              "type": "string",
+              "value": "door"
+            }
+          ],
           "rotation": 0,
-          "type": "playerSpawn",
+          "type": "placeable",
           "visible": true,
           "width": 32,
           "x": 192,
-          "y": 192
+          "y": 32
+        },
+        {
+          "height": 64,
+          "id": 8,
+          "name": "PokemonLeagueLoreleisRoomEntry",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "hidden_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "nin",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "league_lorelei_entered"
+                  }
+                ]
+              }
+            }
+          ],
+          "rotation": 0,
+          "type": "placeable",
+          "visible": true,
+          "width": 96,
+          "x": 160,
+          "y": 352
+        },
+        {
+          "height": 32,
+          "id": 9,
+          "name": "PokemonLeagueLoreleisRoomEntryOpenWall",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "hidden_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "in",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "league_lorelei_entered"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "layer",
+              "type": "string",
+              "value": "top"
+            }
+          ],
+          "rotation": 0,
+          "type": "placeable",
+          "visible": true,
+          "width": 32,
+          "x": 192,
+          "y": 352
         }
       ]
     },
@@ -1254,7 +1570,7 @@
   "infinite": false,
   "compressionlevel": -1,
   "nextlayerid": 9,
-  "nextobjectid": 6,
+  "nextobjectid": 10,
   "properties": [
     {
       "name": "frlg-gen",

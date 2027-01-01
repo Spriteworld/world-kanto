@@ -1,0 +1,453 @@
+[
+  {
+    "propertytype": "cmd-look-npc",
+    "type": "class",
+    "value": {
+      "cmd": "look-npc",
+      "direction": "down",
+      "target": "ThreeIslandBiker1"
+    }
+  },
+  {
+    "propertytype": "cmd-show_exclamation",
+    "type": "class",
+    "value": {
+      "cmd": "show_exclamation",
+      "target": "ThreeIslandBiker1"
+    }
+  },
+  {
+    "propertytype": "cmd-wait",
+    "type": "class",
+    "value": {
+      "cmd": "wait",
+      "duration": 300
+    }
+  },
+  {
+    "propertytype": "cmd-bgm_start",
+    "type": "class",
+    "value": {
+      "cmd": "bgm_start",
+      "key": "encounter_boy"
+    }
+  },
+  {
+    "propertytype": "cmd-yes_no",
+    "type": "class",
+    "value": {
+      "cmd": "yes_no",
+      "no": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "That's smart.\nKeep your nose out of this."
+          }
+        },
+        {
+          "propertytype": "cmd-move_player",
+          "type": "class",
+          "value": {
+            "cmd": "move_player",
+            "path": [
+              "down"
+            ]
+          }
+        },
+        {
+          "propertytype": "cmd-look-npc",
+          "type": "class",
+          "value": {
+            "cmd": "look-npc",
+            "direction": "left",
+            "target": "ThreeIslandBiker1"
+          }
+        },
+        {
+          "propertytype": "cmd-bgm_start",
+          "type": "class",
+          "value": {
+            "cmd": "bgm_start",
+            "key": "map"
+          }
+        }
+      ],
+      "text": "You, what are you staring at?\nDon't you know it's not polite?\n\nYou wanna make something of it\nor what?",
+      "yes": [
+        {
+          "propertytype": "cmd-move_npc",
+          "type": "class",
+          "value": {
+            "character": "ThreeIslandBiker1",
+            "cmd": "move_npc",
+            "noclip": true,
+            "path": [
+              "down"
+            ]
+          }
+        },
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "Heh, I like your guts.\nYou'll be losing money to me, but…"
+          }
+        },
+        {
+          "propertytype": "cmd-start_battle",
+          "type": "class",
+          "value": {
+            "battle-texture": "biker",
+            "cmd": "start_battle",
+            "name": "Goon",
+            "post_defeat_text": "Wha…\nWhat is this kid?!",
+            "team": [
+              {
+                "propertytype": "trainer-pokemon",
+                "type": "class",
+                "value": {
+                  "level": 37,
+                  "move1": "Haze",
+                  "move2": "Smokescreen",
+                  "move3": "Sludge",
+                  "move4": "Tackle",
+                  "species": "koffing"
+                }
+              },
+              {
+                "propertytype": "trainer-pokemon",
+                "type": "class",
+                "value": {
+                  "level": 37,
+                  "move1": "Acid Armor",
+                  "move2": "Screech",
+                  "move3": "Minimize",
+                  "move4": "Sludge",
+                  "species": "grimer"
+                }
+              }
+            ],
+            "type": "trainer"
+          }
+        },
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "Aww, man…\nDon't you dare laugh!"
+          }
+        },
+        {
+          "propertytype": "cmd-move_npc",
+          "type": "class",
+          "value": {
+            "character": "ThreeIslandBiker2",
+            "cmd": "move_npc",
+            "noclip": true,
+            "path": [
+              "down"
+            ]
+          }
+        },
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "Aren't you from KANTO?\nYou should be on our side!"
+          }
+        },
+        {
+          "propertytype": "cmd-start_battle",
+          "type": "class",
+          "value": {
+            "battle-texture": "biker",
+            "cmd": "start_battle",
+            "name": "Goon",
+            "post_defeat_text": "Stop fooling around!",
+            "team": [
+              {
+                "propertytype": "trainer-pokemon",
+                "type": "class",
+                "value": {
+                  "level": 38,
+                  "move1": "Haze",
+                  "move2": "Smokescreen",
+                  "move3": "Sludge",
+                  "move4": "Tackle",
+                  "species": "koffing"
+                }
+              }
+            ],
+            "type": "trainer"
+          }
+        },
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "What's the matter with you,\ngetting all hot like that?\n\nTotally uncool, man!"
+          }
+        },
+        {
+          "propertytype": "cmd-move_npc",
+          "type": "class",
+          "value": {
+            "character": "ThreeIslandBiker3",
+            "cmd": "move_npc",
+            "noclip": true,
+            "path": [
+              "down"
+            ]
+          }
+        },
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "We invited the boss out here,\nbut you had to mess it up!\n\nYou embarrassed us, man!"
+          }
+        },
+        {
+          "propertytype": "cmd-start_battle",
+          "type": "class",
+          "value": {
+            "battle-texture": "biker",
+            "cmd": "start_battle",
+            "name": "Goon",
+            "post_defeat_text": "… … …   … … …",
+            "team": [
+              {
+                "propertytype": "trainer-pokemon",
+                "type": "class",
+                "value": {
+                  "level": 38,
+                  "species": "grimer"
+                }
+              }
+            ],
+            "type": "trainer"
+          }
+        },
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "Boss, I'm telling you, you've gotta\ndo something about this kid!"
+          }
+        },
+        {
+          "propertytype": "cmd-look-npc",
+          "type": "class",
+          "value": {
+            "cmd": "look-npc",
+            "direction": "left",
+            "target": "ThreeIslandBiker3"
+          }
+        },
+        {
+          "propertytype": "cmd-look-npc",
+          "type": "class",
+          "value": {
+            "cmd": "look-npc",
+            "direction": "down",
+            "target": "ThreeIslandBiker4"
+          }
+        },
+        {
+          "propertytype": "cmd-look-npc",
+          "type": "class",
+          "value": {
+            "cmd": "look-npc",
+            "direction": "down",
+            "target": "ThreeIslandBiker5"
+          }
+        },
+        {
+          "propertytype": "cmd-wait",
+          "type": "class",
+          "value": {
+            "cmd": "wait",
+            "duration": 750
+          }
+        },
+        {
+          "propertytype": "cmd-walk_to_char",
+          "type": "class",
+          "value": {
+            "character1": "ThreeIslandPaxton",
+            "character2": "player",
+            "cmd": "walk_to_char"
+          }
+        },
+        {
+          "propertytype": "cmd-face_char",
+          "type": "class",
+          "value": {
+            "character1": "player",
+            "character2": "ThreeIslandPaxton",
+            "cmd": "face_char"
+          }
+        },
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "I've been watching you, and I'd say\nyou've done enough.\n\nWhat are you, their friend or\nsomething?\n\nThen I guess you'll be battling me\nin their place."
+          }
+        },
+        {
+          "propertytype": "cmd-start_battle",
+          "type": "class",
+          "value": {
+            "battle-texture": "cue_ball",
+            "cmd": "start_battle",
+            "name": "Paxton",
+            "post_defeat_text": "All right, enough!\nWe'll leave like you wanted!\n\nWe'll be happy to see the last of\nthis boring island!",
+            "team": [
+              {
+                "propertytype": "trainer-pokemon",
+                "type": "class",
+                "value": {
+                  "level": 39,
+                  "species": "weezing"
+                }
+              },
+              {
+                "propertytype": "trainer-pokemon",
+                "type": "class",
+                "value": {
+                  "level": 39,
+                  "species": "muk"
+                }
+              }
+            ],
+            "type": "trainer"
+          }
+        },
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "Humph! Yeah, go right on hanging\naround with these hayseeds!"
+          }
+        },
+        {
+          "propertytype": "cmd-set_flag",
+          "type": "class",
+          "value": {
+            "cmd": "set_flag",
+            "key": "three_island_bikers",
+            "value": false
+          }
+        },
+        {
+          "propertytype": "cmd-set_flag",
+          "type": "class",
+          "value": {
+            "cmd": "set_flag",
+            "key": "three_island_bikers_beaten",
+            "value": true
+          }
+        },
+        {
+          "propertytype": "cmd-fade_out",
+          "type": "class",
+          "value": {
+            "cmd": "fade_out",
+            "duration": 500
+          }
+        },
+        {
+          "propertytype": "cmd-remove_npc",
+          "type": "class",
+          "value": {
+            "cmd": "remove_npc",
+            "name": "ThreeIslandPaxton"
+          }
+        },
+        {
+          "propertytype": "cmd-remove_npc",
+          "type": "class",
+          "value": {
+            "cmd": "remove_npc",
+            "name": "ThreeIslandBiker1"
+          }
+        },
+        {
+          "propertytype": "cmd-remove_npc",
+          "type": "class",
+          "value": {
+            "cmd": "remove_npc",
+            "name": "ThreeIslandBiker2"
+          }
+        },
+        {
+          "propertytype": "cmd-remove_npc",
+          "type": "class",
+          "value": {
+            "cmd": "remove_npc",
+            "name": "ThreeIslandBiker3"
+          }
+        },
+        {
+          "propertytype": "cmd-remove_npc",
+          "type": "class",
+          "value": {
+            "cmd": "remove_npc",
+            "name": "ThreeIslandBiker4"
+          }
+        },
+        {
+          "propertytype": "cmd-remove_npc",
+          "type": "class",
+          "value": {
+            "cmd": "remove_npc",
+            "name": "ThreeIslandBiker5"
+          }
+        },
+        {
+          "propertytype": "cmd-remove_npc",
+          "type": "class",
+          "value": {
+            "cmd": "remove_npc",
+            "name": "ThreeIslandBiker6"
+          }
+        },
+        {
+          "propertytype": "cmd-wait",
+          "type": "class",
+          "value": {
+            "cmd": "wait",
+            "duration": 300
+          }
+        },
+        {
+          "propertytype": "cmd-fade_in",
+          "type": "class",
+          "value": {
+            "cmd": "fade_in",
+            "duration": 500
+          }
+        },
+        {
+          "propertytype": "cmd-bgm_start",
+          "type": "class",
+          "value": {
+            "cmd": "bgm_start",
+            "key": "map"
+          }
+        }
+      ]
+    }
+  }
+]

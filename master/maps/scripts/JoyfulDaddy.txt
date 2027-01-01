@@ -1,0 +1,95 @@
+[
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "else": [
+        {
+          "propertytype": "cmd-if_flag",
+          "type": "class",
+          "value": {
+            "cmd": "if_flag",
+            "else": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "Hey, but listen! I'm begging you,\nyou have to go to THREE ISLAND.\n\nIf anything were to happen to my\nLOSTELLE…\n\nMy place is the house with the red\nroof on THREE ISLAND.\n\nShe may just show up late here,\nso I can't run off anywhere.\n\nThat's why I have to get you to do\nme this big favor."
+                }
+              }
+            ],
+            "key": "lostelle_rescued",
+            "then": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "Oh, what's that?\nYou're saying that this is for me?\n\nHow did you know that I love rare\nrocks and gems?\n\nYou sure know how to make a guy\nhappy."
+                }
+              },
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "{player} handed the METEORITE\nto LOSTELLE's daddy."
+                }
+              },
+              {
+                "propertytype": "cmd-remove_item",
+                "type": "class",
+                "value": {
+                  "cmd": "remove_item",
+                  "item": "meteorite",
+                  "qty": 1
+                }
+              },
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "Oh, I see, this is from BILL!\nYou have to thank him for me!\n\nYou know, you've been fantastic.\nI want you to have this."
+                }
+              },
+              {
+                "propertytype": "cmd-give_item",
+                "type": "class",
+                "value": {
+                  "cmd": "give_item",
+                  "item": "moon_stone",
+                  "qty": 1
+                }
+              },
+              {
+                "propertytype": "cmd-set_flag",
+                "type": "class",
+                "value": {
+                  "cmd": "set_flag",
+                  "key": "sevii_meteorite_given",
+                  "value": true
+                }
+              }
+            ],
+            "value": "true"
+          }
+        }
+      ],
+      "key": "sevii_meteorite_given",
+      "then": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "All right, I'll get the GAME CORNER\nrunning right away.\n\nYou have to come visit with a\nfriend."
+          }
+        }
+      ],
+      "value": "true"
+    }
+  }
+]

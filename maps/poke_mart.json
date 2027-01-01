@@ -78,7 +78,7 @@
         198,
         223,
         5,
-        198,
+        3610,
         190,
         190,
         190,
@@ -126,7 +126,7 @@
         200,
         190,
         5,
-        194,
+        198,
         191,
         192,
         193,
@@ -136,14 +136,14 @@
         191,
         192,
         193,
-        195,
+        191,
         5,
         5,
         5,
         5,
-        5,
-        5,
-        5,
+        97,
+        98,
+        99,
         5,
         5,
         5,
@@ -212,7 +212,7 @@
         0,
         0,
         0,
-        111,
+        0,
         0,
         0,
         0,
@@ -275,9 +275,9 @@
         0,
         0,
         0,
-        97,
-        98,
-        99,
+        0,
+        0,
+        0,
         0,
         0,
         0,
@@ -668,6 +668,7 @@
         0,
         0,
         0,
+        2964,
         0,
         0,
         0,
@@ -677,8 +678,7 @@
         0,
         0,
         0,
-        0,
-        0,
+        2965,
         0,
         0,
         0,
@@ -740,6 +740,11 @@
               "name": "warp",
               "type": "string",
               "value": "_lastmap_"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "mat_down"
             }
           ],
           "rotation": 0,
@@ -747,7 +752,7 @@
           "visible": true,
           "width": 32,
           "x": 128,
-          "y": 288
+          "y": 256
         },
         {
           "height": 32,
@@ -764,7 +769,7 @@
             {
               "name": "overworld-texture",
               "type": "string",
-              "value": "scientist"
+              "value": "clerk"
             }
           ],
           "rotation": 0,
@@ -835,6 +840,1578 @@
           "width": 32,
           "x": 96,
           "y": 128
+        },
+        {
+          "height": 32,
+          "id": 6,
+          "name": "ThreeIslandMartPicnicker",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "up"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "type": "variant",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "three_island"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "picnicker"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Is it true?\n\nCELADON DEPT. STORE is several\ntimes bigger than this shop?"
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 64,
+          "y": 256
+        },
+        {
+          "height": 32,
+          "id": 7,
+          "name": "ThreeIslandMartBugCatcher",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "up"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "type": "variant",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "three_island"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "bug_catcher"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "I sometimes buy medicine here.\n\nBut a lot of people heal POK{e}MON\nwith BERRIES from BERRY FOREST.\n\nAfter all, BERRIES are free and\nthey never run out."
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 224,
+          "y": 96
+        },
+        {
+          "height": 32,
+          "id": 8,
+          "name": "ThreeIslandMartYoungster",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "move",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "move-radius-x",
+              "type": "int",
+              "value": 1
+            },
+            {
+              "name": "move-radius-y",
+              "type": "int",
+              "value": 1
+            },
+            {
+              "name": "move-rate",
+              "type": "int",
+              "value": 1800
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "type": "variant",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "three_island"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "youngster"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Those BIKERS were about to trash\nthis POK{e}MON MART.\n\nAm I glad they decided to leave!"
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 192,
+          "y": 192
+        },
+        {
+          "height": 32,
+          "id": 9,
+          "name": "PokeMartRead1",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "All sorts of tools are lined up\nneatly."
+            }
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 32,
+          "y": 224
+        },
+        {
+          "height": 32,
+          "id": 10,
+          "name": "PokeMartRead2",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "All sorts of tools are lined up\nneatly."
+            }
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 64,
+          "y": 224
+        },
+        {
+          "height": 32,
+          "id": 11,
+          "name": "FourIslandMartOldMan1",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "right"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "type": "variant",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "four_island"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "old_man"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "We've had a great and powerful\nTRAINER grow up on this island.\n\nI bet even you'd know her.\nIt's LORELEI of the ELITE FOUR!\n\nWhen LORELEI was just a tyke,\nI taught her about POK{e}MON."
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 192,
+          "y": 192
+        },
+        {
+          "height": 32,
+          "id": 12,
+          "name": "FourIslandMartCamper",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "move",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "move-radius-x",
+              "type": "int",
+              "value": 2
+            },
+            {
+              "name": "move-radius-y",
+              "type": "int",
+              "value": 1
+            },
+            {
+              "name": "move-rate",
+              "type": "int",
+              "value": 1800
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "type": "variant",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "four_island"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "camper"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "The SEVII ISLANDS are in a warm\nregion overall.\n\nBut there is one exception you\nneed to know about.\n\nThe ICEFALL CAVE is frigid because\nof the POK{e}MON that live in it."
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 256,
+          "y": 128
+        },
+        {
+          "height": 32,
+          "id": 13,
+          "name": "SixIslandMartOldWoman",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "move",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "move-radius-x",
+              "type": "int",
+              "value": 1
+            },
+            {
+              "name": "move-radius-y",
+              "type": "int",
+              "value": 1
+            },
+            {
+              "name": "move-rate",
+              "type": "int",
+              "value": 1800
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "type": "variant",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "six_island"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "old_woman"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Play with POK{e}MON lots and live\na long life!\n\nTake AGATHA, for example.\n\nShe set a record for being the\noldest-ever ELITE FOUR member.\n\nShe spurs me to do bigger things."
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 256,
+          "y": 128
+        },
+        {
+          "height": 32,
+          "id": 14,
+          "name": "SixIslandMartPicnicker",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "move",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "move-radius-x",
+              "type": "int",
+              "value": 1
+            },
+            {
+              "name": "move-radius-y",
+              "type": "int",
+              "value": 1
+            },
+            {
+              "name": "move-rate",
+              "type": "int",
+              "value": 1800
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "type": "variant",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "six_island"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "picnicker"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "I should buy some MAIL and write\nhim a letter\u2026"
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 224,
+          "y": 256
+        },
+        {
+          "height": 32,
+          "id": 15,
+          "name": "SevenIslandMartLass",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "up"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "movement-behavior",
+              "type": "string",
+              "value": "spinner"
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "type": "variant",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "seven_island"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "lass"
+            },
+            {
+              "name": "spin-directions",
+              "type": "string",
+              "value": "up,right"
+            },
+            {
+              "name": "spin-rate",
+              "type": "int",
+              "value": 2000
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "POK{e}MON have personalities of their\nown, just like people.\n\nMy PIKACHU has a HASTY nature,\nso it grew to be a speedy POK{e}MON."
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 192,
+          "y": 96
+        },
+        {
+          "height": 32,
+          "id": 16,
+          "name": "SevenIslandMartFisher",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "move",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "move-radius-x",
+              "type": "int",
+              "value": 0
+            },
+            {
+              "name": "move-radius-y",
+              "type": "int",
+              "value": 1
+            },
+            {
+              "name": "move-rate",
+              "type": "int",
+              "value": 1800
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "type": "variant",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "seven_island"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "fisherman"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "I need to fish on SEVEN ISLAND.\n\nThat will complete my fishing tour\nof the SEVII ISLANDS.\n\nI'd better stock up on some\nPOK{e} BALLS first, though."
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 288,
+          "y": 192
+        },
+        {
+          "height": 32,
+          "id": 17,
+          "name": "SevenIslandMartHiker",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "down"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "type": "variant",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "seven_island"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "hiker"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Okay, preparations are complete\nfor me to explore the RUINS."
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 160,
+          "y": 160
+        },
+        {
+          "height": 32,
+          "id": 18,
+          "name": "PokeMartViridianYoungster",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "move",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "move-radius-x",
+              "type": "int",
+              "value": 1
+            },
+            {
+              "name": "move-radius-y",
+              "type": "int",
+              "value": 1
+            },
+            {
+              "name": "move-rate",
+              "type": "int",
+              "value": 1800
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "type": "variant",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "viridian"
+                  },
+                  {
+                    "type": "string",
+                    "value": "viridian_oaks_parcel"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "youngster"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "I've got to buy some POTIONS.\n\nYou never know when your POK{e}MON\nwill need quick healing."
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 192,
+          "y": 96
+        },
+        {
+          "height": 32,
+          "id": 19,
+          "name": "PokeMartViridianWoman1",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "move",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "move-radius-x",
+              "type": "int",
+              "value": 0
+            },
+            {
+              "name": "move-radius-y",
+              "type": "int",
+              "value": 1
+            },
+            {
+              "name": "move-rate",
+              "type": "int",
+              "value": 1800
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "type": "variant",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "viridian"
+                  },
+                  {
+                    "type": "string",
+                    "value": "viridian_oaks_parcel"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "woman_1"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "This shop does good business in\nANTIDOTES, I've heard."
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 288,
+          "y": 192
+        },
+        {
+          "height": 32,
+          "id": 20,
+          "name": "PokeMartPewterYoungster",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "movement-behavior",
+              "type": "string",
+              "value": "spinner"
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "type": "variant",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "pewter"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "youngster"
+            },
+            {
+              "name": "spin-rate",
+              "type": "int",
+              "value": 2000
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "A shady old guy sucked me into\nbuying this weird fish POK{e}MON!\n\nIt's totally weak and it cost \u00a5500!"
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 256,
+          "y": 96
+        },
+        {
+          "height": 32,
+          "id": 21,
+          "name": "PokeMartPewterBoy",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "movement-behavior",
+              "type": "string",
+              "value": "spinner"
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "type": "variant",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "pewter"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "boy"
+            },
+            {
+              "name": "spin-rate",
+              "type": "int",
+              "value": 2000
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Good things can happen if you raise\nPOK{e}MON diligently.\n\nEven the weak ones can surprise\nyou if you don't give up on them."
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 192,
+          "y": 160
+        },
+        {
+          "height": 32,
+          "id": 22,
+          "name": "PokeMartCeruleanWoman1",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "move",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "move-radius-x",
+              "type": "int",
+              "value": 4
+            },
+            {
+              "name": "move-radius-y",
+              "type": "int",
+              "value": 0
+            },
+            {
+              "name": "move-rate",
+              "type": "int",
+              "value": 1800
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "type": "variant",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "cerulean"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "woman_1"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Do you know about RARE CANDY?\nThey don't sell it in shops.\n\nI think it makes POK{e}MON grow\nvery quickly all of a sudden."
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 288,
+          "y": 96
+        },
+        {
+          "height": 32,
+          "id": 23,
+          "name": "PokeMartCeruleanYoungster",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "up"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "type": "variant",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "cerulean"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "youngster"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "REPEL not only keeps bugs away,\nit also works on weak POK{e}MON.\n\nPut your strongest POK{e}MON at the\nleft of the POK{e}MON LIST.\n\nIf your first POK{e}MON is strong,\nREPEL's effect is boosted."
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 32,
+          "y": 256
+        },
+        {
+          "height": 32,
+          "id": 24,
+          "name": "PokeMartVermilionCooltrainerF",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "left"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "type": "variant",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "vermilion"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "cooltrainer_f"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "I think POK{e}MON can be good or\nbad. It depends on the TRAINER."
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 128,
+          "y": 96
+        },
+        {
+          "height": 32,
+          "id": 25,
+          "name": "PokeMartVermilionBaldingMan",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "move",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "move-radius-x",
+              "type": "int",
+              "value": 1
+            },
+            {
+              "name": "move-radius-y",
+              "type": "int",
+              "value": 2
+            },
+            {
+              "name": "move-rate",
+              "type": "int",
+              "value": 1800
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "type": "variant",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "vermilion"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "balding_man"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "There are wicked people who will\nuse POK{e}MON for criminal acts.\n\nTEAM ROCKET traffics in rare\nPOK{e}MON, for example.\n\nThey also abandon POK{e}MON that\nthey consider unpopular or useless.\n\nThat's the sort of horrid people\nthey are, TEAM ROCKET."
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 288,
+          "y": 160
+        },
+        {
+          "height": 32,
+          "id": 26,
+          "name": "PokeMartLavenderBaldingMan",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "movement-behavior",
+              "type": "string",
+              "value": "spinner"
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "type": "variant",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "lavender"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "balding_man"
+            },
+            {
+              "name": "spin-rate",
+              "type": "int",
+              "value": 2000
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "I'm searching for items that raise\nthe stats of POK{e}MON.\n\nThey're effective over the course\nof a single battle.\n\nX ATTACK, X DEFEND, X SPEED, \nand X SPECIAL are what I'm after.\n\nDo you know where I can get them?"
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 192,
+          "y": 96
+        },
+        {
+          "height": 32,
+          "id": 27,
+          "name": "PokeMartLavenderRocker",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "movement-behavior",
+              "type": "string",
+              "value": "spinner"
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "type": "variant",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "lavender"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "rocker"
+            },
+            {
+              "name": "spin-rate",
+              "type": "int",
+              "value": 2000
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Did you buy some REVIVES?\nThey revive any fainted POK{e}MON!"
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 288,
+          "y": 96
+        },
+        {
+          "height": 32,
+          "id": 28,
+          "name": "PokeMartLavenderYoungster",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "left"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "movement-behavior",
+              "type": "string",
+              "value": "spinner"
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "type": "variant",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "lavender"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "youngster"
+            },
+            {
+              "name": "spin-directions",
+              "type": "string",
+              "value": "left,right"
+            },
+            {
+              "name": "spin-rate",
+              "type": "int",
+              "value": 2000
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Sometimes, a TRAINER duo will\nchallenge you with two POK{e}MON\nat the same time.\n\nIf that happens, you have to send\nout two POK{e}MON to battle, too."
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 288,
+          "y": 192
+        },
+        {
+          "height": 32,
+          "id": 29,
+          "name": "PokeMartFuchsiaGentleman",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "movement-behavior",
+              "type": "string",
+              "value": "spinner"
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "type": "variant",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "fuchsia"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "gentleman"
+            },
+            {
+              "name": "spin-rate",
+              "type": "int",
+              "value": 2000
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Don't they have any pennants\npromoting the SAFARI ZONE?\n\nHow about some paper lanterns?\nAren't there even any calendars?"
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 192,
+          "y": 128
+        },
+        {
+          "height": 32,
+          "id": 30,
+          "name": "PokeMartFuchsiaCooltrainerF",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "move",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "move-radius-x",
+              "type": "int",
+              "value": 1
+            },
+            {
+              "name": "move-radius-y",
+              "type": "int",
+              "value": 1
+            },
+            {
+              "name": "move-rate",
+              "type": "int",
+              "value": 1800
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "type": "variant",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "fuchsia"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "cooltrainer_f"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Did you try X SPEED?\nIt speeds up a POK{e}MON in battle."
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 288,
+          "y": 192
+        },
+        {
+          "height": 32,
+          "id": 31,
+          "name": "PokeMartSaffronYoungster",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "right"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "type": "variant",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "saffron"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "youngster"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "MAX REPEL keeps weaker POK{e}MON\nfrom appearing.\n\nMAX REPEL stays effective longer\nthan SUPER REPEL."
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 32,
+          "y": 256
+        },
+        {
+          "height": 32,
+          "id": 32,
+          "name": "PokeMartSaffronLass",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "move",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "move-radius-x",
+              "type": "int",
+              "value": 0
+            },
+            {
+              "name": "move-radius-y",
+              "type": "int",
+              "value": 1
+            },
+            {
+              "name": "move-rate",
+              "type": "int",
+              "value": 1800
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "type": "variant",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "saffron"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "lass"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "REVIVE is costly, but it revives\nfainted POK{e}MON!"
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 288,
+          "y": 192
+        },
+        {
+          "height": 32,
+          "id": 33,
+          "name": "PokeMartCinnabarWoman2",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "up"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "type": "variant",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "cinnabar"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "woman_2"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Don't they have X ATTACK?\n\nI like it because it raises the\nATTACK stat in battle."
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 192,
+          "y": 96
+        },
+        {
+          "height": 32,
+          "id": 34,
+          "name": "PokeMartCinnabarScientist",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "up"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "type": "variant",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "cinnabar"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "scientist"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "It never hurts to have extra items.\nYou never know what might happen."
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 256,
+          "y": 96
         }
       ]
     }
@@ -842,7 +2419,7 @@
   "infinite": false,
   "compressionlevel": -1,
   "nextlayerid": 7,
-  "nextobjectid": 6,
+  "nextobjectid": 35,
   "properties": [
     {
       "name": "map-settings",
@@ -1038,7 +2615,113 @@
             }
           ],
           "trigger": "map_enter"
-        }
+        },
+        "variants": [
+          {
+            "propertytype": "map-variant",
+            "type": "class",
+            "value": {
+              "name": "Cerulean Pok\u00e9 Mart",
+              "variant": "cerulean"
+            }
+          },
+          {
+            "propertytype": "map-variant",
+            "type": "class",
+            "value": {
+              "name": "Cinnabar Pok\u00e9 Mart",
+              "variant": "cinnabar"
+            }
+          },
+          {
+            "propertytype": "map-variant",
+            "type": "class",
+            "value": {
+              "name": "Four Island Pok\u00e9 Mart",
+              "variant": "four_island"
+            }
+          },
+          {
+            "propertytype": "map-variant",
+            "type": "class",
+            "value": {
+              "name": "Fuchsia Pok\u00e9 Mart",
+              "variant": "fuchsia"
+            }
+          },
+          {
+            "propertytype": "map-variant",
+            "type": "class",
+            "value": {
+              "name": "Lavender Pok\u00e9 Mart",
+              "variant": "lavender"
+            }
+          },
+          {
+            "propertytype": "map-variant",
+            "type": "class",
+            "value": {
+              "name": "Pewter Pok\u00e9 Mart",
+              "variant": "pewter"
+            }
+          },
+          {
+            "propertytype": "map-variant",
+            "type": "class",
+            "value": {
+              "name": "Saffron Pok\u00e9 Mart",
+              "variant": "saffron"
+            }
+          },
+          {
+            "propertytype": "map-variant",
+            "type": "class",
+            "value": {
+              "name": "Seven Island Pok\u00e9 Mart",
+              "variant": "seven_island"
+            }
+          },
+          {
+            "propertytype": "map-variant",
+            "type": "class",
+            "value": {
+              "name": "Six Island Pok\u00e9 Mart",
+              "variant": "six_island"
+            }
+          },
+          {
+            "propertytype": "map-variant",
+            "type": "class",
+            "value": {
+              "name": "Three Island Pok\u00e9 Mart",
+              "variant": "three_island"
+            }
+          },
+          {
+            "propertytype": "map-variant",
+            "type": "class",
+            "value": {
+              "name": "Vermilion Pok\u00e9 Mart",
+              "variant": "vermilion"
+            }
+          },
+          {
+            "propertytype": "map-variant",
+            "type": "class",
+            "value": {
+              "name": "Viridian Pok\u00e9 Mart",
+              "variant": "viridian"
+            }
+          },
+          {
+            "propertytype": "map-variant",
+            "type": "class",
+            "value": {
+              "name": "Viridian Pok\u00e9 Mart",
+              "variant": "viridian_oaks_parcel"
+            }
+          }
+        ]
       }
     }
   ]

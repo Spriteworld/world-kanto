@@ -51,7 +51,7 @@
         5,
         5,
         5,
-        158,
+        3608,
         158,
         158,
         158,
@@ -84,8 +84,8 @@
         5,
         5,
         5,
-        139,
-        139,
+        2946,
+        3609,
         139,
         139,
         134,
@@ -98,7 +98,7 @@
         139,
         147,
         138,
-        134,
+        2947,
         5,
         5,
         139,
@@ -115,7 +115,7 @@
         142,
         134,
         134,
-        134,
+        668,
         5,
         5,
         139,
@@ -146,8 +146,8 @@
         150,
         134,
         134,
-        134,
-        134,
+        2954,
+        2957,
         134,
         134,
         5,
@@ -166,7 +166,7 @@
         134,
         134,
         143,
-        134,
+        2954,
         5,
         5,
         139,
@@ -180,10 +180,10 @@
         156,
         134,
         134,
-        134,
-        134,
+        2958,
+        2959,
         142,
-        134,
+        2957,
         5,
         5,
         144,
@@ -200,7 +200,7 @@
         146,
         138,
         137,
-        145,
+        134,
         5,
         5,
         5,
@@ -209,9 +209,9 @@
         5,
         5,
         5,
-        5,
-        5,
-        5,
+        97,
+        98,
+        99,
         5,
         5,
         5,
@@ -285,21 +285,6 @@
         163,
         0,
         0,
-        161,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        164,
         0,
         0,
         0,
@@ -338,8 +323,14 @@
         0,
         0,
         0,
-        33,
-        28,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
         0,
         0,
         0,
@@ -349,6 +340,15 @@
         0,
         33,
         28,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
         0,
         0,
         0,
@@ -367,7 +367,7 @@
         29,
         30,
         0,
-        33,
+        0,
         0,
         0,
         28,
@@ -381,10 +381,10 @@
         0,
         0,
         0,
-        34,
-        35,
         0,
-        28,
+        0,
+        0,
+        0,
         0,
         0,
         0,
@@ -410,9 +410,9 @@
         0,
         0,
         0,
-        97,
-        98,
-        99,
+        0,
+        0,
+        0,
         0,
         0,
         0,
@@ -453,7 +453,7 @@
         0,
         0,
         0,
-        120,
+        0,
         38,
         39,
         0,
@@ -487,14 +487,14 @@
         0,
         0,
         0,
-        128,
+        0,
         54,
         55,
         174,
         175,
         176,
-        177,
-        178,
+        0,
+        0,
         179,
         180,
         59,
@@ -660,7 +660,7 @@
         0,
         0,
         0,
-        0,
+        120,
         0,
         0,
         0,
@@ -701,7 +701,7 @@
         175,
         176,
         177,
-        178,
+        673,
         179,
         180,
         0,
@@ -809,7 +809,7 @@
         0,
         0,
         0,
-        0,
+        2965,
         0,
         0,
         0,
@@ -895,6 +895,11 @@
               "name": "warp",
               "type": "string",
               "value": "_lastmap_"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "mat_down"
             }
           ],
           "rotation": 0,
@@ -902,7 +907,7 @@
           "visible": true,
           "width": 32,
           "x": 256,
-          "y": 320
+          "y": 288
         },
         {
           "height": 32,
@@ -925,8 +930,17 @@
                         "value": {
                           "text": "We hope to see you again!"
                         }
+                      },
+                      {
+                        "propertytype": "cmd-look-npc",
+                        "type": "class",
+                        "value": {
+                          "direction": "down",
+                          "target": "player"
+                        }
                       }
                     ],
+                    "pokecenter": true,
                     "text": "Hello, and welcome to\nthe POK{e}MON CENTER.\n\nWe restore your tired POK{e}MON\nto full health.\n\nWould you like to rest your\nPOK{e}MON?",
                     "yes": [
                       {
@@ -980,6 +994,14 @@
                         "type": "class",
                         "value": {
                           "text": "We hope to see you again!"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-look-npc",
+                        "type": "class",
+                        "value": {
+                          "direction": "down",
+                          "target": "player"
                         }
                       }
                     ]
@@ -1037,6 +1059,14 @@
                   "type": "class",
                   "value": {
                     "text": "We hope to see you again!"
+                  }
+                },
+                {
+                  "propertytype": "cmd-look-npc",
+                  "type": "class",
+                  "value": {
+                    "direction": "down",
+                    "target": "player"
                   }
                 }
               ]
@@ -1153,7 +1183,7 @@
             {
               "name": "overworld-texture",
               "type": "string",
-              "value": "camper"
+              "value": "boy"
             },
             {
               "name": "spin-rate",
@@ -1190,7 +1220,12 @@
               "value": true
             },
             {
-              "name": "move-radius",
+              "name": "move-radius-x",
+              "type": "int",
+              "value": 1
+            },
+            {
+              "name": "move-radius-y",
               "type": "int",
               "value": 1
             },
@@ -1423,7 +1458,7 @@
             {
               "name": "overworld-texture",
               "type": "string",
-              "value": "poke_kid"
+              "value": "gba_kid"
             },
             {
               "name": "text",
@@ -1471,7 +1506,7 @@
             {
               "name": "overworld-texture",
               "type": "string",
-              "value": "poke_kid"
+              "value": "gba_kid"
             },
             {
               "name": "text",
@@ -1489,6 +1524,319 @@
         {
           "height": 32,
           "id": 15,
+          "name": "PokemonCenterMtmoonBaldingMan",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "movement-behavior",
+              "type": "string",
+              "value": "spinner"
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "type": "variant",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "mtmoon"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "balding_man"
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_flag",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_flag",
+                    "else": [
+                      {
+                        "propertytype": "cmd-show_money",
+                        "type": "class",
+                        "value": {
+                          "cmd": "show_money"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-if_flag",
+                        "type": "class",
+                        "value": {
+                          "cmd": "if_flag",
+                          "else": [
+                            {
+                              "propertytype": "cmd-yes_no",
+                              "type": "class",
+                              "value": {
+                                "cmd": "yes_no",
+                                "no": [
+                                  {
+                                    "propertytype": "cmd-text",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "text",
+                                      "text": "No? You say no? I'm only doing this\nas a favor to you!"
+                                    }
+                                  }
+                                ],
+                                "text": "MAN: Hello there, laddie!\nHave I got a deal just for you!\n\nI'll let you have a secret POK{e}MON\n- a MAGIKARP - for just \u00a5500!\n\nSo, you'll buy it, am I right?",
+                                "yes": [
+                                  {
+                                    "propertytype": "cmd-if_flag",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "if_flag",
+                                      "else": [
+                                        {
+                                          "propertytype": "cmd-text",
+                                          "type": "class",
+                                          "value": {
+                                            "cmd": "text",
+                                            "text": "There's no more room for any more\nPOK{e}MON, it looks like."
+                                          }
+                                        }
+                                      ],
+                                      "key": "pokemon_room",
+                                      "then": [
+                                        {
+                                          "propertytype": "cmd-if_money",
+                                          "type": "class",
+                                          "value": {
+                                            "amount": 500,
+                                            "cmd": "if_money",
+                                            "else": [
+                                              {
+                                                "propertytype": "cmd-text",
+                                                "type": "class",
+                                                "value": {
+                                                  "cmd": "text",
+                                                  "text": "You'll need more money than that!"
+                                                }
+                                              }
+                                            ],
+                                            "then": [
+                                              {
+                                                "propertytype": "cmd-take_money",
+                                                "type": "class",
+                                                "value": {
+                                                  "amount": 500,
+                                                  "cmd": "take_money"
+                                                }
+                                              },
+                                              {
+                                                "propertytype": "cmd-set_flag",
+                                                "type": "class",
+                                                "value": {
+                                                  "cmd": "set_flag",
+                                                  "key": "bought_magikarp",
+                                                  "value": true
+                                                }
+                                              },
+                                              {
+                                                "propertytype": "cmd-text",
+                                                "type": "class",
+                                                "value": {
+                                                  "cmd": "text",
+                                                  "text": "{player} paid an outrageous \u00a5500\nand bought the MAGIKARP\u2026"
+                                                }
+                                              },
+                                              {
+                                                "propertytype": "cmd-hide_money",
+                                                "type": "class",
+                                                "value": {
+                                                  "cmd": "hide_money"
+                                                }
+                                              },
+                                              {
+                                                "propertytype": "cmd-give_pokemon",
+                                                "type": "class",
+                                                "value": {
+                                                  "cmd": "give_pokemon",
+                                                  "from": "SALESMAN",
+                                                  "level": 5,
+                                                  "species": "magikarp"
+                                                }
+                                              }
+                                            ]
+                                          }
+                                        }
+                                      ],
+                                      "value": "true"
+                                    }
+                                  }
+                                ]
+                              }
+                            }
+                          ],
+                          "key": "player_gender",
+                          "then": [
+                            {
+                              "propertytype": "cmd-yes_no",
+                              "type": "class",
+                              "value": {
+                                "cmd": "yes_no",
+                                "no": [
+                                  {
+                                    "propertytype": "cmd-text",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "text",
+                                      "text": "No? You say no? I'm only doing this\nas a favor to you!"
+                                    }
+                                  }
+                                ],
+                                "text": "MAN: Hello there, sweetie pie!\nHave I got a deal just for you!\n\nI'll let you have a secret POK{e}MON\n- a MAGIKARP - for just \u00a5500!\n\nSo, you'll buy it, am I right?",
+                                "yes": [
+                                  {
+                                    "propertytype": "cmd-if_flag",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "if_flag",
+                                      "else": [
+                                        {
+                                          "propertytype": "cmd-text",
+                                          "type": "class",
+                                          "value": {
+                                            "cmd": "text",
+                                            "text": "There's no more room for any more\nPOK{e}MON, it looks like."
+                                          }
+                                        }
+                                      ],
+                                      "key": "pokemon_room",
+                                      "then": [
+                                        {
+                                          "propertytype": "cmd-if_money",
+                                          "type": "class",
+                                          "value": {
+                                            "amount": 500,
+                                            "cmd": "if_money",
+                                            "else": [
+                                              {
+                                                "propertytype": "cmd-text",
+                                                "type": "class",
+                                                "value": {
+                                                  "cmd": "text",
+                                                  "text": "You'll need more money than that!"
+                                                }
+                                              }
+                                            ],
+                                            "then": [
+                                              {
+                                                "propertytype": "cmd-take_money",
+                                                "type": "class",
+                                                "value": {
+                                                  "amount": 500,
+                                                  "cmd": "take_money"
+                                                }
+                                              },
+                                              {
+                                                "propertytype": "cmd-set_flag",
+                                                "type": "class",
+                                                "value": {
+                                                  "cmd": "set_flag",
+                                                  "key": "bought_magikarp",
+                                                  "value": true
+                                                }
+                                              },
+                                              {
+                                                "propertytype": "cmd-text",
+                                                "type": "class",
+                                                "value": {
+                                                  "cmd": "text",
+                                                  "text": "{player} paid an outrageous \u00a5500\nand bought the MAGIKARP\u2026"
+                                                }
+                                              },
+                                              {
+                                                "propertytype": "cmd-hide_money",
+                                                "type": "class",
+                                                "value": {
+                                                  "cmd": "hide_money"
+                                                }
+                                              },
+                                              {
+                                                "propertytype": "cmd-give_pokemon",
+                                                "type": "class",
+                                                "value": {
+                                                  "cmd": "give_pokemon",
+                                                  "from": "SALESMAN",
+                                                  "level": 5,
+                                                  "species": "magikarp"
+                                                }
+                                              }
+                                            ]
+                                          }
+                                        }
+                                      ],
+                                      "value": "true"
+                                    }
+                                  }
+                                ]
+                              }
+                            }
+                          ],
+                          "value": "female"
+                        }
+                      },
+                      {
+                        "propertytype": "cmd-hide_money",
+                        "type": "class",
+                        "value": {
+                          "cmd": "hide_money"
+                        }
+                      }
+                    ],
+                    "key": "bought_magikarp",
+                    "then": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "MAN: Well, I don't give refunds.\nYou knew what you were getting!"
+                        }
+                      }
+                    ],
+                    "value": "true"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "spin-rate",
+              "type": "int",
+              "value": 2000
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 64,
+          "y": 128
+        },
+        {
+          "height": 32,
+          "id": 16,
           "name": "PokemonCenterMtmoonGentleman",
           "opacity": 1,
           "properties": [
@@ -1536,7 +1884,7 @@
         },
         {
           "height": 32,
-          "id": 16,
+          "id": 17,
           "name": "PokemonCenterMtmoonBoy",
           "opacity": 1,
           "properties": [
@@ -1551,7 +1899,12 @@
               "value": true
             },
             {
-              "name": "move-radius",
+              "name": "move-radius-x",
+              "type": "int",
+              "value": 1
+            },
+            {
+              "name": "move-radius-y",
               "type": "int",
               "value": 1
             },
@@ -1577,7 +1930,7 @@
             {
               "name": "overworld-texture",
               "type": "string",
-              "value": "camper"
+              "value": "boy"
             },
             {
               "name": "text",
@@ -1594,7 +1947,7 @@
         },
         {
           "height": 32,
-          "id": 17,
+          "id": 18,
           "name": "PokemonCenterMtmoonYoungster",
           "opacity": 1,
           "properties": [
@@ -1647,7 +2000,7 @@
         },
         {
           "height": 32,
-          "id": 18,
+          "id": 19,
           "name": "PokemonCenterCeruleanGentleman",
           "opacity": 1,
           "properties": [
@@ -1695,7 +2048,7 @@
         },
         {
           "height": 32,
-          "id": 19,
+          "id": 20,
           "name": "PokemonCenterCeruleanRocker",
           "opacity": 1,
           "properties": [
@@ -1710,9 +2063,14 @@
               "value": true
             },
             {
-              "name": "move-radius",
+              "name": "move-radius-x",
               "type": "int",
               "value": 1
+            },
+            {
+              "name": "move-radius-y",
+              "type": "int",
+              "value": 0
             },
             {
               "name": "move-rate",
@@ -1736,7 +2094,7 @@
             {
               "name": "overworld-texture",
               "type": "string",
-              "value": "engineer"
+              "value": "rocker"
             },
             {
               "name": "text",
@@ -1753,7 +2111,7 @@
         },
         {
           "height": 32,
-          "id": 20,
+          "id": 21,
           "name": "PokemonCenterCeruleanYoungster",
           "opacity": 1,
           "properties": [
@@ -1768,9 +2126,14 @@
               "value": true
             },
             {
-              "name": "move-radius",
+              "name": "move-radius-x",
               "type": "int",
               "value": 1
+            },
+            {
+              "name": "move-radius-y",
+              "type": "int",
+              "value": 0
             },
             {
               "name": "move-rate",
@@ -1811,7 +2174,7 @@
         },
         {
           "height": 32,
-          "id": 21,
+          "id": 22,
           "name": "PokemonCenterCeruleanLass",
           "opacity": 1,
           "properties": [
@@ -1859,7 +2222,7 @@
         },
         {
           "height": 32,
-          "id": 22,
+          "id": 23,
           "name": "PokemonCenterRoute10Gentleman",
           "opacity": 1,
           "properties": [
@@ -1874,9 +2237,14 @@
               "value": true
             },
             {
-              "name": "move-radius",
+              "name": "move-radius-x",
               "type": "int",
               "value": 1
+            },
+            {
+              "name": "move-radius-y",
+              "type": "int",
+              "value": 0
             },
             {
               "name": "move-rate",
@@ -1917,7 +2285,7 @@
         },
         {
           "height": 32,
-          "id": 23,
+          "id": 24,
           "name": "PokemonCenterRoute10FatMan",
           "opacity": 1,
           "properties": [
@@ -1932,9 +2300,14 @@
               "value": true
             },
             {
-              "name": "move-radius",
+              "name": "move-radius-x",
               "type": "int",
               "value": 1
+            },
+            {
+              "name": "move-radius-y",
+              "type": "int",
+              "value": 0
             },
             {
               "name": "move-rate",
@@ -1975,7 +2348,7 @@
         },
         {
           "height": 32,
-          "id": 24,
+          "id": 25,
           "name": "PokemonCenterRoute10Youngster",
           "opacity": 1,
           "properties": [
@@ -2023,976 +2396,7 @@
         },
         {
           "height": 32,
-          "id": 25,
-          "name": "PokemonCenterVermilionMan",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "move",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "move-radius",
-              "type": "int",
-              "value": 1
-            },
-            {
-              "name": "move-rate",
-              "type": "int",
-              "value": 1800
-            },
-            {
-              "name": "only_if",
-              "propertytype": "only-if",
-              "type": "class",
-              "value": {
-                "type": "variant",
-                "value": [
-                  {
-                    "type": "string",
-                    "value": "vermilion"
-                  }
-                ]
-              }
-            },
-            {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "gentleman"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "My POK{e}MON was poisoned!\nIt fainted while we were walking!"
-            }
-          ],
-          "rotation": 0,
-          "type": "npc",
-          "visible": true,
-          "width": 32,
-          "x": 160,
-          "y": 288
-        },
-        {
-          "height": 32,
           "id": 26,
-          "name": "PokemonCenterVermilionHiker",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "facing-direction",
-              "type": "string",
-              "value": "down"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "only_if",
-              "propertytype": "only-if",
-              "type": "class",
-              "value": {
-                "type": "variant",
-                "value": [
-                  {
-                    "type": "string",
-                    "value": "vermilion"
-                  }
-                ]
-              }
-            },
-            {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "hiker"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "Even if they are the same level,\nPOK{e}MON can have very different\nstats and abilities.\n\nA POK{e}MON raised by a TRAINER is\nstronger than one in the wild."
-            }
-          ],
-          "rotation": 0,
-          "type": "npc",
-          "visible": true,
-          "width": 32,
-          "x": 416,
-          "y": 192
-        },
-        {
-          "height": 32,
-          "id": 27,
-          "name": "PokemonCenterVermilionYoungster",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "move",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "move-radius",
-              "type": "int",
-              "value": 1
-            },
-            {
-              "name": "move-rate",
-              "type": "int",
-              "value": 1800
-            },
-            {
-              "name": "only_if",
-              "propertytype": "only-if",
-              "type": "class",
-              "value": {
-                "type": "variant",
-                "value": [
-                  {
-                    "type": "string",
-                    "value": "vermilion"
-                  }
-                ]
-              }
-            },
-            {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "youngster"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "It is true that a higher-level\nPOK{e}MON will be more powerful\u2026\n\nBut, all POK{e}MON will have weak\npoints against specific types.\n\nSo, there appears to be no\nuniversally strong POK{e}MON."
-            }
-          ],
-          "rotation": 0,
-          "type": "npc",
-          "visible": true,
-          "width": 32,
-          "x": 480,
-          "y": 160
-        },
-        {
-          "height": 32,
-          "id": 28,
-          "name": "PokemonCenterLavenderGentleman",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "facing-direction",
-              "type": "string",
-              "value": "down"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "only_if",
-              "propertytype": "only-if",
-              "type": "class",
-              "value": {
-                "type": "variant",
-                "value": [
-                  {
-                    "type": "string",
-                    "value": "lavender"
-                  }
-                ]
-              }
-            },
-            {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "gentleman"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "TEAM ROCKET will do anything for\nthe sake of money!\n\nThere is no job too dirty, no deed\ntoo heinous, no crime too wicked!"
-            }
-          ],
-          "rotation": 0,
-          "type": "npc",
-          "visible": true,
-          "width": 32,
-          "x": 320,
-          "y": 192
-        },
-        {
-          "height": 32,
-          "id": 29,
-          "name": "PokemonCenterLavenderLass",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "move",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "move-radius",
-              "type": "int",
-              "value": 2
-            },
-            {
-              "name": "move-rate",
-              "type": "int",
-              "value": 1800
-            },
-            {
-              "name": "only_if",
-              "propertytype": "only-if",
-              "type": "class",
-              "value": {
-                "type": "variant",
-                "value": [
-                  {
-                    "type": "string",
-                    "value": "lavender"
-                  }
-                ]
-              }
-            },
-            {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "lass"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "I saw CUBONE's mother trying to\nescape from TEAM ROCKET.\n\nShe was killed trying to get away\u2026"
-            }
-          ],
-          "rotation": 0,
-          "type": "npc",
-          "visible": true,
-          "width": 32,
-          "x": 192,
-          "y": 224
-        },
-        {
-          "height": 32,
-          "id": 30,
-          "name": "PokemonCenterLavenderYoungster",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "move",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "move-radius",
-              "type": "int",
-              "value": 1
-            },
-            {
-              "name": "move-rate",
-              "type": "int",
-              "value": 1800
-            },
-            {
-              "name": "only_if",
-              "propertytype": "only-if",
-              "type": "class",
-              "value": {
-                "type": "variant",
-                "value": [
-                  {
-                    "type": "string",
-                    "value": "lavender"
-                  }
-                ]
-              }
-            },
-            {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "youngster"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "You know how the CUBONE species\nwears skulls, right?\n\nPeople will pay a lot for one."
-            }
-          ],
-          "rotation": 0,
-          "type": "npc",
-          "visible": true,
-          "width": 32,
-          "x": 96,
-          "y": 96
-        },
-        {
-          "height": 32,
-          "id": 31,
-          "name": "PokemonCenterCeladonGentleman",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "movement-behavior",
-              "type": "string",
-              "value": "spinner"
-            },
-            {
-              "name": "only_if",
-              "propertytype": "only-if",
-              "type": "class",
-              "value": {
-                "type": "variant",
-                "value": [
-                  {
-                    "type": "string",
-                    "value": "celadon"
-                  }
-                ]
-              }
-            },
-            {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "gentleman"
-            },
-            {
-              "name": "spin-rate",
-              "type": "int",
-              "value": 2000
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "A POK{e} FLUTE awakens sleeping\nPOK{e}MON. You know that.\n\nIt does so with a sound that only\nthey can hear."
-            }
-          ],
-          "rotation": 0,
-          "type": "npc",
-          "visible": true,
-          "width": 32,
-          "x": 160,
-          "y": 160
-        },
-        {
-          "height": 32,
-          "id": 32,
-          "name": "PokemonCenterCeladonCooltrainerF",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "move",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "move-radius",
-              "type": "int",
-              "value": 2
-            },
-            {
-              "name": "move-rate",
-              "type": "int",
-              "value": 1800
-            },
-            {
-              "name": "only_if",
-              "propertytype": "only-if",
-              "type": "class",
-              "value": {
-                "type": "variant",
-                "value": [
-                  {
-                    "type": "string",
-                    "value": "celadon"
-                  }
-                ]
-              }
-            },
-            {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "ace_trainer"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "I rode here from FUCHSIA.\n\nIt's an uphill ride on CYCLING\nROAD, so I'm exhausted."
-            }
-          ],
-          "rotation": 0,
-          "type": "npc",
-          "visible": true,
-          "width": 32,
-          "x": 352,
-          "y": 224
-        },
-        {
-          "height": 32,
-          "id": 33,
-          "name": "PokemonCenterCeladonYoungster",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "facing-direction",
-              "type": "string",
-              "value": "down"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "only_if",
-              "propertytype": "only-if",
-              "type": "class",
-              "value": {
-                "type": "variant",
-                "value": [
-                  {
-                    "type": "string",
-                    "value": "celadon"
-                  }
-                ]
-              }
-            },
-            {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "youngster"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "If I had a BIKE, I would go to\nCYCLING ROAD!"
-            }
-          ],
-          "rotation": 0,
-          "type": "npc",
-          "visible": true,
-          "width": 32,
-          "x": 416,
-          "y": 192
-        },
-        {
-          "height": 32,
-          "id": 34,
-          "name": "PokemonCenterFuchsiaMan",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "facing-direction",
-              "type": "string",
-              "value": "down"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "only_if",
-              "propertytype": "only-if",
-              "type": "class",
-              "value": {
-                "type": "variant",
-                "value": [
-                  {
-                    "type": "string",
-                    "value": "fuchsia"
-                  }
-                ]
-              }
-            },
-            {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "gentleman"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "You can't become a good TRAINER\nwith just one strong POK{e}MON.\n\nBut raising many POK{e}MON evenly\nis no easy task, either."
-            }
-          ],
-          "rotation": 0,
-          "type": "npc",
-          "visible": true,
-          "width": 32,
-          "x": 416,
-          "y": 192
-        },
-        {
-          "height": 32,
-          "id": 35,
-          "name": "PokemonCenterFuchsiaCooltrainerF",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "facing-direction",
-              "type": "string",
-              "value": "up"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "only_if",
-              "propertytype": "only-if",
-              "type": "class",
-              "value": {
-                "type": "variant",
-                "value": [
-                  {
-                    "type": "string",
-                    "value": "fuchsia"
-                  }
-                ]
-              }
-            },
-            {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "ace_trainer"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "There's a narrow trail west of\nVIRIDIAN CITY.\n\nIt goes to the POK{e}MON LEAGUE HQ.\nThe HQ governs all TRAINERS."
-            }
-          ],
-          "rotation": 0,
-          "type": "npc",
-          "visible": true,
-          "width": 32,
-          "x": 448,
-          "y": 128
-        },
-        {
-          "height": 32,
-          "id": 36,
-          "name": "PokemonCenterFuchsiaYoungster",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "move",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "move-radius",
-              "type": "int",
-              "value": 1
-            },
-            {
-              "name": "move-rate",
-              "type": "int",
-              "value": 1800
-            },
-            {
-              "name": "only_if",
-              "propertytype": "only-if",
-              "type": "class",
-              "value": {
-                "type": "variant",
-                "value": [
-                  {
-                    "type": "string",
-                    "value": "fuchsia"
-                  }
-                ]
-              }
-            },
-            {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "youngster"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "If you're working on a POK{e}DEX,\nvisit the SAFARI ZONE.\n\nAll sorts of rare POK{e}MON breed\nthere."
-            }
-          ],
-          "rotation": 0,
-          "type": "npc",
-          "visible": true,
-          "width": 32,
-          "x": 160,
-          "y": 288
-        },
-        {
-          "height": 32,
-          "id": 37,
-          "name": "PokemonCenterSaffronGentleman",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "facing-direction",
-              "type": "string",
-              "value": "left"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "only_if",
-              "propertytype": "only-if",
-              "type": "class",
-              "value": {
-                "type": "variant",
-                "value": [
-                  {
-                    "type": "string",
-                    "value": "saffron"
-                  }
-                ]
-              }
-            },
-            {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "gentleman"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "SILPH CO. is widely known to all.\n\nIt's a victim of its own fame - it\nattracted TEAM ROCKET."
-            }
-          ],
-          "rotation": 0,
-          "type": "npc",
-          "visible": true,
-          "width": 32,
-          "x": 480,
-          "y": 224
-        },
-        {
-          "height": 32,
-          "id": 38,
-          "name": "PokemonCenterSaffronWoman3",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "move",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "move-radius",
-              "type": "int",
-              "value": 1
-            },
-            {
-              "name": "move-rate",
-              "type": "int",
-              "value": 1800
-            },
-            {
-              "name": "only_if",
-              "propertytype": "only-if",
-              "type": "class",
-              "value": {
-                "type": "variant",
-                "value": [
-                  {
-                    "type": "string",
-                    "value": "saffron"
-                  }
-                ]
-              }
-            },
-            {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "lass"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "POK{e}MON growth rates differ from\nspecies to species."
-            }
-          ],
-          "rotation": 0,
-          "type": "npc",
-          "visible": true,
-          "width": 32,
-          "x": 160,
-          "y": 160
-        },
-        {
-          "height": 32,
-          "id": 39,
-          "name": "PokemonCenterSaffronYoungster",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "move",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "move-radius",
-              "type": "int",
-              "value": 1
-            },
-            {
-              "name": "move-rate",
-              "type": "int",
-              "value": 1800
-            },
-            {
-              "name": "only_if",
-              "propertytype": "only-if",
-              "type": "class",
-              "value": {
-                "type": "variant",
-                "value": [
-                  {
-                    "type": "string",
-                    "value": "saffron"
-                  }
-                ]
-              }
-            },
-            {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "youngster"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "Sigh\u2026\nWouldn't this be great?\n\nIf the ELITE FOUR came and\nstomped TEAM ROCKET?"
-            }
-          ],
-          "rotation": 0,
-          "type": "npc",
-          "visible": true,
-          "width": 32,
-          "x": 320,
-          "y": 224
-        },
-        {
-          "height": 32,
-          "id": 40,
-          "name": "PokemonCenterCinnabarCooltrainerF",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "move",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "move-radius",
-              "type": "int",
-              "value": 1
-            },
-            {
-              "name": "move-rate",
-              "type": "int",
-              "value": 1800
-            },
-            {
-              "name": "only_if",
-              "propertytype": "only-if",
-              "type": "class",
-              "value": {
-                "type": "variant",
-                "value": [
-                  {
-                    "type": "string",
-                    "value": "cinnabar"
-                  }
-                ]
-              }
-            },
-            {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "ace_trainer"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "I came to visit the CINNABAR GYM,\nbut the door is locked tight.\n\nThere should be a key for it\nsomewhere.\n\nCould it be in that burned-out\nmansion?\n\nThe GYM LEADER's friend used to\nlive there, they say."
-            }
-          ],
-          "rotation": 0,
-          "type": "npc",
-          "visible": true,
-          "width": 32,
-          "x": 96,
-          "y": 160
-        },
-        {
-          "height": 32,
-          "id": 41,
-          "name": "PokemonCenterCinnabarGentleman",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "move",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "move-radius",
-              "type": "int",
-              "value": 1
-            },
-            {
-              "name": "move-rate",
-              "type": "int",
-              "value": 1800
-            },
-            {
-              "name": "only_if",
-              "propertytype": "only-if",
-              "type": "class",
-              "value": {
-                "type": "variant",
-                "value": [
-                  {
-                    "type": "string",
-                    "value": "cinnabar"
-                  }
-                ]
-              }
-            },
-            {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "gentleman"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "Do you have lots of friends?\n\nLinking up with the usual friends\nis fun, of course.\n\nBut how about visiting the\nUNION ROOM every so often?\n\nWho knows, you may end up making\nnew friends.\n\nI think it would be worth your time\nto check the UNION ROOM."
-            }
-          ],
-          "rotation": 0,
-          "type": "npc",
-          "visible": true,
-          "width": 32,
-          "x": 320,
-          "y": 256
-        },
-        {
-          "height": 32,
-          "id": 42,
-          "name": "PokemonCenterCinnabarYoungster",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "facing-direction",
-              "type": "string",
-              "value": "left"
-            },
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "only_if",
-              "propertytype": "only-if",
-              "type": "class",
-              "value": {
-                "type": "variant",
-                "value": [
-                  {
-                    "type": "string",
-                    "value": "cinnabar"
-                  }
-                ]
-              }
-            },
-            {
-              "name": "overworld-texture",
-              "type": "string",
-              "value": "youngster"
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "POK{e}MON can still learn techniques\nafter canceling evolution.\n\nEvolution can wait until new moves\nhave been learned."
-            }
-          ],
-          "rotation": 0,
-          "type": "npc",
-          "visible": true,
-          "width": 32,
-          "x": 480,
-          "y": 224
-        },
-        {
-          "height": 32,
-          "id": 43,
           "name": "PokemonCenterRoute10Scientist",
           "opacity": 1,
           "properties": [
@@ -3048,6 +2452,14 @@
                                 "cmd": "text",
                                 "text": "\u2026Oh. I see.\n\nWhen you get 20 kinds of POK{e}MON,\ncome back for the EVERSTONE."
                               }
+                            },
+                            {
+                              "propertytype": "cmd-quest_start",
+                              "type": "class",
+                              "value": {
+                                "cmd": "quest_start",
+                                "quest": "aide_everstone"
+                              }
                             }
                           ],
                           "text": "Oh\u2026 {player}!\nI've been looking for you!\n\nIt's me, one of the ever-present\nAIDES to PROF. OAK.\n\nIf your POK{e}DEX has complete data\non twenty species, I'm supposed to\ngive you a reward from PROF. OAK.\n\nHe entrusted me with this\nEVERSTONE.\n\nSo, {player}, let me ask you.\n\nHave you gathered data on at least\ntwenty kinds of POK{e}MON?",
@@ -3065,6 +2477,14 @@
                                     "value": {
                                       "cmd": "text",
                                       "text": "Let's see\u2026\nUh-oh! You have caught only\n{flag:dex_caught} kinds of POK{e}MON!\n\nYou need 20 kinds\nif you want the EVERSTONE."
+                                    }
+                                  },
+                                  {
+                                    "propertytype": "cmd-quest_start",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "quest_start",
+                                      "quest": "aide_everstone"
                                     }
                                   }
                                 ],
@@ -3150,7 +2570,181 @@
         },
         {
           "height": 32,
-          "id": 44,
+          "id": 27,
+          "name": "PokemonCenterVermilionMan",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "move",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "move-radius-x",
+              "type": "int",
+              "value": 1
+            },
+            {
+              "name": "move-radius-y",
+              "type": "int",
+              "value": 0
+            },
+            {
+              "name": "move-rate",
+              "type": "int",
+              "value": 1800
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "type": "variant",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "vermilion"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "man"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "My POK{e}MON was poisoned!\nIt fainted while we were walking!"
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 160,
+          "y": 288
+        },
+        {
+          "height": 32,
+          "id": 28,
+          "name": "PokemonCenterVermilionHiker",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "down"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "type": "variant",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "vermilion"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "hiker"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Even if they are the same level,\nPOK{e}MON can have very different\nstats and abilities.\n\nA POK{e}MON raised by a TRAINER is\nstronger than one in the wild."
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 416,
+          "y": 192
+        },
+        {
+          "height": 32,
+          "id": 29,
+          "name": "PokemonCenterVermilionYoungster",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "move",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "move-radius-x",
+              "type": "int",
+              "value": 0
+            },
+            {
+              "name": "move-radius-y",
+              "type": "int",
+              "value": 1
+            },
+            {
+              "name": "move-rate",
+              "type": "int",
+              "value": 1800
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "type": "variant",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "vermilion"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "youngster"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "It is true that a higher-level\nPOK{e}MON will be more powerful\u2026\n\nBut, all POK{e}MON will have weak\npoints against specific types.\n\nSo, there appears to be no\nuniversally strong POK{e}MON."
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 480,
+          "y": 160
+        },
+        {
+          "height": 32,
+          "id": 30,
           "name": "PokemonCenterVermilionCooltrainerF",
           "opacity": 1,
           "properties": [
@@ -3181,7 +2775,7 @@
             {
               "name": "overworld-texture",
               "type": "string",
-              "value": "ace_trainer"
+              "value": "cooltrainer_f"
             },
             {
               "name": "script",
@@ -3255,12 +2849,2321 @@
           "width": 32,
           "x": 224,
           "y": 160
+        },
+        {
+          "height": 32,
+          "id": 31,
+          "name": "PokemonCenterLavenderGentleman",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "down"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "type": "variant",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "lavender"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "gentleman"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "TEAM ROCKET will do anything for\nthe sake of money!\n\nThere is no job too dirty, no deed\ntoo heinous, no crime too wicked!"
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 320,
+          "y": 192
+        },
+        {
+          "height": 32,
+          "id": 32,
+          "name": "PokemonCenterLavenderLass",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "move",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "move-radius-x",
+              "type": "int",
+              "value": 0
+            },
+            {
+              "name": "move-radius-y",
+              "type": "int",
+              "value": 2
+            },
+            {
+              "name": "move-rate",
+              "type": "int",
+              "value": 1800
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "type": "variant",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "lavender"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "lass"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "I saw CUBONE's mother trying to\nescape from TEAM ROCKET.\n\nShe was killed trying to get away\u2026"
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 192,
+          "y": 224
+        },
+        {
+          "height": 32,
+          "id": 33,
+          "name": "PokemonCenterLavenderYoungster",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "move",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "move-radius-x",
+              "type": "int",
+              "value": 1
+            },
+            {
+              "name": "move-radius-y",
+              "type": "int",
+              "value": 1
+            },
+            {
+              "name": "move-rate",
+              "type": "int",
+              "value": 1800
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "type": "variant",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "lavender"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "youngster"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "You know how the CUBONE species\nwears skulls, right?\n\nPeople will pay a lot for one."
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 96,
+          "y": 96
+        },
+        {
+          "height": 32,
+          "id": 34,
+          "name": "PokemonCenterCeladonGentleman",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "movement-behavior",
+              "type": "string",
+              "value": "spinner"
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "type": "variant",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "celadon"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "gentleman"
+            },
+            {
+              "name": "spin-rate",
+              "type": "int",
+              "value": 2000
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "A POK{e} FLUTE awakens sleeping\nPOK{e}MON. You know that.\n\nIt does so with a sound that only\nthey can hear."
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 160,
+          "y": 160
+        },
+        {
+          "height": 32,
+          "id": 35,
+          "name": "PokemonCenterCeladonCooltrainerF",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "move",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "move-radius-x",
+              "type": "int",
+              "value": 2
+            },
+            {
+              "name": "move-radius-y",
+              "type": "int",
+              "value": 0
+            },
+            {
+              "name": "move-rate",
+              "type": "int",
+              "value": 1800
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "type": "variant",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "celadon"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "cooltrainer_f"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "I rode here from FUCHSIA.\n\nIt's an uphill ride on CYCLING\nROAD, so I'm exhausted."
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 352,
+          "y": 224
+        },
+        {
+          "height": 32,
+          "id": 36,
+          "name": "PokemonCenterCeladonYoungster",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "down"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "type": "variant",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "celadon"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "youngster"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "If I had a BIKE, I would go to\nCYCLING ROAD!"
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 416,
+          "y": 192
+        },
+        {
+          "height": 32,
+          "id": 37,
+          "name": "PokemonCenterFuchsiaMan",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "down"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "type": "variant",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "fuchsia"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "man"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "You can't become a good TRAINER\nwith just one strong POK{e}MON.\n\nBut raising many POK{e}MON evenly\nis no easy task, either."
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 416,
+          "y": 192
+        },
+        {
+          "height": 32,
+          "id": 38,
+          "name": "PokemonCenterFuchsiaCooltrainerF",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "up"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "type": "variant",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "fuchsia"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "cooltrainer_f"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "There's a narrow trail west of\nVIRIDIAN CITY.\n\nIt goes to the POK{e}MON LEAGUE HQ.\nThe HQ governs all TRAINERS."
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 448,
+          "y": 128
+        },
+        {
+          "height": 32,
+          "id": 39,
+          "name": "PokemonCenterFuchsiaYoungster",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "move",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "move-radius-x",
+              "type": "int",
+              "value": 1
+            },
+            {
+              "name": "move-radius-y",
+              "type": "int",
+              "value": 0
+            },
+            {
+              "name": "move-rate",
+              "type": "int",
+              "value": 1800
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "type": "variant",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "fuchsia"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "youngster"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "If you're working on a POK{e}DEX,\nvisit the SAFARI ZONE.\n\nAll sorts of rare POK{e}MON breed\nthere."
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 160,
+          "y": 288
+        },
+        {
+          "height": 32,
+          "id": 40,
+          "name": "PokemonCenterSaffronGentleman",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "left"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "type": "variant",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "saffron"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "gentleman"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "SILPH CO. is widely known to all.\n\nIt's a victim of its own fame - it\nattracted TEAM ROCKET."
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 480,
+          "y": 224
+        },
+        {
+          "height": 32,
+          "id": 41,
+          "name": "PokemonCenterSaffronWoman3",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "move",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "move-radius-x",
+              "type": "int",
+              "value": 1
+            },
+            {
+              "name": "move-radius-y",
+              "type": "int",
+              "value": 1
+            },
+            {
+              "name": "move-rate",
+              "type": "int",
+              "value": 1800
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "type": "variant",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "saffron"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "woman_3"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "POK{e}MON growth rates differ from\nspecies to species."
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 160,
+          "y": 160
+        },
+        {
+          "height": 32,
+          "id": 42,
+          "name": "PokemonCenterSaffronYoungster",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "move",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "move-radius-x",
+              "type": "int",
+              "value": 0
+            },
+            {
+              "name": "move-radius-y",
+              "type": "int",
+              "value": 1
+            },
+            {
+              "name": "move-rate",
+              "type": "int",
+              "value": 1800
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "type": "variant",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "saffron"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "youngster"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Sigh\u2026\nWouldn't this be great?\n\nIf the ELITE FOUR came and\nstomped TEAM ROCKET?"
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 320,
+          "y": 224
+        },
+        {
+          "height": 32,
+          "id": 43,
+          "name": "PokemonCenterCinnabarCooltrainerF",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "move",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "move-radius-x",
+              "type": "int",
+              "value": 1
+            },
+            {
+              "name": "move-radius-y",
+              "type": "int",
+              "value": 0
+            },
+            {
+              "name": "move-rate",
+              "type": "int",
+              "value": 1800
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "type": "variant",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "cinnabar"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "cooltrainer_f"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "I came to visit the CINNABAR GYM,\nbut the door is locked tight.\n\nThere should be a key for it\nsomewhere.\n\nCould it be in that burned-out\nmansion?\n\nThe GYM LEADER's friend used to\nlive there, they say."
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 96,
+          "y": 160
+        },
+        {
+          "height": 32,
+          "id": 44,
+          "name": "PokemonCenterCinnabarGentleman",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "move",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "move-radius-x",
+              "type": "int",
+              "value": 1
+            },
+            {
+              "name": "move-radius-y",
+              "type": "int",
+              "value": 1
+            },
+            {
+              "name": "move-rate",
+              "type": "int",
+              "value": 1800
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "type": "variant",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "cinnabar"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "gentleman"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Do you have lots of friends?\n\nLinking up with the usual friends\nis fun, of course.\n\nBut how about visiting the\nUNION ROOM every so often?\n\nWho knows, you may end up making\nnew friends.\n\nI think it would be worth your time\nto check the UNION ROOM."
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 320,
+          "y": 256
+        },
+        {
+          "height": 32,
+          "id": 45,
+          "name": "PokemonCenterCinnabarYoungster",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "left"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "type": "variant",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "cinnabar"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "youngster"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "POK{e}MON can still learn techniques\nafter canceling evolution.\n\nEvolution can wait until new moves\nhave been learned."
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 480,
+          "y": 224
+        },
+        {
+          "height": 32,
+          "id": 46,
+          "name": "TwoIslandPokemonCenterF1GbaKid",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "down"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "type": "variant",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "two_island"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "gba_kid"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Have you visited the GAME CORNER\nalready?\n\nIt's no good to go alone.\nYou have to take a friend along."
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 384,
+          "y": 192
+        },
+        {
+          "height": 32,
+          "id": 47,
+          "name": "TwoIslandPokemonCenterF1BugCatcher",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "move",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "move-radius-x",
+              "type": "int",
+              "value": 1
+            },
+            {
+              "name": "move-radius-y",
+              "type": "int",
+              "value": 0
+            },
+            {
+              "name": "move-rate",
+              "type": "int",
+              "value": 1800
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "type": "variant",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "two_island"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "bug_catcher"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Not many people live on\nTWO ISLAND.\n\nThere is this old lady who lives\nout on the cape.\n\nShe's been there since I don't know\nwhen."
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 160,
+          "y": 160
+        },
+        {
+          "height": 32,
+          "id": 48,
+          "name": "ThreeIslandPokemonCenterF1Rocker",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "down"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "type": "variant",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "three_island"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "rocker"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Hey, did you hear the news?\n\nThe PC network here can now link\nwith PCs in KANTO.\n\nI don't know how that came about,\nbut it's fantastic!"
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 416,
+          "y": 96
+        },
+        {
+          "height": 32,
+          "id": 49,
+          "name": "ThreeIslandPokemonCenterF1Lass",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "move",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "move-radius-x",
+              "type": "int",
+              "value": 1
+            },
+            {
+              "name": "move-radius-y",
+              "type": "int",
+              "value": 0
+            },
+            {
+              "name": "move-rate",
+              "type": "int",
+              "value": 1800
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "type": "variant",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "three_island"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "lass"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Let's crush BERRIES!\n\u2026That'd be wasting BERRIES?\n\nYou can always find some BERRIES\non the ground in BERRY FOREST."
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 128,
+          "y": 160
+        },
+        {
+          "height": 32,
+          "id": 50,
+          "name": "ThreeIslandPokemonCenterF1Sailor",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "down"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "type": "variant",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "three_island"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "sailor"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "It's impossible to SURF between the\nislands around these parts.\n\nThe tides are too fast and\ntreacherous."
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 384,
+          "y": 192
+        },
+        {
+          "height": 32,
+          "id": 51,
+          "name": "FourIslandPokemonCenterF1Man",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "move",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "move-radius-x",
+              "type": "int",
+              "value": 1
+            },
+            {
+              "name": "move-radius-y",
+              "type": "int",
+              "value": 1
+            },
+            {
+              "name": "move-rate",
+              "type": "int",
+              "value": 1800
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "type": "variant",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "four_island"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "man"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "There's a rare kind of ICE POK{e}MON\nthat lives in the cave.\n\nWe get a lot of visitors hoping to\nsee that POK{e}MON."
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 352,
+          "y": 224
+        },
+        {
+          "height": 32,
+          "id": 52,
+          "name": "FourIslandPokemonCenterF1Woman3",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "down"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "movement-behavior",
+              "type": "string",
+              "value": "spinner"
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "type": "variant",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "four_island"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "woman_3"
+            },
+            {
+              "name": "spin-directions",
+              "type": "string",
+              "value": "down,up"
+            },
+            {
+              "name": "spin-rate",
+              "type": "int",
+              "value": 2000
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Oh? A POK{e}MON EGG?\n\u2026I have no idea.\n\n\u2026Oh, wait. The DAY-CARE people\nin town were saying something.\n\nThey said that they'd found EGGS\nbefore on their property."
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 192,
+          "y": 192
+        },
+        {
+          "height": 32,
+          "id": 53,
+          "name": "FourIslandPokemonCenterF1Gentleman",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "up"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "type": "variant",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "four_island"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "gentleman"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "What's this?\n\nThe new POK{e}MON JOURNAL hasn't\narrived on this island?"
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 96,
+          "y": 96
+        },
+        {
+          "height": 32,
+          "id": 54,
+          "name": "FourIslandPokemonCenterF1Sign",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "type": "variant",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "four_island"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "player-facing",
+              "type": "string",
+              "value": "up"
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-text",
+                  "type": "class",
+                  "value": {
+                    "cmd": "text",
+                    "text": "This is a POK{e}MON JOURNAL from\nyears ago\u2026\n\nPOK{e}MON JOURNAL\nCONTEST Special!\n\nThe Spring POK{e}MON CONTEST's\nGrand Champion is DAISY OAK of\nPALLET TOWN!"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
+          "visible": true,
+          "width": 32,
+          "x": 128,
+          "y": 64
+        },
+        {
+          "height": 32,
+          "id": 55,
+          "name": "FourIslandPokemonCenterF1Sign2",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "type": "variant",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "four_island"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "player-facing",
+              "type": "string",
+              "value": "up"
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-text",
+                  "type": "class",
+                  "value": {
+                    "cmd": "text",
+                    "text": "This is a POK{e}MON JOURNAL from\nyears ago\u2026\n\nPOK{e}MON JOURNAL\nCONTEST Special!\n\nThe Spring POK{e}MON CONTEST's\nGrand Champion is DAISY OAK of\nPALLET TOWN!"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
+          "visible": true,
+          "width": 32,
+          "x": 96,
+          "y": 64
+        },
+        {
+          "height": 32,
+          "id": 56,
+          "name": "FiveIslandPokemonCenter1FJournal1",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "type": "variant",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "five_island"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_flag",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_flag",
+                    "key": "defeated_rival_champion",
+                    "then": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "POK{e}MON JOURNAL\n\nSpecial Feature:\nELITE FOUR's LORELEI!\n\nKnown for her logical, calculated,\nand cool battling style, LORELEI\nhas a surprising secret!"
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
+          "visible": true,
+          "width": 32,
+          "x": 96,
+          "y": 64
+        },
+        {
+          "height": 32,
+          "id": 57,
+          "name": "FiveIslandPokemonCenter1FJournal2",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "type": "variant",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "five_island"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_flag",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_flag",
+                    "key": "defeated_rival_champion",
+                    "then": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "POK{e}MON JOURNAL\n\nSpecial Feature:\nELITE FOUR's LORELEI!\n\nKnown for her logical, calculated,\nand cool battling style, LORELEI\nhas a surprising secret!"
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
+          "visible": true,
+          "width": 32,
+          "x": 128,
+          "y": 64
+        },
+        {
+          "height": 32,
+          "id": 58,
+          "name": "FiveIslandPokemonCenterF1CooltrainerF",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "up"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "type": "variant",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "five_island"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "cooltrainer_f"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "You're on a quest to catch every\nsingle kind of POK{e}MON?\n\n\u2026How incredible. Please tell me if\nyou catch a strong one!"
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 320,
+          "y": 160
+        },
+        {
+          "height": 32,
+          "id": 59,
+          "name": "FiveIslandPokemonCenterF1Chef",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "move",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "move-radius-x",
+              "type": "int",
+              "value": 1
+            },
+            {
+              "name": "move-radius-y",
+              "type": "int",
+              "value": 0
+            },
+            {
+              "name": "move-rate",
+              "type": "int",
+              "value": 1800
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "type": "variant",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "five_island"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "chef"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "I'm on my way to prepare a meal\nfor a certain high-society person."
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 160,
+          "y": 288
+        },
+        {
+          "height": 32,
+          "id": 60,
+          "name": "SixIslandRivalMeets",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "type": "variant",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "six_island"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_flag",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_flag",
+                    "key": "sevii_rainbow_pass",
+                    "then": [
+                      {
+                        "propertytype": "cmd-if_flag",
+                        "type": "class",
+                        "value": {
+                          "cmd": "if_flag",
+                          "else": [
+                            {
+                              "propertytype": "cmd-spawn_npc",
+                              "type": "class",
+                              "value": {
+                                "cmd": "spawn_npc",
+                                "facing": "down",
+                                "name": "SixIslandRival",
+                                "script": [],
+                                "texture": "gary",
+                                "x": 6,
+                                "y": 6
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-bgm_start",
+                              "type": "class",
+                              "value": {
+                                "cmd": "bgm_start",
+                                "key": "encounter_rival"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-show_exclamation",
+                              "type": "class",
+                              "value": {
+                                "cmd": "show_exclamation",
+                                "target": "SixIslandRival"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-wait",
+                              "type": "class",
+                              "value": {
+                                "cmd": "wait",
+                                "duration": 600
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-walk_to_char",
+                              "type": "class",
+                              "value": {
+                                "character1": "SixIslandRival",
+                                "character2": "player",
+                                "cmd": "walk_to_char"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-face_char",
+                              "type": "class",
+                              "value": {
+                                "character1": "player",
+                                "character2": "SixIslandRival",
+                                "cmd": "face_char"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "{rival}: Hey, {player}!\nHow's your POK{e}DEX filling up?\n\nIt looks like it's impossible to get\nall the POK{e}MON by hanging around\njust these parts.\n\nMaybe there are POK{e}MON we don't\nknow about somewhere far away\u2026\n\n\u2026 \u2026 \u2026  \u2026 \u2026 \u2026  \u2026 \u2026 \u2026\n\nWell, if I can't do it, there's no\nway for you to get it done.\n\nI'm not going to get all desperate\nover this.\n\nI'll keep collecting POK{e}MON at my\nown pace while I train them.\n\nThat's what I'll do.\nSo there's no point staying here.\nI may as well leave for home.\n\nThat's that, then!\nSmell ya later!"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-move_npc",
+                              "type": "class",
+                              "value": {
+                                "character": "SixIslandRival",
+                                "cmd": "move_npc",
+                                "noclip": true,
+                                "path": [
+                                  "down",
+                                  "down",
+                                  "down"
+                                ]
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-play_sound",
+                              "type": "class",
+                              "value": {
+                                "cmd": "play_sound",
+                                "key": "door"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-remove_npc",
+                              "type": "class",
+                              "value": {
+                                "cmd": "remove_npc",
+                                "name": "SixIslandRival"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-bgm_start",
+                              "type": "class",
+                              "value": {
+                                "cmd": "bgm_start",
+                                "key": "map"
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-set_flag",
+                              "type": "class",
+                              "value": {
+                                "cmd": "set_flag",
+                                "key": "sevii_rival_six",
+                                "value": true
+                              }
+                            },
+                            {
+                              "propertytype": "cmd-set_flag",
+                              "type": "class",
+                              "value": {
+                                "cmd": "set_flag",
+                                "key": "sevii_rival_four",
+                                "value": true
+                              }
+                            }
+                          ],
+                          "key": "sevii_rival_six",
+                          "then": [],
+                          "value": "true"
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "trigger",
+              "type": "string",
+              "value": "map_enter"
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
+          "visible": true,
+          "width": 32,
+          "x": 32,
+          "y": 32
+        },
+        {
+          "height": 32,
+          "id": 61,
+          "name": "SixIslandPokemonCenterF1Hiker",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "up"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "type": "variant",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "six_island"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "hiker"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "For ten years, I've searched for\nRUINS.\n\nNo, make that twenty years.\n\nI get this feeling that there's\nsomething hidden on this island."
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 448,
+          "y": 128
+        },
+        {
+          "height": 32,
+          "id": 62,
+          "name": "SixIslandPokemonCenterF1OldMan2",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "down"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "type": "variant",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "six_island"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "old_man_2"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "You know of POK{e}MON that evolve\nonly upon trading, yes?\n\nBut did you know that there are\nstill others?\n\nSome POK{e}MON evolve only when\ntraded while holding specific items."
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 416,
+          "y": 192
+        },
+        {
+          "height": 32,
+          "id": 63,
+          "name": "SevenIslandPokemonCenter1FJournal1",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "type": "variant",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "seven_island"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_flag",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_flag",
+                    "key": "defeated_rival_champion",
+                    "then": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "POK{e}MON JOURNAL\n\nSpecial Feature:\nELITE FOUR's AGATHA!\n\nIn her youth, AGATHA and PROF.\nOAK were rivals who vied for\nsupremacy as TRAINERS."
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
+          "visible": true,
+          "width": 32,
+          "x": 128,
+          "y": 64
+        },
+        {
+          "height": 32,
+          "id": 64,
+          "name": "SevenIslandPokemonCenter1FJournal2",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "type": "variant",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "seven_island"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_flag",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_flag",
+                    "key": "defeated_rival_champion",
+                    "then": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "POK{e}MON JOURNAL\n\nSpecial Feature:\nELITE FOUR's AGATHA!\n\nIn her youth, AGATHA and PROF.\nOAK were rivals who vied for\nsupremacy as TRAINERS."
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
+          "visible": true,
+          "width": 32,
+          "x": 96,
+          "y": 64
+        },
+        {
+          "height": 32,
+          "id": 65,
+          "name": "SevenIslandPokemonCenterF1OldMan1",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "down"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "type": "variant",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "seven_island"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "old_man"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "On this island, different events\noccur depending on connections.\n\nWhat are those connections?\n\nThey are for you to discover on\nyour own."
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 384,
+          "y": 192
+        },
+        {
+          "height": 32,
+          "id": 66,
+          "name": "SevenIslandPokemonCenterF1Sailor",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "left"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "type": "variant",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "seven_island"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "sailor"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Did you ride a SEAGALLOP ferry\nto get here?\n\nThere are at least ten of those\nhigh-speed ships.\n\nI don't know where they all go,\nthough."
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 480,
+          "y": 224
+        },
+        {
+          "height": 32,
+          "id": 67,
+          "name": "SevenIslandPokemonCenterF1Beauty",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "right"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "type": "variant",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "seven_island"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "beauty"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "If you're confident, you should\ncheck out TRAINER TOWER."
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 160,
+          "y": 160
+        },
+        {
+          "height": 32,
+          "id": 68,
+          "name": "PokemonCenterLavenderBaldingMan",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "left"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "type": "variant",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "lavender"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "balding_man"
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "I recently moved to this town.\n\nI hear that MR. FUJI's not from\nthese parts originally, either."
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 480,
+          "y": 224
+        },
+        {
+          "height": 32,
+          "id": 69,
+          "name": "PokemonCenterLavenderBaldingManComes",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "type": "variant",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "lavender"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_flag",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_flag",
+                    "else": [
+                      {
+                        "propertytype": "cmd-remove_npc",
+                        "type": "class",
+                        "value": {
+                          "cmd": "remove_npc",
+                          "name": "PokemonCenterLavenderBaldingMan"
+                        }
+                      }
+                    ],
+                    "key": "defeated_rival_champion",
+                    "then": [],
+                    "value": "true"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "trigger",
+              "type": "string",
+              "value": "map_enter"
+            }
+          ],
+          "rotation": 0,
+          "type": "trigger",
+          "visible": true,
+          "width": 32,
+          "x": 480,
+          "y": 224
         }
       ]
     }
   ],
   "nextlayerid": 7,
-  "nextobjectid": 45,
+  "nextobjectid": 70,
   "properties": [
     {
       "name": "map-settings",
@@ -3482,7 +5385,145 @@
             }
           ],
           "trigger": "map_enter"
-        }
+        },
+        "variants": [
+          {
+            "propertytype": "map-variant",
+            "type": "class",
+            "value": {
+              "name": "Celadon Pok\u00e9mon Center",
+              "variant": "celadon"
+            }
+          },
+          {
+            "propertytype": "map-variant",
+            "type": "class",
+            "value": {
+              "name": "Cerulean Pok\u00e9mon Center",
+              "variant": "cerulean"
+            }
+          },
+          {
+            "propertytype": "map-variant",
+            "type": "class",
+            "value": {
+              "name": "Cinnabar Pok\u00e9mon Center",
+              "variant": "cinnabar"
+            }
+          },
+          {
+            "propertytype": "map-variant",
+            "type": "class",
+            "value": {
+              "name": "Five Island Pok\u00e9mon Center",
+              "variant": "five_island"
+            }
+          },
+          {
+            "propertytype": "map-variant",
+            "type": "class",
+            "value": {
+              "name": "Four Island Pok\u00e9mon Center",
+              "variant": "four_island"
+            }
+          },
+          {
+            "propertytype": "map-variant",
+            "type": "class",
+            "value": {
+              "name": "Fuchsia Pok\u00e9mon Center",
+              "variant": "fuchsia"
+            }
+          },
+          {
+            "propertytype": "map-variant",
+            "type": "class",
+            "value": {
+              "name": "Lavender Pok\u00e9mon Center",
+              "variant": "lavender"
+            }
+          },
+          {
+            "propertytype": "map-variant",
+            "type": "class",
+            "value": {
+              "name": "Mt Moon Pok\u00e9mon Center",
+              "variant": "mtmoon"
+            }
+          },
+          {
+            "propertytype": "map-variant",
+            "type": "class",
+            "value": {
+              "name": "Pewter Pok\u00e9mon Center",
+              "variant": "pewter"
+            }
+          },
+          {
+            "propertytype": "map-variant",
+            "type": "class",
+            "value": {
+              "name": "Route 10 Pok\u00e9mon Center",
+              "variant": "route10"
+            }
+          },
+          {
+            "propertytype": "map-variant",
+            "type": "class",
+            "value": {
+              "name": "Saffron Pok\u00e9mon Center",
+              "variant": "saffron"
+            }
+          },
+          {
+            "propertytype": "map-variant",
+            "type": "class",
+            "value": {
+              "name": "Seven Island Pok\u00e9mon Center",
+              "variant": "seven_island"
+            }
+          },
+          {
+            "propertytype": "map-variant",
+            "type": "class",
+            "value": {
+              "name": "Six Island Pok\u00e9mon Center",
+              "variant": "six_island"
+            }
+          },
+          {
+            "propertytype": "map-variant",
+            "type": "class",
+            "value": {
+              "name": "Three Island Pok\u00e9mon Center",
+              "variant": "three_island"
+            }
+          },
+          {
+            "propertytype": "map-variant",
+            "type": "class",
+            "value": {
+              "name": "Two Island Pok\u00e9mon Center",
+              "variant": "two_island"
+            }
+          },
+          {
+            "propertytype": "map-variant",
+            "type": "class",
+            "value": {
+              "name": "Vermilion Pok\u00e9mon Center",
+              "variant": "vermilion"
+            }
+          },
+          {
+            "propertytype": "map-variant",
+            "type": "class",
+            "value": {
+              "name": "Viridian Pok\u00e9mon Center",
+              "variant": "viridian"
+            }
+          }
+        ]
       }
     }
   ]

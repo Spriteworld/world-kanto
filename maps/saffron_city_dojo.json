@@ -1494,6 +1494,41 @@
               "value": "black_belt"
             },
             {
+              "name": "post-defeat-talk-script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_flag",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_flag",
+                    "else": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "Indeed, I have lost!\n\nBut, I beseech you, do not take\nour emblem as your trophy!\n\nIn return, I will give you a prized\nFIGHTING POK{e}MON!\n\nChoose whichever one you like!"
+                        }
+                      }
+                    ],
+                    "key": "got_hitmon_from_dojo",
+                    "then": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "Grunt!\nStay and train at karate with us!"
+                        }
+                      }
+                    ],
+                    "value": "true"
+                  }
+                }
+              ]
+            },
+            {
               "name": "seen-radius",
               "type": "int",
               "value": 2
@@ -1577,35 +1612,6 @@
         {
           "height": 32,
           "id": 7,
-          "name": "SaffronCityDojoWarp0",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "warp",
-              "type": "string",
-              "value": "KantoWorld"
-            },
-            {
-              "name": "warp-location",
-              "type": "string",
-              "value": "SaffronCityDojoW0Out"
-            }
-          ],
-          "rotation": 0,
-          "type": "warp",
-          "visible": true,
-          "width": 32,
-          "x": 160,
-          "y": 448
-        },
-        {
-          "height": 32,
-          "id": 8,
           "name": "SaffronCityDojoW1",
           "opacity": 1,
           "properties": [
@@ -1625,11 +1631,11 @@
           "visible": true,
           "width": 32,
           "x": 192,
-          "y": 416
+          "y": 448
         },
         {
           "height": 32,
-          "id": 9,
+          "id": 8,
           "name": "SaffronCityDojoWarp1",
           "opacity": 1,
           "properties": [
@@ -1647,6 +1653,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "SaffronCityDojoW1Out"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "mat_down"
             }
           ],
           "rotation": 0,
@@ -1658,7 +1669,7 @@
         },
         {
           "height": 32,
-          "id": 10,
+          "id": 9,
           "name": "SaffronCityDojoW2",
           "opacity": 1,
           "properties": [
@@ -1682,32 +1693,367 @@
         },
         {
           "height": 32,
-          "id": 11,
-          "name": "SaffronCityDojoWarp2",
+          "id": 10,
+          "name": "SaffronCityDojoHitmonleeBall",
           "opacity": 1,
           "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "down"
+            },
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
             },
             {
-              "name": "warp",
-              "type": "string",
-              "value": "KantoWorld"
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "eq",
+                "key": "got_hitmonlee_from_dojo",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "false"
+                  }
+                ]
+              }
             },
             {
-              "name": "warp-location",
+              "name": "overworld-texture",
               "type": "string",
-              "value": "SaffronCityDojoW2Out"
+              "value": "pokeball"
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_flag",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_flag",
+                    "else": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "Better not get greedy\u2026"
+                        }
+                      }
+                    ],
+                    "key": "trainer_defeated_SaffronCityDojoKoichi",
+                    "then": [
+                      {
+                        "propertytype": "cmd-if_flag",
+                        "type": "class",
+                        "value": {
+                          "cmd": "if_flag",
+                          "else": [
+                            {
+                              "propertytype": "cmd-yes_no",
+                              "type": "class",
+                              "value": {
+                                "cmd": "yes_no",
+                                "no": [],
+                                "text": "You want the hard-kicking\nHITMONLEE?",
+                                "yes": [
+                                  {
+                                    "propertytype": "cmd-if_flag",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "if_flag",
+                                      "else": [
+                                        {
+                                          "propertytype": "cmd-text",
+                                          "type": "class",
+                                          "value": {
+                                            "cmd": "text",
+                                            "text": "There's no more room for any more\nPOK{e}MON, it looks like."
+                                          }
+                                        }
+                                      ],
+                                      "key": "pokemon_room",
+                                      "then": [
+                                        {
+                                          "propertytype": "cmd-set_flag",
+                                          "type": "class",
+                                          "value": {
+                                            "cmd": "set_flag",
+                                            "key": "got_hitmon_from_dojo",
+                                            "value": true
+                                          }
+                                        },
+                                        {
+                                          "propertytype": "cmd-set_flag",
+                                          "type": "class",
+                                          "value": {
+                                            "cmd": "set_flag",
+                                            "key": "got_hitmonlee_from_dojo",
+                                            "value": true
+                                          }
+                                        },
+                                        {
+                                          "propertytype": "cmd-remove_npc",
+                                          "type": "class",
+                                          "value": {
+                                            "cmd": "remove_npc",
+                                            "name": "SaffronCityDojoHitmonleeBall"
+                                          }
+                                        },
+                                        {
+                                          "propertytype": "cmd-play_sound",
+                                          "type": "class",
+                                          "value": {
+                                            "cmd": "play_sound",
+                                            "key": "item_get"
+                                          }
+                                        },
+                                        {
+                                          "propertytype": "cmd-text",
+                                          "type": "class",
+                                          "value": {
+                                            "cmd": "text",
+                                            "text": "{player} received the HITMONLEE\nfrom the KARATE MASTER."
+                                          }
+                                        },
+                                        {
+                                          "propertytype": "cmd-give_pokemon",
+                                          "type": "class",
+                                          "value": {
+                                            "cmd": "give_pokemon",
+                                            "from": "KOICHI",
+                                            "level": 25,
+                                            "species": "hitmonlee"
+                                          }
+                                        }
+                                      ],
+                                      "value": "true"
+                                    }
+                                  }
+                                ]
+                              }
+                            }
+                          ],
+                          "key": "got_hitmon_from_dojo",
+                          "then": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "Better not get greedy\u2026"
+                              }
+                            }
+                          ],
+                          "value": "true"
+                        }
+                      }
+                    ],
+                    "value": "true"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
             }
           ],
           "rotation": 0,
-          "type": "warp",
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 160,
+          "y": 96
+        },
+        {
+          "height": 32,
+          "id": 11,
+          "name": "SaffronCityDojoHitmonchanBall",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "down"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "eq",
+                "key": "got_hitmonchan_from_dojo",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "false"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "pokeball"
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-if_flag",
+                  "type": "class",
+                  "value": {
+                    "cmd": "if_flag",
+                    "else": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "Better not get greedy\u2026"
+                        }
+                      }
+                    ],
+                    "key": "trainer_defeated_SaffronCityDojoKoichi",
+                    "then": [
+                      {
+                        "propertytype": "cmd-if_flag",
+                        "type": "class",
+                        "value": {
+                          "cmd": "if_flag",
+                          "else": [
+                            {
+                              "propertytype": "cmd-yes_no",
+                              "type": "class",
+                              "value": {
+                                "cmd": "yes_no",
+                                "no": [],
+                                "text": "You want the piston-punching\nHITMONCHAN?",
+                                "yes": [
+                                  {
+                                    "propertytype": "cmd-if_flag",
+                                    "type": "class",
+                                    "value": {
+                                      "cmd": "if_flag",
+                                      "else": [
+                                        {
+                                          "propertytype": "cmd-text",
+                                          "type": "class",
+                                          "value": {
+                                            "cmd": "text",
+                                            "text": "There's no more room for any more\nPOK{e}MON, it looks like."
+                                          }
+                                        }
+                                      ],
+                                      "key": "pokemon_room",
+                                      "then": [
+                                        {
+                                          "propertytype": "cmd-set_flag",
+                                          "type": "class",
+                                          "value": {
+                                            "cmd": "set_flag",
+                                            "key": "got_hitmon_from_dojo",
+                                            "value": true
+                                          }
+                                        },
+                                        {
+                                          "propertytype": "cmd-set_flag",
+                                          "type": "class",
+                                          "value": {
+                                            "cmd": "set_flag",
+                                            "key": "got_hitmonchan_from_dojo",
+                                            "value": true
+                                          }
+                                        },
+                                        {
+                                          "propertytype": "cmd-remove_npc",
+                                          "type": "class",
+                                          "value": {
+                                            "cmd": "remove_npc",
+                                            "name": "SaffronCityDojoHitmonchanBall"
+                                          }
+                                        },
+                                        {
+                                          "propertytype": "cmd-play_sound",
+                                          "type": "class",
+                                          "value": {
+                                            "cmd": "play_sound",
+                                            "key": "item_get"
+                                          }
+                                        },
+                                        {
+                                          "propertytype": "cmd-text",
+                                          "type": "class",
+                                          "value": {
+                                            "cmd": "text",
+                                            "text": "{player} received the HITMONCHAN\nfrom the KARATE MASTER."
+                                          }
+                                        },
+                                        {
+                                          "propertytype": "cmd-give_pokemon",
+                                          "type": "class",
+                                          "value": {
+                                            "cmd": "give_pokemon",
+                                            "from": "KOICHI",
+                                            "level": 25,
+                                            "species": "hitmonchan"
+                                          }
+                                        }
+                                      ],
+                                      "value": "true"
+                                    }
+                                  }
+                                ]
+                              }
+                            }
+                          ],
+                          "key": "got_hitmon_from_dojo",
+                          "then": [
+                            {
+                              "propertytype": "cmd-text",
+                              "type": "class",
+                              "value": {
+                                "cmd": "text",
+                                "text": "Better not get greedy\u2026"
+                              }
+                            }
+                          ],
+                          "value": "true"
+                        }
+                      }
+                    ],
+                    "value": "true"
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
           "visible": true,
           "width": 32,
           "x": 224,
-          "y": 448
+          "y": 96
         },
         {
           "height": 32,

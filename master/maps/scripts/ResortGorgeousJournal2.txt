@@ -1,0 +1,10 @@
+[
+  {
+    "propertytype": "cmd-text",
+    "type": "class",
+    "value": {
+      "cmd": "text",
+      "text": "POK{e}MON JOURNAL\n\nSpecial Feature: CINNABAR GYM\nLEADER BLAINE!\n\nBLAINE is said to remove his dark\nshades only when he is thinking up\nnew quiz questions."
+    }
+  }
+]

@@ -18,6 +18,14 @@
                   "cmd": "text",
                   "text": "…Oh. I see.\n\nWhen you get 20 kinds of POK{e}MON,\ncome back for the EVERSTONE."
                 }
+              },
+              {
+                "propertytype": "cmd-quest_start",
+                "type": "class",
+                "value": {
+                  "cmd": "quest_start",
+                  "quest": "aide_everstone"
+                }
               }
             ],
             "text": "Oh… {player}!\nI've been looking for you!\n\nIt's me, one of the ever-present\nAIDES to PROF. OAK.\n\nIf your POK{e}DEX has complete data\non twenty species, I'm supposed to\ngive you a reward from PROF. OAK.\n\nHe entrusted me with this\nEVERSTONE.\n\nSo, {player}, let me ask you.\n\nHave you gathered data on at least\ntwenty kinds of POK{e}MON?",
@@ -35,6 +43,14 @@
                       "value": {
                         "cmd": "text",
                         "text": "Let's see…\nUh-oh! You have caught only\n{flag:dex_caught} kinds of POK{e}MON!\n\nYou need 20 kinds\nif you want the EVERSTONE."
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-quest_start",
+                      "type": "class",
+                      "value": {
+                        "cmd": "quest_start",
+                        "quest": "aide_everstone"
                       }
                     }
                   ],

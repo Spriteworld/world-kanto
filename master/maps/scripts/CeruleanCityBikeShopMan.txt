@@ -12,6 +12,13 @@
             "cmd": "if_has_item",
             "else": [
               {
+                "propertytype": "cmd-show_money",
+                "type": "class",
+                "value": {
+                  "cmd": "show_money"
+                }
+              },
+              {
                 "propertytype": "cmd-yes_no",
                 "type": "class",
                 "value": {

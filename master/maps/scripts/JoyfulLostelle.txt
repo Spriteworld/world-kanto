@@ -1,0 +1,10 @@
+[
+  {
+    "propertytype": "cmd-text",
+    "type": "class",
+    "value": {
+      "cmd": "text",
+      "text": "Listen, listen!\n\nPlease show me you being cool\nagain!"
+    }
+  }
+]

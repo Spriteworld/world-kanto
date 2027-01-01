@@ -1,0 +1,103 @@
+[
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "else": [
+        {
+          "propertytype": "cmd-yes_no",
+          "type": "class",
+          "value": {
+            "cmd": "yes_no",
+            "no": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "Oh, really?\nSUBSTITUTE seems so fun…"
+                }
+              }
+            ],
+            "text": "Aww, I wish I was a KANGASKHAN\nbaby.\n\nI'd love to be a substitute for the\nbaby…\n\nAnd snuggle in the mother\nKANGASKHAN's belly pouch.\n\nBut only POK{e}MON can use the\ntechnique SUBSTITUTE…\n\nWant me to teach SUBSTITUTE to\none of your POK{e}MON?",
+            "yes": [
+              {
+                "propertytype": "cmd-yes_no",
+                "type": "class",
+                "value": {
+                  "cmd": "yes_no",
+                  "no": [
+                    {
+                      "propertytype": "cmd-text",
+                      "type": "class",
+                      "value": {
+                        "cmd": "text",
+                        "text": "Oh, really?\nSUBSTITUTE seems so fun…"
+                      }
+                    }
+                  ],
+                  "text": "This move can be learned only\nonce. Is that okay?",
+                  "yes": [
+                    {
+                      "propertytype": "cmd-pokemon_service",
+                      "type": "class",
+                      "value": {
+                        "cmd": "pokemon_service",
+                        "flag": "tutor_substitute",
+                        "move": "substitute",
+                        "service": "move_tutor",
+                        "text": "Which POK{e}MON wants to learn\nSUBSTITUTE?"
+                      }
+                    },
+                    {
+                      "propertytype": "cmd-if_flag",
+                      "type": "class",
+                      "value": {
+                        "cmd": "if_flag",
+                        "else": [
+                          {
+                            "propertytype": "cmd-text",
+                            "type": "class",
+                            "value": {
+                              "cmd": "text",
+                              "text": "Oh, really?\nSUBSTITUTE seems so fun…"
+                            }
+                          }
+                        ],
+                        "key": "tutor_substitute",
+                        "then": [
+                          {
+                            "propertytype": "cmd-text",
+                            "type": "class",
+                            "value": {
+                              "cmd": "text",
+                              "text": "Boy, what I'd give to crawl inside\na KANGASKHAN belly pouch…"
+                            }
+                          }
+                        ],
+                        "value": "true"
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "key": "tutor_substitute",
+      "then": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "Boy, what I'd give to crawl inside\na KANGASKHAN belly pouch…"
+          }
+        }
+      ],
+      "value": "true"
+    }
+  }
+]

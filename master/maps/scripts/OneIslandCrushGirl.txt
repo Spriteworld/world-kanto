@@ -1,0 +1,31 @@
+[
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "else": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "I wish I could trade POK{e}MON with\nmy boyfriend who lives far away…"
+          }
+        }
+      ],
+      "key": "sevii_linked",
+      "then": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "I traded POK{e}MON with my boyfriend\nfar away!\n\nEveryone's saying that we can\nthank you and CELIO.\n\nSo, thank you!"
+          }
+        }
+      ],
+      "value": "true"
+    }
+  }
+]

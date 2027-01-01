@@ -1,0 +1,46 @@
+[
+  {
+    "propertytype": "cmd-yes_no",
+    "type": "class",
+    "value": {
+      "cmd": "yes_no",
+      "no": [],
+      "text": "Ahoy, there!\nDo you want to sail to VERMILION?",
+      "yes": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "All right!\nAll aboard SEAGALLOP HI-SPEED 7!"
+          }
+        },
+        {
+          "propertytype": "cmd-play_sound",
+          "type": "class",
+          "value": {
+            "cmd": "play_sound",
+            "key": "ship"
+          }
+        },
+        {
+          "propertytype": "cmd-ferry_ride",
+          "type": "class",
+          "value": {
+            "cmd": "ferry_ride",
+            "direction": "west"
+          }
+        },
+        {
+          "propertytype": "cmd-warp_player",
+          "type": "class",
+          "value": {
+            "anchor": "VermilionCityFerry",
+            "cmd": "warp_player",
+            "map": "KantoWorld"
+          }
+        }
+      ]
+    }
+  }
+]

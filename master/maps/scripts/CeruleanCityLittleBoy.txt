@@ -1,0 +1,31 @@
+[
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "else": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "If that SLOWBRO wasn't there, you\ncould CUT down the small tree.\n\nThat way, you could get to the\nother side.\n\nI think there's a way around it,\nthough."
+          }
+        }
+      ],
+      "key": "got_ss_ticket",
+      "then": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "Did you know that you can CUT down\nsmall trees?\n\nEven that small tree in front of\nthe shop can be CUT down.\n\nI think there's a way around it,\nthough."
+          }
+        }
+      ],
+      "value": "true"
+    }
+  }
+]

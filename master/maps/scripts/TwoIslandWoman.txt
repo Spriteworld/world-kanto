@@ -1,0 +1,10 @@
+[
+  {
+    "propertytype": "cmd-text",
+    "type": "class",
+    "value": {
+      "cmd": "text",
+      "text": "The shopkeeper's brother took\na job at the GAME CORNER.\n\nHe's trying to pull together money\nso they can buy more merchandise."
+    }
+  }
+]

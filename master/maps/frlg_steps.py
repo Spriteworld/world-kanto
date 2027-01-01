@@ -4,10 +4,10 @@
 - `sw_sand` on the tiles drawn where FRLG's metatile behaviour is MB_SAND (0x21) or MB_SAND_CAVE (0x2B). The game
   leaves footprints and tyre tracks on them (character's src/objects/interactables/tracks.js).
 - worlds/_base/tileset/step_effects.png: footprints, tyre tracks, landing dust, landing on tall grass, the jump
-  shadow. One 32x32 cell each, drawn at the tile's corner; the order is FRAMES' (src/utilities/stepFx.js).
+  shadow, the splash of a jump into water. One 32x32 cell each, drawn at the tile's corner; the order is FRAMES' (src/utilities/stepFx.js).
 
-The builds never look at `sw_sand` (build_kanto_frlg.py's rel_props), and rewriting frlg_extra drops it: run this again
-after build_kanto_frlg.py.
+The builds never look at `sw_sand` (build_kanto_frlg.py's rel_props), and tiles they add to frlg_extra don't have it: run
+this again after build_kanto_frlg.py.
 
     python3 worlds/kanto/master/maps/frlg_steps.py && python3 worlds/_mapbuild/update_maps.py kanto
 """
@@ -59,7 +59,8 @@ def sheet(d, out):
     # (picture, frame height, frames as columns, palette, where the frame goes in the 16x16 tile)
     parts = [('sand_footprints', 16, 1, general0, 0), ('bike_tire_tracks', 16, 2, general0, 0),
              ('ground_impact_dust', 8, 1, general0, 8), ('jump_tall_grass', 8, 1, general1, 8),
-             ('shadow_medium', 8, 1, [(0, 0, 0)] * 16, 8)]
+             ('shadow_medium', 8, 1, [(0, 0, 0)] * 16, 8),
+             ('jump_big_splash', 16, 1, general0, 0)]
     cells = []
     for name, h, cols, pal, dy in parts:
         with Image.open(src / f'pics/{name}.png') as im:
@@ -78,13 +79,15 @@ def sheet(d, out):
     print(out.name, len(cells), 'frames')
 
 
+
 def main():
     sys.path.insert(0, str(HERE))
     import build_kanto_frlg as B
     import frlg_decomp as F
     for name, ids in SAND.items():
         tag(B.lib.resolve_tileset_json(name), ids)
-    sheet(F.Decomp(str(B.DEFAULT_DECOMP)), B.lib.resolve_tileset_json('caves').parent / 'step_effects.png')
+    decomp, tilesets = F.Decomp(str(B.DEFAULT_DECOMP)), B.lib.resolve_tileset_json('caves').parent
+    sheet(decomp, tilesets / 'step_effects.png')
 
 
 if __name__ == '__main__':

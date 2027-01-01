@@ -2530,7 +2530,7 @@
             {
               "name": "overworld-texture",
               "type": "string",
-              "value": "gentleman"
+              "value": "rocket_grunt_m"
             },
             {
               "name": "seen-radius",
@@ -2614,7 +2614,7 @@
             {
               "name": "overworld-texture",
               "type": "string",
-              "value": "gentleman"
+              "value": "rocket_grunt_m"
             },
             {
               "name": "seen-radius",
@@ -2690,7 +2690,7 @@
             {
               "name": "overworld-texture",
               "type": "string",
-              "value": "gentleman"
+              "value": "rocket_grunt_m"
             },
             {
               "name": "seen-radius",
@@ -2824,6 +2824,89 @@
         {
           "height": 32,
           "id": 6,
+          "name": "PokemonTowerF7MrFuji",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "facing-direction",
+              "type": "string",
+              "value": "down"
+            },
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "only_if",
+              "propertytype": "only-if",
+              "type": "class",
+              "value": {
+                "comparison": "eq",
+                "key": "rescued_mr_fuji",
+                "type": "flag",
+                "value": [
+                  {
+                    "type": "string",
+                    "value": "false"
+                  }
+                ]
+              }
+            },
+            {
+              "name": "overworld-texture",
+              "type": "string",
+              "value": "mr_fuji"
+            },
+            {
+              "name": "script",
+              "type": "list",
+              "value": [
+                {
+                  "propertytype": "cmd-text",
+                  "type": "class",
+                  "value": {
+                    "cmd": "text",
+                    "text": "MR. FUJI: Heh?\nYou came to save me?\n\nThank you. But, I came here of my\nown free will.\n\nI came to calm the spirit of\nCUBONE's mother.\n\nI think MAROWAK's spirit has\nfinally left us.\n\nI must thank you for your kind\nconcern.\n\nFollow me to my home, POK{e}MON\nHOUSE, at the foot of this tower."
+                  }
+                },
+                {
+                  "propertytype": "cmd-set_flag",
+                  "type": "class",
+                  "value": {
+                    "cmd": "set_flag",
+                    "key": "rescued_mr_fuji",
+                    "value": true
+                  }
+                },
+                {
+                  "propertytype": "cmd-warp_player",
+                  "type": "class",
+                  "value": {
+                    "cmd": "warp_player",
+                    "map": "KantoLavenderTownVolunteerPokemonHouse",
+                    "x": 4,
+                    "y": 7
+                  }
+                }
+              ]
+            },
+            {
+              "name": "script-repeatable",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "npc",
+          "visible": true,
+          "width": 32,
+          "x": 352,
+          "y": 128
+        },
+        {
+          "height": 32,
+          "id": 7,
           "name": "PokemonTowerF7HiddenSootheBell",
           "opacity": 1,
           "properties": [
@@ -2834,6 +2917,11 @@
             },
             {
               "name": "hidden",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "invisible",
               "type": "bool",
               "value": true
             },
@@ -2907,7 +2995,7 @@
   "infinite": false,
   "compressionlevel": -1,
   "nextlayerid": 9,
-  "nextobjectid": 7,
+  "nextobjectid": 8,
   "properties": [
     {
       "name": "frlg-gen",
@@ -2967,7 +3055,8 @@
           }
         ],
         "ghosts": true,
-        "isCave": true
+        "isCave": true,
+        "weather_type": "fog"
       }
     }
   ]

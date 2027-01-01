@@ -1,0 +1,52 @@
+[
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "else": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "From here on, you face the\nELITE FOUR one by one.\n\nIf you win, a door opens to the\nnext TRAINER. Good luck!"
+          }
+        }
+      ],
+      "key": "national_dex",
+      "then": [
+        {
+          "propertytype": "cmd-if_flag",
+          "type": "class",
+          "value": {
+            "cmd": "if_flag",
+            "else": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "I am so sorry, but you've wasted\nyour time coming here.\n\nLORELEI of the ELITE FOUR is\nabsent, you see.\n\nAs a result, the POK{e}MON LEAGUE is\nclosed for the time being."
+                }
+              }
+            ],
+            "key": "sevii_linked",
+            "then": [
+              {
+                "propertytype": "cmd-text",
+                "type": "class",
+                "value": {
+                  "cmd": "text",
+                  "text": "From here on, you face the\nELITE FOUR one by one.\n\nIf you win, a door opens to the\nnext TRAINER. Good luck!"
+                }
+              }
+            ],
+            "value": "true"
+          }
+        }
+      ],
+      "value": "true"
+    }
+  }
+]

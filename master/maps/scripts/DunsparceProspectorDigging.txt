@@ -1,0 +1,10 @@
+[
+  {
+    "propertytype": "cmd-text",
+    "type": "class",
+    "value": {
+      "cmd": "text",
+      "text": "Hey, there!\nHow's it going?\n\nWhat am I doing here, you ask?\nWhy, I'm prospecting for gold!\n\nWhen I strike it rich, I'm buying\na house in KANTO."
+    }
+  }
+]

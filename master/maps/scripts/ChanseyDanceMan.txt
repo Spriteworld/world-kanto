@@ -1,0 +1,54 @@
+[
+  {
+    "propertytype": "cmd-text",
+    "type": "class",
+    "value": {
+      "cmd": "text",
+      "text": "Dance, dance!\nCHANSEY Dance!\n\nYou join in, too!\nDance, dance!"
+    }
+  },
+  {
+    "propertytype": "cmd-yes_no",
+    "type": "class",
+    "value": {
+      "cmd": "yes_no",
+      "no": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "Come on, dance!"
+          }
+        }
+      ],
+      "text": "Would you like to dance?",
+      "yes": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "{player} danced the CHANSEY Dance!"
+          }
+        },
+        {
+          "propertytype": "cmd-heal_party",
+          "type": "class",
+          "value": {
+            "cmd": "heal_party",
+            "style": "rest"
+          }
+        },
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "Ahahahaha!\n\nThere, you're all chipper now!\nLucky!"
+          }
+        }
+      ]
+    }
+  }
+]

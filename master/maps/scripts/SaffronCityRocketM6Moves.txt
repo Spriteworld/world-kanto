@@ -1,0 +1,47 @@
+[
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "else": [],
+      "key": "doors_shuffled",
+      "then": [
+        {
+          "propertytype": "cmd-if_flag",
+          "type": "class",
+          "value": {
+            "cmd": "if_flag",
+            "else": [],
+            "key": "hide_saffron_rockets",
+            "then": [
+              {
+                "propertytype": "cmd-if_npc_at",
+                "type": "class",
+                "value": {
+                  "anchor": "SilphCoF1W0Out",
+                  "cmd": "if_npc_at",
+                  "else": [
+                    {
+                      "propertytype": "cmd-warp_npc",
+                      "type": "class",
+                      "value": {
+                        "anchor": "SilphCoF1W0Out",
+                        "character": "SaffronCityRocketM6",
+                        "cmd": "warp_npc"
+                      }
+                    }
+                  ],
+                  "name": "player",
+                  "then": []
+                }
+              }
+            ],
+            "value": "false"
+          }
+        }
+      ],
+      "value": "false"
+    }
+  }
+]

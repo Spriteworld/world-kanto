@@ -1,0 +1,39 @@
+[
+  {
+    "propertytype": "cmd-if_var",
+    "type": "class",
+    "value": {
+      "cmd": "if_var",
+      "else": [
+        {
+          "propertytype": "cmd-set_var",
+          "type": "class",
+          "value": {
+            "cmd": "set_var",
+            "key": "in_purified_zone",
+            "value": "true"
+          }
+        },
+        {
+          "propertytype": "cmd-heal_party",
+          "type": "class",
+          "value": {
+            "cmd": "heal_party",
+            "style": "rest"
+          }
+        },
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "Entered the purified and protected\nzone.\n\n{player}'s POK{e}MON were fully\nhealed."
+          }
+        }
+      ],
+      "key": "in_purified_zone",
+      "then": [],
+      "value": "true"
+    }
+  }
+]

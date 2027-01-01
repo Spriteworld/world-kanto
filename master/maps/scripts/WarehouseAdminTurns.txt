@@ -1,0 +1,11 @@
+[
+  {
+    "propertytype": "cmd-look-npc",
+    "type": "class",
+    "value": {
+      "cmd": "look-npc",
+      "direction": "left",
+      "target": "trainer_WarehouseAdmin2"
+    }
+  }
+]

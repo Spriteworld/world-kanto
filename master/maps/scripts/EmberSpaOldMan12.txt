@@ -1,0 +1,64 @@
+[
+  {
+    "propertytype": "cmd-if_flag",
+    "type": "class",
+    "value": {
+      "cmd": "if_flag",
+      "else": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "Hot springs go hand-in-hand with\nvolcanoes.\n\nThe EMBER SPA here, well,\nI made it years ago.\n\nI hewed the pool right out of a\ngigantic boulder by hand.\n\nI was using this at the time.\nI suppose I can part with it."
+          }
+        },
+        {
+          "propertytype": "cmd-give_item",
+          "type": "class",
+          "value": {
+            "cmd": "give_item",
+            "item": "hm06_rock_smash"
+          }
+        },
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "{player} received HM06\nfrom the old man."
+          }
+        },
+        {
+          "propertytype": "cmd-set_flag",
+          "type": "class",
+          "value": {
+            "cmd": "set_flag",
+            "key": "has_rock_smash",
+            "value": true
+          }
+        },
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "That shatters boulders as if they\nwere made of crackers."
+          }
+        }
+      ],
+      "key": "has_rock_smash",
+      "then": [
+        {
+          "propertytype": "cmd-text",
+          "type": "class",
+          "value": {
+            "cmd": "text",
+            "text": "That shatters boulders as if they\nwere made of crackers."
+          }
+        }
+      ],
+      "value": "true"
+    }
+  }
+]

@@ -7338,6 +7338,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "battle-texture",
+              "type": "string",
+              "value": "burglar"
+            },
+            {
               "name": "encounter-music",
               "type": "string",
               "value": "rocket"
@@ -7355,7 +7360,7 @@
             {
               "name": "overworld-texture",
               "type": "string",
-              "value": "gentleman"
+              "value": "poke_maniac"
             },
             {
               "name": "seen-radius",
@@ -7426,15 +7431,15 @@
             {
               "name": "warp-dir",
               "type": "string",
-              "value": "down"
+              "value": "left"
             }
           ],
           "rotation": 0,
           "type": "warpLocation",
           "visible": true,
           "width": 32,
-          "x": 288,
-          "y": 128
+          "x": 256,
+          "y": 96
         },
         {
           "height": 32,
@@ -7484,15 +7489,15 @@
             {
               "name": "warp-dir",
               "type": "string",
-              "value": "down"
+              "value": "left"
             }
           ],
           "rotation": 0,
           "type": "warpLocation",
           "visible": true,
           "width": 32,
-          "x": 1088,
-          "y": 736
+          "x": 1056,
+          "y": 704
         },
         {
           "height": 32,
@@ -7542,15 +7547,15 @@
             {
               "name": "warp-dir",
               "type": "string",
-              "value": "down"
+              "value": "right"
             }
           ],
           "rotation": 0,
           "type": "warpLocation",
           "visible": true,
           "width": 32,
-          "x": 192,
-          "y": 480
+          "x": 224,
+          "y": 448
         },
         {
           "height": 32,
@@ -7600,15 +7605,15 @@
             {
               "name": "warp-dir",
               "type": "string",
-              "value": "down"
+              "value": "left"
             }
           ],
           "rotation": 0,
           "type": "warpLocation",
           "visible": true,
           "width": 32,
-          "x": 288,
-          "y": 480
+          "x": 256,
+          "y": 448
         },
         {
           "height": 32,

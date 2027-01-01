@@ -1422,7 +1422,7 @@
               "type": "class",
               "value": {
                 "comparison": "eq",
-                "key": "defeated_rival_champion",
+                "key": "league_champion_beaten",
                 "type": "flag",
                 "value": [
                   {
@@ -1520,7 +1520,7 @@
               "type": "class",
               "value": {
                 "comparison": "eq",
-                "key": "defeated_rival_champion",
+                "key": "league_champion_beaten",
                 "type": "flag",
                 "value": [
                   {
@@ -1557,10 +1557,31 @@
                   }
                 },
                 {
-                  "propertytype": "cmd-text",
+                  "propertytype": "cmd-if_flag",
                   "type": "class",
                   "value": {
-                    "text": "{rival}: Hey, {player}!\n\nI was looking forward to seeing\nyou, {player}.\n\nMy rival should be strong to keep\nme sharp.\n\nWhile working on my POK{e}DEX, I\nlooked all over for POK{e}MON.\n\nNot only that, I assembled teams\nthat would beat any POK{e}MON type.\n\nAnd now\u2026\n\nI'm the POK{e}MON LEAGUE CHAMPION!\n\n{player}!\nDo you know what that means?\n\nI'll tell you.\n\nI am the most powerful TRAINER in\nthe world!"
+                    "cmd": "if_flag",
+                    "else": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "text": "{rival}: Hey, {player}!\n\nI was looking forward to seeing\nyou, {player}.\n\nMy rival should be strong to keep\nme sharp.\n\nWhile working on my POK{e}DEX, I\nlooked all over for POK{e}MON.\n\nNot only that, I assembled teams\nthat would beat any POK{e}MON type.\n\nAnd now\u2026\n\nI'm the POK{e}MON LEAGUE CHAMPION!\n\n{player}!\nDo you know what that means?\n\nI'll tell you.\n\nI am the most powerful TRAINER in\nthe world!"
+                        }
+                      }
+                    ],
+                    "key": "defeated_rival_champion",
+                    "then": [
+                      {
+                        "propertytype": "cmd-text",
+                        "type": "class",
+                        "value": {
+                          "cmd": "text",
+                          "text": "{rival}: Hey, {player}!\n\nYou came back, {player}!\nHahah, that is so great!\n\nMy rival should be strong to keep\nme sharp.\n\nWhile working on my POK{e}DEX, I\nlooked all over for POK{e}MON.\n\nNot only that, I assembled teams\nthat would beat any POK{e}MON type.\n\nAnd now\u2026\n\nI'm the POK{e}MON LEAGUE CHAMPION!\n\n{player}!\nDo you know what that means?\n\nI'll tell you.\n\nI am the most powerful TRAINER in\nthe world!"
+                        }
+                      }
+                    ],
+                    "value": "true"
                   }
                 },
                 {
@@ -1571,99 +1592,212 @@
                     "key": "rival_has_squirtle",
                     "then": [
                       {
-                        "propertytype": "cmd-start_battle",
+                        "propertytype": "cmd-if_flag",
                         "type": "class",
                         "value": {
-                          "battle-texture": "gary",
-                          "items": [
+                          "cmd": "if_flag",
+                          "else": [
                             {
-                              "propertytype": "inventory-entry",
+                              "propertytype": "cmd-start_battle",
                               "type": "class",
                               "value": {
-                                "name": "full_restore",
-                                "qty": 4
+                                "battle-texture": "gary_champion",
+                                "items": [
+                                  {
+                                    "propertytype": "inventory-entry",
+                                    "type": "class",
+                                    "value": {
+                                      "name": "full_restore",
+                                      "qty": 4
+                                    }
+                                  }
+                                ],
+                                "name": "{rival}",
+                                "post_defeat_text": "NO!\nThat can't be!\nYou beat me at my best!\n\nAfter all that work to become\nthe LEAGUE CHAMP?\n\nMy reign is over already?\nIt's not fair!",
+                                "team": [
+                                  {
+                                    "propertytype": "trainer-pokemon",
+                                    "type": "class",
+                                    "value": {
+                                      "level": 59,
+                                      "move1": "Aerial Ace",
+                                      "move2": "Feather Dance",
+                                      "move3": "Sand Attack",
+                                      "move4": "Whirlwind",
+                                      "species": "pidgeot"
+                                    }
+                                  },
+                                  {
+                                    "propertytype": "trainer-pokemon",
+                                    "type": "class",
+                                    "value": {
+                                      "level": 57,
+                                      "move1": "Psychic",
+                                      "move2": "Future Sight",
+                                      "move3": "Recover",
+                                      "move4": "Reflect",
+                                      "species": "alakazam"
+                                    }
+                                  },
+                                  {
+                                    "propertytype": "trainer-pokemon",
+                                    "type": "class",
+                                    "value": {
+                                      "level": 59,
+                                      "move1": "Take Down",
+                                      "move2": "Earthquake",
+                                      "move3": "Rock Tomb",
+                                      "move4": "Scary Face",
+                                      "species": "rhydon"
+                                    }
+                                  },
+                                  {
+                                    "propertytype": "trainer-pokemon",
+                                    "type": "class",
+                                    "value": {
+                                      "level": 59,
+                                      "move1": "Extreme Speed",
+                                      "move2": "Flamethrower",
+                                      "move3": "Roar",
+                                      "move4": "Bite",
+                                      "species": "arcanine"
+                                    }
+                                  },
+                                  {
+                                    "propertytype": "trainer-pokemon",
+                                    "type": "class",
+                                    "value": {
+                                      "level": 61,
+                                      "move1": "Giga Drain",
+                                      "move2": "Egg Bomb",
+                                      "move3": "Sleep Powder",
+                                      "move4": "Light Screen",
+                                      "species": "exeggutor"
+                                    }
+                                  },
+                                  {
+                                    "propertytype": "trainer-pokemon",
+                                    "type": "class",
+                                    "value": {
+                                      "item": "sitrus_berry",
+                                      "level": 63,
+                                      "move1": "Hydro Pump",
+                                      "move2": "Rain Dance",
+                                      "move3": "Skull Bash",
+                                      "move4": "Bite",
+                                      "species": "blastoise"
+                                    }
+                                  }
+                                ],
+                                "type": "trainer",
+                                "use-ai": "champions",
+                                "vs-banner-color": "yellow",
+                                "vs-screen": true
                               }
                             }
                           ],
-                          "name": "{rival}",
-                          "post_defeat_text": "NO!\nThat can't be!\nYou beat me at my best!\n\nAfter all that work to become\nthe LEAGUE CHAMP?\n\nMy reign is over already?\nIt's not fair!",
-                          "team": [
+                          "key": "sevii_linked",
+                          "then": [
                             {
-                              "propertytype": "trainer-pokemon",
+                              "propertytype": "cmd-start_battle",
                               "type": "class",
                               "value": {
-                                "level": 59,
-                                "move1": "Aerial Ace",
-                                "move2": "Feather Dance",
-                                "move3": "Sand Attack",
-                                "move4": "Whirlwind",
-                                "species": "pidgeot"
-                              }
-                            },
-                            {
-                              "propertytype": "trainer-pokemon",
-                              "type": "class",
-                              "value": {
-                                "level": 57,
-                                "move1": "Psychic",
-                                "move2": "Future Sight",
-                                "move3": "Recover",
-                                "move4": "Reflect",
-                                "species": "alakazam"
-                              }
-                            },
-                            {
-                              "propertytype": "trainer-pokemon",
-                              "type": "class",
-                              "value": {
-                                "level": 59,
-                                "move1": "Take Down",
-                                "move2": "Earthquake",
-                                "move3": "Rock Tomb",
-                                "move4": "Scary Face",
-                                "species": "rhydon"
-                              }
-                            },
-                            {
-                              "propertytype": "trainer-pokemon",
-                              "type": "class",
-                              "value": {
-                                "level": 59,
-                                "move1": "Extreme Speed",
-                                "move2": "Flamethrower",
-                                "move3": "Roar",
-                                "move4": "Bite",
-                                "species": "arcanine"
-                              }
-                            },
-                            {
-                              "propertytype": "trainer-pokemon",
-                              "type": "class",
-                              "value": {
-                                "level": 61,
-                                "move1": "Giga Drain",
-                                "move2": "Egg Bomb",
-                                "move3": "Sleep Powder",
-                                "move4": "Light Screen",
-                                "species": "exeggutor"
-                              }
-                            },
-                            {
-                              "propertytype": "trainer-pokemon",
-                              "type": "class",
-                              "value": {
-                                "item": "sitrus_berry",
-                                "level": 63,
-                                "move1": "Hydro Pump",
-                                "move2": "Rain Dance",
-                                "move3": "Skull Bash",
-                                "move4": "Bite",
-                                "species": "blastoise"
+                                "battle-texture": "gary_champion",
+                                "items": [
+                                  {
+                                    "propertytype": "inventory-entry",
+                                    "type": "class",
+                                    "value": {
+                                      "name": "full_restore",
+                                      "qty": 4
+                                    }
+                                  }
+                                ],
+                                "name": "{rival}",
+                                "post_defeat_text": "NO!\nThat can't be!\nYou beat me at my best!\n\nAfter all that work to become\nthe LEAGUE CHAMP?\n\nMy reign is over already?\nIt's not fair!",
+                                "team": [
+                                  {
+                                    "propertytype": "trainer-pokemon",
+                                    "type": "class",
+                                    "value": {
+                                      "level": 72,
+                                      "move1": "Megahorn",
+                                      "move2": "Earthquake",
+                                      "move3": "Counter",
+                                      "move4": "Rock Tomb",
+                                      "species": "heracross"
+                                    }
+                                  },
+                                  {
+                                    "propertytype": "trainer-pokemon",
+                                    "type": "class",
+                                    "value": {
+                                      "level": 73,
+                                      "move1": "Psychic",
+                                      "move2": "Shadow Ball",
+                                      "move3": "Calm Mind",
+                                      "move4": "Reflect",
+                                      "species": "alakazam"
+                                    }
+                                  },
+                                  {
+                                    "propertytype": "trainer-pokemon",
+                                    "type": "class",
+                                    "value": {
+                                      "level": 72,
+                                      "move1": "Crunch",
+                                      "move2": "Earthquake",
+                                      "move3": "Thunderbolt",
+                                      "move4": "Aerial Ace",
+                                      "species": "tyranitar"
+                                    }
+                                  },
+                                  {
+                                    "propertytype": "trainer-pokemon",
+                                    "type": "class",
+                                    "value": {
+                                      "level": 73,
+                                      "move1": "Extreme Speed",
+                                      "move2": "Overheat",
+                                      "move3": "Aerial Ace",
+                                      "move4": "Iron Tail",
+                                      "species": "arcanine"
+                                    }
+                                  },
+                                  {
+                                    "propertytype": "trainer-pokemon",
+                                    "type": "class",
+                                    "value": {
+                                      "level": 73,
+                                      "move1": "Giga Drain",
+                                      "move2": "Psychic",
+                                      "move3": "Sleep Powder",
+                                      "move4": "Light Screen",
+                                      "species": "exeggutor"
+                                    }
+                                  },
+                                  {
+                                    "propertytype": "trainer-pokemon",
+                                    "type": "class",
+                                    "value": {
+                                      "item": "sitrus_berry",
+                                      "level": 75,
+                                      "move1": "Hydro Pump",
+                                      "move2": "Ice Beam",
+                                      "move3": "Earthquake",
+                                      "move4": "Rain Dance",
+                                      "species": "blastoise"
+                                    }
+                                  }
+                                ],
+                                "type": "trainer",
+                                "use-ai": "champions",
+                                "vs-banner-color": "yellow",
+                                "vs-screen": true
                               }
                             }
                           ],
-                          "type": "trainer",
-                          "use-ai": "champions"
+                          "value": "true"
                         }
                       }
                     ],
@@ -1678,99 +1812,212 @@
                     "key": "rival_has_bulbasaur",
                     "then": [
                       {
-                        "propertytype": "cmd-start_battle",
+                        "propertytype": "cmd-if_flag",
                         "type": "class",
                         "value": {
-                          "battle-texture": "gary",
-                          "items": [
+                          "cmd": "if_flag",
+                          "else": [
                             {
-                              "propertytype": "inventory-entry",
+                              "propertytype": "cmd-start_battle",
                               "type": "class",
                               "value": {
-                                "name": "full_restore",
-                                "qty": 4
+                                "battle-texture": "gary_champion",
+                                "items": [
+                                  {
+                                    "propertytype": "inventory-entry",
+                                    "type": "class",
+                                    "value": {
+                                      "name": "full_restore",
+                                      "qty": 4
+                                    }
+                                  }
+                                ],
+                                "name": "{rival}",
+                                "post_defeat_text": "NO!\nThat can't be!\nYou beat me at my best!\n\nAfter all that work to become\nthe LEAGUE CHAMP?\n\nMy reign is over already?\nIt's not fair!",
+                                "team": [
+                                  {
+                                    "propertytype": "trainer-pokemon",
+                                    "type": "class",
+                                    "value": {
+                                      "level": 59,
+                                      "move1": "Aerial Ace",
+                                      "move2": "Feather Dance",
+                                      "move3": "Sand Attack",
+                                      "move4": "Whirlwind",
+                                      "species": "pidgeot"
+                                    }
+                                  },
+                                  {
+                                    "propertytype": "trainer-pokemon",
+                                    "type": "class",
+                                    "value": {
+                                      "level": 57,
+                                      "move1": "Psychic",
+                                      "move2": "Future Sight",
+                                      "move3": "Recover",
+                                      "move4": "Reflect",
+                                      "species": "alakazam"
+                                    }
+                                  },
+                                  {
+                                    "propertytype": "trainer-pokemon",
+                                    "type": "class",
+                                    "value": {
+                                      "level": 59,
+                                      "move1": "Take Down",
+                                      "move2": "Earthquake",
+                                      "move3": "Rock Tomb",
+                                      "move4": "Scary Face",
+                                      "species": "rhydon"
+                                    }
+                                  },
+                                  {
+                                    "propertytype": "trainer-pokemon",
+                                    "type": "class",
+                                    "value": {
+                                      "level": 59,
+                                      "move1": "Hydro Pump",
+                                      "move2": "Dragon Rage",
+                                      "move3": "Bite",
+                                      "move4": "Thrash",
+                                      "species": "gyarados"
+                                    }
+                                  },
+                                  {
+                                    "propertytype": "trainer-pokemon",
+                                    "type": "class",
+                                    "value": {
+                                      "level": 61,
+                                      "move1": "Extreme Speed",
+                                      "move2": "Flamethrower",
+                                      "move3": "Roar",
+                                      "move4": "Bite",
+                                      "species": "arcanine"
+                                    }
+                                  },
+                                  {
+                                    "propertytype": "trainer-pokemon",
+                                    "type": "class",
+                                    "value": {
+                                      "item": "sitrus_berry",
+                                      "level": 63,
+                                      "move1": "Solar Beam",
+                                      "move2": "Synthesis",
+                                      "move3": "Sunny Day",
+                                      "move4": "Growth",
+                                      "species": "venusaur"
+                                    }
+                                  }
+                                ],
+                                "type": "trainer",
+                                "use-ai": "champions",
+                                "vs-banner-color": "yellow",
+                                "vs-screen": true
                               }
                             }
                           ],
-                          "name": "{rival}",
-                          "post_defeat_text": "NO!\nThat can't be!\nYou beat me at my best!\n\nAfter all that work to become\nthe LEAGUE CHAMP?\n\nMy reign is over already?\nIt's not fair!",
-                          "team": [
+                          "key": "sevii_linked",
+                          "then": [
                             {
-                              "propertytype": "trainer-pokemon",
+                              "propertytype": "cmd-start_battle",
                               "type": "class",
                               "value": {
-                                "level": 59,
-                                "move1": "Aerial Ace",
-                                "move2": "Feather Dance",
-                                "move3": "Sand Attack",
-                                "move4": "Whirlwind",
-                                "species": "pidgeot"
-                              }
-                            },
-                            {
-                              "propertytype": "trainer-pokemon",
-                              "type": "class",
-                              "value": {
-                                "level": 57,
-                                "move1": "Psychic",
-                                "move2": "Future Sight",
-                                "move3": "Recover",
-                                "move4": "Reflect",
-                                "species": "alakazam"
-                              }
-                            },
-                            {
-                              "propertytype": "trainer-pokemon",
-                              "type": "class",
-                              "value": {
-                                "level": 59,
-                                "move1": "Take Down",
-                                "move2": "Earthquake",
-                                "move3": "Rock Tomb",
-                                "move4": "Scary Face",
-                                "species": "rhydon"
-                              }
-                            },
-                            {
-                              "propertytype": "trainer-pokemon",
-                              "type": "class",
-                              "value": {
-                                "level": 59,
-                                "move1": "Hydro Pump",
-                                "move2": "Dragon Rage",
-                                "move3": "Bite",
-                                "move4": "Thrash",
-                                "species": "gyarados"
-                              }
-                            },
-                            {
-                              "propertytype": "trainer-pokemon",
-                              "type": "class",
-                              "value": {
-                                "level": 61,
-                                "move1": "Extreme Speed",
-                                "move2": "Flamethrower",
-                                "move3": "Roar",
-                                "move4": "Bite",
-                                "species": "arcanine"
-                              }
-                            },
-                            {
-                              "propertytype": "trainer-pokemon",
-                              "type": "class",
-                              "value": {
-                                "item": "sitrus_berry",
-                                "level": 63,
-                                "move1": "Solar Beam",
-                                "move2": "Synthesis",
-                                "move3": "Sunny Day",
-                                "move4": "Growth",
-                                "species": "venusaur"
+                                "battle-texture": "gary_champion",
+                                "items": [
+                                  {
+                                    "propertytype": "inventory-entry",
+                                    "type": "class",
+                                    "value": {
+                                      "name": "full_restore",
+                                      "qty": 4
+                                    }
+                                  }
+                                ],
+                                "name": "{rival}",
+                                "post_defeat_text": "NO!\nThat can't be!\nYou beat me at my best!\n\nAfter all that work to become\nthe LEAGUE CHAMP?\n\nMy reign is over already?\nIt's not fair!",
+                                "team": [
+                                  {
+                                    "propertytype": "trainer-pokemon",
+                                    "type": "class",
+                                    "value": {
+                                      "level": 72,
+                                      "move1": "Megahorn",
+                                      "move2": "Earthquake",
+                                      "move3": "Counter",
+                                      "move4": "Rock Tomb",
+                                      "species": "heracross"
+                                    }
+                                  },
+                                  {
+                                    "propertytype": "trainer-pokemon",
+                                    "type": "class",
+                                    "value": {
+                                      "level": 73,
+                                      "move1": "Psychic",
+                                      "move2": "Shadow Ball",
+                                      "move3": "Calm Mind",
+                                      "move4": "Reflect",
+                                      "species": "alakazam"
+                                    }
+                                  },
+                                  {
+                                    "propertytype": "trainer-pokemon",
+                                    "type": "class",
+                                    "value": {
+                                      "level": 72,
+                                      "move1": "Crunch",
+                                      "move2": "Earthquake",
+                                      "move3": "Thunderbolt",
+                                      "move4": "Aerial Ace",
+                                      "species": "tyranitar"
+                                    }
+                                  },
+                                  {
+                                    "propertytype": "trainer-pokemon",
+                                    "type": "class",
+                                    "value": {
+                                      "level": 73,
+                                      "move1": "Hydro Pump",
+                                      "move2": "Dragon Dance",
+                                      "move3": "Earthquake",
+                                      "move4": "Hyper Beam",
+                                      "species": "gyarados"
+                                    }
+                                  },
+                                  {
+                                    "propertytype": "trainer-pokemon",
+                                    "type": "class",
+                                    "value": {
+                                      "level": 73,
+                                      "move1": "Extreme Speed",
+                                      "move2": "Overheat",
+                                      "move3": "Aerial Ace",
+                                      "move4": "Iron Tail",
+                                      "species": "arcanine"
+                                    }
+                                  },
+                                  {
+                                    "propertytype": "trainer-pokemon",
+                                    "type": "class",
+                                    "value": {
+                                      "item": "sitrus_berry",
+                                      "level": 75,
+                                      "move1": "Solar Beam",
+                                      "move2": "Sludge Bomb",
+                                      "move3": "Earthquake",
+                                      "move4": "Sunny Day",
+                                      "species": "venusaur"
+                                    }
+                                  }
+                                ],
+                                "type": "trainer",
+                                "use-ai": "champions",
+                                "vs-banner-color": "yellow",
+                                "vs-screen": true
                               }
                             }
                           ],
-                          "type": "trainer",
-                          "use-ai": "champions"
+                          "value": "true"
                         }
                       }
                     ],
@@ -1785,99 +2032,212 @@
                     "key": "rival_has_charmander",
                     "then": [
                       {
-                        "propertytype": "cmd-start_battle",
+                        "propertytype": "cmd-if_flag",
                         "type": "class",
                         "value": {
-                          "battle-texture": "gary",
-                          "items": [
+                          "cmd": "if_flag",
+                          "else": [
                             {
-                              "propertytype": "inventory-entry",
+                              "propertytype": "cmd-start_battle",
                               "type": "class",
                               "value": {
-                                "name": "full_restore",
-                                "qty": 4
+                                "battle-texture": "gary_champion",
+                                "items": [
+                                  {
+                                    "propertytype": "inventory-entry",
+                                    "type": "class",
+                                    "value": {
+                                      "name": "full_restore",
+                                      "qty": 4
+                                    }
+                                  }
+                                ],
+                                "name": "{rival}",
+                                "post_defeat_text": "NO!\nThat can't be!\nYou beat me at my best!\n\nAfter all that work to become\nthe LEAGUE CHAMP?\n\nMy reign is over already?\nIt's not fair!",
+                                "team": [
+                                  {
+                                    "propertytype": "trainer-pokemon",
+                                    "type": "class",
+                                    "value": {
+                                      "level": 59,
+                                      "move1": "Aerial Ace",
+                                      "move2": "Feather Dance",
+                                      "move3": "Sand Attack",
+                                      "move4": "Whirlwind",
+                                      "species": "pidgeot"
+                                    }
+                                  },
+                                  {
+                                    "propertytype": "trainer-pokemon",
+                                    "type": "class",
+                                    "value": {
+                                      "level": 57,
+                                      "move1": "Psychic",
+                                      "move2": "Future Sight",
+                                      "move3": "Recover",
+                                      "move4": "Reflect",
+                                      "species": "alakazam"
+                                    }
+                                  },
+                                  {
+                                    "propertytype": "trainer-pokemon",
+                                    "type": "class",
+                                    "value": {
+                                      "level": 59,
+                                      "move1": "Take Down",
+                                      "move2": "Earthquake",
+                                      "move3": "Rock Tomb",
+                                      "move4": "Scary Face",
+                                      "species": "rhydon"
+                                    }
+                                  },
+                                  {
+                                    "propertytype": "trainer-pokemon",
+                                    "type": "class",
+                                    "value": {
+                                      "level": 59,
+                                      "move1": "Giga Drain",
+                                      "move2": "Egg Bomb",
+                                      "move3": "Sleep Powder",
+                                      "move4": "Light Screen",
+                                      "species": "exeggutor"
+                                    }
+                                  },
+                                  {
+                                    "propertytype": "trainer-pokemon",
+                                    "type": "class",
+                                    "value": {
+                                      "level": 61,
+                                      "move1": "Hydro Pump",
+                                      "move2": "Dragon Rage",
+                                      "move3": "Bite",
+                                      "move4": "Thrash",
+                                      "species": "gyarados"
+                                    }
+                                  },
+                                  {
+                                    "propertytype": "trainer-pokemon",
+                                    "type": "class",
+                                    "value": {
+                                      "item": "sitrus_berry",
+                                      "level": 63,
+                                      "move1": "Fire Blast",
+                                      "move2": "Aerial Ace",
+                                      "move3": "Slash",
+                                      "move4": "Fire Spin",
+                                      "species": "charizard"
+                                    }
+                                  }
+                                ],
+                                "type": "trainer",
+                                "use-ai": "champions",
+                                "vs-banner-color": "yellow",
+                                "vs-screen": true
                               }
                             }
                           ],
-                          "name": "{rival}",
-                          "post_defeat_text": "NO!\nThat can't be!\nYou beat me at my best!\n\nAfter all that work to become\nthe LEAGUE CHAMP?\n\nMy reign is over already?\nIt's not fair!",
-                          "team": [
+                          "key": "sevii_linked",
+                          "then": [
                             {
-                              "propertytype": "trainer-pokemon",
+                              "propertytype": "cmd-start_battle",
                               "type": "class",
                               "value": {
-                                "level": 59,
-                                "move1": "Aerial Ace",
-                                "move2": "Feather Dance",
-                                "move3": "Sand Attack",
-                                "move4": "Whirlwind",
-                                "species": "pidgeot"
-                              }
-                            },
-                            {
-                              "propertytype": "trainer-pokemon",
-                              "type": "class",
-                              "value": {
-                                "level": 57,
-                                "move1": "Psychic",
-                                "move2": "Future Sight",
-                                "move3": "Recover",
-                                "move4": "Reflect",
-                                "species": "alakazam"
-                              }
-                            },
-                            {
-                              "propertytype": "trainer-pokemon",
-                              "type": "class",
-                              "value": {
-                                "level": 59,
-                                "move1": "Take Down",
-                                "move2": "Earthquake",
-                                "move3": "Rock Tomb",
-                                "move4": "Scary Face",
-                                "species": "rhydon"
-                              }
-                            },
-                            {
-                              "propertytype": "trainer-pokemon",
-                              "type": "class",
-                              "value": {
-                                "level": 59,
-                                "move1": "Giga Drain",
-                                "move2": "Egg Bomb",
-                                "move3": "Sleep Powder",
-                                "move4": "Light Screen",
-                                "species": "exeggutor"
-                              }
-                            },
-                            {
-                              "propertytype": "trainer-pokemon",
-                              "type": "class",
-                              "value": {
-                                "level": 61,
-                                "move1": "Hydro Pump",
-                                "move2": "Dragon Rage",
-                                "move3": "Bite",
-                                "move4": "Thrash",
-                                "species": "gyarados"
-                              }
-                            },
-                            {
-                              "propertytype": "trainer-pokemon",
-                              "type": "class",
-                              "value": {
-                                "item": "sitrus_berry",
-                                "level": 63,
-                                "move1": "Fire Blast",
-                                "move2": "Aerial Ace",
-                                "move3": "Slash",
-                                "move4": "Fire Spin",
-                                "species": "charizard"
+                                "battle-texture": "gary_champion",
+                                "items": [
+                                  {
+                                    "propertytype": "inventory-entry",
+                                    "type": "class",
+                                    "value": {
+                                      "name": "full_restore",
+                                      "qty": 4
+                                    }
+                                  }
+                                ],
+                                "name": "{rival}",
+                                "post_defeat_text": "NO!\nThat can't be!\nYou beat me at my best!\n\nAfter all that work to become\nthe LEAGUE CHAMP?\n\nMy reign is over already?\nIt's not fair!",
+                                "team": [
+                                  {
+                                    "propertytype": "trainer-pokemon",
+                                    "type": "class",
+                                    "value": {
+                                      "level": 72,
+                                      "move1": "Megahorn",
+                                      "move2": "Earthquake",
+                                      "move3": "Counter",
+                                      "move4": "Rock Tomb",
+                                      "species": "heracross"
+                                    }
+                                  },
+                                  {
+                                    "propertytype": "trainer-pokemon",
+                                    "type": "class",
+                                    "value": {
+                                      "level": 73,
+                                      "move1": "Psychic",
+                                      "move2": "Shadow Ball",
+                                      "move3": "Calm Mind",
+                                      "move4": "Reflect",
+                                      "species": "alakazam"
+                                    }
+                                  },
+                                  {
+                                    "propertytype": "trainer-pokemon",
+                                    "type": "class",
+                                    "value": {
+                                      "level": 72,
+                                      "move1": "Crunch",
+                                      "move2": "Earthquake",
+                                      "move3": "Thunderbolt",
+                                      "move4": "Aerial Ace",
+                                      "species": "tyranitar"
+                                    }
+                                  },
+                                  {
+                                    "propertytype": "trainer-pokemon",
+                                    "type": "class",
+                                    "value": {
+                                      "level": 73,
+                                      "move1": "Giga Drain",
+                                      "move2": "Psychic",
+                                      "move3": "Sleep Powder",
+                                      "move4": "Light Screen",
+                                      "species": "exeggutor"
+                                    }
+                                  },
+                                  {
+                                    "propertytype": "trainer-pokemon",
+                                    "type": "class",
+                                    "value": {
+                                      "level": 73,
+                                      "move1": "Hydro Pump",
+                                      "move2": "Dragon Dance",
+                                      "move3": "Earthquake",
+                                      "move4": "Hyper Beam",
+                                      "species": "gyarados"
+                                    }
+                                  },
+                                  {
+                                    "propertytype": "trainer-pokemon",
+                                    "type": "class",
+                                    "value": {
+                                      "item": "sitrus_berry",
+                                      "level": 75,
+                                      "move1": "Fire Blast",
+                                      "move2": "Dragon Claw",
+                                      "move3": "Aerial Ace",
+                                      "move4": "Earthquake",
+                                      "species": "charizard"
+                                    }
+                                  }
+                                ],
+                                "type": "trainer",
+                                "use-ai": "champions",
+                                "vs-banner-color": "yellow",
+                                "vs-screen": true
                               }
                             }
                           ],
-                          "type": "trainer",
-                          "use-ai": "champions"
+                          "value": "true"
                         }
                       }
                     ],
@@ -1889,6 +2249,15 @@
                   "type": "class",
                   "value": {
                     "key": "defeated_rival_champion",
+                    "value": true
+                  }
+                },
+                {
+                  "propertytype": "cmd-set_flag",
+                  "type": "class",
+                  "value": {
+                    "cmd": "set_flag",
+                    "key": "league_champion_beaten",
                     "value": true
                   }
                 },
@@ -2100,7 +2469,7 @@
           "visible": true,
           "width": 32,
           "x": 192,
-          "y": 576
+          "y": 608
         },
         {
           "height": 32,
@@ -2122,6 +2491,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "PokemonLeagueLancesRoomW1"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "mat_down"
             }
           ],
           "rotation": 0,

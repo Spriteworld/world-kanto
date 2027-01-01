@@ -3,7 +3,8 @@
 FRLG's Route 5 Day Care man, who raises one Pokémon (Route5_PokemonDayCare_EventScript_DaycareMan).
 
 His script is all specials, so the event importer can't read it; he runs our `daycare` command instead
-(docs/scriptables.md). The couple on Four Island, who breed two, have no map here.
+(docs/scriptables.md). The couple on Four Island, who breed two, are in
+frlg_sevii_south.py.
 
 build_kanto_frlg.py uses this when it builds a map. Run it by itself to put him in the master as it is, without
 rebuilding it (hand edits stay; a rerun changes nothing):

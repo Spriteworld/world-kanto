@@ -7,6 +7,7 @@ export default class extends GameMap {
       mapName: 'KantoRoute2ViridianForestNorthEntrance',
       map: KantoRoute2ViridianForestNorthEntranceMap,
       inside: true,
+      rideIn: true,
       active: false,
       visible: false,
     });

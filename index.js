@@ -125,11 +125,11 @@ import KantoCeladonCityDepartmentStoreF4Map from './maps/celadon_city_department
 import KantoCeladonCityDepartmentStoreF5Map from './maps/celadon_city_department_store_floor5.json';
 import KantoCeladonCityDepartmentStoreRoofMap from './maps/celadon_city_department_store_roof.json';
 import KantoCeladonCityDepartmentStoreElevatorMap from './maps/celadon_city_department_store_elevator.json';
-import KantoCeladonCityCondominiumsF1Map from './maps/celadon_city_condominiums_floor1.json';
-import KantoCeladonCityCondominiumsF2Map from './maps/celadon_city_condominiums_floor2.json';
-import KantoCeladonCityCondominiumsF3Map from './maps/celadon_city_condominiums_floor3.json';
-import KantoCeladonCityCondominiumsRoofMap from './maps/celadon_city_condominiums_roof.json';
-import KantoCeladonCityCondominiumsRoofRoomMap from './maps/celadon_city_condominiums_roof_room.json';
+import KantoCeladonMansionF1Map from './maps/celadon_mansion_floor1.json';
+import KantoCeladonMansionF2Map from './maps/celadon_mansion_floor2.json';
+import KantoCeladonMansionF3Map from './maps/celadon_mansion_floor3.json';
+import KantoCeladonMansionRoofMap from './maps/celadon_mansion_roof.json';
+import KantoCeladonMansionRoofRoomMap from './maps/celadon_mansion_roof_room.json';
 import KantoCeladonCityGameCornerMap from './maps/celadon_city_game_corner.json';
 import KantoCeladonCityGameCornerPrizeRoomMap from './maps/celadon_city_game_corner_prize_room.json';
 import KantoCeladonCityRestaurantMap from './maps/celadon_city_restaurant.json';
@@ -186,24 +186,6 @@ import KantoSSAnneBF1CorridorMap from './maps/ssanne_bf1_corridor.json';
 import KantoSSAnneDeckMap from './maps/ssanne_deck.json';
 import KantoSSAnneKitchenMap from './maps/ssanne_kitchen.json';
 import KantoSSAnneCaptainsOfficeMap from './maps/ssanne_captains_office.json';
-import KantoSSAnneF1Room1Map from './maps/ssanne_f1_room1.json';
-import KantoSSAnneF1Room2Map from './maps/ssanne_f1_room2.json';
-import KantoSSAnneF1Room3Map from './maps/ssanne_f1_room3.json';
-import KantoSSAnneF1Room4Map from './maps/ssanne_f1_room4.json';
-import KantoSSAnneF1Room5Map from './maps/ssanne_f1_room5.json';
-import KantoSSAnneF1Room7Map from './maps/ssanne_f1_room7.json';
-import KantoSSAnneF2Room1Map from './maps/ssanne_f2_room1.json';
-import KantoSSAnneF2Room2Map from './maps/ssanne_f2_room2.json';
-import KantoSSAnneF2Room3Map from './maps/ssanne_f2_room3.json';
-import KantoSSAnneF2Room4Map from './maps/ssanne_f2_room4.json';
-import KantoSSAnneF2Room5Map from './maps/ssanne_f2_room5.json';
-import KantoSSAnneF2Room6Map from './maps/ssanne_f2_room6.json';
-import KantoSSAnneBF1Room1Map from './maps/ssanne_bf1_room1.json';
-import KantoSSAnneBF1Room2Map from './maps/ssanne_bf1_room2.json';
-import KantoSSAnneBF1Room3Map from './maps/ssanne_bf1_room3.json';
-import KantoSSAnneBF1Room4Map from './maps/ssanne_bf1_room4.json';
-import KantoSSAnneBF1Room5Map from './maps/ssanne_bf1_room5.json';
-import KantoSSAnneF1Room6Map from './maps/ssanne_f1_room6.json';
 import KantoDiglettsCaveNorthEntranceMap from './maps/digletts_cave_north_entrance.json';
 import KantoDiglettsCaveBF1Map from './maps/digletts_cave_bfloor1.json';
 import KantoDiglettsCaveSouthEntranceMap from './maps/digletts_cave_south_entrance.json';
@@ -225,6 +207,115 @@ import KantoSeafoamIslandsBF2Map from './maps/seafoam_islands_bfloor2.json';
 import KantoSeafoamIslandsBF3Map from './maps/seafoam_islands_bfloor3.json';
 import KantoSeafoamIslandsBF4Map from './maps/seafoam_islands_bfloor4.json';
 import KantoMtMoonBF1Map from './maps/mt_moon_bfloor1.json';
+import KantoOneIslandMap from './maps/one_island.json';
+import KantoKindleRoadMap from './maps/kindle_road.json';
+import KantoTreasureBeachMap from './maps/treasure_beach.json';
+import KantoMtEmberMap from './maps/mt_ember.json';
+import KantoOneIslandPokemonCenterF1Map from './maps/one_island_pokemon_center_floor1.json';
+import KantoEmberSpaMap from './maps/ember_spa.json';
+import KantoMtEmberSummitPathF1Map from './maps/mt_ember_summit_path_floor1.json';
+import KantoMtEmberSummitPathF2Map from './maps/mt_ember_summit_path_floor2.json';
+import KantoMtEmberSummitPathF3Map from './maps/mt_ember_summit_path_floor3.json';
+import KantoMtEmberSummitMap from './maps/mt_ember_summit.json';
+import KantoTwoIslandMap from './maps/two_island.json';
+import KantoCapeBrinkMap from './maps/cape_brink.json';
+import KantoThreeIslandMap from './maps/three_island.json';
+import KantoThreeIslandPortMap from './maps/three_island_port.json';
+import KantoBondBridgeMap from './maps/bond_bridge.json';
+import KantoFourIslandMap from './maps/four_island.json';
+import KantoFiveIslandMap from './maps/five_island.json';
+import KantoWaterLabyrinthMap from './maps/water_labyrinth.json';
+import KantoFiveIsleMeadowMap from './maps/five_isle_meadow.json';
+import KantoMemorialPillarMap from './maps/memorial_pillar.json';
+import KantoResortGorgeousMap from './maps/resort_gorgeous.json';
+import KantoSixIslandMap from './maps/six_island.json';
+import KantoWaterPathMap from './maps/water_path.json';
+import KantoGreenPathMap from './maps/green_path.json';
+import KantoRuinValleyMap from './maps/ruin_valley.json';
+import KantoOutcastIslandMap from './maps/outcast_island.json';
+import KantoSevenIslandMap from './maps/seven_island.json';
+import KantoTrainerTowerMap from './maps/trainer_tower.json';
+import KantoCanyonEntranceMap from './maps/canyon_entrance.json';
+import KantoSevaultCanyonMap from './maps/sevault_canyon.json';
+import KantoTanobyRuinsMap from './maps/tanoby_ruins.json';
+import KantoNavelRockMap from './maps/navel_rock.json';
+import KantoBirthIslandMap from './maps/birth_island.json';
+import KantoTwoIslandJoyfulGameCornerMap from './maps/two_island_joyful_game_corner.json';
+import KantoThreeIslandHouse1Map from './maps/three_island_house1.json';
+import KantoFourIslandPokemonDayCareMap from './maps/four_island_pokemon_day_care.json';
+import KantoFourIslandLoreleisHouseMap from './maps/four_island_loreleis_house.json';
+import KantoResortGorgeousHouseMap from './maps/resort_gorgeous_house.json';
+import KantoRocketWarehouseMap from './maps/rocket_warehouse.json';
+import KantoWaterPathHouse1Map from './maps/water_path_house1.json';
+import KantoSevenIslandHouseRoom1Map from './maps/seven_island_house_room1.json';
+import KantoSevenIslandHouseRoom2Map from './maps/seven_island_house_room2.json';
+import KantoMoneanChamberMap from './maps/monean_chamber.json';
+import KantoLiptooChamberMap from './maps/liptoo_chamber.json';
+import KantoWeepthChamberMap from './maps/weepth_chamber.json';
+import KantoDilfordChamberMap from './maps/dilford_chamber.json';
+import KantoScufibChamberMap from './maps/scufib_chamber.json';
+import KantoRixyChamberMap from './maps/rixy_chamber.json';
+import KantoViapoisChamberMap from './maps/viapois_chamber.json';
+import KantoTrainerTowerLobbyMap from './maps/trainer_tower_lobby.json';
+import KantoTrainerTowerF1Map from './maps/trainer_tower_floor1.json';
+import KantoTrainerTowerF2Map from './maps/trainer_tower_floor2.json';
+import KantoTrainerTowerF3Map from './maps/trainer_tower_floor3.json';
+import KantoTrainerTowerF4Map from './maps/trainer_tower_floor4.json';
+import KantoTrainerTowerF5Map from './maps/trainer_tower_floor5.json';
+import KantoTrainerTowerF6Map from './maps/trainer_tower_floor6.json';
+import KantoTrainerTowerF7Map from './maps/trainer_tower_floor7.json';
+import KantoTrainerTowerF8Map from './maps/trainer_tower_floor8.json';
+import KantoTrainerTowerRoofMap from './maps/trainer_tower_roof.json';
+import KantoTrainerTowerElevatorMap from './maps/trainer_tower_elevator.json';
+import KantoMtEmberRubyPathF1Map from './maps/mt_ember_ruby_path_floor1.json';
+import KantoMtEmberRubyPathBF1Map from './maps/mt_ember_ruby_path_bfloor1.json';
+import KantoMtEmberRubyPathBF2Map from './maps/mt_ember_ruby_path_bfloor2.json';
+import KantoMtEmberRubyPathBF3Map from './maps/mt_ember_ruby_path_bfloor3.json';
+import KantoMtEmberRubyPathBF4Map from './maps/mt_ember_ruby_path_bfloor4.json';
+import KantoMtEmberRubyPathBF5Map from './maps/mt_ember_ruby_path_bfloor5.json';
+import KantoMtEmberRubyPathBF1StairsMap from './maps/mt_ember_ruby_path_bf1_stairs.json';
+import KantoMtEmberRubyPathBF2StairsMap from './maps/mt_ember_ruby_path_bf2_stairs.json';
+import KantoBerryForestMap from './maps/berry_forest.json';
+import KantoDunsparceTunnelMap from './maps/dunsparce_tunnel.json';
+import KantoIcefallCaveEntranceMap from './maps/icefall_cave_entrance.json';
+import KantoIcefallCaveF1Map from './maps/icefall_cave_floor1.json';
+import KantoIcefallCaveBF1Map from './maps/icefall_cave_bfloor1.json';
+import KantoIcefallCaveBackMap from './maps/icefall_cave_back.json';
+import KantoLostCaveEntranceMap from './maps/lost_cave_entrance.json';
+import KantoLostCaveRoom1Map from './maps/lost_cave_room1.json';
+import KantoLostCaveRoom2Map from './maps/lost_cave_room2.json';
+import KantoLostCaveRoom3Map from './maps/lost_cave_room3.json';
+import KantoLostCaveRoom4Map from './maps/lost_cave_room4.json';
+import KantoLostCaveRoom5Map from './maps/lost_cave_room5.json';
+import KantoLostCaveRoom6Map from './maps/lost_cave_room6.json';
+import KantoLostCaveRoom7Map from './maps/lost_cave_room7.json';
+import KantoLostCaveRoom8Map from './maps/lost_cave_room8.json';
+import KantoLostCaveRoom9Map from './maps/lost_cave_room9.json';
+import KantoLostCaveRoom10Map from './maps/lost_cave_room10.json';
+import KantoLostCaveRoom11Map from './maps/lost_cave_room11.json';
+import KantoLostCaveRoom12Map from './maps/lost_cave_room12.json';
+import KantoLostCaveRoom13Map from './maps/lost_cave_room13.json';
+import KantoLostCaveRoom14Map from './maps/lost_cave_room14.json';
+import KantoDottedHoleF1Map from './maps/dotted_hole_floor1.json';
+import KantoDottedHoleBF1Map from './maps/dotted_hole_bfloor1.json';
+import KantoDottedHoleBF2Map from './maps/dotted_hole_bfloor2.json';
+import KantoDottedHoleBF3Map from './maps/dotted_hole_bfloor3.json';
+import KantoDottedHoleBF4Map from './maps/dotted_hole_bfloor4.json';
+import KantoDottedHoleSapphireRoomMap from './maps/dotted_hole_sapphire_room.json';
+import KantoPatternBushMap from './maps/pattern_bush.json';
+import KantoAlteringCaveMap from './maps/altering_cave.json';
+import KantoTanobyKeyMap from './maps/tanoby_key.json';
+import KantoNavelRockF1Map from './maps/navel_rock_floor1.json';
+import KantoNavelRockBF1Map from './maps/navel_rock_bfloor1.json';
+import KantoNavelRockForkMap from './maps/navel_rock_fork.json';
+import KantoNavelRockSummitMap from './maps/navel_rock_summit.json';
+import KantoNavelRockBaseMap from './maps/navel_rock_base.json';
+import KantoSeviiHouseMap from './maps/sevii_house.json';
+import KantoSeviiHarborMap from './maps/sevii_harbor.json';
+import KantoNavelRockPath1Map from './maps/navel_rock_path1.json';
+import KantoNavelRockPath2Map from './maps/navel_rock_path2.json';
+import KantoSSAnneF1CabinMap from './maps/ssanne_f1_cabin.json';
+import KantoSSAnneF2CabinMap from './maps/ssanne_f2_cabin.json';
 import kantoWorldRaw from './maps/kanto.world?raw';
 
 // Tilesets
@@ -276,6 +367,7 @@ import KantoRoute20 from './scenes/KantoRoute20.js';
 import KantoRoute21 from './scenes/KantoRoute21.js';
 import KantoRoute22 from './scenes/KantoRoute22.js';
 import KantoRoute23 from './scenes/KantoRoute23.js';
+import KantoIntro from './scenes/KantoIntro.js';
 import KantoRoute24 from './scenes/KantoRoute24.js';
 import KantoRoute25 from './scenes/KantoRoute25.js';
 import KantoRoute3 from './scenes/KantoRoute3.js';
@@ -367,11 +459,11 @@ import KantoCeladonCityDepartmentStoreF4 from './scenes/KantoCeladonCityDepartme
 import KantoCeladonCityDepartmentStoreF5 from './scenes/KantoCeladonCityDepartmentStoreF5.js';
 import KantoCeladonCityDepartmentStoreRoof from './scenes/KantoCeladonCityDepartmentStoreRoof.js';
 import KantoCeladonCityDepartmentStoreElevator from './scenes/KantoCeladonCityDepartmentStoreElevator.js';
-import KantoCeladonCityCondominiumsF1 from './scenes/KantoCeladonCityCondominiumsF1.js';
-import KantoCeladonCityCondominiumsF2 from './scenes/KantoCeladonCityCondominiumsF2.js';
-import KantoCeladonCityCondominiumsF3 from './scenes/KantoCeladonCityCondominiumsF3.js';
-import KantoCeladonCityCondominiumsRoof from './scenes/KantoCeladonCityCondominiumsRoof.js';
-import KantoCeladonCityCondominiumsRoofRoom from './scenes/KantoCeladonCityCondominiumsRoofRoom.js';
+import KantoCeladonMansionF1 from './scenes/KantoCeladonMansionF1.js';
+import KantoCeladonMansionF2 from './scenes/KantoCeladonMansionF2.js';
+import KantoCeladonMansionF3 from './scenes/KantoCeladonMansionF3.js';
+import KantoCeladonMansionRoof from './scenes/KantoCeladonMansionRoof.js';
+import KantoCeladonMansionRoofRoom from './scenes/KantoCeladonMansionRoofRoom.js';
 import KantoCeladonCityGameCorner from './scenes/KantoCeladonCityGameCorner.js';
 import KantoCeladonCityGameCornerPrizeRoom from './scenes/KantoCeladonCityGameCornerPrizeRoom.js';
 import KantoCeladonCityRestaurant from './scenes/KantoCeladonCityRestaurant.js';
@@ -428,24 +520,6 @@ import KantoSSAnneBF1Corridor from './scenes/KantoSSAnneBF1Corridor.js';
 import KantoSSAnneDeck from './scenes/KantoSSAnneDeck.js';
 import KantoSSAnneKitchen from './scenes/KantoSSAnneKitchen.js';
 import KantoSSAnneCaptainsOffice from './scenes/KantoSSAnneCaptainsOffice.js';
-import KantoSSAnneF1Room1 from './scenes/KantoSSAnneF1Room1.js';
-import KantoSSAnneF1Room2 from './scenes/KantoSSAnneF1Room2.js';
-import KantoSSAnneF1Room3 from './scenes/KantoSSAnneF1Room3.js';
-import KantoSSAnneF1Room4 from './scenes/KantoSSAnneF1Room4.js';
-import KantoSSAnneF1Room5 from './scenes/KantoSSAnneF1Room5.js';
-import KantoSSAnneF1Room7 from './scenes/KantoSSAnneF1Room7.js';
-import KantoSSAnneF2Room1 from './scenes/KantoSSAnneF2Room1.js';
-import KantoSSAnneF2Room2 from './scenes/KantoSSAnneF2Room2.js';
-import KantoSSAnneF2Room3 from './scenes/KantoSSAnneF2Room3.js';
-import KantoSSAnneF2Room4 from './scenes/KantoSSAnneF2Room4.js';
-import KantoSSAnneF2Room5 from './scenes/KantoSSAnneF2Room5.js';
-import KantoSSAnneF2Room6 from './scenes/KantoSSAnneF2Room6.js';
-import KantoSSAnneBF1Room1 from './scenes/KantoSSAnneBF1Room1.js';
-import KantoSSAnneBF1Room2 from './scenes/KantoSSAnneBF1Room2.js';
-import KantoSSAnneBF1Room3 from './scenes/KantoSSAnneBF1Room3.js';
-import KantoSSAnneBF1Room4 from './scenes/KantoSSAnneBF1Room4.js';
-import KantoSSAnneBF1Room5 from './scenes/KantoSSAnneBF1Room5.js';
-import KantoSSAnneF1Room6 from './scenes/KantoSSAnneF1Room6.js';
 import KantoDiglettsCaveNorthEntrance from './scenes/KantoDiglettsCaveNorthEntrance.js';
 import KantoDiglettsCaveBF1 from './scenes/KantoDiglettsCaveBF1.js';
 import KantoDiglettsCaveSouthEntrance from './scenes/KantoDiglettsCaveSouthEntrance.js';
@@ -467,6 +541,115 @@ import KantoSeafoamIslandsBF2 from './scenes/KantoSeafoamIslandsBF2.js';
 import KantoSeafoamIslandsBF3 from './scenes/KantoSeafoamIslandsBF3.js';
 import KantoSeafoamIslandsBF4 from './scenes/KantoSeafoamIslandsBF4.js';
 import KantoMtMoonBF1 from './scenes/KantoMtMoonBF1.js';
+import KantoOneIsland from './scenes/KantoOneIsland.js';
+import KantoKindleRoad from './scenes/KantoKindleRoad.js';
+import KantoTreasureBeach from './scenes/KantoTreasureBeach.js';
+import KantoMtEmber from './scenes/KantoMtEmber.js';
+import KantoOneIslandPokemonCenterF1 from './scenes/KantoOneIslandPokemonCenterF1.js';
+import KantoEmberSpa from './scenes/KantoEmberSpa.js';
+import KantoMtEmberSummitPathF1 from './scenes/KantoMtEmberSummitPathF1.js';
+import KantoMtEmberSummitPathF2 from './scenes/KantoMtEmberSummitPathF2.js';
+import KantoMtEmberSummitPathF3 from './scenes/KantoMtEmberSummitPathF3.js';
+import KantoMtEmberSummit from './scenes/KantoMtEmberSummit.js';
+import KantoTwoIsland from './scenes/KantoTwoIsland.js';
+import KantoCapeBrink from './scenes/KantoCapeBrink.js';
+import KantoThreeIsland from './scenes/KantoThreeIsland.js';
+import KantoThreeIslandPort from './scenes/KantoThreeIslandPort.js';
+import KantoBondBridge from './scenes/KantoBondBridge.js';
+import KantoFourIsland from './scenes/KantoFourIsland.js';
+import KantoFiveIsland from './scenes/KantoFiveIsland.js';
+import KantoWaterLabyrinth from './scenes/KantoWaterLabyrinth.js';
+import KantoFiveIsleMeadow from './scenes/KantoFiveIsleMeadow.js';
+import KantoMemorialPillar from './scenes/KantoMemorialPillar.js';
+import KantoResortGorgeous from './scenes/KantoResortGorgeous.js';
+import KantoSixIsland from './scenes/KantoSixIsland.js';
+import KantoWaterPath from './scenes/KantoWaterPath.js';
+import KantoGreenPath from './scenes/KantoGreenPath.js';
+import KantoRuinValley from './scenes/KantoRuinValley.js';
+import KantoOutcastIsland from './scenes/KantoOutcastIsland.js';
+import KantoSevenIsland from './scenes/KantoSevenIsland.js';
+import KantoTrainerTower from './scenes/KantoTrainerTower.js';
+import KantoCanyonEntrance from './scenes/KantoCanyonEntrance.js';
+import KantoSevaultCanyon from './scenes/KantoSevaultCanyon.js';
+import KantoTanobyRuins from './scenes/KantoTanobyRuins.js';
+import KantoNavelRock from './scenes/KantoNavelRock.js';
+import KantoBirthIsland from './scenes/KantoBirthIsland.js';
+import KantoTwoIslandJoyfulGameCorner from './scenes/KantoTwoIslandJoyfulGameCorner.js';
+import KantoThreeIslandHouse1 from './scenes/KantoThreeIslandHouse1.js';
+import KantoFourIslandPokemonDayCare from './scenes/KantoFourIslandPokemonDayCare.js';
+import KantoFourIslandLoreleisHouse from './scenes/KantoFourIslandLoreleisHouse.js';
+import KantoResortGorgeousHouse from './scenes/KantoResortGorgeousHouse.js';
+import KantoRocketWarehouse from './scenes/KantoRocketWarehouse.js';
+import KantoWaterPathHouse1 from './scenes/KantoWaterPathHouse1.js';
+import KantoSevenIslandHouseRoom1 from './scenes/KantoSevenIslandHouseRoom1.js';
+import KantoSevenIslandHouseRoom2 from './scenes/KantoSevenIslandHouseRoom2.js';
+import KantoMoneanChamber from './scenes/KantoMoneanChamber.js';
+import KantoLiptooChamber from './scenes/KantoLiptooChamber.js';
+import KantoWeepthChamber from './scenes/KantoWeepthChamber.js';
+import KantoDilfordChamber from './scenes/KantoDilfordChamber.js';
+import KantoScufibChamber from './scenes/KantoScufibChamber.js';
+import KantoRixyChamber from './scenes/KantoRixyChamber.js';
+import KantoViapoisChamber from './scenes/KantoViapoisChamber.js';
+import KantoTrainerTowerLobby from './scenes/KantoTrainerTowerLobby.js';
+import KantoTrainerTowerF1 from './scenes/KantoTrainerTowerF1.js';
+import KantoTrainerTowerF2 from './scenes/KantoTrainerTowerF2.js';
+import KantoTrainerTowerF3 from './scenes/KantoTrainerTowerF3.js';
+import KantoTrainerTowerF4 from './scenes/KantoTrainerTowerF4.js';
+import KantoTrainerTowerF5 from './scenes/KantoTrainerTowerF5.js';
+import KantoTrainerTowerF6 from './scenes/KantoTrainerTowerF6.js';
+import KantoTrainerTowerF7 from './scenes/KantoTrainerTowerF7.js';
+import KantoTrainerTowerF8 from './scenes/KantoTrainerTowerF8.js';
+import KantoTrainerTowerRoof from './scenes/KantoTrainerTowerRoof.js';
+import KantoTrainerTowerElevator from './scenes/KantoTrainerTowerElevator.js';
+import KantoMtEmberRubyPathF1 from './scenes/KantoMtEmberRubyPathF1.js';
+import KantoMtEmberRubyPathBF1 from './scenes/KantoMtEmberRubyPathBF1.js';
+import KantoMtEmberRubyPathBF2 from './scenes/KantoMtEmberRubyPathBF2.js';
+import KantoMtEmberRubyPathBF3 from './scenes/KantoMtEmberRubyPathBF3.js';
+import KantoMtEmberRubyPathBF4 from './scenes/KantoMtEmberRubyPathBF4.js';
+import KantoMtEmberRubyPathBF5 from './scenes/KantoMtEmberRubyPathBF5.js';
+import KantoMtEmberRubyPathBF1Stairs from './scenes/KantoMtEmberRubyPathBF1Stairs.js';
+import KantoMtEmberRubyPathBF2Stairs from './scenes/KantoMtEmberRubyPathBF2Stairs.js';
+import KantoBerryForest from './scenes/KantoBerryForest.js';
+import KantoDunsparceTunnel from './scenes/KantoDunsparceTunnel.js';
+import KantoIcefallCaveEntrance from './scenes/KantoIcefallCaveEntrance.js';
+import KantoIcefallCaveF1 from './scenes/KantoIcefallCaveF1.js';
+import KantoIcefallCaveBF1 from './scenes/KantoIcefallCaveBF1.js';
+import KantoIcefallCaveBack from './scenes/KantoIcefallCaveBack.js';
+import KantoLostCaveEntrance from './scenes/KantoLostCaveEntrance.js';
+import KantoLostCaveRoom1 from './scenes/KantoLostCaveRoom1.js';
+import KantoLostCaveRoom2 from './scenes/KantoLostCaveRoom2.js';
+import KantoLostCaveRoom3 from './scenes/KantoLostCaveRoom3.js';
+import KantoLostCaveRoom4 from './scenes/KantoLostCaveRoom4.js';
+import KantoLostCaveRoom5 from './scenes/KantoLostCaveRoom5.js';
+import KantoLostCaveRoom6 from './scenes/KantoLostCaveRoom6.js';
+import KantoLostCaveRoom7 from './scenes/KantoLostCaveRoom7.js';
+import KantoLostCaveRoom8 from './scenes/KantoLostCaveRoom8.js';
+import KantoLostCaveRoom9 from './scenes/KantoLostCaveRoom9.js';
+import KantoLostCaveRoom10 from './scenes/KantoLostCaveRoom10.js';
+import KantoLostCaveRoom11 from './scenes/KantoLostCaveRoom11.js';
+import KantoLostCaveRoom12 from './scenes/KantoLostCaveRoom12.js';
+import KantoLostCaveRoom13 from './scenes/KantoLostCaveRoom13.js';
+import KantoLostCaveRoom14 from './scenes/KantoLostCaveRoom14.js';
+import KantoDottedHoleF1 from './scenes/KantoDottedHoleF1.js';
+import KantoDottedHoleBF1 from './scenes/KantoDottedHoleBF1.js';
+import KantoDottedHoleBF2 from './scenes/KantoDottedHoleBF2.js';
+import KantoDottedHoleBF3 from './scenes/KantoDottedHoleBF3.js';
+import KantoDottedHoleBF4 from './scenes/KantoDottedHoleBF4.js';
+import KantoDottedHoleSapphireRoom from './scenes/KantoDottedHoleSapphireRoom.js';
+import KantoPatternBush from './scenes/KantoPatternBush.js';
+import KantoAlteringCave from './scenes/KantoAlteringCave.js';
+import KantoTanobyKey from './scenes/KantoTanobyKey.js';
+import KantoNavelRockF1 from './scenes/KantoNavelRockF1.js';
+import KantoNavelRockBF1 from './scenes/KantoNavelRockBF1.js';
+import KantoNavelRockFork from './scenes/KantoNavelRockFork.js';
+import KantoNavelRockSummit from './scenes/KantoNavelRockSummit.js';
+import KantoNavelRockBase from './scenes/KantoNavelRockBase.js';
+import KantoSeviiHouse from './scenes/KantoSeviiHouse.js';
+import KantoSeviiHarbor from './scenes/KantoSeviiHarbor.js';
+import KantoNavelRockPath1 from './scenes/KantoNavelRockPath1.js';
+import KantoNavelRockPath2 from './scenes/KantoNavelRockPath2.js';
+import KantoSSAnneF1Cabin from './scenes/KantoSSAnneF1Cabin.js';
+import KantoSSAnneF2Cabin from './scenes/KantoSSAnneF2Cabin.js';
 
 // World-specific character sprites
 import kantoSprites from './characters/sprites/index.js';
@@ -481,14 +664,42 @@ import kantoItems from './items.js';
 // Town Map (worlds/_mapbuild/townmap.py)
 import kantoTownMap from './townmap/kanto.json';
 import kantoTownMapImage from './townmap/kanto.png';
+import islandsTownMap from './townmap/islands.json';
+import islandsTownMapImage from './townmap/islands.png';
+
+// Fame Checker (build-fame-checker.py, character/scripts/build-fame-checker.py)
+import tileText from './tileText.js';
+import fameCheckerPeople from './fame_checker.json';
+import fameCheckerIcons from './fame_checker/icons.json';
+import fameCheckerPeopleImage from './fame_checker/people.png';
+import fameCheckerIconsImage from './fame_checker/icons.png';
+
+// Credits (build-credits.py)
+import credits from './credits/credits.json';
+import credits_route23 from './credits/maps/route23.png';
+import credits_viridian_city from './credits/maps/viridian_city.png';
+import credits_pewter_city from './credits/maps/pewter_city.png';
+import credits_cerulean_city from './credits/maps/cerulean_city.png';
+import credits_route25 from './credits/maps/route25.png';
+import credits_vermilion_city from './credits/maps/vermilion_city.png';
+import credits_route10 from './credits/maps/route10.png';
+import credits_celadon_city from './credits/maps/celadon_city.png';
+import credits_saffron_city from './credits/maps/saffron_city.png';
+import credits_route17 from './credits/maps/route17.png';
+import credits_fuchsia_city from './credits/maps/fuchsia_city.png';
+import credits_cinnabar_island from './credits/maps/cinnabar_island.png';
+import credits_route21_north from './credits/maps/route21_north.png';
 
 // GameDef
 import gameDef from './gameDef.js';
 import flyPoints from './flyPoints.js';
 import flags from './flags.js';
+import doors from './doors.js';
 import quests from './quests.js';
 import roamers from './roamers.js';
+import { martKeys } from './martKeys.js';
 import followerPlaces from './followerPlaces.js';
+import battlePlaces from './battlePlaces.js';
 
 registerWorld({
   maps: {
@@ -616,11 +827,11 @@ registerWorld({
     'KantoCeladonCityDepartmentStoreF5': KantoCeladonCityDepartmentStoreF5Map,
     'KantoCeladonCityDepartmentStoreRoof': KantoCeladonCityDepartmentStoreRoofMap,
     'KantoCeladonCityDepartmentStoreElevator': KantoCeladonCityDepartmentStoreElevatorMap,
-    'KantoCeladonCityCondominiumsF1': KantoCeladonCityCondominiumsF1Map,
-    'KantoCeladonCityCondominiumsF2': KantoCeladonCityCondominiumsF2Map,
-    'KantoCeladonCityCondominiumsF3': KantoCeladonCityCondominiumsF3Map,
-    'KantoCeladonCityCondominiumsRoof': KantoCeladonCityCondominiumsRoofMap,
-    'KantoCeladonCityCondominiumsRoofRoom': KantoCeladonCityCondominiumsRoofRoomMap,
+    'KantoCeladonMansionF1': KantoCeladonMansionF1Map,
+    'KantoCeladonMansionF2': KantoCeladonMansionF2Map,
+    'KantoCeladonMansionF3': KantoCeladonMansionF3Map,
+    'KantoCeladonMansionRoof': KantoCeladonMansionRoofMap,
+    'KantoCeladonMansionRoofRoom': KantoCeladonMansionRoofRoomMap,
     'KantoCeladonCityGameCorner': KantoCeladonCityGameCornerMap,
     'KantoCeladonCityGameCornerPrizeRoom': KantoCeladonCityGameCornerPrizeRoomMap,
     'KantoCeladonCityRestaurant': KantoCeladonCityRestaurantMap,
@@ -677,24 +888,6 @@ registerWorld({
     'KantoSSAnneDeck': KantoSSAnneDeckMap,
     'KantoSSAnneKitchen': KantoSSAnneKitchenMap,
     'KantoSSAnneCaptainsOffice': KantoSSAnneCaptainsOfficeMap,
-    'KantoSSAnneF1Room1': KantoSSAnneF1Room1Map,
-    'KantoSSAnneF1Room2': KantoSSAnneF1Room2Map,
-    'KantoSSAnneF1Room3': KantoSSAnneF1Room3Map,
-    'KantoSSAnneF1Room4': KantoSSAnneF1Room4Map,
-    'KantoSSAnneF1Room5': KantoSSAnneF1Room5Map,
-    'KantoSSAnneF1Room7': KantoSSAnneF1Room7Map,
-    'KantoSSAnneF2Room1': KantoSSAnneF2Room1Map,
-    'KantoSSAnneF2Room2': KantoSSAnneF2Room2Map,
-    'KantoSSAnneF2Room3': KantoSSAnneF2Room3Map,
-    'KantoSSAnneF2Room4': KantoSSAnneF2Room4Map,
-    'KantoSSAnneF2Room5': KantoSSAnneF2Room5Map,
-    'KantoSSAnneF2Room6': KantoSSAnneF2Room6Map,
-    'KantoSSAnneBF1Room1': KantoSSAnneBF1Room1Map,
-    'KantoSSAnneBF1Room2': KantoSSAnneBF1Room2Map,
-    'KantoSSAnneBF1Room3': KantoSSAnneBF1Room3Map,
-    'KantoSSAnneBF1Room4': KantoSSAnneBF1Room4Map,
-    'KantoSSAnneBF1Room5': KantoSSAnneBF1Room5Map,
-    'KantoSSAnneF1Room6': KantoSSAnneF1Room6Map,
     'KantoDiglettsCaveNorthEntrance': KantoDiglettsCaveNorthEntranceMap,
     'KantoDiglettsCaveBF1': KantoDiglettsCaveBF1Map,
     'KantoDiglettsCaveSouthEntrance': KantoDiglettsCaveSouthEntranceMap,
@@ -716,6 +909,115 @@ registerWorld({
     'KantoSeafoamIslandsBF3': KantoSeafoamIslandsBF3Map,
     'KantoSeafoamIslandsBF4': KantoSeafoamIslandsBF4Map,
     'KantoMtMoonBF1': KantoMtMoonBF1Map,
+    'KantoOneIsland': KantoOneIslandMap,
+    'KantoKindleRoad': KantoKindleRoadMap,
+    'KantoTreasureBeach': KantoTreasureBeachMap,
+    'KantoMtEmber': KantoMtEmberMap,
+    'KantoOneIslandPokemonCenterF1': KantoOneIslandPokemonCenterF1Map,
+    'KantoEmberSpa': KantoEmberSpaMap,
+    'KantoMtEmberSummitPathF1': KantoMtEmberSummitPathF1Map,
+    'KantoMtEmberSummitPathF2': KantoMtEmberSummitPathF2Map,
+    'KantoMtEmberSummitPathF3': KantoMtEmberSummitPathF3Map,
+    'KantoMtEmberSummit': KantoMtEmberSummitMap,
+    'KantoTwoIsland': KantoTwoIslandMap,
+    'KantoCapeBrink': KantoCapeBrinkMap,
+    'KantoThreeIsland': KantoThreeIslandMap,
+    'KantoThreeIslandPort': KantoThreeIslandPortMap,
+    'KantoBondBridge': KantoBondBridgeMap,
+    'KantoFourIsland': KantoFourIslandMap,
+    'KantoFiveIsland': KantoFiveIslandMap,
+    'KantoWaterLabyrinth': KantoWaterLabyrinthMap,
+    'KantoFiveIsleMeadow': KantoFiveIsleMeadowMap,
+    'KantoMemorialPillar': KantoMemorialPillarMap,
+    'KantoResortGorgeous': KantoResortGorgeousMap,
+    'KantoSixIsland': KantoSixIslandMap,
+    'KantoWaterPath': KantoWaterPathMap,
+    'KantoGreenPath': KantoGreenPathMap,
+    'KantoRuinValley': KantoRuinValleyMap,
+    'KantoOutcastIsland': KantoOutcastIslandMap,
+    'KantoSevenIsland': KantoSevenIslandMap,
+    'KantoTrainerTower': KantoTrainerTowerMap,
+    'KantoCanyonEntrance': KantoCanyonEntranceMap,
+    'KantoSevaultCanyon': KantoSevaultCanyonMap,
+    'KantoTanobyRuins': KantoTanobyRuinsMap,
+    'KantoNavelRock': KantoNavelRockMap,
+    'KantoBirthIsland': KantoBirthIslandMap,
+    'KantoTwoIslandJoyfulGameCorner': KantoTwoIslandJoyfulGameCornerMap,
+    'KantoThreeIslandHouse1': KantoThreeIslandHouse1Map,
+    'KantoFourIslandPokemonDayCare': KantoFourIslandPokemonDayCareMap,
+    'KantoFourIslandLoreleisHouse': KantoFourIslandLoreleisHouseMap,
+    'KantoResortGorgeousHouse': KantoResortGorgeousHouseMap,
+    'KantoRocketWarehouse': KantoRocketWarehouseMap,
+    'KantoWaterPathHouse1': KantoWaterPathHouse1Map,
+    'KantoSevenIslandHouseRoom1': KantoSevenIslandHouseRoom1Map,
+    'KantoSevenIslandHouseRoom2': KantoSevenIslandHouseRoom2Map,
+    'KantoMoneanChamber': KantoMoneanChamberMap,
+    'KantoLiptooChamber': KantoLiptooChamberMap,
+    'KantoWeepthChamber': KantoWeepthChamberMap,
+    'KantoDilfordChamber': KantoDilfordChamberMap,
+    'KantoScufibChamber': KantoScufibChamberMap,
+    'KantoRixyChamber': KantoRixyChamberMap,
+    'KantoViapoisChamber': KantoViapoisChamberMap,
+    'KantoTrainerTowerLobby': KantoTrainerTowerLobbyMap,
+    'KantoTrainerTowerF1': KantoTrainerTowerF1Map,
+    'KantoTrainerTowerF2': KantoTrainerTowerF2Map,
+    'KantoTrainerTowerF3': KantoTrainerTowerF3Map,
+    'KantoTrainerTowerF4': KantoTrainerTowerF4Map,
+    'KantoTrainerTowerF5': KantoTrainerTowerF5Map,
+    'KantoTrainerTowerF6': KantoTrainerTowerF6Map,
+    'KantoTrainerTowerF7': KantoTrainerTowerF7Map,
+    'KantoTrainerTowerF8': KantoTrainerTowerF8Map,
+    'KantoTrainerTowerRoof': KantoTrainerTowerRoofMap,
+    'KantoTrainerTowerElevator': KantoTrainerTowerElevatorMap,
+    'KantoMtEmberRubyPathF1': KantoMtEmberRubyPathF1Map,
+    'KantoMtEmberRubyPathBF1': KantoMtEmberRubyPathBF1Map,
+    'KantoMtEmberRubyPathBF2': KantoMtEmberRubyPathBF2Map,
+    'KantoMtEmberRubyPathBF3': KantoMtEmberRubyPathBF3Map,
+    'KantoMtEmberRubyPathBF4': KantoMtEmberRubyPathBF4Map,
+    'KantoMtEmberRubyPathBF5': KantoMtEmberRubyPathBF5Map,
+    'KantoMtEmberRubyPathBF1Stairs': KantoMtEmberRubyPathBF1StairsMap,
+    'KantoMtEmberRubyPathBF2Stairs': KantoMtEmberRubyPathBF2StairsMap,
+    'KantoBerryForest': KantoBerryForestMap,
+    'KantoDunsparceTunnel': KantoDunsparceTunnelMap,
+    'KantoIcefallCaveEntrance': KantoIcefallCaveEntranceMap,
+    'KantoIcefallCaveF1': KantoIcefallCaveF1Map,
+    'KantoIcefallCaveBF1': KantoIcefallCaveBF1Map,
+    'KantoIcefallCaveBack': KantoIcefallCaveBackMap,
+    'KantoLostCaveEntrance': KantoLostCaveEntranceMap,
+    'KantoLostCaveRoom1': KantoLostCaveRoom1Map,
+    'KantoLostCaveRoom2': KantoLostCaveRoom2Map,
+    'KantoLostCaveRoom3': KantoLostCaveRoom3Map,
+    'KantoLostCaveRoom4': KantoLostCaveRoom4Map,
+    'KantoLostCaveRoom5': KantoLostCaveRoom5Map,
+    'KantoLostCaveRoom6': KantoLostCaveRoom6Map,
+    'KantoLostCaveRoom7': KantoLostCaveRoom7Map,
+    'KantoLostCaveRoom8': KantoLostCaveRoom8Map,
+    'KantoLostCaveRoom9': KantoLostCaveRoom9Map,
+    'KantoLostCaveRoom10': KantoLostCaveRoom10Map,
+    'KantoLostCaveRoom11': KantoLostCaveRoom11Map,
+    'KantoLostCaveRoom12': KantoLostCaveRoom12Map,
+    'KantoLostCaveRoom13': KantoLostCaveRoom13Map,
+    'KantoLostCaveRoom14': KantoLostCaveRoom14Map,
+    'KantoDottedHoleF1': KantoDottedHoleF1Map,
+    'KantoDottedHoleBF1': KantoDottedHoleBF1Map,
+    'KantoDottedHoleBF2': KantoDottedHoleBF2Map,
+    'KantoDottedHoleBF3': KantoDottedHoleBF3Map,
+    'KantoDottedHoleBF4': KantoDottedHoleBF4Map,
+    'KantoDottedHoleSapphireRoom': KantoDottedHoleSapphireRoomMap,
+    'KantoPatternBush': KantoPatternBushMap,
+    'KantoAlteringCave': KantoAlteringCaveMap,
+    'KantoTanobyKey': KantoTanobyKeyMap,
+    'KantoNavelRockF1': KantoNavelRockF1Map,
+    'KantoNavelRockBF1': KantoNavelRockBF1Map,
+    'KantoNavelRockFork': KantoNavelRockForkMap,
+    'KantoNavelRockSummit': KantoNavelRockSummitMap,
+    'KantoNavelRockBase': KantoNavelRockBaseMap,
+    'KantoSeviiHouse': KantoSeviiHouseMap,
+    'KantoSeviiHarbor': KantoSeviiHarborMap,
+    'KantoNavelRockPath1': KantoNavelRockPath1Map,
+    'KantoNavelRockPath2': KantoNavelRockPath2Map,
+    'KantoSSAnneF1Cabin': KantoSSAnneF1CabinMap,
+    'KantoSSAnneF2Cabin': KantoSSAnneF2CabinMap,
   },
   interactables: {
     name: 'kanto_interactables', url: kanto_interactables,
@@ -764,7 +1066,35 @@ registerWorld({
     'route10.json':        'KantoRoute10',
     'vermilion_city.json': 'KantoVermilionCity',
     'indigo_plateau_exterior.json': 'KantoIndigoPlateau_Exterior',
+    'one_island.json':     'KantoOneIsland',
+    'kindle_road.json':    'KantoKindleRoad',
+    'treasure_beach.json': 'KantoTreasureBeach',
+    'mt_ember.json':       'KantoMtEmber',
+    'two_island.json':     'KantoTwoIsland',
+    'cape_brink.json':     'KantoCapeBrink',
+    'three_island.json':   'KantoThreeIsland',
+    'three_island_port.json': 'KantoThreeIslandPort',
+    'bond_bridge.json':    'KantoBondBridge',
+    'four_island.json':    'KantoFourIsland',
+    'five_island.json':    'KantoFiveIsland',
+    'water_labyrinth.json': 'KantoWaterLabyrinth',
+    'five_isle_meadow.json': 'KantoFiveIsleMeadow',
+    'memorial_pillar.json': 'KantoMemorialPillar',
+    'resort_gorgeous.json': 'KantoResortGorgeous',
+    'six_island.json':     'KantoSixIsland',
+    'water_path.json':     'KantoWaterPath',
+    'green_path.json':     'KantoGreenPath',
+    'ruin_valley.json':    'KantoRuinValley',
+    'outcast_island.json': 'KantoOutcastIsland',
+    'seven_island.json':   'KantoSevenIsland',
+    'trainer_tower.json':  'KantoTrainerTower',
+    'canyon_entrance.json': 'KantoCanyonEntrance',
+    'sevault_canyon.json': 'KantoSevaultCanyon',
+    'tanoby_ruins.json':   'KantoTanobyRuins',
+    'navel_rock.json':     'KantoNavelRock',
+    'birth_island.json':   'KantoBirthIsland',
   },
+  doors,
   worldFile: JSON.parse(kantoWorldRaw),
   insideMapSceneKeys: [
     'KantoHeroHouseF1',
@@ -854,11 +1184,11 @@ registerWorld({
     'KantoCeladonCityDepartmentStoreF5',
     'KantoCeladonCityDepartmentStoreRoof',
     'KantoCeladonCityDepartmentStoreElevator',
-    'KantoCeladonCityCondominiumsF1',
-    'KantoCeladonCityCondominiumsF2',
-    'KantoCeladonCityCondominiumsF3',
-    'KantoCeladonCityCondominiumsRoof',
-    'KantoCeladonCityCondominiumsRoofRoom',
+    'KantoCeladonMansionF1',
+    'KantoCeladonMansionF2',
+    'KantoCeladonMansionF3',
+    'KantoCeladonMansionRoof',
+    'KantoCeladonMansionRoofRoom',
     'KantoCeladonCityGameCorner',
     'KantoCeladonCityGameCornerPrizeRoom',
     'KantoCeladonCityRestaurant',
@@ -916,24 +1246,6 @@ registerWorld({
     'KantoSSAnneDeck',
     'KantoSSAnneKitchen',
     'KantoSSAnneCaptainsOffice',
-    'KantoSSAnneF1Room1',
-    'KantoSSAnneF1Room2',
-    'KantoSSAnneF1Room3',
-    'KantoSSAnneF1Room4',
-    'KantoSSAnneF1Room5',
-    'KantoSSAnneF1Room7',
-    'KantoSSAnneF2Room1',
-    'KantoSSAnneF2Room2',
-    'KantoSSAnneF2Room3',
-    'KantoSSAnneF2Room4',
-    'KantoSSAnneF2Room5',
-    'KantoSSAnneF2Room6',
-    'KantoSSAnneBF1Room1',
-    'KantoSSAnneBF1Room2',
-    'KantoSSAnneBF1Room3',
-    'KantoSSAnneBF1Room4',
-    'KantoSSAnneBF1Room5',
-    'KantoSSAnneF1Room6',
     'KantoDiglettsCaveNorthEntrance',
     'KantoDiglettsCaveBF1',
     'KantoDiglettsCaveSouthEntrance',
@@ -955,6 +1267,88 @@ registerWorld({
     'KantoSeafoamIslandsBF3',
     'KantoSeafoamIslandsBF4',
     'KantoMtMoonBF1',
+    'KantoOneIslandPokemonCenterF1',
+    'KantoEmberSpa',
+    'KantoMtEmberSummitPathF1',
+    'KantoMtEmberSummitPathF2',
+    'KantoMtEmberSummitPathF3',
+    'KantoMtEmberSummit',
+    'KantoTwoIslandJoyfulGameCorner',
+    'KantoThreeIslandHouse1',
+    'KantoFourIslandPokemonDayCare',
+    'KantoFourIslandLoreleisHouse',
+    'KantoResortGorgeousHouse',
+    'KantoRocketWarehouse',
+    'KantoWaterPathHouse1',
+    'KantoSevenIslandHouseRoom1',
+    'KantoSevenIslandHouseRoom2',
+    'KantoMoneanChamber',
+    'KantoLiptooChamber',
+    'KantoWeepthChamber',
+    'KantoDilfordChamber',
+    'KantoScufibChamber',
+    'KantoRixyChamber',
+    'KantoViapoisChamber',
+    'KantoTrainerTowerLobby',
+    'KantoTrainerTowerF1',
+    'KantoTrainerTowerF2',
+    'KantoTrainerTowerF3',
+    'KantoTrainerTowerF4',
+    'KantoTrainerTowerF5',
+    'KantoTrainerTowerF6',
+    'KantoTrainerTowerF7',
+    'KantoTrainerTowerF8',
+    'KantoTrainerTowerRoof',
+    'KantoTrainerTowerElevator',
+    'KantoMtEmberRubyPathF1',
+    'KantoMtEmberRubyPathBF1',
+    'KantoMtEmberRubyPathBF2',
+    'KantoMtEmberRubyPathBF3',
+    'KantoMtEmberRubyPathBF4',
+    'KantoMtEmberRubyPathBF5',
+    'KantoMtEmberRubyPathBF1Stairs',
+    'KantoMtEmberRubyPathBF2Stairs',
+    'KantoBerryForest',
+    'KantoDunsparceTunnel',
+    'KantoIcefallCaveEntrance',
+    'KantoIcefallCaveF1',
+    'KantoIcefallCaveBF1',
+    'KantoIcefallCaveBack',
+    'KantoLostCaveEntrance',
+    'KantoLostCaveRoom1',
+    'KantoLostCaveRoom2',
+    'KantoLostCaveRoom3',
+    'KantoLostCaveRoom4',
+    'KantoLostCaveRoom5',
+    'KantoLostCaveRoom6',
+    'KantoLostCaveRoom7',
+    'KantoLostCaveRoom8',
+    'KantoLostCaveRoom9',
+    'KantoLostCaveRoom10',
+    'KantoLostCaveRoom11',
+    'KantoLostCaveRoom12',
+    'KantoLostCaveRoom13',
+    'KantoLostCaveRoom14',
+    'KantoDottedHoleF1',
+    'KantoDottedHoleBF1',
+    'KantoDottedHoleBF2',
+    'KantoDottedHoleBF3',
+    'KantoDottedHoleBF4',
+    'KantoDottedHoleSapphireRoom',
+    'KantoPatternBush',
+    'KantoAlteringCave',
+    'KantoTanobyKey',
+    'KantoNavelRockF1',
+    'KantoNavelRockBF1',
+    'KantoNavelRockFork',
+    'KantoNavelRockSummit',
+    'KantoNavelRockBase',
+    'KantoSeviiHouse',
+    'KantoSeviiHarbor',
+    'KantoNavelRockPath1',
+    'KantoNavelRockPath2',
+    'KantoSSAnneF1Cabin',
+    'KantoSSAnneF2Cabin',
   ],
   scenes: {
     KantoCeladonCity,
@@ -991,6 +1385,7 @@ registerWorld({
     KantoRoute21,
     KantoRoute22,
     KantoRoute23,
+    KantoIntro,
     KantoRoute24,
     KantoRoute25,
     KantoRoute3,
@@ -1082,11 +1477,11 @@ registerWorld({
     KantoCeladonCityDepartmentStoreF5,
     KantoCeladonCityDepartmentStoreRoof,
     KantoCeladonCityDepartmentStoreElevator,
-    KantoCeladonCityCondominiumsF1,
-    KantoCeladonCityCondominiumsF2,
-    KantoCeladonCityCondominiumsF3,
-    KantoCeladonCityCondominiumsRoof,
-    KantoCeladonCityCondominiumsRoofRoom,
+    KantoCeladonMansionF1,
+    KantoCeladonMansionF2,
+    KantoCeladonMansionF3,
+    KantoCeladonMansionRoof,
+    KantoCeladonMansionRoofRoom,
     KantoCeladonCityGameCorner,
     KantoCeladonCityGameCornerPrizeRoom,
     KantoCeladonCityRestaurant,
@@ -1143,24 +1538,6 @@ registerWorld({
     KantoSSAnneDeck,
     KantoSSAnneKitchen,
     KantoSSAnneCaptainsOffice,
-    KantoSSAnneF1Room1,
-    KantoSSAnneF1Room2,
-    KantoSSAnneF1Room3,
-    KantoSSAnneF1Room4,
-    KantoSSAnneF1Room5,
-    KantoSSAnneF1Room7,
-    KantoSSAnneF2Room1,
-    KantoSSAnneF2Room2,
-    KantoSSAnneF2Room3,
-    KantoSSAnneF2Room4,
-    KantoSSAnneF2Room5,
-    KantoSSAnneF2Room6,
-    KantoSSAnneBF1Room1,
-    KantoSSAnneBF1Room2,
-    KantoSSAnneBF1Room3,
-    KantoSSAnneBF1Room4,
-    KantoSSAnneBF1Room5,
-    KantoSSAnneF1Room6,
     KantoDiglettsCaveNorthEntrance,
     KantoDiglettsCaveBF1,
     KantoDiglettsCaveSouthEntrance,
@@ -1182,15 +1559,162 @@ registerWorld({
     KantoSeafoamIslandsBF3,
     KantoSeafoamIslandsBF4,
     KantoMtMoonBF1,
+    KantoOneIsland,
+    KantoKindleRoad,
+    KantoTreasureBeach,
+    KantoMtEmber,
+    KantoOneIslandPokemonCenterF1,
+    KantoEmberSpa,
+    KantoMtEmberSummitPathF1,
+    KantoMtEmberSummitPathF2,
+    KantoMtEmberSummitPathF3,
+    KantoMtEmberSummit,
+    KantoTwoIsland,
+    KantoCapeBrink,
+    KantoThreeIsland,
+    KantoThreeIslandPort,
+    KantoBondBridge,
+    KantoFourIsland,
+    KantoFiveIsland,
+    KantoWaterLabyrinth,
+    KantoFiveIsleMeadow,
+    KantoMemorialPillar,
+    KantoResortGorgeous,
+    KantoSixIsland,
+    KantoWaterPath,
+    KantoGreenPath,
+    KantoRuinValley,
+    KantoOutcastIsland,
+    KantoSevenIsland,
+    KantoTrainerTower,
+    KantoCanyonEntrance,
+    KantoSevaultCanyon,
+    KantoTanobyRuins,
+    KantoNavelRock,
+    KantoBirthIsland,
+    KantoTwoIslandJoyfulGameCorner,
+    KantoThreeIslandHouse1,
+    KantoFourIslandPokemonDayCare,
+    KantoFourIslandLoreleisHouse,
+    KantoResortGorgeousHouse,
+    KantoRocketWarehouse,
+    KantoWaterPathHouse1,
+    KantoSevenIslandHouseRoom1,
+    KantoSevenIslandHouseRoom2,
+    KantoMoneanChamber,
+    KantoLiptooChamber,
+    KantoWeepthChamber,
+    KantoDilfordChamber,
+    KantoScufibChamber,
+    KantoRixyChamber,
+    KantoViapoisChamber,
+    KantoTrainerTowerLobby,
+    KantoTrainerTowerF1,
+    KantoTrainerTowerF2,
+    KantoTrainerTowerF3,
+    KantoTrainerTowerF4,
+    KantoTrainerTowerF5,
+    KantoTrainerTowerF6,
+    KantoTrainerTowerF7,
+    KantoTrainerTowerF8,
+    KantoTrainerTowerRoof,
+    KantoTrainerTowerElevator,
+    KantoMtEmberRubyPathF1,
+    KantoMtEmberRubyPathBF1,
+    KantoMtEmberRubyPathBF2,
+    KantoMtEmberRubyPathBF3,
+    KantoMtEmberRubyPathBF4,
+    KantoMtEmberRubyPathBF5,
+    KantoMtEmberRubyPathBF1Stairs,
+    KantoMtEmberRubyPathBF2Stairs,
+    KantoBerryForest,
+    KantoDunsparceTunnel,
+    KantoIcefallCaveEntrance,
+    KantoIcefallCaveF1,
+    KantoIcefallCaveBF1,
+    KantoIcefallCaveBack,
+    KantoLostCaveEntrance,
+    KantoLostCaveRoom1,
+    KantoLostCaveRoom2,
+    KantoLostCaveRoom3,
+    KantoLostCaveRoom4,
+    KantoLostCaveRoom5,
+    KantoLostCaveRoom6,
+    KantoLostCaveRoom7,
+    KantoLostCaveRoom8,
+    KantoLostCaveRoom9,
+    KantoLostCaveRoom10,
+    KantoLostCaveRoom11,
+    KantoLostCaveRoom12,
+    KantoLostCaveRoom13,
+    KantoLostCaveRoom14,
+    KantoDottedHoleF1,
+    KantoDottedHoleBF1,
+    KantoDottedHoleBF2,
+    KantoDottedHoleBF3,
+    KantoDottedHoleBF4,
+    KantoDottedHoleSapphireRoom,
+    KantoPatternBush,
+    KantoAlteringCave,
+    KantoTanobyKey,
+    KantoNavelRockF1,
+    KantoNavelRockBF1,
+    KantoNavelRockFork,
+    KantoNavelRockSummit,
+    KantoNavelRockBase,
+    KantoSeviiHouse,
+    KantoSeviiHarbor,
+    KantoNavelRockPath1,
+    KantoNavelRockPath2,
+    KantoSSAnneF1Cabin,
+    KantoSSAnneF2Cabin,
   },
   sprites: kantoSprites,
   trainerSprites: kantoTrainerSprites,
   sounds: kantoSounds,
   items: kantoItems,
-  townMap: { data: kantoTownMap, image: kantoTownMapImage, flyPoints },
+  townMap: {
+    region: 'KANTO', data: kantoTownMap, image: kantoTownMapImage, flyPoints,
+    // From when the ferry sails (master/maps/frlg_sevii.py). Fly Anywhere can't leave before the first trip is over: Bill
+    // is waiting there.
+    pages: [{ label: 'ISLANDS', data: islandsTownMap, image: islandsTownMapImage, flag: 'has_volcanobadge', flyOutFlag: 'sevii_detour_finished' }],
+  },
+  // CELIO's network can't reach Kanto until BILL has helped him with it (FLAG_SYS_PC_STORAGE_DISABLED).
+  pcOff: [{ from: 'sevii_bill_came', until: 'sevii_detour_finished', text: 'The usual PC services aren\'t\navailable…' }],
+  notTheTime: "Oak: Now isn't the time to use that.",
+  tileText,
+  fameChecker: {
+    people: fameCheckerPeople,
+    met: ['oak'],
+    leaderAfter: { id: 'giovanni', flag: 'trainer_defeated_ViridianGymGiovanni', place: 9 }, // among the GYM LEADERS
+    icons: fameCheckerIcons,
+    images: { people: fameCheckerPeopleImage, icons: fameCheckerIconsImage },
+  },
+  credits: {
+    data: credits,
+    images: {
+      route23: credits_route23,
+      viridian_city: credits_viridian_city,
+      pewter_city: credits_pewter_city,
+      cerulean_city: credits_cerulean_city,
+      route25: credits_route25,
+      vermilion_city: credits_vermilion_city,
+      route10: credits_route10,
+      celadon_city: credits_celadon_city,
+      saffron_city: credits_saffron_city,
+      route17: credits_route17,
+      fuchsia_city: credits_fuchsia_city,
+      cinnabar_island: credits_cinnabar_island,
+      route21_north: credits_route21_north,
+    },
+  },
   gameDef,
   flags,
   quests,
   roamers,
   followerPlaces,
+  battlePlaces,
+  // Not Indigo Plateau's or One Island's: the way to the Elite Four and Celio are in those.
+  pokemonCenters: ['KantoPokemonCenter'],
+  martKeys,
 });

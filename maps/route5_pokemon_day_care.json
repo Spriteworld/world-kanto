@@ -678,35 +678,6 @@
         {
           "height": 32,
           "id": 2,
-          "name": "Route5PokemonDayCareWarp0",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "warp",
-              "type": "string",
-              "value": "KantoWorld"
-            },
-            {
-              "name": "warp-location",
-              "type": "string",
-              "value": "Route5PokemonDayCareW0Out"
-            }
-          ],
-          "rotation": 0,
-          "type": "warp",
-          "visible": true,
-          "width": 32,
-          "x": 96,
-          "y": 224
-        },
-        {
-          "height": 32,
-          "id": 3,
           "name": "Route5PokemonDayCareW1",
           "opacity": 1,
           "properties": [
@@ -726,11 +697,11 @@
           "visible": true,
           "width": 32,
           "x": 128,
-          "y": 192
+          "y": 224
         },
         {
           "height": 32,
-          "id": 4,
+          "id": 3,
           "name": "Route5PokemonDayCareWarp1",
           "opacity": 1,
           "properties": [
@@ -748,6 +719,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "Route5PokemonDayCareW1Out"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "mat_down"
             }
           ],
           "rotation": 0,
@@ -759,7 +735,7 @@
         },
         {
           "height": 32,
-          "id": 5,
+          "id": 4,
           "name": "Route5PokemonDayCareW2",
           "opacity": 1,
           "properties": [
@@ -783,36 +759,7 @@
         },
         {
           "height": 32,
-          "id": 6,
-          "name": "Route5PokemonDayCareWarp2",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "warp",
-              "type": "string",
-              "value": "KantoWorld"
-            },
-            {
-              "name": "warp-location",
-              "type": "string",
-              "value": "Route5PokemonDayCareW2Out"
-            }
-          ],
-          "rotation": 0,
-          "type": "warp",
-          "visible": true,
-          "width": 32,
-          "x": 160,
-          "y": 224
-        },
-        {
-          "height": 32,
-          "id": 7,
+          "id": 5,
           "name": "Route5PokemonDayCareGentleman",
           "opacity": 1,
           "properties": [
@@ -858,6 +805,25 @@
           "width": 32,
           "x": 128,
           "y": 128
+        },
+        {
+          "height": 32,
+          "id": 6,
+          "name": "Route5PokemonDayCarePC",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "rotation": 0,
+          "type": "pokecenterComputer",
+          "visible": true,
+          "width": 32,
+          "x": 320,
+          "y": 32
         }
       ]
     },
@@ -911,7 +877,7 @@
   "infinite": false,
   "compressionlevel": -1,
   "nextlayerid": 9,
-  "nextobjectid": 8,
+  "nextobjectid": 7,
   "properties": [
     {
       "name": "frlg-gen",

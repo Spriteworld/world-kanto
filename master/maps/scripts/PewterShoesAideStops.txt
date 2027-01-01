@@ -1,0 +1,153 @@
+[
+  {
+    "propertytype": "cmd-disable_input",
+    "type": "class",
+    "value": {
+      "cmd": "disable_input"
+    }
+  },
+  {
+    "propertytype": "cmd-show_exclamation",
+    "type": "class",
+    "value": {
+      "cmd": "show_exclamation",
+      "target": "PewterShoesAide"
+    }
+  },
+  {
+    "propertytype": "cmd-text",
+    "type": "class",
+    "value": {
+      "cmd": "text",
+      "text": "Oh, {player}!"
+    }
+  },
+  {
+    "propertytype": "cmd-walk_to_char",
+    "type": "class",
+    "value": {
+      "character1": "PewterShoesAide",
+      "character2": "player",
+      "cmd": "walk_to_char",
+      "side": "up"
+    }
+  },
+  {
+    "propertytype": "cmd-face_char",
+    "type": "class",
+    "value": {
+      "character1": "PewterShoesAide",
+      "character2": "player",
+      "cmd": "face_char"
+    }
+  },
+  {
+    "propertytype": "cmd-face_char",
+    "type": "class",
+    "value": {
+      "character1": "player",
+      "character2": "PewterShoesAide",
+      "cmd": "face_char"
+    }
+  },
+  {
+    "propertytype": "cmd-text",
+    "type": "class",
+    "value": {
+      "cmd": "text",
+      "text": "I'm glad I caught up to you.\nI'm PROF. OAK's AIDE.\n\nI've been asked to deliver this,\nso here you go."
+    }
+  },
+  {
+    "propertytype": "cmd-set_flag",
+    "type": "class",
+    "value": {
+      "cmd": "set_flag",
+      "key": "has_running_shoes",
+      "value": true
+    }
+  },
+  {
+    "propertytype": "cmd-text",
+    "type": "class",
+    "value": {
+      "cmd": "text",
+      "text": "{player} received the\nRUNNING SHOES from the AIDE."
+    }
+  },
+  {
+    "propertytype": "cmd-text",
+    "type": "class",
+    "value": {
+      "cmd": "text",
+      "text": "{player} switched shoes with the\nRUNNING SHOES."
+    }
+  },
+  {
+    "propertytype": "cmd-text",
+    "type": "class",
+    "value": {
+      "cmd": "text",
+      "text": "Press the B Button to run.\nBut only where there's room to run!"
+    }
+  },
+  {
+    "propertytype": "cmd-text",
+    "type": "class",
+    "value": {
+      "cmd": "text",
+      "text": "Well, I must be going back to\nthe LAB.\n\nBye-bye!"
+    }
+  },
+  {
+    "propertytype": "cmd-set_var",
+    "type": "class",
+    "value": {
+      "cmd": "set_var",
+      "key": "pewter_shoes_aide",
+      "value": "false"
+    }
+  },
+  {
+    "propertytype": "cmd-move_npc",
+    "type": "class",
+    "value": {
+      "character": "PewterShoesAide",
+      "cmd": "move_npc",
+      "path": [
+        "left",
+        "left",
+        "left",
+        "left",
+        "left",
+        "left",
+        "left",
+        "left",
+        "left"
+      ]
+    }
+  },
+  {
+    "propertytype": "cmd-remove_npc",
+    "type": "class",
+    "value": {
+      "cmd": "remove_npc",
+      "name": "PewterShoesAide"
+    }
+  },
+  {
+    "propertytype": "cmd-text",
+    "type": "class",
+    "value": {
+      "cmd": "text",
+      "text": "There's a letter attached…\n\nDear {player},\n\nHere is a pair of RUNNING SHOES\nfor my beloved challenger.\n\nRemember, I'll always cheer for\nyou! Don't ever give up!\n\nFrom Mom"
+    }
+  },
+  {
+    "propertytype": "cmd-enable_input",
+    "type": "class",
+    "value": {
+      "cmd": "enable_input"
+    }
+  }
+]

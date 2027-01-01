@@ -1,0 +1,10 @@
+[
+  {
+    "propertytype": "cmd-text",
+    "type": "class",
+    "value": {
+      "cmd": "text",
+      "text": "We're the KANTO RIDER FEDERATION!\nVroom! Vavavavooom! Vroom!\n\nMy bike's wimpy, so I have to\nmake exhaust noises myself!"
+    }
+  }
+]

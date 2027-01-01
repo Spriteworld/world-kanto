@@ -853,35 +853,6 @@
         {
           "height": 32,
           "id": 2,
-          "name": "FuchsiaCityWardensHouseWarp0",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "warp",
-              "type": "string",
-              "value": "KantoWorld"
-            },
-            {
-              "name": "warp-location",
-              "type": "string",
-              "value": "FuchsiaCityWardensHouseW0Out"
-            }
-          ],
-          "rotation": 0,
-          "type": "warp",
-          "visible": true,
-          "width": 32,
-          "x": 160,
-          "y": 320
-        },
-        {
-          "height": 32,
-          "id": 3,
           "name": "FuchsiaCityWardensHouseW1",
           "opacity": 1,
           "properties": [
@@ -901,11 +872,11 @@
           "visible": true,
           "width": 32,
           "x": 192,
-          "y": 256
+          "y": 288
         },
         {
           "height": 32,
-          "id": 4,
+          "id": 3,
           "name": "FuchsiaCityWardensHouseWarp1",
           "opacity": 1,
           "properties": [
@@ -923,6 +894,11 @@
               "name": "warp-location",
               "type": "string",
               "value": "FuchsiaCityWardensHouseW1Out"
+            },
+            {
+              "name": "warp-style",
+              "type": "string",
+              "value": "mat_down"
             }
           ],
           "rotation": 0,
@@ -934,7 +910,7 @@
         },
         {
           "height": 32,
-          "id": 5,
+          "id": 4,
           "name": "FuchsiaCityWardensHouseW2",
           "opacity": 1,
           "properties": [
@@ -958,36 +934,26 @@
         },
         {
           "height": 32,
-          "id": 6,
-          "name": "FuchsiaCityWardensHouseWarp2",
+          "id": 5,
+          "name": "FuchsiaCityWardensHouseCounter1",
           "opacity": 1,
           "properties": [
             {
               "name": "frlg-gen",
               "type": "bool",
               "value": true
-            },
-            {
-              "name": "warp",
-              "type": "string",
-              "value": "KantoWorld"
-            },
-            {
-              "name": "warp-location",
-              "type": "string",
-              "value": "FuchsiaCityWardensHouseW2Out"
             }
           ],
           "rotation": 0,
-          "type": "warp",
+          "type": "counter",
           "visible": true,
           "width": 32,
-          "x": 224,
-          "y": 320
+          "x": 384,
+          "y": 128
         },
         {
           "height": 32,
-          "id": 7,
+          "id": 6,
           "name": "FuchsiaCityWardensHouseRareCandy",
           "opacity": 1,
           "properties": [
@@ -1011,103 +977,7 @@
         },
         {
           "height": 32,
-          "id": 8,
-          "name": "FuchsiaCityWardensHouseSign",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "Old POK{e}MON merchandise is on\ndisplay."
-            }
-          ],
-          "rotation": 0,
-          "type": "sign",
-          "visible": true,
-          "width": 32,
-          "x": 224,
-          "y": 128
-        },
-        {
-          "height": 32,
-          "id": 9,
-          "name": "FuchsiaCityWardensHouseSign2",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "POK{e}MON photos and fossils are on\ndisplay."
-            }
-          ],
-          "rotation": 0,
-          "type": "sign",
-          "visible": true,
-          "width": 32,
-          "x": 128,
-          "y": 128
-        },
-        {
-          "height": 32,
-          "id": 10,
-          "name": "FuchsiaCityWardensHouseSign3",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "POK{e}MON photos and fossils are on\ndisplay."
-            }
-          ],
-          "rotation": 0,
-          "type": "sign",
-          "visible": true,
-          "width": 32,
-          "x": 160,
-          "y": 128
-        },
-        {
-          "height": 32,
-          "id": 11,
-          "name": "FuchsiaCityWardensHouseSign4",
-          "opacity": 1,
-          "properties": [
-            {
-              "name": "frlg-gen",
-              "type": "bool",
-              "value": true
-            },
-            {
-              "name": "text",
-              "type": "string",
-              "value": "Old POK{e}MON merchandise is on\ndisplay."
-            }
-          ],
-          "rotation": 0,
-          "type": "sign",
-          "visible": true,
-          "width": 32,
-          "x": 192,
-          "y": 128
-        },
-        {
-          "height": 32,
-          "id": 12,
+          "id": 7,
           "name": "FuchsiaCityWardensHouseOldMan2",
           "opacity": 1,
           "properties": [
@@ -1124,7 +994,7 @@
             {
               "name": "overworld-texture",
               "type": "string",
-              "value": "old_man"
+              "value": "old_man_2"
             },
             {
               "name": "script",
@@ -1291,8 +1161,104 @@
         },
         {
           "height": 32,
-          "id": 13,
-          "name": "FuchsiaCityWardensHouseCounter1",
+          "id": 8,
+          "name": "FuchsiaCityWardensHouseSign",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Old POK{e}MON merchandise is on\ndisplay."
+            }
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 224,
+          "y": 128
+        },
+        {
+          "height": 32,
+          "id": 9,
+          "name": "FuchsiaCityWardensHouseSign2",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "POK{e}MON photos and fossils are on\ndisplay."
+            }
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 128,
+          "y": 128
+        },
+        {
+          "height": 32,
+          "id": 10,
+          "name": "FuchsiaCityWardensHouseSign3",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "POK{e}MON photos and fossils are on\ndisplay."
+            }
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 160,
+          "y": 128
+        },
+        {
+          "height": 32,
+          "id": 11,
+          "name": "FuchsiaCityWardensHouseSign4",
+          "opacity": 1,
+          "properties": [
+            {
+              "name": "frlg-gen",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "text",
+              "type": "string",
+              "value": "Old POK{e}MON merchandise is on\ndisplay."
+            }
+          ],
+          "rotation": 0,
+          "type": "sign",
+          "visible": true,
+          "width": 32,
+          "x": 192,
+          "y": 128
+        },
+        {
+          "height": 32,
+          "id": 12,
+          "name": "FuchsiaCityWardensHouseBoulder1",
           "opacity": 1,
           "properties": [
             {
@@ -1302,11 +1268,11 @@
             }
           ],
           "rotation": 0,
-          "type": "counter",
+          "type": "strengthBoulder",
           "visible": true,
           "width": 32,
-          "x": 384,
-          "y": 128
+          "x": 352,
+          "y": 192
         }
       ]
     },
@@ -1360,7 +1326,7 @@
   "infinite": false,
   "compressionlevel": -1,
   "nextlayerid": 9,
-  "nextobjectid": 14,
+  "nextobjectid": 13,
   "properties": [
     {
       "name": "frlg-gen",

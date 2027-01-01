@@ -6768,6 +6768,11 @@
           "opacity": 1,
           "properties": [
             {
+              "name": "battle-texture",
+              "type": "string",
+              "value": "burglar"
+            },
+            {
               "name": "encounter-music",
               "type": "string",
               "value": "rocket"
@@ -6780,7 +6785,7 @@
             {
               "name": "overworld-texture",
               "type": "string",
-              "value": "gentleman"
+              "value": "poke_maniac"
             },
             {
               "name": "seen-radius",
@@ -6927,15 +6932,15 @@
             {
               "name": "warp-dir",
               "type": "string",
-              "value": "down"
+              "value": "left"
             }
           ],
           "rotation": 0,
           "type": "warpLocation",
           "visible": true,
           "width": 32,
-          "x": 1088,
-          "y": 960
+          "x": 1056,
+          "y": 928
         },
         {
           "height": 32,
@@ -7080,6 +7085,11 @@
             },
             {
               "name": "hidden",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "name": "invisible",
               "type": "bool",
               "value": true
             },
